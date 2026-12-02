@@ -37,7 +37,7 @@ const pct = (x: { present: number; absent: number }) => (x.present + x.absent ? 
     <section>
       <div class="section-head">
         <h2><a href={url(r.id, 'valtuutetut')} style="color:inherit;text-decoration:none"><L fi={r.short.fi!} sv={r.short.sv} /></a></h2>
-        <span class="note">{res!.seats}/{of} <T k="seatsCount" /> · {res!.share?.toLocaleString('fi-FI')} %</span>
+        <span class="note">{res!.seats}/{of}{' '}<T k="seatsCount" /> · {res!.share?.toLocaleString('fi-FI')} %</span>
       </div>
       {people.length > 0 && (
         <ul class="people" style="columns:3">

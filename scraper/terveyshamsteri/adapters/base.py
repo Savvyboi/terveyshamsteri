@@ -61,7 +61,20 @@ def fill_item_from_text(item: Item, text: str, newest_first: bool = False) -> It
         if m:
             item.presenter = m.group(1).strip()
     item.votes = votes_for(sections, item.discussion, item.decision, newest_first)
+    if confidential(text, item.proposal, item.decision):
+        item.redacted = True
     return item
+
+
+_CONFIDENTIAL = re.compile(r"salassapidon vuoksi|salassa pidettävä|sekretessbelag|på grund av sekretess",
+                           re.IGNORECASE)
+
+
+def confidential(text: str, proposal: str | None, decision: str | None) -> bool:
+    """An item whose proposal and decision are withheld because the case is confidential
+    ('Asian salassapidon vuoksi päätösehdotus ja päätös ... säilytetään asianhallintajärjestelmässä').
+    Only the listing is public, so the site says so instead of showing an empty item."""
+    return not proposal and not decision and bool(_CONFIDENTIAL.search(text or ""))
 
 
 def votes_for(sections: list[Section], discussion: str | None, decision: str | None,

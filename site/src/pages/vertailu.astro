@@ -46,7 +46,7 @@ const p = (n: number | null) => (n == null ? '–' : `${n} %`);
             <td class="num" data-v={x.votedPct ?? ''}>{p(x.votedPct)}<span class="sub">{fi(x.voted)}/{fi(x.items)}</span></td>
             <td class="num" data-v={x.attendance ?? ''}>{x.attendance == null ? '–' : (
               <span class="pct-cell"><span class="meter"><span style={`width:${x.attendance}%`}></span></span>{x.attendance} %{x.inferred && '*'}</span>)}</td>
-            <td class="num" data-v={x.line ?? ''}>{p(x.line)}{x.line != null && <span class="sub">{fi(x.lineTotal)} <T k="ballotsLc" /></span>}</td>
+            <td class="num" data-v={x.line ?? ''}>{p(x.line)}{x.line != null && <span class="sub">{fi(x.lineTotal)}{' '}<T k="ballotsLc" /></span>}</td>
             <td class="num" data-v={x.ini}>{x.ini ? <a href={`${url('aloitteet')}?region=${x.r.id}`}>{fi(x.ini)}</a> : '0'}{x.ini > 0 && <span class="sub">{fi(x.iniAnswered)}</span>}</td>
             <td class="num" data-v={x.expenses ?? ''}>{eur(x.expenses)}</td>
             <td class:list={['num', tone(x.cumulative)]} data-v={x.cumulative ?? ''}>{seur(x.cumulative)}</td>

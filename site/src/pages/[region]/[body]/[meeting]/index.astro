@@ -38,6 +38,7 @@ const person = (name: string) => { const p = personByName(m.region, name); retur
             <span class="num">{it.number && `§ ${it.number}`}</span>
             <span class="title">{it.title}
               {it.decision && <span class="sub">{it.decision.split('\n')[0].slice(0, 160)}{it.decision.length > 160 ? '…' : ''}</span>}
+              {!it.decision && it.redacted && <span class="sub">🔒 <T k="confidential" /></span>}
             </span>
             {it.votes.length > 0 && <span class="side"><span class="chip vote"><T k="vote" /></span></span>}
           </a></li>

@@ -50,7 +50,7 @@ const against = (b: typeof ballots[number]) => {
       <div><dt><T k="councilAttendance" /></dt><dd>{councilTotal ? `${rate(p.council)} %${inferred ? '*' : ''}` : '–'}</dd>
         {councilTotal > 0 && <p class="note" style="margin:2px 0 0">{p.council.present}/{councilTotal}</p>}</div>
       {line && <div><dt title="Ryhmälinja"><T k="partyLine" /></dt><dd>{Math.round(100 * line.agree / line.total)} %</dd>
-        <p class="note" style="margin:2px 0 0">{line.agree}/{line.total} <T k="withParty" /></p></div>}
+        <p class="note" style="margin:2px 0 0">{line.agree}/{line.total}{' '}<T k="withParty" /></p></div>}
     </dl>
   )}
   {inferred && councilTotal > 0 && <p class="note" style="max-width:52rem"><T k="attendanceInferredNote" /></p>}

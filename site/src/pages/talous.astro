@@ -25,10 +25,10 @@ const sortedRows = [...rows].sort((a, b) => (a.cumulative_per_resident ?? 0) - (
   {rows.length === 0 ? <p><T k="noFinances" /></p> : (
     <>
       <div class="stats" style="margin-top:0">
-        <div class="stat"><strong>{meur(sum('expenses'))}</strong><span><T k="fin_expenses" /> {year}</span></div>
-        <div class="stat"><strong>{meur(sum('state_funding'))}</strong><span><T k="fin_state_funding" /> {year}</span></div>
-        <div class="stat"><strong class={tone(sum('surplus'))}>{smeur(sum('surplus'))}</strong><span><T k="fin_surplus" /> {year}</span></div>
-        <div class="stat"><strong class={tone(sum('cumulative_surplus'))}>{smeur(sum('cumulative_surplus'))}</strong><span><T k="fin_cumulative_surplus" /> · {deficit}/{rows.length} <T k="deficitCounties" /></span></div>
+        <div class="stat"><strong>{meur(sum('expenses'))}</strong><span><T k="fin_expenses" />{' '}{year}</span></div>
+        <div class="stat"><strong>{meur(sum('state_funding'))}</strong><span><T k="fin_state_funding" />{' '}{year}</span></div>
+        <div class="stat"><strong class={tone(sum('surplus'))}>{smeur(sum('surplus'))}</strong><span><T k="fin_surplus" />{' '}{year}</span></div>
+        <div class="stat"><strong class={tone(sum('cumulative_surplus'))}>{smeur(sum('cumulative_surplus'))}</strong><span><T k="fin_cumulative_surplus" /> · {deficit}/{rows.length}{' '}<T k="deficitCounties" /></span></div>
         <div class="stat"><strong>{eur(sum('expenses') / pop)}</strong><span><T k="fin_expenses" />, <T k="perResident" /></span></div>
       </div>
 
@@ -58,9 +58,9 @@ const sortedRows = [...rows].sort((a, b) => (a.cumulative_per_resident ?? 0) - (
               <th data-sort="text"><T k="region" /></th>
               <th class="num" data-sort="num"><T k="residents" /></th>
               <th class="num" data-sort="num"><T k="fin_expenses" /><span class="sub"><T k="perResident" /></span></th>
-              <th class="num" data-sort="num"><T k="fin_surplus" /> {year}</th>
+              <th class="num" data-sort="num"><T k="fin_surplus" />{' '}{year}</th>
               <th class="num" data-sort="num" aria-sort="ascending"><T k="fin_cumulative_surplus" /><span class="sub"><T k="perResident" /></span></th>
-              <th class="num" data-sort="num"><T k="col_forecast" /> {year + 1}</th>
+              <th class="num" data-sort="num"><T k="col_forecast" />{' '}{year + 1}</th>
               <th class="num" data-sort="num"><T k="fin_loans" /><span class="sub"><T k="perResident" /></span></th>
             </tr>
           </thead>

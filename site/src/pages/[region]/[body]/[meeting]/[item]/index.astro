@@ -66,6 +66,10 @@ const initiative = initiativeOf(m, i);
             <h2><T k="whatDecided" /></h2>
             <div class="text">{it.decision}</div>
           </section>
+        ) : it.redacted ? (
+          <section class="decision-box pending">
+            <p class="note" style="margin:0">🔒 <T k="redactedNote" /></p>
+          </section>
         ) : it.proposal ? (
           <section class="decision-box pending">
             <h2><T k="proposal" /></h2>
@@ -112,7 +116,6 @@ const initiative = initiativeOf(m, i);
             <div class="text">{s.text}</div>
           </details>
         ))}
-        {it.redacted && <p class="note">—</p>}
 
         <nav class="pager" data-pagefind-ignore>
           {prev !== null ? <a href={itemUrl(m, prev)}>← <T k="prev" /><br /><small>{m.items[prev].title}</small></a> : <span></span>}

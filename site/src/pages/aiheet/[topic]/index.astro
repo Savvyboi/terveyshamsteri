@@ -33,7 +33,7 @@ const feed = `${url('aiheet', topic.id)}rss.xml`;
   <div class="page-head">
     <p class="kicker"><T k="topic" /></p>
     <h1><L fi={topic.label.fi!} sv={topic.label.sv} en={topic.label.en} /></h1>
-    <p class="lead">{fi(rows.length)} <T k="topicItemsCount" /></p>
+    <p class="lead">{fi(rows.length)}{' '}<T k="topicItemsCount" /></p>
     <div class="actions">
       <a class="btn small" href={`${url('aiheet')}?topic=${topic.id}`}><T k="topicFilterAll" /></a>
       <a class="btn small secondary" href={feed}><T k="rss" /></a>
@@ -55,7 +55,7 @@ const feed = `${url('aiheet', topic.id)}rss.xml`;
                   <span class="sub"><L fi={r.short.fi!} sv={r.short.sv} /> · {m.body_name}</span></span>
                 <span class="side">
                   {m.stage === 'agenda' && <span class="chip agenda"><T k="agenda" /></span>}
-                  {it.votes.length > 0 && <span class="chip vote">{it.votes.length} <T k="votesCount" /></span>}
+                  {it.votes.length > 0 && <span class="chip vote">{it.votes.length}{' '}<T k="votesCount" /></span>}
                 </span>
               </a></li>
             );
