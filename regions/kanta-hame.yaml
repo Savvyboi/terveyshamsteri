@@ -14,3 +14,6 @@ source_status: confirmed   # confirmed | inferred | unknown
 epochs:
   - platform: dynasty
     base_url: https://kantahameenhva.oncloudos.com
+# Pages on the county's own site, shown on its overview page.
+links:
+  interests: https://omahame.fi/sidonnaisuusilmoitukset

@@ -1,0 +1,19 @@
+---
+// A county's Sotkanet indicators for its overview page.
+import T from './T.astro';
+import L from './L.astro';
+import { indicators, latestOf, url } from '../lib/data';
+interface Props { region: string }
+const CARD = ['gp_wait_7', 'referral_21', 'morbidity', 'home_care_80', 'child_welfare', 'income_support'];
+const rows = indicators().indicators.filter((i) => CARD.includes(i.key)).map((i) => ({ i, x: latestOf(i, Astro.props.region) })).filter((r) => r.x);
+---
+{rows.length > 0 && (
+  <div class="card">
+    <h3 style="margin-top:0"><T k="indicatorsTitle" /></h3>
+    <dl class="kv">
+      {rows.map(({ i, x }) => <><dt><L fi={i.title.fi ?? ''} sv={i.title.sv} en={i.title.en} /></dt>
+        <dd>{x!.value.toLocaleString('fi-FI', { maximumFractionDigits: i.decimals ?? 1 })} <span class="note">({x!.year})</span></dd></>)}
+    </dl>
+    <p style="margin:12px 0 0"><a href={url('palvelut')}><T k="allCounties" /> →</a></p>
+  </div>
+)}

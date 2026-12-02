@@ -24,3 +24,6 @@ epochs:
 notes:
   fi: "Pöytäkirjat julkaistaan Tweb-palvelussa, joka ei vastaa GitHubin palvelimille. Siksi ne haetaan kerran viikossa Suomessa olevalta tietokoneelta, hitaasti ja yksi sivu kerrallaan."
   sv: "Protokollen publiceras i Tweb, som inte svarar GitHubs servrar. Därför hämtas de en gång i veckan från en dator i Finland, långsamt och en sida i taget."
+# Pages on the county's own site, shown on its overview page.
+links:
+  interests: https://lapha.fi/tietoameista/sidonnaisuudet

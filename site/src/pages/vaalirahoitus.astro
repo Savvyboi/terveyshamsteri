@@ -1,0 +1,75 @@
+---
+// Campaign funding of the councillors and deputies elected in the 2025 regional elections.
+import Layout from '../layouts/Layout.astro';
+import T from '../components/T.astro';
+import L from '../components/L.astro';
+import { disclosureOf, funding, load, peopleOf, personUrl, url } from '../lib/data';
+import { eur } from '../lib/fmt';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const f = funding();
+const regions = new Map(load().regions.map((r) => [r.id, r]));
+const linkOf = new Map<object, string>();
+for (const r of load().regions) {
+  for (const p of peopleOf(r.id)) {
+    const d = p.elected && disclosureOf(r.id, p.elected);
+    if (d) linkOf.set(d, personUrl(r.id, p));
+  }
+}
+const rows = [...f.people].sort((a, b) => (b.costs_total ?? 0) - (a.costs_total ?? 0));
+const total = rows.reduce((a, d) => a + (d.costs_total ?? 0), 0);
+---
+<Layout title="Vaalirahoitus">
+  <div class="page-head">
+    <p class="kicker"><T k="kicker" /> · <L fi="Aluevaalit 2025" sv="Välfärdsområdesvalet 2025" en="Regional elections 2025" /></p>
+    <h1><T k="campaignFunding" /></h1>
+    <p class="lead"><T k="campaignFundingLead" /></p>
+    {f.source && <p class="note"><a href={f.source}><T k="source_vtv" /> ↗</a></p>}
+  </div>
+  {rows.length === 0 ? <p><T k="noDisclosure" /></p> : (
+    <>
+      <p class="facts"><span><b>{rows.length}</b> <L fi="ilmoitusta" sv="redovisningar" en="disclosures" /></span>
+        <span><b>{eur(total)}</b> <L fi="kuluja yhteensä" sv="kostnader totalt" en="costs in total" /></span></p>
+      <div class="filters"><input type="search" id="ffilter" placeholder="Suodata nimellä, puolueella tai alueella"
+        data-fi-placeholder="Suodata nimellä, puolueella tai alueella" data-sv-placeholder="Filtrera på namn, parti eller område"
+        data-en-placeholder="Filter by name, party or county" /></div>
+      <p class="note"><T k="sortHint" /></p>
+      <div class="table-wrap scroll">
+        <table class="data sortable">
+          <thead><tr>
+            <th data-sort="text"><T k="person" /></th>
+            <th data-sort="text"><T k="region" /></th>
+            <th data-sort="text"><T k="party" /></th>
+            <th class="num" data-sort="num" aria-sort="descending"><T k="campaignCosts" /></th>
+            <th class="num" data-sort="num"><T k="campaignFundingTotal" /></th>
+            <th class="num" data-sort="num"><T k="donors" /></th>
+          </tr></thead>
+          <tbody id="frows">
+            {rows.map((d) => {
+              const r = d.region ? regions.get(d.region) : undefined;
+              const href = linkOf.get(d);
+              return (
+                <tr data-q={`${d.name} ${d.party} ${r?.short.fi ?? d.area} ${r?.short.sv ?? ''}`.toLowerCase()}>
+                  <td data-v={`${d.surname} ${d.first_names}`}>{href ? <a href={href}>{d.name}</a> : d.name}{d.late && <span class="sub"><T k="lateFiling" /></span>}</td>
+                  <td data-v={r?.short.fi ?? d.area}>{r ? <a href={url(r.id, 'valtuutetut')}><L fi={r.short.fi!} sv={r.short.sv} /></a> : d.area}</td>
+                  <td data-v={d.party}>{d.party}</td>
+                  <td class="num" data-v={d.costs_total ?? ''}>{eur(d.costs_total)}</td>
+                  <td class="num" data-v={d.funding_total ?? ''}>{eur(d.funding_total)}</td>
+                  <td class="num" data-v={d.donors.length}>{d.donors.length || ''}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+  <script is:inline src={`${base}/sort.js`} defer></script>
+  <script is:inline>
+    var ff = document.getElementById('ffilter');
+    if (ff) ff.addEventListener('input', function (e) {
+      var q = e.target.value.toLowerCase().trim();
+      document.querySelectorAll('#frows > tr').forEach(function (tr) { tr.hidden = q && tr.getAttribute('data-q').indexOf(q) === -1; });
+    });
+  </script>
+</Layout>

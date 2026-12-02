@@ -45,6 +45,7 @@ export interface Region {
   id: string; name: Bilingual; short: Bilingual; homepage: string | null; enabled: boolean;
   platforms: string[]; sources: { platform: string; url: string; valid_from: string | null; valid_to: string | null }[];
   since: string | null; notes: Bilingual; meetings: number; status: RegionStatus | null;
+  links?: { interests?: string; waiting?: string };
 }
 
 function dataDir(): string {
@@ -733,4 +734,82 @@ export function compareRows() {
       expenses: f?.expenses_per_resident ?? null, cumulative: f?.cumulative_per_resident ?? null,
     };
   });
+}
+
+// ------------------------------------------------------------------ campaign funding
+export interface Disclosure {
+  number: string | null; first_names: string; surname: string; name: string; area: string; party: string;
+  region: string | null; title: string | null; support_group: string | null; filed: string | null; late: boolean;
+  costs_total: number | null; funding_total: number | null; costs: [string, number][]; funding: [string, number][];
+  donors: { donor: string; amount: number | null; kind: string | null }[];
+}
+let fundingCache: { source: string; fetched_at: string; people: Disclosure[] } | null = null;
+export function funding() {
+  fundingCache ??= DATA_DIR ? readJson(path.join(DATA_DIR, 'funding', 'aluevaalit-2025.json'), { source: '', fetched_at: '', people: [] })
+    : { source: '', fetched_at: '', people: [] };
+  return fundingCache!;
+}
+export const fundingOfRegion = (region: string) => funding().people.filter((d) => d.region === region);
+/** The disclosure of an elected councillor or deputy. Statistics Finland writes "Surname
+ * Firstname", the disclosures "Firstnames Surname" with every given name, so the surname and
+ * the first given name must match. */
+export function disclosureOf(region: string, c: Candidate): Disclosure | undefined {
+  const official = nameTokens(c.official_name);
+  const ds = fundingOfRegion(region);
+  const exact = ds.find((d) => nameKey(d.name) === nameKey(c.official_name));
+  if (exact) return exact;
+  return ds.find((d) => {
+    const sur = nameTokens(d.surname);
+    const first = nameTokens(d.first_names)[0];
+    return sur.every((t) => official.includes(t)) && first && official.includes(first);
+  });
+}
+
+// ------------------------------------------------------------------ Sotkanet indicators
+export interface Indicator {
+  key: string; id: number; topic: string; title: Bilingual; organization: string | null; decimals: number | null;
+  url: string; data: Record<string, Record<string, number>>;
+}
+let indCache: { source: string; license: string; fetched_at: string; indicators: Indicator[] } | null = null;
+export function indicators() {
+  indCache ??= DATA_DIR ? readJson(path.join(DATA_DIR, 'indicators', 'sotkanet.json'), { source: '', license: '', fetched_at: '', indicators: [] })
+    : { source: '', license: '', fetched_at: '', indicators: [] };
+  return indCache!;
+}
+/** Latest year with a figure for the county, and the figure. */
+export function latestOf(ind: Indicator, region: string): { year: string; value: number } | null {
+  const s = ind.data[region];
+  if (!s) return null;
+  const y = Object.keys(s).sort().at(-1);
+  return y ? { year: y, value: s[y] } : null;
+}
+
+// ------------------------------------------------------------------ procurement and invoices
+export interface Notice {
+  source: 'hilma' | 'ted'; id: string; date: string; title: string; type: string | null; buyer?: string | null;
+  value?: number | null; cpv?: string | null; deadline?: string | null; winner?: string | null; url: string;
+}
+export interface Procurement { region: string; ytunnus: string; status: Record<string, string>; fetched_at: string; notices: Notice[] }
+export const procurementOf = (region: string): Procurement | null =>
+  DATA_DIR ? readJson<Procurement | null>(path.join(DATA_DIR, 'procurement', `${region}.json`), null) : null;
+
+export interface InvoiceYear {
+  total: number; rows: number; supplier_count: number;
+  suppliers: { name: string; ytunnus: string | null; amount: number; invoices: number }[];
+  accounts: { name: string; amount: number }[];
+}
+export interface InvoiceFile { dataset: string; dataset_url: string; url: string; name: string | null; modified: string;
+  license: string | null; years?: Record<string, InvoiceYear>; error?: string }
+export interface Invoices { region: string; source: string; fetched_at: string; files: InvoiceFile[] }
+export const invoicesOf = (region: string): Invoices | null =>
+  DATA_DIR ? readJson<Invoices | null>(path.join(DATA_DIR, 'invoices', `${region}.json`), null) : null;
+/** Years across all of a county's invoice files, newest first; a later file wins for a year. */
+export function invoiceYears(region: string): { year: string; data: InvoiceYear; file: InvoiceFile }[] {
+  const inv = invoicesOf(region);
+  const out = new Map<string, { year: string; data: InvoiceYear; file: InvoiceFile }>();
+  for (const f of inv?.files ?? []) for (const [y, d] of Object.entries(f.years ?? {})) {
+    const prev = out.get(y);
+    if (!prev || d.rows > prev.data.rows) out.set(y, { year: y, data: d, file: f });
+  }
+  return [...out.values()].sort((a, b) => b.year.localeCompare(a.year));
 }

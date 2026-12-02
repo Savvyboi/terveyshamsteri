@@ -103,10 +103,20 @@ jobs:
           if ($failed -gt 0) { Write-Output "::warning::$failed region(s) failed; their status.json says why" }
           exit 0
 
+      - name: Purchase invoices
+        # avoindata.fi turns GitHub's servers away (403), so the invoice summaries are made here.
+        if: always()
+        working-directory: scraper
+        run: |
+          $ErrorActionPreference = 'Continue'
+          ..\.venv\Scripts\python -m terveyshamsteri invoices --data ..\data
+          if (Test-Path ..\data\invoices) { Add-Content -Encoding ascii $env:GITHUB_ENV "invoices=1" }
+          exit 0
+
       - name: Push data-local branch
         # One commit, force-pushed: like the data branch, it must not keep text that a county
         # has since removed from its minutes.
-        if: always() && env.regions != ''
+        if: always() && (env.regions != '' || env.invoices != '')
         env:
           TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -121,6 +131,7 @@ jobs:
           foreach ($r in $all) {
             if (Test-Path "data\$r\status.json") { Copy-Item -Recurse "data\$r" "out\$r" }
           }
+          if (Test-Path "data\invoices") { Copy-Item -Recurse "data\invoices" "out\invoices" }
           Set-Location out
           git init --quiet -b data-local
           git config user.name "terveyshamsteri-bot"

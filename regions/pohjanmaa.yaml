@@ -20,3 +20,6 @@ epochs:
     enabled: false
 notes:
   fi: "Kaksikielinen: ruotsinkielinen Dynasty-palvelu erikseen (-swe)."
+# Pages on the county's own site, shown on its overview page.
+links:
+  waiting: https://pohjanmaanhyvinvointi.fi/nain-toimimme/asiakkaan-ja-potilaan-oikeudet/hoidon-saatavuus/

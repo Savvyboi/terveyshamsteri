@@ -52,6 +52,26 @@ whatever the User-Agent, so they need the county to open access, or a scraper ru
 network (a self-hosted runner). Their configs are ready (`gentle: true`); a Tweb adapter still
 has to be written once a host can be reached.
 
+## Other open sources
+
+Besides the minutes, the weekly run (`context` job) fetches:
+
+| Data | Source | Where on the site |
+|---|---|---|
+| Campaign funding of elected councillors and deputies, aluevaalit 2025 | VTV, vaalirahoitusvalvonta.fi (CSV) | councillor pages, `/vaalirahoitus` |
+| Health and welfare indicators per county | THL Sotkanet REST API (CC BY 4.0) | county page, `/palvelut` |
+| Procurement notices | Hilma AVP-Read API (needs a key) and TED Search API | `/{county}/hankinnat` |
+| Purchase invoice summaries (top suppliers, account groups) | counties' datasets on avoindata.fi, fetched by the computer in Finland because avoindata.fi blocks GitHub | `/{county}/hankinnat` |
+
+Links to each county's declarations of interests and monthly waiting-time page come from
+`links:` in `regions/*.yaml`; add the missing ones there.
+
+Hilma needs a free AVP-Read subscription key: register at
+https://hns-hilma-prod-apim.developer-azure-api.net, then add it as the repository secret
+`HILMA_API_KEY` (Settings → Secrets and variables → Actions). Without it only TED notices
+(EU-sized procurements) are shown. Sotkanet's robots.txt turns crawlers away, so its API is
+fetched the gentle way described below (about 30 requests a week).
+
 ## Hosts that disallow crawlers
 
 Minutes are public documents that a county must publish (Hyvinvointialuelaki 145 §). Where a

@@ -1,0 +1,51 @@
+---
+// THL Sotkanet indicators per county, side by side.
+import Layout from '../layouts/Layout.astro';
+import T from '../components/T.astro';
+import L from '../components/L.astro';
+import { indicators, latestOf, load, url } from '../lib/data';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const d = indicators();
+const regions = [...load().regions].sort((a, b) => (a.short.fi ?? '').localeCompare(b.short.fi ?? '', 'fi'));
+const fmt = (v: number, dec: number | null) => v.toLocaleString('fi-FI', { maximumFractionDigits: dec ?? 1 });
+---
+<Layout title="Palvelut ja terveys">
+  <div class="page-head">
+    <p class="kicker"><T k="kicker" /></p>
+    <h1><T k="indicatorsTitle" /></h1>
+    <p class="lead"><T k="indicatorsLead" /></p>
+    {d.source && <p class="note"><a href={d.source}><T k="source_sotkanet" /> ↗</a></p>}
+  </div>
+  {d.indicators.length === 0 ? <p><T k="noIndicators" /></p> : (
+    <>
+      <p class="note"><T k="sortHint" /></p>
+      <div class="table-wrap scroll">
+        <table class="data sortable compare-table">
+          <thead><tr>
+            <th data-sort="text" aria-sort="ascending"><T k="region" /></th>
+            {d.indicators.map((i) => (
+              <th class="num" data-sort="num" id={`i-${i.key}`}><a href={i.url}><L fi={i.title.fi ?? ''} sv={i.title.sv} en={i.title.en} /></a></th>
+            ))}
+          </tr></thead>
+          <tbody>
+            {regions.map((r) => (
+              <tr>
+                <td data-v={r.short.fi}><a class="t" href={url(r.id)}><L fi={r.short.fi!} sv={r.short.sv} /></a></td>
+                {d.indicators.map((i) => {
+                  const x = latestOf(i, r.id);
+                  return <td class="num" data-v={x?.value ?? ''}>{x ? <>{fmt(x.value, i.decimals)}<span class="sub">{x.year}</span></> : '–'}</td>;
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note" style="max-width:52rem"><L
+        fi="Tunnuslukujen määritelmät ja aikasarjat löytyvät Sotkanetista otsikon linkistä. Alueiden luvut eivät aina ole vertailukelpoisia, jos kirjaamiskäytännöt eroavat."
+        sv="Definitioner och tidsserier finns i Sotkanet via länken i rubriken. Områdenas siffror är inte alltid jämförbara om registreringspraxis skiljer sig."
+        en="Definitions and time series are in Sotkanet through the link in each heading. Figures are not always comparable where counties record data differently." /></p>
+    </>
+  )}
+  <script is:inline src={`${base}/sort.js`} defer></script>
+</Layout>

@@ -112,6 +112,7 @@ def main(out: Path) -> None:
         "since": "2025-06-01", "notes": {"fi": "Keksitty esimerkkialue kehitystä varten.",
                                          "sv": "Påhittat exempelområde för utveckling."},
         "meetings": 32, "status": status,
+        "links": {"interests": "https://example.invalid/sidonnaisuudet", "waiting": "https://example.invalid/hoitoonpaasy"},
     }, {
         "id": "toinen", "name": {"fi": "Toisen hyvinvointialue", "sv": "Andra välfärdsområde"},
         "short": {"fi": "Toinen", "sv": "Andra"}, "homepage": None, "enabled": False,
@@ -133,6 +134,48 @@ def main(out: Path) -> None:
     (edir / f"{rid}.json").write_text(json.dumps(summarize(rid, "sample", candidates), ensure_ascii=False, indent=1),
                                       encoding="utf-8")
     (out / "elections" / "parties.json").write_text(json.dumps(PARTIES, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_context(out, rid, candidates)
+
+
+def write_context(out: Path, rid: str, candidates: list[dict]) -> None:
+    """Made-up campaign funding, indicators, procurement notices and invoices."""
+    def dump(path: Path, doc: dict) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    people = []
+    for i, c in enumerate(candidates[:4]):
+        sur, first = c["name"].split(" ", 1)
+        people.append({"number": str(100 + i), "first_names": first, "surname": sur, "name": f"{first} {sur}",
+                       "area": "Esimerkin hyvinvointialue", "party": c["party"], "region": rid, "title": None,
+                       "support_group": None, "filed": "1.7.2025", "edited": None, "late": i == 3,
+                       "costs_total": 5000.0 - 1000 * i, "funding_total": 5000.0 - 1000 * i,
+                       "costs": [["Tietoverkot", 2000.0], ["Ulkomainonta", 3000.0 - 1000 * i]],
+                       "funding": [["2.1 Omat varat", 3000.0 - 1000 * i], ["2.3 Yksityishenkiloilta saatu tuki", 2000.0]],
+                       "donors": [{"donor": "Esimerkki Ry", "amount": 2000.0, "kind": None}] if i == 0 else []})
+    dump(out / "funding" / "aluevaalit-2025.json", {"election": "aluevaalit-2025", "source": "https://example.invalid/vtv",
+                                                    "fetched_at": "2026-10-12T01:00:00+00:00", "people": people})
+    dump(out / "indicators" / "sotkanet.json", {
+        "source": "https://sotkanet.fi", "api": "", "license": "CC BY 4.0", "fetched_at": "2026-10-12T01:00:00+00:00",
+        "indicators": [{"key": "morbidity", "id": 1, "topic": "health", "title": {"fi": "Sairastavuusindeksi", "sv": "Sjuklighetsindex"},
+                        "organization": "THL", "decimals": 1, "url": "https://sotkanet.fi", "data": {rid: {"2023": 101.2, "2024": 102.5}}},
+                       {"key": "gp_wait_7", "id": 2, "topic": "access", "title": {"fi": "Kiireettömät lääkärikäynnit 7 vrk:ssa, %"},
+                        "organization": "THL", "decimals": 0, "url": "https://sotkanet.fi", "data": {rid: {"2025": 48}}}]})
+    dump(out / "procurement" / f"{rid}.json", {
+        "region": rid, "ytunnus": "0000000-0", "status": {"hilma": "ok (2)", "ted": "ok (1)"},
+        "fetched_at": "2026-10-12T01:00:00+00:00",
+        "notices": [{"source": "hilma", "id": "2", "date": "2026-09-01", "title": "Siivouspalvelut", "type": "Kansallinen",
+                     "value": 120000, "url": "https://example.invalid/2"},
+                    {"source": "ted", "id": "1-2026", "date": "2026-08-01", "title": "Laboratoriopalvelut", "type": "cn-standard",
+                     "url": "https://example.invalid/1"}]})
+    dump(out / "invoices" / f"{rid}.json", {
+        "region": rid, "source": "https://example.invalid", "fetched_at": "2026-10-12T01:00:00+00:00",
+        "files": [{"dataset": "Esimerkin ostolaskudata 2025", "dataset_url": "https://example.invalid/d", "url": "https://example.invalid/f.csv",
+                   "name": "2025", "modified": "", "license": "CC BY 4.0",
+                   "years": {"2025": {"total": 1234567.0, "rows": 3000, "supplier_count": 2,
+                                      "suppliers": [{"name": "Firma Oy", "ytunnus": "1234567-8", "amount": 1000000.0, "invoices": 2000},
+                                                    {"name": "Toinen Oy", "ytunnus": None, "amount": 234567.0, "invoices": 1000}],
+                                      "accounts": [{"name": "Palvelujen ostot", "amount": 1234567.0}]}}}]})
 
 
 if __name__ == "__main__":
