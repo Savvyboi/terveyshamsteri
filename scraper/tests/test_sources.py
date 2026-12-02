@@ -39,6 +39,10 @@ def test_disclosures():
                             ["2.5 Puolueelta saatu tuki", 500.0]]
     assert region_of(a["area"], REGIONS) == "ita-uusimaa"
     assert region_of(ds[1]["area"], REGIONS) == "pirkanmaa"
+    assert region_of("Pohjois-Pohjanmaan hyvinvointialue", REGIONS) == "pohjois-pohjanmaa"
+    assert region_of("Pohjanmaan hyvinvointialue", REGIONS) == "pohjanmaa"
+    assert region_of("Etelä-Pohjanmaan hyvinvointialue", REGIONS) == "etela-pohjanmaa"
+    assert region_of("Österbottens välfärdsområde", REGIONS) == "pohjanmaa"
     assert ds[1]["costs"] == [] and ds[1]["funding"] == []
 
 

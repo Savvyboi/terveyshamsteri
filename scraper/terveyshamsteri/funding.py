@@ -157,13 +157,21 @@ def parse_donors(rows: list[dict[str, str]]) -> list[dict[str, Any]]:
 
 
 def region_of(area: str, regions: dict[str, dict[str, Any]]) -> str | None:
+    """County id for a name such as 'Pohjois-Pohjanmaan hyvinvointialue'. An exact match wins;
+    otherwise the longest county name contained in the text, so that 'Pohjois-Pohjanmaan'
+    is not taken for 'Pohjanmaan'."""
     a = fold(area)
-    for rid, cfg in regions.items():
-        names = [fold(cfg.get("name", {}).get(k, "")) for k in ("fi", "sv")]
-        if any(n and (n == a or n in a or a in n) for n in names):
+    names = [(fold(cfg.get("name", {}).get(k, "")), rid) for rid, cfg in regions.items() for k in ("fi", "sv")]
+    names = [(n, rid) for n, rid in names if n]
+    for n, rid in names:
+        if n == a:
             return rid
-    stem = a.split(" ")[0][:6]
-    return next((rid for rid, cfg in regions.items() if fold(cfg["name"]["fi"]).startswith(stem)), None) if stem else None
+    inside = [(len(n), rid) for n, rid in names if n in a]
+    if inside:
+        return max(inside)[1]
+    stem = a.split(" ")[0]
+    hits = [rid for n, rid in names if stem and n.split(" ")[0] == stem]
+    return hits[0] if hits else None
 
 
 def _links(fetcher: Fetcher) -> dict[str, str]:

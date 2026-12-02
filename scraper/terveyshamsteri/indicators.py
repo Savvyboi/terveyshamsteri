@@ -36,7 +36,6 @@ WANTED: list[tuple[str, int, str]] = [
     ("nurse_wait_7", 6412, "access"),       # nurse, non-urgent: waited over 7 days, %
     ("gp_wait_3m", 6410, "access"),         # doctor, non-urgent: waited over 3 months, %
     ("dental_wait_3m", 6414, "access"),     # dentist, non-urgent: waited over 3 months, %
-    ("specialist_wait", 5083, "access"),    # specialist care: median wait of those waiting on 31.12.
     ("referral_21", 5033, "access"),        # specialist referrals handled after 21 days, %
     ("psych_wait_young", 5510, "access"),   # under-23s waiting over 3 months for psychiatric care, %
     ("morbidity", 5641, "health"),          # morbidity index, age-standardised
