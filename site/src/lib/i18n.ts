@@ -18,9 +18,14 @@ export const S = {
   menu: { fi: 'Valikko', sv: 'Meny', en: 'Menu' },
   close: { fi: 'Sulje', sv: 'Stäng', en: 'Close' },
   theme: { fi: 'Teema', sv: 'Tema', en: 'Theme' },
-  themeLight: { fi: 'Vaalea', sv: 'Ljus', en: 'Light' },
-  themeDark: { fi: 'Tumma', sv: 'Mörk', en: 'Dark' },
-  themeContrast: { fi: 'Korkea kontrasti', sv: 'Hög kontrast', en: 'High contrast' },
+  display: { fi: 'Näkymä', sv: 'Visning', en: 'Display' },
+  theme_light: { fi: 'Vaalea', sv: 'Ljus', en: 'Light' },
+  theme_dark: { fi: 'Tumma', sv: 'Mörk', en: 'Dark' },
+  theme_forest: { fi: 'Metsä', sv: 'Skog', en: 'Forest' },
+  theme_dusk: { fi: 'Hämärä', sv: 'Skymning', en: 'Dusk' },
+  theme_contrast: { fi: 'Korkea kontrasti', sv: 'Hög kontrast', en: 'High contrast' },
+  easyView: { fi: 'Helppo näkymä', sv: 'Enkel vy', en: 'Easy view' },
+  easyViewHint: { fi: 'Isompi teksti, väljempi asettelu ja taulukot kortteina', sv: 'Större text, luftigare layout och tabeller som kort', en: 'Larger text, more space and tables as cards' },
   searchPlaceholder: { fi: 'Hae päätöksistä, esim. terveysasema', sv: 'Sök bland beslut, t.ex. hälsostation', en: 'Search decisions, e.g. terveysasema' },
   search: { fi: 'Hae', sv: 'Sök', en: 'Search' },
   searchTitle: { fi: 'Hae päätöksistä', sv: 'Sök bland beslut', en: 'Search decisions' },
@@ -490,6 +495,18 @@ export const S = {
   kind_topic: { fi: 'Aihe', sv: 'Ämne', en: 'Topic' },
   kind_person: { fi: 'Henkilö', sv: 'Person', en: 'Person' },
   votedAs: { fi: 'Äänesti', sv: 'Röstade', en: 'Voted' },
+  interestsDuty: {
+    fi: 'Aluehallituksen jäsenenä tai puheenjohtajana hänen on ilmoitettava sidonnaisuutensa (hyvinvointialuelaki 89 §). Alue julkaisee ilmoitukset.',
+    sv: 'Som ledamot i välfärdsområdesstyrelsen eller ordförande ska hen redogöra för sina bindningar (lagen om välfärdsområden 89 §). Området publicerar redogörelserna.',
+    en: 'As an executive board member or chair, they must declare their interests (Wellbeing Services Counties Act, section 89). The county publishes the declarations.',
+  },
+  interestsWho: {
+    fi: 'Aluehallituksen jäsenten sekä valtuuston ja lautakuntien puheenjohtajien on ilmoitettava sidonnaisuutensa (hyvinvointialuelaki 89 §).',
+    sv: 'Ledamöterna i välfärdsområdesstyrelsen och ordförandena i fullmäktige och nämnderna ska redogöra för sina bindningar (lagen om välfärdsområden 89 §).',
+    en: 'Executive board members and the chairs of the council and committees must declare their interests (Wellbeing Services Counties Act, section 89).',
+  },
+  interestsOpen: { fi: 'Alueen sidonnaisuusilmoitukset', sv: 'Områdets redogörelser för bindningar', en: 'The county’s declarations of interests' },
+  interestsNoLink: { fi: 'Emme ole vielä löytäneet alueen ilmoituksia verkosta. Katso alueen sivuilta:', sv: 'Vi har ännu inte hittat områdets redogörelser på webben. Se områdets webbplats:', en: 'We have not yet found the county’s declarations online. See the county’s website:' },
 } satisfies Record<string, Str>;
 
 export type Key = keyof typeof S;

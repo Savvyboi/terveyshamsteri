@@ -2,8 +2,6 @@
 (function () {
   var d = document.documentElement;
   var TH = window.TH || { base: '', ui: {} };
-  var THEMES = ['light', 'dark', 'contrast'];
-  var THEME_KEY = { light: 'themeLight', dark: 'themeDark', contrast: 'themeContrast' };
 
   function lang() { return d.dataset.lang || 'fi'; }
   function t(key) { var s = TH.ui[key]; return s ? (s[lang()] || s.fi) : key; }
@@ -27,25 +25,31 @@
   });
   document.addEventListener('langchange', applyLang);
 
-  // ------------------------------------------------------------------- theme
+  // --------------------------------------------------------- display menu
+  // Theme and easy view (both ideas from Vahtikissa), in one small menu in the header.
   function applyTheme() {
     var cur = d.dataset.theme || 'light';
-    document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
-      var next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
-      b.querySelector('.theme-label').textContent = t(THEME_KEY[cur]);
-      b.setAttribute('aria-label', t(THEME_KEY[cur]) + ' → ' + t(THEME_KEY[next]));
-      b.title = t(THEME_KEY[next]);
-    });
+    document.querySelectorAll('[data-theme-choice]').forEach(function (r) { r.checked = r.value === cur; });
+    document.querySelectorAll('[data-easy-toggle]').forEach(function (c) { c.checked = d.dataset.easy === '1'; });
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', getComputedStyle(d).getPropertyValue('--paper').trim() || '#f6f3ec');
   }
-  document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var cur = d.dataset.theme || 'light';
-      var next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
-      d.dataset.theme = next; save('theme', next); applyTheme();
+  document.querySelectorAll('[data-theme-choice]').forEach(function (r) {
+    r.addEventListener('change', function () { d.dataset.theme = r.value; save('theme', r.value); applyTheme(); });
+  });
+  document.querySelectorAll('[data-easy-toggle]').forEach(function (c) {
+    c.addEventListener('change', function () {
+      if (c.checked) d.dataset.easy = '1'; else delete d.dataset.easy;
+      save('easy', c.checked ? '1' : '0'); applyTheme();
     });
   });
+  var displayMenu = document.querySelector('[data-display-menu]');
+  if (displayMenu) {
+    document.addEventListener('click', function (e) { if (displayMenu.open && !displayMenu.contains(e.target)) displayMenu.open = false; });
+    displayMenu.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && displayMenu.open) { displayMenu.open = false; displayMenu.querySelector('summary').focus(); }
+    });
+  }
 
   // -------------------------------------------------------------------- menu
   var menuBtn = document.querySelector('.menu-button');
