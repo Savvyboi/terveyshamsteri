@@ -413,6 +413,30 @@ export const S = {
   },
   backHome: { fi: 'Etusivulle', sv: 'Till startsidan', en: 'Front page' },
   backToTop: { fi: 'Takaisin ylös', sv: 'Tillbaka till toppen', en: 'Back to top' },
+  follow: { fi: 'Seuraa', sv: 'Följ', en: 'Follow' },
+  followingNow: { fi: 'Seurataan', sv: 'Följs', en: 'Following' },
+  followed: { fi: 'Seuratut', sv: 'Följda', en: 'Following' },
+  followedLead: {
+    fi: 'Seuraa alueita, toimielimiä, aiheita ja henkilöitä Seuraa-painikkeella. Täällä näet niiden uusimmat kokoukset, asiat ja äänestykset. Valinnat tallentuvat vain tähän selaimeen, eikä niitä lähetetä minnekään.',
+    sv: 'Följ områden, organ, ämnen och personer med knappen Följ. Här ser du deras senaste möten, ärenden och omröstningar. Valen sparas bara i den här webbläsaren och skickas ingenstans.',
+    en: 'Follow counties, bodies, topics and people with the Follow button. Here you see their latest meetings, items and votes. Your choices are kept in this browser only and are never sent anywhere.',
+  },
+  followedEmpty: {
+    fi: 'Et seuraa vielä mitään. Avaa esimerkiksi alueen, aiheen tai valtuutetun sivu ja paina Seuraa.',
+    sv: 'Du följer ingenting ännu. Öppna till exempel ett områdes, ämnes eller ledamots sida och tryck på Följ.',
+    en: 'You are not following anything yet. Open a county, topic or councillor page and press Follow.',
+  },
+  followedNews: { fi: 'Uusimmat seuraamistasi', sv: 'Det senaste från det du följer', en: 'Latest from what you follow' },
+  followedList: { fi: 'Seuraamasi', sv: 'Det du följer', en: 'What you follow' },
+  followedNew: { fi: 'Uusi', sv: 'Ny', en: 'New' },
+  followedNoNews: { fi: 'Ei kokouksia tai äänestyksiä vielä.', sv: 'Inga möten eller omröstningar ännu.', en: 'No meetings or votes yet.' },
+  followedLoading: { fi: 'Ladataan…', sv: 'Laddar…', en: 'Loading…' },
+  unfollow: { fi: 'Lopeta seuraaminen', sv: 'Sluta följa', en: 'Unfollow' },
+  kind_region: { fi: 'Alue', sv: 'Område', en: 'County' },
+  kind_body: { fi: 'Toimielin', sv: 'Organ', en: 'Body' },
+  kind_topic: { fi: 'Aihe', sv: 'Ämne', en: 'Topic' },
+  kind_person: { fi: 'Henkilö', sv: 'Person', en: 'Person' },
+  votedAs: { fi: 'Äänesti', sv: 'Röstade', en: 'Voted' },
 } satisfies Record<string, Str>;
 
 export type Key = keyof typeof S;

@@ -589,3 +589,20 @@ table.data code { font-size: .82em; overflow-wrap: anywhere; }
 @media print { .to-top { display: none; } }
 .topic-pages { list-style: none; padding: 0; margin: 0; columns: 2 16em; font-size: .92rem; }
 .topic-pages li { padding: 2px 0; break-inside: avoid; }
+
+/* Following (follow.js): star buttons, the header link and /seuratut/. */
+.follow svg, .follow-tool svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; flex: none; }
+.follow { display: inline-flex; align-items: center; gap: .35rem; }
+.follow[hidden] { display: none; }
+.follow .f-on, .follow[aria-pressed="true"] .f-off { display: none; }
+.follow[aria-pressed="true"] .f-on { display: inline; }
+.follow[aria-pressed="true"] { background: var(--blue-soft); }
+.follow[aria-pressed="true"] svg, .follow-tool:has(.follow-count:not([hidden])) svg { fill: currentColor; }
+.follow-tool { text-decoration: none; }
+.follow-tool[aria-current="page"] { border-color: var(--blue); color: var(--blue); }
+.follow-count { font-size: .72rem; font-weight: 700; background: var(--blue); color: var(--on-blue); border-radius: 999px; padding: 0 .4rem; line-height: 1.4; }
+.follow-count[hidden] { display: none; }
+@media (max-width: 1100px) { .follow-tool-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+.list .followed-row { align-items: center; justify-content: space-between; }
+.followed-row .title { display: flex; flex-direction: column; }
+[data-followed-filled][hidden], [data-followed-empty][hidden] { display: none; }
