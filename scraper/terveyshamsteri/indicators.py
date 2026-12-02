@@ -3,8 +3,7 @@
 Sotkanet publishes thousands of indicators; since 2023 many of them have figures for each
 wellbeing services county (region category HYVINVOINTIALUE). We pick a short list that helps
 a reader judge how services work: waiting times, morbidity, home care, child welfare and
-income support. Indicators are found by their Finnish title, because ids are not documented
-in a stable list; each pattern takes the first indicator that actually has county figures.
+income support. Indicators are listed by id below.
 
 The API is THL's open interface for programs (CC BY 4.0, credit Sotkanet). Its robots.txt
 turns crawlers away from the site, so the host is fetched the gentle way: one request at a
@@ -30,38 +29,32 @@ API = "https://sotkanet.fi/rest/1.1"
 SOURCE = "https://sotkanet.fi/sotkanet/fi/index"
 HOST = "sotkanet.fi"
 
-# (key, regex on the Finnish title, topic). Ordered as shown on the site.
-WANTED: list[tuple[str, str, str]] = [
-    ("morbidity", r"sairastavuusindeksi.*ikävakioitu", "health"),
-    ("gp_wait_7", r"kiireettöm.*(lääkäri|avosairaanhoid).*(7|seitsem).*(vrk|päivä)", "access"),
-    ("gp_wait_14", r"kiireettöm.*(lääkäri|avosairaanhoid).*(14|kahden viikon).*(vrk|päivä)", "access"),
-    ("nurse_wait_7", r"kiireettöm.*(hoitaja|terveydenhoita).*(7|seitsem).*(vrk|päivä)", "access"),
-    ("dental_wait", r"kiireettöm.*suun terveydenhuol.*(vrk|päivä|kuukau)", "access"),
-    ("specialist_wait_180", r"erikoissairaanhoid.*odott.*(yli )?(180|6 kk|kuusi kuukautta)", "access"),
-    ("gp_visits", r"perusterveydenhuollon avosairaanhoidon lääkärikäynnit.*1000 asukasta", "use"),
-    ("home_care_75", r"säännöllisen kotihoidon piirissä.*75 vuotta täyttäneet.*% vastaavanikäisestä", "elderly"),
-    ("round_clock_75", r"ympärivuorokautis.*75 vuotta täyttäneet.*% vastaavanikäisestä", "elderly"),
-    ("child_welfare", r"lastensuojelun avohuollon asiakkaat.*0[-–]17", "families"),
-    ("placed_children", r"kodin ulkopuolelle sijoitetut 0[-–]17", "families"),
-    ("income_support", r"toimeentulotukea saaneet henkilöt.*% asukkaista", "income"),
-    ("mental_sickness", r"mielenterveysperusteisesti sairauspäivärahaa saaneet.*25[-–]64", "health"),
+# (key, Sotkanet indicator id, topic), in the order shown on the site. Ids checked against
+# Sotkanet's indicator list in December 2026; each has figures per county.
+WANTED: list[tuple[str, int, str]] = [
+    ("gp_wait_7", 6411, "access"),          # doctor, non-urgent: waited over 7 days, % of visits
+    ("nurse_wait_7", 6412, "access"),       # nurse, non-urgent: waited over 7 days, %
+    ("gp_wait_3m", 6410, "access"),         # doctor, non-urgent: waited over 3 months, %
+    ("dental_wait_3m", 6414, "access"),     # dentist, non-urgent: waited over 3 months, %
+    ("specialist_wait", 5083, "access"),    # specialist care: median wait of those waiting on 31.12.
+    ("referral_21", 5033, "access"),        # specialist referrals handled after 21 days, %
+    ("psych_wait_young", 5510, "access"),   # under-23s waiting over 3 months for psychiatric care, %
+    ("morbidity", 5641, "health"),          # morbidity index, age-standardised
+    ("mental_sickness", 2345, "health"),    # sickness allowance on mental health grounds, 25-64
+    ("gp_visits", 1552, "use"),             # primary care doctor visits / 1 000 residents
+    ("home_care_80", 3315, "elderly"),      # regular home care, 80+, % of age group
+    ("round_clock_75", 3261, "elderly"),    # 24-hour assisted living, 75+, % of age group
+    ("child_welfare", 1245, "families"),    # child welfare open-care clients 0-17, %
+    ("placed_children", 191, "families"),   # children placed outside the home 0-17, %
+    ("income_support", 493, "income"),      # people in households on income support, % of residents
 ]
 FIRST_YEAR = 2019
 
 
-DISCONTINUED = re.compile(r"\(\s*-\s*\d{4}\s*\)")   # "(-2019)": no longer updated
-
-
-def pick_indicators(indicators: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
-    """Candidates for each wanted key, best first (THL's own indicators, then lowest id)."""
-    out: dict[str, list[dict[str, Any]]] = {}
-    for key, pattern, _ in WANTED:
-        rx = re.compile(pattern, re.I)
-        hits = [i for i in indicators if rx.search(t := (i.get("title") or {}).get("fi", "")) and not DISCONTINUED.search(t)]
-        hits.sort(key=lambda i: ("THL" not in json.dumps(i.get("organization") or {}), i.get("id", 0)))
-        if hits:
-            out[key] = hits[:4]
-    return out
+def pick_indicators(indicators: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Metadata for each wanted key; an indicator Sotkanet no longer lists is left out."""
+    by_id = {i.get("id"): i for i in indicators}
+    return {key: by_id[iid] for key, iid, _ in WANTED if iid in by_id}
 
 
 def county_regions(regions_api: list[dict[str, Any]], regions: dict[str, dict[str, Any]]) -> dict[int, str]:
@@ -108,28 +101,30 @@ def fetch_indicators(data_dir: Path, regions: dict[str, dict[str, Any]], fetcher
     results: dict[str, str] = {}
     items = []
     topics = {k: t for k, _, t in WANTED}
-    for key, _, _ in WANTED:
-        for ind in picked.get(key, []):
-            try:
-                rows = fetcher.get(f"{API}/json?indicator={ind['id']}&{years}&genders=total").json()
-            except Exception as e:  # noqa: BLE001 - try the next candidate
-                log.warning("sotkanet indicator %s failed: %s", ind.get("id"), e)
-                continue
-            data = series(rows, by_region)
-            if len(data) < 10 or max((int(y) for d in data.values() for y in d), default=0) < last_year - 3:
-                continue    # not published per county
-            items.append({
-                "key": key, "id": ind["id"], "topic": topics[key],
-                "title": {k: v for k, v in (ind.get("title") or {}).items() if k in ("fi", "sv", "en")},
-                "organization": ((ind.get("organization") or {}).get("title") or {}).get("fi"),
-                "decimals": ind.get("decimals"),
-                "url": f"https://sotkanet.fi/sotkanet/fi/taulukko?indicator={ind['id']}",
-                "data": data,
-            })
-            results[key] = f"ok ({ind['id']}, {len(data)} counties)"
-            break
-        else:
-            results[key] = "not found"
+    for key, iid, _ in WANTED:
+        ind = picked.get(key)
+        if not ind:
+            results[key] = f"not listed ({iid})"
+            continue
+        try:
+            rows = fetcher.get(f"{API}/json?indicator={iid}&{years}&genders=total").json()
+        except Exception as e:  # noqa: BLE001 - one indicator's failure must not stop the rest
+            log.warning("sotkanet indicator %s failed: %s", iid, e)
+            results[key] = f"error: {e!r}"
+            continue
+        data = series(rows, by_region)
+        if len(data) < 10:
+            results[key] = f"not found per county ({iid}, {len(data)} counties)"
+            continue
+        items.append({
+            "key": key, "id": ind["id"], "topic": topics[key],
+            "title": {k: v for k, v in (ind.get("title") or {}).items() if k in ("fi", "sv", "en")},
+            "organization": ((ind.get("organization") or {}).get("title") or {}).get("fi"),
+            "decimals": ind.get("decimals"),
+            "url": f"https://sotkanet.fi/sotkanet/fi/taulukko?indicator={ind['id']}",
+            "data": data,
+        })
+        results[key] = f"ok ({iid}, {len(data)} counties)"
     if not items:
         raise RuntimeError(f"no indicators with county figures: {results}")
     out = data_dir / "indicators"

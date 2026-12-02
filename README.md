@@ -61,7 +61,7 @@ Besides the minutes, the weekly run (`context` job) fetches:
 | Campaign funding of elected councillors and deputies, aluevaalit 2025 | VTV, vaalirahoitusvalvonta.fi (CSV) | councillor pages, `/vaalirahoitus` |
 | Health and welfare indicators per county | THL Sotkanet REST API (CC BY 4.0) | county page, `/palvelut` |
 | Procurement notices | Hilma AVP-Read API (needs a key) and TED Search API | `/{county}/hankinnat` |
-| Purchase invoice summaries (top suppliers, account groups) | counties' datasets on avoindata.fi | `/{county}/hankinnat` |
+| Purchase invoice summaries (top suppliers, account groups) | counties' datasets on avoindata.fi, fetched by the computer in Finland because avoindata.fi blocks GitHub | `/{county}/hankinnat` |
 
 Links to each county's declarations of interests and monthly waiting-time page come from
 `links:` in `regions/*.yaml`; add the missing ones there.

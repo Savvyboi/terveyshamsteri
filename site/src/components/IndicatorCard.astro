@@ -4,7 +4,8 @@ import T from './T.astro';
 import L from './L.astro';
 import { indicators, latestOf, url } from '../lib/data';
 interface Props { region: string }
-const rows = indicators().indicators.map((i) => ({ i, x: latestOf(i, Astro.props.region) })).filter((r) => r.x).slice(0, 6);
+const CARD = ['gp_wait_7', 'specialist_wait', 'morbidity', 'home_care_80', 'child_welfare', 'income_support'];
+const rows = indicators().indicators.filter((i) => CARD.includes(i.key)).map((i) => ({ i, x: latestOf(i, Astro.props.region) })).filter((r) => r.x);
 ---
 {rows.length > 0 && (
   <div class="card">

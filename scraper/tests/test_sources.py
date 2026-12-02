@@ -59,9 +59,8 @@ def test_sotkanet():
             {"region": 900, "year": 2024, "gender": "male", "value": 1},
             {"region": 1, "year": 2024, "gender": "total", "value": 3}]
     assert series(rows, by) == {"pirkanmaa": {"2024": 12.5}}
-    ind = [{"id": 5, "title": {"fi": "Sairastavuusindeksi, ikävakioitu"}, "organization": {"title": {"fi": "THL"}}},
-           {"id": 7, "title": {"fi": "Muu"}}]
-    assert [i["id"] for i in pick_indicators(ind)["morbidity"]] == [5]
+    ind = [{"id": 5641, "title": {"fi": "Sairastavuusindeksi, ikävakioitu"}}, {"id": 7, "title": {"fi": "Muu"}}]
+    assert pick_indicators(ind) == {"morbidity": ind[0]}
 
 
 def test_invoices():

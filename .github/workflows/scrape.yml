@@ -148,7 +148,8 @@ jobs:
           retention-days: 7
 
   # Context from other open sources: campaign funding (VTV), health and welfare indicators
-  # (THL Sotkanet), procurement notices (Hilma, TED) and purchase invoices (avoindata.fi).
+  # (THL Sotkanet) and procurement notices (Hilma, TED). Purchase invoices come from the
+  # computer in Finland (scrape-local.yml), because avoindata.fi turns GitHub's servers away.
   # Each command keeps last week's files when its source fails.
   context:
     runs-on: ubuntu-latest
@@ -178,9 +179,6 @@ jobs:
         env:
           HILMA_API_KEY: ${{ secrets.HILMA_API_KEY }}
         run: python -m terveyshamsteri procurement --data ../data
-      - name: Purchase invoices
-        working-directory: scraper
-        run: python -m terveyshamsteri invoices --data ../data
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -200,13 +198,6 @@ jobs:
         with:
           name: region-procurement
           path: data/procurement
-          if-no-files-found: ignore
-          retention-days: 7
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: region-invoices
-          path: data/invoices
           if-no-files-found: ignore
           retention-days: 7
 
@@ -241,6 +232,11 @@ jobs:
               cp -r "$dir" "data/$region"
               echo "added $region from data-local"
             done
+            if [ -d data-local/invoices ]; then
+              rm -rf data/invoices
+              cp -r data-local/invoices data/invoices
+              echo "added invoices from data-local"
+            fi
           fi
       - uses: actions/download-artifact@v4
         with:
