@@ -5,7 +5,8 @@ import L from '../../../../components/L.astro';
 import PartyTag from '../../../../components/PartyTag.astro';
 import BallotRow from '../../../../components/BallotRow.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
-import { absenceMode, ballotsOf, bodyById, electionOf, fmtDate, load, meetingUrl, partyLine, partySplit, peopleOf, url, type PersonStats, type Region } from '../../../../lib/data';
+import FollowButton from '../../../../components/FollowButton.astro';
+import { absenceMode, ballotsOf, bodyById, electionOf, fmtDate, load, meetingUrl, partyLine, partySplit, peopleOf, personUrl, url, type PersonStats, type Region } from '../../../../lib/data';
 
 export function getStaticPaths() {
   return load().regions.flatMap((r) => peopleOf(r.id).map((p) => ({ params: { region: r.id, person: p.slug }, props: { r, p } })));
@@ -39,6 +40,7 @@ const against = (b: typeof ballots[number]) => {
     <p class="kicker"><L fi={r.name.fi!} sv={r.name.sv} en={r.name.en} /></p>
     <h1>{p.name}</h1>
     {p.roles.size > 0 && <p class="facts"><span><T k="roles" />: <b>{[...p.roles].slice(0, 6).join(', ')}</b></span></p>}
+    <div class="actions"><FollowButton kind="person" id={personUrl(r.id, p)} href={personUrl(r.id, p)} name={p.name} sub={[c?.party, r.short.fi].filter(Boolean).join(' · ')} /></div>
   </div>
 
   {c && (

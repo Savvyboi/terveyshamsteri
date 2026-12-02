@@ -1,0 +1,39 @@
+---
+// What the reader follows, and its newest meetings, items and votes. Everything here is drawn by
+// follow.js from this browser's localStorage and the open data files.
+import Layout from '../layouts/Layout.astro';
+import T from '../components/T.astro';
+import { load, url } from '../lib/data';
+// County names for the news rows, in both languages.
+const regions = Object.fromEntries(load().regions.map((r) => [r.id, { fi: r.short.fi, sv: r.short.sv }]));
+---
+<Layout title="Seuratut" description="Seuraamiesi hyvinvointialueiden, toimielinten, aiheiden ja henkilöiden uusimmat kokoukset ja äänestykset.">
+  <div class="page-head" data-pagefind-ignore>
+    <p class="kicker"><T k="followed" /></p>
+    <h1><T k="followed" /></h1>
+    <p class="lead"><T k="followedLead" /></p>
+  </div>
+  <div data-followed={JSON.stringify(regions)} data-pagefind-ignore>
+    <p class="note" data-followed-nojs><T k="followedEmpty" /></p>
+    <div data-followed-empty hidden>
+      <p class="note"><T k="followedEmpty" /></p>
+      <div class="actions">
+        <a class="btn small secondary" href={url('alueet')}><T k="regions" /></a>
+        <a class="btn small secondary" href={url('aiheet')}><T k="topics" /></a>
+        <a class="btn small secondary" href={url('valtuutetut')}><T k="councillors" /></a>
+      </div>
+    </div>
+    <div class="columns" data-followed-filled hidden>
+      <section>
+        <h2 style="margin-top:0"><T k="followedNews" /></h2>
+        <div data-followed-news></div>
+      </section>
+      <aside class="aside">
+        <div class="card">
+          <h3 style="margin-top:0"><T k="followedList" /></h3>
+          <ul class="list" data-followed-list style="border:0"></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</Layout>
