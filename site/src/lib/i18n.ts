@@ -77,6 +77,8 @@ export const S = {
   decision: { fi: 'Päätös', sv: 'Beslut', en: 'Decision' },
   whatDecided: { fi: 'Mitä päätettiin', sv: 'Vad beslutades', en: 'What was decided' },
   proposal: { fi: 'Päätösehdotus', sv: 'Beslutsförslag', en: 'Proposed decision' },
+  confidential: { fi: 'Salassa pidettävä', sv: 'Sekretessbelagt', en: 'Confidential' },
+  redactedNote: { fi: 'Asian tekstiä ei ole julkaistu verkossa, yleensä koska asia on salassa pidettävä. Alkuperäisessä pöytäkirjassa on vain otsikko.', sv: 'Ärendets text har inte publicerats på nätet, oftast för att ärendet är sekretessbelagt. Originalprotokollet har bara rubriken.', en: 'The text of this item has not been published online, usually because the case is confidential. The original minutes only give its title.' },
   noDecisionYet: { fi: 'Asiaa ei ole vielä käsitelty. Alla on päätösehdotus.', sv: 'Ärendet har ännu inte behandlats. Nedan finns beslutsförslaget.', en: 'This item has not been dealt with yet. The proposed decision is below.' },
   vote: { fi: 'Äänestys', sv: 'Omröstning', en: 'Vote' },
   result: { fi: 'Tulos', sv: 'Resultat', en: 'Result' },

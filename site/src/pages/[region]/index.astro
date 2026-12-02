@@ -78,7 +78,7 @@ const hasInitiatives = initiatives().some((g) => g.region === r.id);
                 {bs.map((b) => (
                   <li data-twin={bodyTwin(r.id, b.id)}><a class="row" href={url(r.id, b.id)}>
                     <span class="title">{b.name}</span>
-                    <span class="side">{countBy(b.id)} <T k="meetingsCount" /> · {fmtDate(lastOf(b.id)!)}</span>
+                    <span class="side">{countBy(b.id)}{' '}<T k="meetingsCount" /> · {fmtDate(lastOf(b.id)!)}</span>
                   </a></li>
                 ))}
               </ul>

@@ -211,7 +211,7 @@ def reextract_votes(data_dir: Path, regions: dict[str, dict[str, Any]] | None = 
     fetching anything again."""
     from dataclasses import asdict
 
-    from .adapters.base import votes_for
+    from .adapters.base import confidential, votes_for
     from .models import Section
     from .text import current_of
 
@@ -228,6 +228,8 @@ def reextract_votes(data_dir: Path, regions: dict[str, dict[str, Any]] | None = 
             new = {k: current_of(sections, k, newest_first) for k in ("proposal", "decision", "discussion")}
             new["votes"] = [asdict(v) for v in votes_for(sections, new["discussion"], new["decision"], newest_first)]
             stats["votes"] += len(new["votes"])
+            if confidential("\n".join(s.text for s in sections), new["proposal"], new["decision"]):
+                new["redacted"] = True
             for k, v in new.items():
                 if it.get(k) != v:
                     it[k] = v

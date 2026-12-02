@@ -54,10 +54,10 @@ const link = (region: string, name: string) => {
         {regions.map(({ r, e }) => (
           <section class="card">
             <h3 style="margin:0"><a href={url(r.id, 'valtuutetut')} style="color:inherit"><L fi={r.short.fi!} sv={r.short.sv} /></a></h3>
-            <p class="note" style="margin:2px 0 0">{e.seats} <T k="seatsCount" /> · {fi(e.votes_total)} <T k="electionVotes" /></p>
+            <p class="note" style="margin:2px 0 0">{e.seats}{' '}<T k="seatsCount" /> · {fi(e.votes_total)}{' '}<T k="electionVotes" /></p>
             <SeatBar parties={e.parties} legend={false} />
             <ul class="seat-legend">
-              {e.parties.filter((p) => p.seats > 0).map((p) => <li><PartyTag party={p.party} /> {p.seats} <span class="note">({p.share?.toLocaleString('fi-FI')} %)</span></li>)}
+              {e.parties.filter((p) => p.seats > 0).map((p) => <li><PartyTag party={p.party} />{' '}{p.seats} <span class="note">({p.share?.toLocaleString('fi-FI')} %)</span></li>)}
             </ul>
           </section>
         ))}

@@ -12,6 +12,7 @@ unless --refresh is given.
 from __future__ import annotations
 
 import json
+import re
 import logging
 from datetime import datetime, timezone
 from pathlib import Path
@@ -218,8 +219,25 @@ def fetch_elections(data_dir: Path, regions: list[str] | None = None, refresh: b
         except Exception as e:  # noqa: BLE001 - one county's failure must not stop the others
             log.exception("election table %s failed", table)
             results[region] = f"error: {e!r}"
+    parties = {k: {**v, "color": v.get("color", OTHER_COLOR)} for k, v in PARTIES.items()}
+    for path in sorted(out_dir.glob("*.json")):
+        try:
+            codes = [p["party"] for p in json.loads(path.read_text(encoding="utf-8")).get("parties", [])]
+        except (json.JSONDecodeError, KeyError, TypeError):
+            continue
+        for code in codes:
+            if code not in parties:
+                parties[code] = {**non_party(code), "color": OTHER_COLOR}
     (data_dir / "elections" / "parties.json").write_text(
-        json.dumps({k: {**v, "color": v.get("color", OTHER_COLOR)} for k, v in PARTIES.items()},
-                   ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        json.dumps(parties, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return results
+
+
+def non_party(code: str) -> dict[str, str]:
+    """Names for lists that are not registered parties. Statistics Finland codes a single
+    independent candidate as 'E' + number and a joint list of independents (yhteislista) by a
+    short name the list chose, such as 'KEUSIT' or 'YL1'."""
+    if re.fullmatch(r"E\d+", code):
+        return {"fi": "Valitsijayhdistys", "sv": "Valmansförening", "en": "Independent candidate"}
+    return {"fi": f"Yhteislista {code}", "sv": f"Gemensam lista {code}", "en": f"Joint list {code}"}
 
