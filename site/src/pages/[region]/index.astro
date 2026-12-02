@@ -8,6 +8,7 @@ import VoteTable from '../../components/VoteTable.astro';
 import SeatBar from '../../components/SeatBar.astro';
 import Hemicycle from '../../components/Hemicycle.astro';
 import FinanceCard from '../../components/FinanceCard.astro';
+import IndicatorCard from '../../components/IndicatorCard.astro';
 import { BODY_TYPES, initiatives, bodiesOf, bodyTwin, bothViews, electionOf, fmtDate, load, meetingsOf, url, votesOf, type Region } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -41,6 +42,7 @@ const hasInitiatives = initiatives().some((g) => g.region === r.id);
       <a class="btn small secondary" href={url(r.id, 'valtuutetut')}><T k="councillors" /></a>
       <a class="btn small secondary" href={url(r.id, 'henkilot')}><T k="people" /></a>
       <a class="btn small secondary" href={url(r.id, 'aanestykset')}><T k="votes" /></a>
+      <a class="btn small secondary" href={url(r.id, 'hankinnat')}><T k="procurement" /></a>
       {hasInitiatives && <a class="btn small secondary" href={`${url('aloitteet')}?region=${r.id}`}><T k="initiatives" /></a>}
       {meetings.length > 0 && <a class="btn small secondary" href={`${url(r.id)}rss.xml`}><T k="rss" /></a>}
     </div>
@@ -62,6 +64,7 @@ const hasInitiatives = initiatives().some((g) => g.region === r.id);
       </div>
     )}
     <div style="margin-top:16px"><FinanceCard region={r.id} /></div>
+    <div style="margin-top:16px"><IndicatorCard region={r.id} /></div>
     </>
   ) : (
     <div class="columns">
@@ -102,10 +105,13 @@ const hasInitiatives = initiatives().some((g) => g.region === r.id);
           </div>
         )}
         <FinanceCard region={r.id} />
+        <IndicatorCard region={r.id} />
         <div class="card">
           <h3 style="margin-top:0"><T k="sources" /></h3>
           <dl class="kv">
             {r.sources.map((s) => (<><dt>{s.platform}</dt><dd><a href={s.url}>{new URL(s.url).host}</a>{s.valid_to && <> (– {fmtDate(s.valid_to)})</>}</dd></>))}
+            {r.links?.interests && <><dt><T k="link_interests" /></dt><dd><a href={r.links.interests}>{new URL(r.links.interests).host}</a></dd></>}
+            {r.links?.waiting && <><dt><T k="link_waiting" /></dt><dd><a href={r.links.waiting}>{new URL(r.links.waiting).host}</a></dd></>}
             {r.homepage && <><dt>www</dt><dd><a href={r.homepage}>{new URL(r.homepage).host}</a></dd></>}
             {r.status?.finished_at && <><dt><T k="lastUpdated" /></dt><dd>{new Date(r.status.finished_at).toLocaleDateString('fi-FI')}</dd></>}
           </dl>

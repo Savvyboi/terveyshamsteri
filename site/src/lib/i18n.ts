@@ -413,6 +413,57 @@ export const S = {
   },
   backHome: { fi: 'Etusivulle', sv: 'Till startsidan', en: 'Front page' },
   backToTop: { fi: 'Takaisin ylös', sv: 'Tillbaka till toppen', en: 'Back to top' },
+  // Campaign funding
+  campaignFunding: { fi: 'Vaalirahoitus', sv: 'Valfinansiering', en: 'Campaign funding' },
+  campaignFundingLead: {
+    fi: 'Valitut aluevaltuutetut ja varavaltuutetut ilmoittavat vaalikampanjansa kulut ja rahoituksen Valtiontalouden tarkastusvirastolle. Yli 1 500 euron tuet on eriteltävä tukijan nimellä.',
+    sv: 'Valda ledamöter och ersättare i välfärdsområdesfullmäktige redovisar sina valkampanjers kostnader och finansiering till Statens revisionsverk. Stöd över 1 500 euro ska specificeras med givarens namn.',
+    en: 'Elected councillors and deputies report what their campaign cost and how it was funded to the National Audit Office. Support of 1,500 euros or more must be itemised with the donor’s name.',
+  },
+  campaignCosts: { fi: 'Kampanjan kulut', sv: 'Kampanjens kostnader', en: 'Campaign costs' },
+  campaignFundingTotal: { fi: 'Rahoitus yhteensä', sv: 'Finansiering totalt', en: 'Funding in total' },
+  donors: { fi: 'Eritellyt tukijat', sv: 'Specificerade givare', en: 'Itemised donors' },
+  lateFiling: { fi: 'jälki-ilmoitus', sv: 'efteranmälan', en: 'late filing' },
+  noDisclosure: { fi: 'Vaalirahoitusilmoitusta ei löytynyt.', sv: 'Ingen valfinansieringsredovisning hittades.', en: 'No funding disclosure found.' },
+  source_vtv: { fi: 'Lähde: Vaalirahoitusvalvonta (VTV)', sv: 'Källa: Valfinansieringstillsynen (VTV)', en: 'Source: National Audit Office (VTV)' },
+  person: { fi: 'Henkilö', sv: 'Person', en: 'Person' },
+  // Indicators
+  indicatorsTitle: { fi: 'Palvelut ja terveys', sv: 'Tjänster och hälsa', en: 'Services and health' },
+  indicatorsLead: {
+    fi: 'THL:n Sotkanetin tunnuslukuja hyvinvointialueittain: hoitoon pääsy, sairastavuus, ikääntyneiden palvelut, lastensuojelu ja toimeentulotuki. Luku on uusin vuosi, jolta alueelle on tieto.',
+    sv: 'Nyckeltal per välfärdsområde från THL:s Sotkanet: tillgång till vård, sjuklighet, äldreomsorg, barnskydd och utkomststöd. Siffran gäller det senaste år som det finns uppgifter för.',
+    en: 'Key figures per county from THL’s Sotkanet: access to care, morbidity, care for older people, child welfare and income support. Each figure is for the latest year available.',
+  },
+  indicator: { fi: 'Tunnusluku', sv: 'Nyckeltal', en: 'Indicator' },
+  source_sotkanet: { fi: 'Lähde: Sotkanet, THL (CC BY 4.0)', sv: 'Källa: Sotkanet, THL (CC BY 4.0)', en: 'Source: Sotkanet, THL (CC BY 4.0)' },
+  noIndicators: { fi: 'Tunnuslukuja ei ole vielä haettu.', sv: 'Nyckeltal har ännu inte hämtats.', en: 'Indicators have not been fetched yet.' },
+  // Procurement and invoices
+  procurement: { fi: 'Hankinnat', sv: 'Upphandlingar', en: 'Procurement' },
+  procurementLead: {
+    fi: 'Alueen julkaisemat hankintailmoitukset Hilmasta ja EU:n TED-palvelusta sekä ostolaskudata, jos alue julkaisee sen avoimena datana.',
+    sv: 'Områdets upphandlingsannonser i Hilma och EU:s TED samt data om inköpsfakturor, om området publicerar dem som öppna data.',
+    en: 'The county’s procurement notices in Hilma and the EU’s TED, and its purchase invoices if the county publishes them as open data.',
+  },
+  notices: { fi: 'Hankintailmoitukset', sv: 'Upphandlingsannonser', en: 'Procurement notices' },
+  noNotices: { fi: 'Ilmoituksia ei ole vielä haettu.', sv: 'Annonser har ännu inte hämtats.', en: 'No notices fetched yet.' },
+  invoicesTitle: { fi: 'Ostolaskut', sv: 'Inköpsfakturor', en: 'Purchase invoices' },
+  noInvoices: {
+    fi: 'Alue ei ole julkaissut ostolaskujaan avoimena datana avoindata.fi-palvelussa, tai niitä ei ole vielä haettu.',
+    sv: 'Området har inte publicerat sina inköpsfakturor som öppna data på avoindata.fi, eller så har de ännu inte hämtats.',
+    en: 'The county has not published its purchase invoices as open data on avoindata.fi, or they have not been fetched yet.',
+  },
+  topSuppliers: { fi: 'Suurimmat toimittajat', sv: 'Största leverantörer', en: 'Largest suppliers' },
+  supplier: { fi: 'Toimittaja', sv: 'Leverantör', en: 'Supplier' },
+  amount: { fi: 'Summa', sv: 'Belopp', en: 'Amount' },
+  invoicesCount: { fi: 'laskua', sv: 'fakturor', en: 'invoices' },
+  suppliersCount: { fi: 'toimittajaa', sv: 'leverantörer', en: 'suppliers' },
+  accountGroups: { fi: 'Tiliryhmät', sv: 'Kontogrupper', en: 'Account groups' },
+  year: { fi: 'Vuosi', sv: 'År', en: 'Year' },
+  type: { fi: 'Tyyppi', sv: 'Typ', en: 'Type' },
+  title: { fi: 'Otsikko', sv: 'Rubrik', en: 'Title' },
+  moreLinks: { fi: 'Lisää alueen tietoja', sv: 'Mer om området', en: 'More from the county' },
+  link_interests: { fi: 'Sidonnaisuusilmoitukset', sv: 'Redogörelser för bindningar', en: 'Declarations of interests' },
+  link_waiting: { fi: 'Hoitoonpääsy ja jonotilanne', sv: 'Tillgång till vård och köer', en: 'Access to care and queues' },
 } satisfies Record<string, Str>;
 
 export type Key = keyof typeof S;

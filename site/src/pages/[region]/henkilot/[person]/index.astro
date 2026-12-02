@@ -5,7 +5,7 @@ import L from '../../../../components/L.astro';
 import PartyTag from '../../../../components/PartyTag.astro';
 import BallotRow from '../../../../components/BallotRow.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
-import { absenceMode, ballotsOf, bodyById, electionOf, fmtDate, load, meetingUrl, partyLine, partySplit, peopleOf, url, type PersonStats, type Region } from '../../../../lib/data';
+import { absenceMode, ballotsOf, bodyById, disclosureOf, electionOf, funding, fmtDate, load, meetingUrl, partyLine, partySplit, peopleOf, url, type PersonStats, type Region } from '../../../../lib/data';
 
 export function getStaticPaths() {
   return load().regions.flatMap((r) => peopleOf(r.id).map((p) => ({ params: { region: r.id, person: p.slug }, props: { r, p } })));
@@ -22,6 +22,8 @@ const line = partyLine(r.id, p);
 const party = c?.party;
 // Whether this ballot went against the majority of the person's own party.
 const SHOW = 15;
+const fund = c ? disclosureOf(r.id, c) : undefined;
+const eurs = (n: number | null) => (n == null ? '–' : `${Math.round(n).toLocaleString('fi-FI')} €`);
 const against = (b: typeof ballots[number]) => {
   if (!party || (b.side !== 'jaa' && b.side !== 'ei')) return false;
   const row = partySplit(b.m, b.v).find((x) => x.party === party);
@@ -54,6 +56,28 @@ const against = (b: typeof ballots[number]) => {
     </dl>
   )}
   {inferred && councilTotal > 0 && <p class="note" style="max-width:52rem"><T k="attendanceInferredNote" /></p>}
+
+  {fund && (
+    <section>
+      <h2><T k="campaignFunding" /></h2>
+      <dl class="profile">
+        <div><dt><T k="campaignCosts" /></dt><dd>{eurs(fund.costs_total)}</dd></div>
+        <div><dt><T k="campaignFundingTotal" /></dt><dd>{eurs(fund.funding_total)}</dd>
+          {fund.late && <p class="note" style="margin:2px 0 0"><T k="lateFiling" /></p>}</div>
+      </dl>
+      <div class="columns">
+        {fund.costs.length > 0 && <div><h3><T k="campaignCosts" /></h3><dl class="kv">{fund.costs.map(([k, v]) => <><dt>{k}</dt><dd>{eurs(v)}</dd></>)}</dl></div>}
+        {fund.funding.length > 0 && <div><h3><T k="campaignFundingTotal" /></h3><dl class="kv">{fund.funding.map(([k, v]) => <><dt>{k.replace(/^2\.\d\s*/, '')}</dt><dd>{eurs(v)}</dd></>)}</dl></div>}
+      </div>
+      {fund.donors.length > 0 && (
+        <>
+          <h3><T k="donors" /></h3>
+          <ul>{fund.donors.map((d) => <li>{d.donor}: {eurs(d.amount)}{d.kind && <span class="note"> · {d.kind}</span>}</li>)}</ul>
+        </>
+      )}
+      <p class="note"><a href={funding().source}><T k="source_vtv" /> ↗</a> · <a href={url('vaalirahoitus')}><T k="allCounties" /> →</a></p>
+    </section>
+  )}
 
   {ballots.length > 0 && (
     <section>

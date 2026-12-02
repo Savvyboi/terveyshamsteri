@@ -26,6 +26,8 @@ def build_index(regions: dict[str, dict[str, Any]], data_dir: Path) -> None:
                         for e in cfg.get("epochs", [])],
             "since": cfg.get("since"),
             "notes": cfg.get("notes", {}),
+            # Pages on the county's own site: declarations of interests, monthly waiting times.
+            "links": cfg.get("links", {}),
             "meetings": len(meetings),
             "status": status,
         })

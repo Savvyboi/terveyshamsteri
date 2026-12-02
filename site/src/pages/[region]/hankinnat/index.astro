@@ -1,0 +1,86 @@
+---
+// A county's procurement notices (Hilma, TED) and purchase invoice summaries (avoindata.fi).
+import Layout from '../../../layouts/Layout.astro';
+import T from '../../../components/T.astro';
+import L from '../../../components/L.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { fmtDate, invoiceYears, load, procurementOf, url, type Region } from '../../../lib/data';
+import { eur, meur, num } from '../../../lib/fmt';
+
+export function getStaticPaths() {
+  return load().regions.map((r) => ({ params: { region: r.id }, props: { r } }));
+}
+const { r } = Astro.props as { r: Region };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const proc = procurementOf(r.id);
+const notices = proc?.notices ?? [];
+const years = invoiceYears(r.id);
+const SHOW = 40;
+---
+<Layout title={`Hankinnat – ${r.short.fi}`}>
+  <Breadcrumbs trail={[{ href: url('alueet'), fi: 'Hyvinvointialueet', sv: 'Välfärdsområden', en: 'Counties' }, { href: url(r.id), fi: r.short.fi!, sv: r.short.sv }, { fi: 'Hankinnat', sv: 'Upphandlingar', en: 'Procurement' }]} />
+  <div class="page-head">
+    <p class="kicker"><L fi={r.name.fi!} sv={r.name.sv} en={r.name.en} /></p>
+    <h1><T k="procurement" /></h1>
+    <p class="lead"><T k="procurementLead" /></p>
+  </div>
+
+  <h2><T k="invoicesTitle" /></h2>
+  {years.length === 0 ? <p class="note"><T k="noInvoices" /></p> : years.map(({ year, data, file }, k) => (
+    <details class="panel" open={k === 0}>
+      <summary>{year}: {meur(data.total)} · {num(data.rows)} <T k="invoicesCount" /> · {num(data.supplier_count)} <T k="suppliersCount" /></summary>
+      <div class="panel-body columns">
+        <div>
+          <h3 style="margin-top:0"><T k="topSuppliers" /></h3>
+          <div class="table-wrap"><table class="data">
+            <thead><tr><th><T k="supplier" /></th><th class="num"><T k="amount" /></th><th class="num"><T k="invoicesCount" /></th></tr></thead>
+            <tbody>{data.suppliers.slice(0, 25).map((s) => (
+              <tr><td>{s.name}{s.ytunnus && <span class="sub">{s.ytunnus}</span>}</td><td class="num">{eur(s.amount)}</td><td class="num">{num(s.invoices)}</td></tr>
+            ))}</tbody>
+          </table></div>
+        </div>
+        {data.accounts.length > 0 && (
+          <div>
+            <h3 style="margin-top:0"><T k="accountGroups" /></h3>
+            <dl class="kv">{data.accounts.map((a) => <><dt>{a.name}</dt><dd>{eur(a.amount)}</dd></>)}</dl>
+          </div>
+        )}
+        <p class="note">{file.dataset_url && <a href={file.dataset_url}>{file.dataset} ↗</a>}{file.license && <> · {file.license}</>}</p>
+      </div>
+    </details>
+  ))}
+
+  <h2><T k="notices" /> {notices.length > 0 && `(${notices.length})`}</h2>
+  {notices.length === 0 ? <p class="note"><T k="noNotices" /></p> : (
+    <>
+      <div class="table-wrap">
+        <table class="data sortable">
+          <thead><tr>
+            <th data-sort="text" aria-sort="descending"><T k="date" /></th>
+            <th data-sort="text"><T k="title" /></th>
+            <th data-sort="text"><T k="type" /></th>
+            <th class="num" data-sort="num"><T k="amount" /></th>
+          </tr></thead>
+          <tbody>
+            {notices.slice(0, SHOW).map((n) => (
+              <tr>
+                <td data-v={n.date}>{n.date ? fmtDate(n.date) : '–'}</td>
+                <td><a href={n.url}>{n.title || n.id}</a><span class="sub">{n.source === 'ted' ? 'TED' : 'Hilma'}{n.winner && <> · {n.winner}</>}{n.deadline && <> · DL {fmtDate(n.deadline)}</>}</span></td>
+                <td>{n.type ?? ''}</td>
+                <td class="num" data-v={n.value ?? ''}>{n.value != null ? eur(n.value) : ''}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {notices.length > SHOW && (
+        <details class="more-rows"><summary><T k="showMore" /> ({notices.length - SHOW})</summary>
+          <ul class="list">{notices.slice(SHOW).map((n) => <li><a class="row" href={n.url}><span class="title">{n.title || n.id}</span><span class="side">{n.date ? fmtDate(n.date) : ''}</span></a></li>)}</ul>
+        </details>
+      )}
+      <p class="note"><a href="https://www.hankintailmoitukset.fi">Hilma ↗</a> · <a href="https://ted.europa.eu">TED ↗</a>
+        {proc && <> · {Object.entries(proc.status).map(([k, v]) => `${k}: ${v}`).join(' · ')}</>}</p>
+    </>
+  )}
+  <script is:inline src={`${base}/sort.js`} defer></script>
+</Layout>

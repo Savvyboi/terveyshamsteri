@@ -15,3 +15,6 @@ epochs:
   - platform: dynasty
     base_url: https://pshva.oncloudos.com
     newest_first: true   # the current handling is printed before the earlier ones
+# Pages on the county's own site, shown on its overview page.
+links:
+  interests: https://pshyvinvointialue.fi/fi/sidonnaisuudet-ja-luottamushenkiloiden-palkkiot

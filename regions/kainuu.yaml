@@ -14,3 +14,6 @@ source_status: confirmed   # confirmed | inferred | unknown
 epochs:
   - platform: cloudnc
     base_url: https://kainuunhyvinvointialue.cloudnc.fi
+# Pages on the county's own site, shown on its overview page.
+links:
+  waiting: https://hyvinvointialue.kainuu.fi/kiireettomaan-hoitoon-paasyn-toteutuminen-terveysasemilla

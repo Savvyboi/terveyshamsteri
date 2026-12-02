@@ -16,3 +16,6 @@ epochs:
     base_url: https://dynastyjulkaisu.pohjoiskarjala.net/VateJulk
 notes:
   fi: "Siun sote."
+# Pages on the county's own site, shown on its overview page.
+links:
+  interests: https://www.siunsote.fi/sidonnaisuudet
