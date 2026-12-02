@@ -65,7 +65,7 @@ const regions = load().regions.filter((r) => r.meetings > 0);
             <td><a class="t" href={url('data') + f.file} download><code>{f.file}</code></a>
               {f.page && <span class="sub"><a href={url(f.page)}><L fi="Taulukkosivu" sv="Tabellsida" en="Table page" /> →</a></span>}</td>
             <td><L fi={f.fi} sv={f.sv} en={f.en} /><span class="sub"><T k="fieldsCol" />: <code>{f.fields}</code></span></td>
-            <td class="num">{size(f.rows)}<span class="sub">{f.rows.length.toLocaleString('fi-FI')} <T k="rowsLc" /></span></td>
+            <td class="num">{size(f.rows)}<span class="sub">{f.rows.length.toLocaleString('fi-FI')}{' '}<T k="rowsLc" /></span></td>
           </tr>
         ))}
       </tbody>

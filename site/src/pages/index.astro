@@ -48,7 +48,7 @@ const updated = status.updated_at ? fmtDate(status.updated_at.slice(0, 10)) : nu
   </section>
 
   <p class="freshness" style="margin-top:24px">
-    {updated && <><T k="dataChecked" /> {updated}. </>}
+    {updated && <><T k="dataChecked" />{' '}{updated}. </>}
     {minutes[0] && <><T k="latestMinutes" />: {fmtDate(minutes[0].date)}. </>}
     <T k="updateWeekly" />
   </p>

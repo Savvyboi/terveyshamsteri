@@ -9,6 +9,7 @@ import SeatBar from '../../components/SeatBar.astro';
 import Hemicycle from '../../components/Hemicycle.astro';
 import FinanceCard from '../../components/FinanceCard.astro';
 import IndicatorCard from '../../components/IndicatorCard.astro';
+import FollowButton from '../../components/FollowButton.astro';
 import { BODY_TYPES, initiatives, bodiesOf, bodyTwin, bothViews, electionOf, fmtDate, load, meetingsOf, url, votesOf, type Region } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -38,6 +39,7 @@ const hasInitiatives = initiatives().some((g) => g.region === r.id);
     </p>
     {meetings.length > 0 && r.notes?.fi && <p class="note"><L fi={r.notes.fi} sv={r.notes.sv} /></p>}
     <div class="actions">
+      <FollowButton kind="region" id={r.id} href={url(r.id)} name={r.short.fi!} nameSv={r.short.sv} />
       <a class="btn small" href={`${url('haku')}?region=${encodeURIComponent(r.short.fi ?? r.id)}`}><T k="search" /></a>
       <a class="btn small secondary" href={url(r.id, 'valtuutetut')}><T k="councillors" /></a>
       <a class="btn small secondary" href={url(r.id, 'henkilot')}><T k="people" /></a>
@@ -79,7 +81,7 @@ const hasInitiatives = initiatives().some((g) => g.region === r.id);
                 {bs.map((b) => (
                   <li data-twin={bodyTwin(r.id, b.id)}><a class="row" href={url(r.id, b.id)}>
                     <span class="title">{b.name}</span>
-                    <span class="side">{countBy(b.id)} <T k="meetingsCount" /> · {fmtDate(lastOf(b.id)!)}</span>
+                    <span class="side">{countBy(b.id)}{' '}<T k="meetingsCount" /> · {fmtDate(lastOf(b.id)!)}</span>
                   </a></li>
                 ))}
               </ul>

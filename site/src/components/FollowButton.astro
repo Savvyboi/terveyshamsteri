@@ -1,0 +1,12 @@
+---
+// A Follow button (idea from Vahtikissa's Seuratut). follow.js keeps the list in this browser's
+// localStorage and lists the newest activity on /seuratut/. Hidden until the script runs.
+import T from './T.astro';
+interface Props { kind: 'region' | 'body' | 'topic' | 'person'; id: string; href: string; name: string; nameSv?: string; sub?: string }
+const { kind, id, href, name, nameSv, sub } = Astro.props;
+---
+<button type="button" class="btn small secondary follow" aria-pressed="false" hidden
+  data-follow={JSON.stringify({ k: kind, id, href, name, sv: nameSv && nameSv !== name ? nameSv : undefined, sub })}>
+  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" /></svg>
+  <span class="f-off"><T k="follow" /></span><span class="f-on"><T k="followingNow" /></span>
+</button>

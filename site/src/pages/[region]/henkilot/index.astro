@@ -44,7 +44,7 @@ const rate = (p: { present: number; absent: number }) => Math.round((p.present /
     {officials.map((p) => (
       <li data-name={p.name.toLowerCase()}><a class="row" href={url(r.id, 'henkilot', p.slug)}>
         <span class="title">{p.name}<span class="sub">{[...p.roles].slice(0, 2).join(', ')}</span></span>
-        <span class="side">{p.present} <T k="meetingsCount" /></span>
+        <span class="side">{p.present}{' '}<T k="meetingsCount" /></span>
       </a></li>
     ))}
   </ul>

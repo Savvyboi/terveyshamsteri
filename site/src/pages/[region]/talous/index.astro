@@ -30,16 +30,16 @@ const docName: Record<string, Key> = { HHKNR: 'col_actual', HTAS: 'col_budget', 
   {!f || !s ? <p><T k="noFinances" /></p> : (
     <>
       <dl class="profile">
-        <div><dt><T k="fin_surplus" /> {s.year}</dt><dd class={tone(a.surplus)}>{smeur(a.surplus)}</dd>
-          <p class="note" style="margin:2px 0 0">{seur(s.perCapita('surplus'))} <T k="perRes" /></p></div>
+        <div><dt><T k="fin_surplus" />{' '}{s.year}</dt><dd class={tone(a.surplus)}>{smeur(a.surplus)}</dd>
+          <p class="note" style="margin:2px 0 0">{seur(s.perCapita('surplus'))}{' '}<T k="perRes" /></p></div>
         <div><dt><T k="fin_cumulative_surplus" /></dt><dd class={tone(a.cumulative_surplus)}>{smeur(a.cumulative_surplus)}</dd>
-          <p class="note" style="margin:2px 0 0">{seur(s.perCapita('cumulative_surplus'))} <T k="perRes" /> · 31.12.{s.year}</p></div>
-        {s.forecast?.surplus != null && <div><dt><T k="col_forecast" /> {s.year + 1}</dt><dd class={tone(s.forecast.surplus)}>{smeur(s.forecast.surplus)}</dd>
+          <p class="note" style="margin:2px 0 0">{seur(s.perCapita('cumulative_surplus'))}{' '}<T k="perRes" /> · 31.12.{s.year}</p></div>
+        {s.forecast?.surplus != null && <div><dt><T k="col_forecast" />{' '}{s.year + 1}</dt><dd class={tone(s.forecast.surplus)}>{smeur(s.forecast.surplus)}</dd>
           {s.budget?.surplus != null && <p class="note" style="margin:2px 0 0"><T k="col_budget" />: {smeur(s.budget.surplus)}</p>}</div>}
-        <div><dt><T k="fin_expenses" /> {s.year}</dt><dd>{meur(a.expenses)}</dd>
-          <p class="note" style="margin:2px 0 0">{eur(s.perCapita('expenses'))} <T k="perRes" /></p></div>
+        <div><dt><T k="fin_expenses" />{' '}{s.year}</dt><dd>{meur(a.expenses)}</dd>
+          <p class="note" style="margin:2px 0 0">{eur(s.perCapita('expenses'))}{' '}<T k="perRes" /></p></div>
         <div><dt><T k="fin_loans" /></dt><dd>{meur(a.loans)}</dd>
-          {s.population && <p class="note" style="margin:2px 0 0">{num(s.population)} <T k="residentsLc" /> · <T k="over64" /> {s.over64?.toLocaleString('fi-FI')} %</p>}</div>
+          {s.population && <p class="note" style="margin:2px 0 0">{num(s.population)}{' '}<T k="residentsLc" /> · <T k="over64" />{' '}{s.over64?.toLocaleString('fi-FI')} %</p>}</div>
       </dl>
 
       <h2><T k="surplusByYear" /></h2>

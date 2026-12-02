@@ -10,13 +10,13 @@ const region = showRegion ? regionById(m.region) : null;
   <a class="row" href={meetingUrl(m)}>
     <span class="date">{fmtDate(m.date)}</span>
     <span class="title">
-      {showBody ? m.body_name : <><T k="meeting" /> {fmtDate(m.date)}</>}
+      {showBody ? m.body_name : <><T k="meeting" />{' '}{fmtDate(m.date)}</>}
       {region && <span class="sub"><span class="fi">{region.short.fi}</span><span class="sv">{region.short.sv}</span></span>}
     </span>
     <span class="side">
       {m.stage === 'agenda' ? <span class="chip agenda"><T k="agenda" /></span> : <span class="chip muted"><T k={m.stage === 'minutes-unverified' ? 'minutesUnverified' : 'minutes'} /></span>}
-      {' '}{m.items.length} <T k="itemsCount" />
-      {votes > 0 && <> · <span class="chip vote">{votes} <T k="votesCount" /></span></>}
+      {' '}{m.items.length}{' '}<T k="itemsCount" />
+      {votes > 0 && <> · <span class="chip vote">{votes}{' '}<T k="votesCount" /></span></>}
     </span>
   </a>
 </li>

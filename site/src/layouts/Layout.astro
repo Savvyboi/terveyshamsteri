@@ -11,6 +11,9 @@ const fullTitle = title ? `${title} – Terveyshamsteri` : `Terveyshamsteri – 
 const updated = load().status.updated_at;
 const path = Astro.url.pathname;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Absolute URLs for link previews (Open Graph), so shared links show a title, summary and image.
+const canonical = Astro.site ? new URL(path, Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(`${base}/og.png`, Astro.site).href : undefined;
 
 const nav: { href: string; k: Key }[] = [
   { href: url(), k: 'overview' },
@@ -45,6 +48,16 @@ const current = (href: string) => (href === url() ? path === href : path.startsW
   <meta property="og:title" content={fullTitle} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Terveyshamsteri" />
+  <meta property="og:description" content={description ?? S.heroLead.fi} />
+  <meta property="og:locale" content="fi_FI" />
+  <meta property="og:locale:alternate" content="sv_FI" />
+  {canonical && <link rel="canonical" href={canonical} />}
+  {canonical && <meta property="og:url" content={canonical} />}
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  {ogImage && <meta property="og:image:width" content="1200" />}
+  {ogImage && <meta property="og:image:height" content="630" />}
+  {ogImage && <meta property="og:image:alt" content="Terveyshamsteri" />}
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
@@ -72,6 +85,10 @@ const current = (href: string) => (href === url() ? path === href : path.startsW
           <option value="sv" lang="sv">Svenska</option>
           <option value="en" lang="en">English</option>
         </select>
+        <a class="tool follow-tool" href={url('seuratut')} aria-current={current(url('seuratut'))}>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" /></svg>
+          <span class="follow-tool-label"><T k="followed" /></span><span class="follow-count" data-follow-count hidden></span>
+        </a>
         <button type="button" class="tool" data-search-open><T k="search" /> <kbd>Ctrl K</kbd></button>
       </div>
     </div>
@@ -94,7 +111,7 @@ const current = (href: string) => (href === url() ? path === href : path.startsW
       </div>
       <div>
         <p><T k="updateWeekly" />{updated && <> <T k="lastUpdated" />: <time datetime={updated}>{new Date(updated).toLocaleDateString('fi-FI')}</time>.</>}</p>
-        <p><a href={url('tietoa')}><T k="about" /></a> · <a href={url('haku')}><T k="search" /></a> · <a href={url('avoin-data')}><T k="openData" /></a> · <a href="https://github.com/Savvyboi/terveyshamsteri">GitHub</a> · <a href="https://savvyboi.github.io/vahtikissa/">Vahtikissa</a></p>
+        <p><a href={url('tietoa')}><T k="about" /></a> · <a href={url('haku')}><T k="search" /></a> · <a href={url('avoin-data')}><T k="openData" /></a> · <a href={url('seuratut')}><T k="followed" /></a> · <a href="https://github.com/Savvyboi/terveyshamsteri">GitHub</a> · <a href="https://savvyboi.github.io/vahtikissa/">Vahtikissa</a></p>
       </div>
     </div>
   </footer>
@@ -110,5 +127,6 @@ const current = (href: string) => (href === url() ? path === href : path.startsW
     <div class="dialog-body"><div id="search-modal" class="pf"></div></div>
   </dialog>
   <script is:inline src={`${base}/site.js`} defer></script>
+  <script is:inline src={`${base}/follow.js`} defer></script>
 </body>
 </html>
