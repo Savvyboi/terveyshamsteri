@@ -65,7 +65,7 @@ const SHOW = 40;
             {notices.slice(0, SHOW).map((n) => (
               <tr>
                 <td data-v={n.date}>{n.date ? fmtDate(n.date) : '–'}</td>
-                <td><a href={n.url}>{n.title || n.id}</a><span class="sub">{n.source === 'ted' ? 'TED' : 'Hilma'}{n.winner && <> · {n.winner}</>}{n.deadline && <> · DL {fmtDate(n.deadline)}</>}</span></td>
+                <td><a href={n.url}>{n.title || n.id}</a><span class="sub">{n.source === 'ted' ? 'TED' : 'Hilma'}{n.buyer && n.buyer !== r.name.fi && <> · {n.buyer}</>}{n.winner && <> · {n.winner}</>}{n.deadline && <> · DL {fmtDate(n.deadline)}</>}</span></td>
                 <td>{n.type ?? ''}</td>
                 <td class="num" data-v={n.value ?? ''}>{n.value != null ? eur(n.value) : ''}</td>
               </tr>

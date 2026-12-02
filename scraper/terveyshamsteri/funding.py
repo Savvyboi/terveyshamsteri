@@ -193,7 +193,8 @@ def fetch_funding(data_dir: Path, regions: dict[str, dict[str, Any]], fetcher: F
             texts[k] = decode(r.content)
             results[k] = "ok"
         except Exception as e:  # noqa: BLE001 - late files may not exist
-            results[k] = f"error: {e!r}"
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            results[k] = "none published" if k.startswith("late") and status == 404 else f"error: {e!r}"
     if "final" not in texts:
         raise RuntimeError(f"funding disclosures not available: {results}")
     people: dict[tuple[str, str], dict[str, Any]] = {}

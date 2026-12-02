@@ -184,7 +184,19 @@ jobs:
         working-directory: scraper
         env:
           HILMA_API_KEY: ${{ secrets.HILMA_API_KEY }}
+          SOTKANET_LIST: "hoitoon|kiireettöm|odott|hoitotakuu|lääkärikäyn|sairastavuus|kotihoid|ympärivuorokau|lastensuojel|sijoitet|toimeentulotuk|mielenterv|päivystys|hammas|suun terv"
         run: |
+          if [ "${{ matrix.cmd }}" = invoices ]; then
+            for u in "https://avoindata.suomi.fi/data/api/3/action/package_search?q=ostolaskudata&rows=1" \
+                     "https://www.avoindata.fi/data/api/3/action/package_search?q=ostolaskudata&rows=1" \
+                     "https://avoindata.suomi.fi/data/api/action/package_search?q=ostolaskudata&rows=1" \
+                     "https://avoindata.suomi.fi/data/fi/dataset/?q=ostolaskudata"; do
+              for ua in "terveyshamsteri/0.2 (+https://github.com/Savvyboi/terveyshamsteri)" "Mozilla/5.0"; do
+                echo "$(curl -s -o /tmp/r -w '%{http_code}' -A "$ua" "$u") $ua $u $(head -c 200 /tmp/r | tr '\n' ' ')"
+              done
+            done
+            curl -s https://avoindata.suomi.fi/robots.txt | head -30
+          fi
           extra=""
           [ "${{ matrix.cmd }}" = procurement ] && extra="--region kainuu --region pirkanmaa"
           python -m terveyshamsteri ${{ matrix.cmd }} --data ../probe $extra

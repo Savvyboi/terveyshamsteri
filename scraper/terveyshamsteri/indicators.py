@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -48,12 +49,15 @@ WANTED: list[tuple[str, str, str]] = [
 FIRST_YEAR = 2019
 
 
+DISCONTINUED = re.compile(r"\(\s*-\s*\d{4}\s*\)")   # "(-2019)": no longer updated
+
+
 def pick_indicators(indicators: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     """Candidates for each wanted key, best first (THL's own indicators, then lowest id)."""
     out: dict[str, list[dict[str, Any]]] = {}
     for key, pattern, _ in WANTED:
         rx = re.compile(pattern, re.I)
-        hits = [i for i in indicators if rx.search((i.get("title") or {}).get("fi", ""))]
+        hits = [i for i in indicators if rx.search(t := (i.get("title") or {}).get("fi", "")) and not DISCONTINUED.search(t)]
         hits.sort(key=lambda i: ("THL" not in json.dumps(i.get("organization") or {}), i.get("id", 0)))
         if hits:
             out[key] = hits[:4]
@@ -92,7 +96,14 @@ def fetch_indicators(data_dir: Path, regions: dict[str, dict[str, Any]], fetcher
     by_region = county_regions(regions_api, regions)
     if not by_region:
         raise RuntimeError("no HYVINVOINTIALUE regions in Sotkanet's region list")
-    picked = pick_indicators(fetcher.get(f"{API}/indicators").json())
+    all_ind = fetcher.get(f"{API}/indicators").json()
+    picked = pick_indicators(all_ind)
+    listing = os.environ.get("SOTKANET_LIST")
+    if listing:   # debugging aid: print the titles that match a pattern
+        rx = re.compile(listing, re.I)
+        for i in all_ind:
+            if rx.search((i.get("title") or {}).get("fi", "")):
+                print(f"SOTKANET {i['id']}: {(i.get('title') or {}).get('fi')}")
     years = "&".join(f"years={y}" for y in range(FIRST_YEAR, last_year + 1))
     results: dict[str, str] = {}
     items = []
@@ -105,7 +116,7 @@ def fetch_indicators(data_dir: Path, regions: dict[str, dict[str, Any]], fetcher
                 log.warning("sotkanet indicator %s failed: %s", ind.get("id"), e)
                 continue
             data = series(rows, by_region)
-            if len(data) < 10:
+            if len(data) < 10 or max((int(y) for d in data.values() for y in d), default=0) < last_year - 3:
                 continue    # not published per county
             items.append({
                 "key": key, "id": ind["id"], "topic": topics[key],
