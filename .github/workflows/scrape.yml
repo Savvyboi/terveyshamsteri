@@ -147,9 +147,72 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+  # Context from other open sources: campaign funding (VTV), health and welfare indicators
+  # (THL Sotkanet), procurement notices (Hilma, TED) and purchase invoices (avoindata.fi).
+  # Each command keeps last week's files when its source fails.
+  context:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out previous data
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            git worktree add data FETCH_HEAD
+          else
+            mkdir data
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scraper/requirements.txt
+      - name: Campaign funding
+        working-directory: scraper
+        run: python -m terveyshamsteri funding --data ../data
+      - name: Sotkanet indicators
+        working-directory: scraper
+        run: python -m terveyshamsteri indicators --data ../data
+      - name: Procurement notices
+        working-directory: scraper
+        env:
+          HILMA_API_KEY: ${{ secrets.HILMA_API_KEY }}
+        run: python -m terveyshamsteri procurement --data ../data
+      - name: Purchase invoices
+        working-directory: scraper
+        run: python -m terveyshamsteri invoices --data ../data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: region-funding
+          path: data/funding
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: region-indicators
+          path: data/indicators
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: region-procurement
+          path: data/procurement
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: region-invoices
+          path: data/invoices
+          if-no-files-found: ignore
+          retention-days: 7
+
   publish:
-    needs: [scrape, elections, finances]
-    if: always() && needs.scrape.result != 'cancelled' && needs.elections.result != 'cancelled' && needs.finances.result != 'cancelled'
+    needs: [scrape, elections, finances, context]
+    if: always() && needs.scrape.result != 'cancelled' && needs.elections.result != 'cancelled' && needs.finances.result != 'cancelled' && needs.context.result != 'cancelled'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

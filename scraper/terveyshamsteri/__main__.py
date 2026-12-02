@@ -6,6 +6,10 @@
   python -m terveyshamsteri reextract --data ../data # re-derive decisions and votes of stored meetings
   python -m terveyshamsteri elections --data ../data [--region kainuu] [--refresh]
   python -m terveyshamsteri finances --data ../data [--region kainuu]
+  python -m terveyshamsteri funding --data ../data      # campaign funding, aluevaalit 2025
+  python -m terveyshamsteri indicators --data ../data   # Sotkanet health and welfare indicators
+  python -m terveyshamsteri procurement --data ../data [--region kainuu]  # Hilma (HILMA_API_KEY) and TED
+  python -m terveyshamsteri invoices --data ../data     # purchase invoices on avoindata.fi
 """
 
 from __future__ import annotations
@@ -19,7 +23,11 @@ from pathlib import Path
 from .config import load_regions
 from .elections import fetch_elections
 from .finances import fetch_finances, fetch_population
+from .funding import fetch_funding
 from .index import build_index
+from .indicators import fetch_indicators
+from .invoices import fetch_invoices
+from .procurement import fetch_procurement
 from .run import reextract_votes, scrape_region
 
 
@@ -55,6 +63,14 @@ def main(argv: list[str] | None = None) -> int:
     fi = sub.add_parser("finances", help="fetch county finances from the State Treasury")
     fi.add_argument("--data", type=Path, required=True)
     fi.add_argument("--region", action="append", help="only these regions (repeatable)")
+
+    for name, help_ in (("funding", "fetch campaign funding disclosures (aluevaalit 2025)"),
+                        ("indicators", "fetch health and welfare indicators from Sotkanet"),
+                        ("procurement", "fetch procurement notices from Hilma and TED"),
+                        ("invoices", "fetch purchase invoice summaries from avoindata.fi")):
+        x = sub.add_parser(name, help=help_)
+        x.add_argument("--data", type=Path, required=True)
+        x.add_argument("--region", action="append", help="only these regions (procurement only)")
 
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -94,6 +110,27 @@ def main(argv: list[str] | None = None) -> int:
             results["population"] = f"error: {e!r}"
         print(json.dumps(results, ensure_ascii=False, indent=1))
         return 0 if any(not v.startswith("error") for v in results.values()) else 1
+    if args.cmd in ("funding", "indicators", "procurement", "invoices"):
+        # These sources add context to the minutes. When one fails, the previous week's files
+        # stay in place and the run goes on with a warning.
+        try:
+            if args.cmd == "funding":
+                results = fetch_funding(args.data, regions)
+            elif args.cmd == "indicators":
+                results = fetch_indicators(args.data, regions)
+            elif args.cmd == "procurement":
+                results = fetch_procurement(args.data, regions, only=args.region)
+            else:
+                results = fetch_invoices(args.data, regions)
+        except Exception as e:  # noqa: BLE001
+            logging.exception("%s failed", args.cmd)
+            print(f"::warning title={args.cmd} not updated::{e!r}")
+            results = {args.cmd: f"kept previous data: {e!r}"}
+        print(json.dumps(results, ensure_ascii=False, indent=1))
+        for k, v in results.items():
+            if "error" in v or "not found" in v:
+                print(f"::notice title={args.cmd} {k}::{v[:300]}")
+        return 0
     if args.cmd == "index":
         build_index(regions, args.data)
         return 0
