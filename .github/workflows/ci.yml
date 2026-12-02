@@ -165,3 +165,52 @@ jobs:
           print(f"::notice title=FINANCES kainuu::reports={len(docs)} {last}: expenses={a.get('expenses')} surplus={a.get('surplus')} "
                 f"cumulative={a.get('cumulative_surplus')} loans={a.get('loans')} population={pop}")
           PY
+
+  # Temporary: checks what the new data sources return when fetched from GitHub's servers.
+  sources-probe:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Probe
+        run: |
+          set +e
+          UA="terveyshamsteri (+https://github.com/Savvyboi/terveyshamsteri)"
+          echo "=== vaalirahoitus"
+          for f in E_VI_aluevaalit2025 E_EI_aluevaalit2025; do
+            curl -sS -A "$UA" -m 60 -o $f.csv -w "%{http_code} %{content_type} %{size_download}\n" "https://www.vaalirahoitusvalvonta.fi/fi/index/vaalirahoitus/haetietoavaalirahoitusilmoituksista/tutkitietoaineistoja/aluevaalit2025/$f.csv"
+            file $f.csv; head -c 3000 $f.csv | iconv -f cp1252 -t utf-8 2>/dev/null || head -c 3000 $f.csv; echo; wc -l $f.csv
+          done
+          curl -sS -A "$UA" -m 60 "https://www.vaalirahoitusvalvonta.fi/fi/index/vaalirahoitus/haetietoavaalirahoitusilmoituksista/tutkitietoaineistoja.html" | grep -o 'href="[^"]*aluevaalit2025[^"]*"' | head -20
+          echo "=== sotkanet"
+          curl -sS -A "$UA" -m 60 https://sotkanet.fi/rest/1.1/regions -o regions.json -w "%{http_code}\n"
+          python3 -c "import json;r=json.load(open('regions.json'));print(len(r));print([x for x in r if x.get('category')=='HYVINVOINTIALUE'][:30])"
+          curl -sS -A "$UA" -m 120 https://sotkanet.fi/rest/1.1/indicators -o ind.json -w "%{http_code}\n"
+          python3 - <<'PY'
+          import json,re
+          ind=json.load(open('ind.json')); print(len(ind)); print(ind[0])
+          for i in ind:
+              t=(i.get('title') or {}).get('fi','')
+              if re.search(r'hoitoon|kiireett|odott|lääkärik|hoitotakuu|henkilöstö|sairastavuus|THL:n sairastavuusindeksi|kustannukset|nettokäyttökustannukset|asiakastyytyv|kotihoi|ympärivuorokautis|ensihoi|päivystyk', t, re.I):
+                  print(i['id'], t)
+          PY
+          curl -sS -A "$UA" -m 120 "https://sotkanet.fi/rest/1.1/json?indicator=127&years=2023&years=2024&genders=total" -o d.json -w "%{http_code}\n"; head -c 1500 d.json; echo
+          echo "=== hilma"
+          curl -sS -A "$UA" -m 60 -i https://api.hankintailmoitukset.fi/avp/notices | head -30
+          curl -sS -A "$UA" -m 60 -i -X POST -H 'Content-Type: application/json' -d '{"search":"*","top":1}' https://api.hankintailmoitukset.fi/avp/notices/docs/search | head -30
+          echo "=== ted"
+          curl -sS -A "$UA" -m 60 -X POST -H 'Content-Type: application/json' -d '{"query":"buyer-country=FIN AND organisation-name-buyer~\"hyvinvointialue\"","fields":["publication-number","notice-title","buyer-name","organisation-identifier-buyer","publication-date","notice-type","total-value","winner-name"],"limit":3}' https://api.ted.europa.eu/v3/notices/search | head -c 4000; echo
+          echo "=== avoindata"
+          curl -sS -A "$UA" -m 60 "https://avoindata.suomi.fi/data/api/3/action/package_search?q=ostolasku%20hyvinvointialue&rows=100" -o ck.json -w "%{http_code}\n"
+          python3 - <<'PY'
+          import json
+          d=json.load(open('ck.json'))['result']; print(d['count'])
+          for p in d['results']:
+              print(p['name'],'|',(p.get('organization') or {}).get('title'),'|',p.get('metadata_modified','')[:10])
+              for r in p['resources'][:4]: print('   ',r.get('format'),r.get('url'))
+          PY
+          curl -sS -A "$UA" -m 60 "https://avoindata.suomi.fi/data/api/3/action/package_show?id=tutkihankintoja-data" -o th.json -w "%{http_code}\n"
+          python3 -c "
+          import json;p=json.load(open('th.json'))['result'];print(p['notes'][:1500])
+          [print(r.get('name'),r.get('format'),r.get('url'),r.get('size')) for r in p['resources']]"
+          echo "=== tutkihankintoja"
+          curl -sS -A "$UA" -m 60 -I https://www.tutkihankintoja.fi/ | head -5
