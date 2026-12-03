@@ -3,7 +3,7 @@ import { strings } from '../lib/i18n';
 // Runs in <head> before the page paints: picks language and theme, and hands site.js its
 // UI strings. A shared file instead of inline code keeps it out of every page's HTML.
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const ui = strings(['search', 'searchPlaceholder', 'menu', 'close',
+const ui = strings(['search', 'searchPlaceholder', 'menu', 'close', 'theme', 'theme_light', 'theme_dark', 'theme_forest', 'theme_dusk', 'theme_contrast', 'easyView', 'easyViewHint',
   'unfollow', 'kind_region', 'kind_body', 'kind_topic', 'kind_person', 'followedNew', 'followedNoNews', 'followedLoading',
   'votedAs', 'jaa', 'ei', 'tyhja', 'poissa', 'agenda', 'minutes', 'itemsCount', 'votesCount']);
 
