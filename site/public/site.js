@@ -27,6 +27,32 @@
 
   // --------------------------------------------------------- display menu
   // Theme and easy view (both ideas from Vahtikissa), in one small menu in the header.
+  var THEMES = ['light', 'dark', 'forest', 'dusk', 'contrast'];
+  function buildPanel(panel) {
+    var fs = document.createElement('fieldset');
+    var lg = document.createElement('legend'); lg.setAttribute('data-ui', 'theme'); fs.appendChild(lg);
+    THEMES.forEach(function (th) {
+      var l = document.createElement('label'); l.className = 'theme-choice';
+      var r = document.createElement('input'); r.type = 'radio'; r.name = 'theme'; r.value = th; r.setAttribute('data-theme-choice', '');
+      var sw = document.createElement('i'); sw.className = 'swatch'; sw.setAttribute('data-swatch', th);
+      var tx = document.createElement('span'); tx.setAttribute('data-ui', 'theme_' + th);
+      l.appendChild(r); l.appendChild(sw); l.appendChild(tx); fs.appendChild(l);
+    });
+    panel.appendChild(fs);
+    var e = document.createElement('label'); e.className = 'easy-choice';
+    var c = document.createElement('input'); c.type = 'checkbox'; c.setAttribute('data-easy-toggle', '');
+    var w = document.createElement('span');
+    var b = document.createElement('b'); b.setAttribute('data-ui', 'easyView');
+    var h = document.createElement('span'); h.className = 'sub'; h.setAttribute('data-ui', 'easyViewHint');
+    w.appendChild(b); w.appendChild(h); e.appendChild(c); e.appendChild(w); panel.appendChild(e);
+  }
+  document.querySelectorAll('[data-display-panel]').forEach(buildPanel);
+  function panelText() {
+    document.querySelectorAll('[data-display-panel] [data-ui]').forEach(function (el) { el.textContent = t(el.getAttribute('data-ui')); });
+  }
+  panelText();
+  document.addEventListener('langchange', panelText);
+
   function applyTheme() {
     var cur = d.dataset.theme || 'light';
     document.querySelectorAll('[data-theme-choice]').forEach(function (r) { r.checked = r.value === cur; });

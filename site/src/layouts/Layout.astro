@@ -32,7 +32,6 @@ const nav: { href: string; k: Key }[] = [
   { href: url('vertailu'), k: 'compare' },
   { href: url('tietoa'), k: 'about' },
 ];
-const themes = ['light', 'dark', 'forest', 'dusk', 'contrast'] as const;
 const current = (href: string) => (href === url() ? path === href : path.startsWith(href)) ? 'page' : undefined;
 ---
 <!doctype html>
@@ -82,15 +81,8 @@ const current = (href: string) => (href === url() ? path === href : path.startsW
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
             <span><T k="display" /></span>
           </summary>
-          <div class="display-panel">
-            <fieldset>
-              <legend><T k="theme" /></legend>
-              {themes.map((th) => (
-                <label class="theme-choice"><input type="radio" name="theme" value={th} data-theme-choice /><i class="swatch" data-swatch={th}></i><T k={`theme_${th}` as Key} /></label>
-              ))}
-            </fieldset>
-            <label class="easy-choice"><input type="checkbox" data-easy-toggle /><span><b><T k="easyView" /></b><span class="sub"><T k="easyViewHint" /></span></span></label>
-          </div>
+          {/* site.js fills the panel: building it in the browser keeps ~2.5 KB out of every page. */}
+          <div class="display-panel" data-display-panel></div>
         </details>
         <select class="tool" data-lang-select aria-label="Kieli / Språk / Language">
           <option value="fi" lang="fi">Suomi</option>
