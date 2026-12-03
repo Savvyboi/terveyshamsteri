@@ -6,7 +6,7 @@ import PartyTag from '../../../../components/PartyTag.astro';
 import BallotRow from '../../../../components/BallotRow.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import FollowButton from '../../../../components/FollowButton.astro';
-import { absenceMode, ballotsOf, bodyById, disclosureOf, electionOf, funding, fmtDate, load, meetingUrl, partyLine, partySplit, peopleOf, personUrl, url, type PersonStats, type Region } from '../../../../lib/data';
+import { absenceMode, ballotsOf, bodyById, bodyTypeOf, disclosureOf, electionOf, funding, fmtDate, load, meetingUrl, partyLine, partySplit, peopleOf, personUrl, url, type PersonStats, type Region } from '../../../../lib/data';
 
 export function getStaticPaths() {
   return load().regions.flatMap((r) => peopleOf(r.id).map((p) => ({ params: { region: r.id, person: p.slug }, props: { r, p } })));
@@ -22,6 +22,11 @@ const ballots = [...(ballotsOf(r.id).get(p) ?? [])].sort((a, b) => b.m.date.loca
 const line = partyLine(r.id, p);
 const party = c?.party;
 // Whether this ballot went against the majority of the person's own party.
+// Hyvinvointialuelaki 89 §: members of the executive board and the chairs and vice-chairs of the
+// council and committees must declare their interests. Read off the bodies and roles in the minutes.
+const chairRole = /puheenjohtaja|ordförande/i;
+const mustDeclare = [...p.bodies.keys()].some((b) => bodyTypeOf(r.id, b) === 'board')
+  || [...p.roles].some((x) => chairRole.test(x));
 const SHOW = 15;
 const fund = c ? disclosureOf(r.id, c) : undefined;
 const eurs = (n: number | null) => (n == null ? '–' : `${Math.round(n).toLocaleString('fi-FI')} €`);
@@ -131,6 +136,15 @@ const against = (b: typeof ballots[number]) => {
               </li>
             ))}
           </ul>
+        </div>
+      )}
+      {(c || mustDeclare) && (
+        <div class="card">
+          <h3 style="margin-top:0"><T k="link_interests" /></h3>
+          <p class="note" style="margin:0 0 8px">{mustDeclare ? <T k="interestsDuty" /> : <T k="interestsWho" />}</p>
+          {r.links?.interests
+            ? <p style="margin:0"><a href={r.links.interests}><T k="interestsOpen" /> ↗</a></p>
+            : <p class="note" style="margin:0"><T k="interestsNoLink" />{r.homepage && <> <a href={r.homepage}>{new URL(r.homepage).host} ↗</a></>}</p>}
         </div>
       )}
       {c && e && (
