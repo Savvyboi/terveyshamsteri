@@ -1,0 +1,2 @@
+# file	url	http_status	content_type	note
+00-robots.txt	https://julkaisut.kymenhva.fi:8443/robots.txt	200	text/plain	robots.txt disallows /ktwebscr - stopped
