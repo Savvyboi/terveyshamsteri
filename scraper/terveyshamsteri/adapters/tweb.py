@@ -104,9 +104,8 @@ class TwebAdapter(Adapter):
         doc = soup(decode_page(self.fetcher.get(page).content))
         meeting = Meeting(id="", region=self.region["id"], body_id=ref.body.id, body_name=ref.body.name,
                           date=ref.date, stage=ref.stage, source_url=page, language=self.language)
-        caption = doc.find("caption")
-        if caption:
-            meeting.date = parse_fi_date(caption.get_text(" ", strip=True)) or ref.date
+        # The date comes from the meeting list. The caption is no help: it starts with the body
+        # name, which can carry a date of its own ('tulevaisuuslautakunta (alkaen 1.6.2025)').
         items, meeting.pdf_url = parse_item_list(doc, page)
         attendance = [it for it in items if not it.number and _ATTENDANCE.search(it.title)]
         meeting.items = [it for it in items if it not in attendance and not _APPEAL.search(it.title)]

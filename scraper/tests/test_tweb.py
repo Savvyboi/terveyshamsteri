@@ -79,7 +79,7 @@ def test_meeting_with_items_votes_and_attendance(adapter):
                    url=f"{PH}/pk_tek_tweb.htm#kirjaamo=3330", type="council")
     m = adapter.fetch_meeting(MeetingRef(body=council, date="2026-09-28",
                                          url=f"{PH}/pk_asil_tweb.htm?bid=7310", stage="minutes"))
-    assert m.date == "2026-09-28"
+    assert m.date == "2026-09-28"     # from the list, never from the caption's body name
     assert m.pdf_url == f"{PH}/fileshow?doctype=3&docid=1161197"
     titles = [i.title for i in m.items]
     assert "Kansilehti_aluevaltuusto" not in titles                       # attendance, not a decision
@@ -93,6 +93,11 @@ def test_meeting_with_items_votes_and_attendance(adapter):
     assert fees.pdf_url == f"{PH}/fileshow?doctype=3&docid=1158449"
     assert fees.attachments[0].url == f"{PH}/pk_attn_tweb.htm?id=1158449"
     assert [v.counts.get("jaa") for v in fees.votes][:2] == [53, 60]
+
+    review = next(i for i in m.items if i.number == "29")
+    assert review.decision and "Sari Lahti" not in review.decision
+    assert "Sari Lahti" not in (review.proposal or "")            # contact block is not the proposal
+    assert review.preparer and "Sari Lahti" in review.preparer
 
     # an item without a saved document keeps its title
     assert any(i.number == "32" and not i.sections for i in m.items)
