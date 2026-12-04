@@ -1,0 +1,2 @@
+# Raw server responses: keep bytes exactly as fetched (no line-ending conversion).
+* -text
