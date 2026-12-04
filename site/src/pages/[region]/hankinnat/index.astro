@@ -4,7 +4,8 @@ import Layout from '../../../layouts/Layout.astro';
 import T from '../../../components/T.astro';
 import L from '../../../components/L.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
-import { fmtDate, invoiceYears, load, procurementOf, url, type Region } from '../../../lib/data';
+import { fmtDate, invoiceYears, load, noticeRows, procurementOf, url, type Region } from '../../../lib/data';
+import { strings } from '../../../lib/i18n';
 import { eur, meur, num } from '../../../lib/fmt';
 
 export function getStaticPaths() {
@@ -13,9 +14,18 @@ export function getStaticPaths() {
 const { r } = Astro.props as { r: Region };
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const proc = procurementOf(r.id);
-const notices = proc?.notices ?? [];
+const rows = noticeRows(r.id) as { d: string; t: string; ts?: string; s: string; src: string; u: string; b?: string;
+  v?: number; a?: number; w?: string; c?: string[]; dl?: string; bd?: number; k?: { u: string; l: string }[] }[];
 const years = invoiceYears(r.id);
-const SHOW = 40;
+const SHOW = 30;   // rendered here; the script renders the rest from ilmoitukset.json
+const today = new Date().toISOString().slice(0, 10);
+const openNow = rows.filter((n) => n.s === 'open').length;
+const awardedSum = rows.reduce((a, n) => a + (n.src === 'hilma' && n.s === 'awarded' && n.a ? n.a : 0), 0);
+const noticeYears = [...new Set(rows.map((n) => n.d.slice(0, 4)).filter(Boolean))].sort().reverse();
+const linked = rows.filter((n) => n.k).length;
+const STAGES = ['open', 'closed', 'awarded', 'planned', 'cancelled', 'other'] as const;
+const ui = strings(['ns_open', 'ns_closed', 'ns_awarded', 'ns_planned', 'ns_cancelled', 'ns_other', 'estimatedValue', 'awardedValue',
+  'winners', 'deadline', 'bidsOne', 'relatedDecisions', 'noResults', 'shown', 'outOf', 'showMore', 'loading', 'allStages', 'allSources', 'allYears']);
 ---
 <Layout title={`Hankinnat – ${r.short.fi}`}>
   <Breadcrumbs trail={[{ href: url('alueet'), fi: 'Hyvinvointialueet', sv: 'Välfärdsområden', en: 'Counties' }, { href: url(r.id), fi: r.short.fi!, sv: r.short.sv }, { fi: 'Hankinnat', sv: 'Upphandlingar', en: 'Procurement' }]} />
@@ -50,37 +60,65 @@ const SHOW = 40;
     </details>
   ))}
 
-  <h2><T k="notices" /> {notices.length > 0 && `(${notices.length})`}</h2>
-  {notices.length === 0 ? <p class="note"><T k="noNotices" /></p> : (
+  <h2 id="ilmoitukset"><T k="notices" /></h2>
+  <p class="note"><T k="noticesLead" /></p>
+  {rows.length === 0 ? <p class="note"><T k="noNotices" /></p> : (
     <>
-      <div class="table-wrap">
-        <table class="data sortable">
-          <thead><tr>
-            <th data-sort="text" aria-sort="descending"><T k="date" /></th>
-            <th data-sort="text"><T k="title" /></th>
-            <th data-sort="text"><T k="type" /></th>
-            <th class="num" data-sort="num"><T k="amount" /></th>
-          </tr></thead>
-          <tbody>
-            {notices.slice(0, SHOW).map((n) => (
-              <tr>
-                <td data-v={n.date}>{n.date ? fmtDate(n.date) : '–'}</td>
-                <td><a href={n.url}>{n.title || n.id}</a><span class="sub">{n.source === 'ted' ? 'TED' : 'Hilma'}{n.buyer && n.buyer !== r.name.fi && <> · {n.buyer}</>}{n.winner && <> · {n.winner}</>}{n.deadline && <> · DL {fmtDate(n.deadline)}</>}</span></td>
-                <td>{n.type ?? ''}</td>
-                <td class="num" data-v={n.value ?? ''}>{n.value != null ? eur(n.value) : ''}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div class="stats">
+        <div class="stat"><strong>{num(rows.length)}</strong><span><T k="notices" /></span></div>
+        <div class="stat"><strong>{num(openNow)}</strong><span><T k="openNow" /></span></div>
+        {awardedSum > 0 && <div class="stat"><strong>{meur(awardedSum)}</strong><span><T k="awardedTotal" /></span></div>}
       </div>
-      {notices.length > SHOW && (
-        <details class="more-rows"><summary><T k="showMore" /> ({notices.length - SHOW})</summary>
-          <ul class="list">{notices.slice(SHOW).map((n) => <li><a class="row" href={n.url}><span class="title">{n.title || n.id}</span><span class="side">{n.date ? fmtDate(n.date) : ''}</span></a></li>)}</ul>
-        </details>
-      )}
-      <p class="note"><a href="https://www.hankintailmoitukset.fi">Hilma ↗</a> · <a href="https://ted.europa.eu">TED ↗</a>
-        {proc && <> · {Object.entries(proc.status).map(([k, v]) => `${k}: ${v}`).join(' · ')}</>}</p>
+      <div class="notices" data-src={url(r.id, 'hankinnat', 'ilmoitukset.json')} data-today={today}>
+        <form class="field-row notice-filters" onsubmit="return false">
+          <label class="field" style="flex:2 1 240px">
+            <span><T k="noticesSearch" /></span>
+            <input type="search" name="q" autocomplete="off" placeholder="Otsikko, toimittaja tai CPV-koodi"
+              data-fi-placeholder="Otsikko, toimittaja tai CPV-koodi" data-sv-placeholder="Rubrik, leverantör eller CPV-kod"
+              data-en-placeholder="Title, supplier or CPV code" />
+          </label>
+          <label class="field"><span><T k="noticeStatus" /></span>
+            <select name="s"><option value="" data-ui="allStages">Kaikki vaiheet</option>
+              {STAGES.filter((x) => rows.some((n) => n.s === x)).map((x) => <option value={x} data-ui={`ns_${x}`}>{ui[`ns_${x}`].fi}</option>)}
+            </select></label>
+          <label class="field"><span><T k="year" /></span>
+            <select name="y"><option value="" data-ui="allYears">Kaikki vuodet</option>{noticeYears.map((y) => <option>{y}</option>)}</select></label>
+          <label class="field"><span><T k="noticeSource" /></span>
+            <select name="src"><option value="" data-ui="allSources">Kaikki lähteet</option>
+              {rows.some((n) => n.src === 'hilma') && <option value="hilma">Hilma</option>}
+              {rows.some((n) => n.src === 'ted') && <option value="ted">TED</option>}
+            </select></label>
+          {linked > 0 && <label class="field" style="align-self:end"><span><input type="checkbox" name="k" /> <T k="withDecision" /> ({linked})</span></label>}
+        </form>
+        <p class="note notice-count" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="data notice-table">
+            <thead><tr>
+              <th><T k="date" /></th><th><T k="title" /></th><th><T k="noticeStatus" /></th><th class="num"><T k="amount" /></th>
+            </tr></thead>
+            <tbody>
+              {rows.slice(0, SHOW).map((n) => (
+                <tr>
+                  <td>{n.d ? fmtDate(n.d) : '–'}</td>
+                  <td><a href={n.u}>{n.t}</a>
+                    <span class="sub">{n.src === 'ted' ? 'TED' : 'Hilma'}{n.b && <> · {n.b}</>}{n.w && <> · {n.w}</>}{n.dl && n.s === 'open' && <> · <T k="deadline" /> {fmtDate(n.dl)}</>}</span>
+                    {n.k?.map((x) => <span class="sub">↳ <T k="relatedDecisions" />: <a href={x.u}>{x.l}</a></span>)}
+                  </td>
+                  <td><span class={`chip ${n.s === 'open' ? 'vote' : n.s === 'cancelled' ? 'warn' : 'muted'}`}><T k={`ns_${n.s}` as any} /></span></td>
+                  <td class="num">{n.a != null ? eur(n.a) : n.v != null ? eur(n.v) : ''}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {rows.length > SHOW && <p><button type="button" class="btn small secondary notice-more"><T k="showMore" /></button></p>}
+      </div>
+      <script type="application/json" class="notice-ui" set:html={JSON.stringify(ui)} />
+      <p class="note"><T k="source_hilma" /> · <a href={url(r.id, 'hankinnat', 'ilmoitukset.json')}>JSON</a>
+        {proc && <> · <T k="lastUpdated" /> {fmtDate(proc.fetched_at.slice(0, 10))}</>}</p>
+      {linked > 0 && <p class="note"><T k="relatedNoticesNote" /></p>}
     </>
   )}
+  <script is:inline src={`${base}/notices.js`} defer></script>
   <script is:inline src={`${base}/sort.js`} defer></script>
 </Layout>

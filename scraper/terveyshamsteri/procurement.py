@@ -6,10 +6,9 @@ HILMA_API_KEY environment variable and skip Hilma when it is not set. TED repeat
 EU-sized notices and needs no key, so a county always has at least those.
 
 Hilma's search index (POST /avp/eformnotices/docs/search, Azure Search syntax) is filtered
-on the buyer's business ID, so a county gets exactly the notices it published itself. TED is
-searched by name, which also finds joint procurements where another buyer names the county;
-once Hilma works, only those are kept from TED, since the county's own EU notices are already
-in Hilma. Each county file records which source and query worked, and the Hilma index
+on the buyer's business ID, so a county gets exactly the notices it published itself, its
+EU-sized ones included. TED is searched by name, which also finds other counties' notices, so
+it is only used for a county Hilma has given nothing for. Each county file records which source and query worked, and the Hilma index
 definition is saved beside them, so a renamed field shows up in the weekly diff.
 """
 
@@ -200,6 +199,9 @@ def hilma_notice(n: dict[str, Any], today: str | None = None) -> dict[str, Any] 
         "cpv": cpvs[0] if cpvs else None, "cpvs": cpvs,
         "deadline": deadline, "winner": "; ".join(winners) or None, "winners": winners,
         "lots": len(lots), "bids": int(min(bids)) if bids else None,
+        "framework": bool(n.get("includesFrameworkAgreement")) or None,
+        "corrigendum": bool(n.get("isCorrigendum")) or None,
+        "ted": n.get("tedPublicationId") or None,
         "procedure_id": n.get("procedureId"), "related": [str(x) for x in (n.get("previousSearchIds") or [])],
         "url": hilma_url(n),
     }
@@ -272,11 +274,6 @@ def drop_superseded(notices: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return [n for n in notices if n["id"] not in old]
 
 
-def _same_buyer(a: str | None, b: str) -> bool:
-    norm = lambda s: re.sub(r"[^a-zåäö]", "", (s or "").lower())  # noqa: E731
-    return bool(a) and norm(a) == norm(b)
-
-
 def fetch_procurement(data_dir: Path, regions: dict[str, dict[str, Any]], only: list[str] | None = None,
                       fetcher: Fetcher | None = None) -> dict[str, str]:
     """Write data/procurement/{region}.json."""
@@ -301,36 +298,32 @@ def fetch_procurement(data_dir: Path, regions: dict[str, dict[str, Any]], only: 
         old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         notices: dict[str, dict[str, Any]] = {}
         sources: dict[str, str] = {}
-        query = ""
-
-        def hilma() -> list[dict[str, Any]]:
-            nonlocal query
-            got, query = fetch_hilma(fetcher, key, ytunnus)
-            return got
-
-        for src, fn in (("hilma", hilma if key else None), ("ted", lambda: fetch_ted(fetcher, name))):
-            if fn is None:
-                sources[src] = "skipped (no HILMA_API_KEY)"
-                continue
+        old_hilma = [n for n in old.get("notices", []) if n.get("source") == "hilma"]
+        if not key:
+            sources["hilma"] = "skipped (no HILMA_API_KEY)"
+        else:
             try:
-                got = fn()
-                for n in got:
-                    notices[f"{n['source']}:{n['id']}"] = n
-                sources[src] = f"ok ({len(got)}" + (f", {query}" if src == "hilma" else "") + ")"
-            except Exception as e:  # noqa: BLE001 - keep last week's notices from a failed source
-                log.exception("%s for %s failed", src, rid)
-                sources[src] = f"error: {e!r}"
-                for n in old.get("notices", []):
-                    if n.get("source") == src:
-                        notices[f"{src}:{n['id']}"] = n
-        # Hilma also sends the county's EU-sized notices to TED, so once Hilma works, TED only
-        # adds the notices of other buyers that name the county: mostly joint procurement units.
-        if sources.get("hilma", "").startswith("ok") or any(n.get("source") == "hilma" for n in notices.values()):
-            for k in [k for k, n in notices.items() if n["source"] == "ted" and (_same_buyer(n.get("buyer"), name) or not n.get("buyer"))]:
-                del notices[k]
-            for n in notices.values():
-                if n["source"] == "ted":
-                    n["joint"] = True
+                got, query = fetch_hilma(fetcher, key, ytunnus)
+                notices.update((f"hilma:{n['id']}", n) for n in got)
+                sources["hilma"] = f"ok ({len(got)}, {query})"
+            except Exception as e:  # noqa: BLE001 - keep last week's notices
+                log.exception("Hilma for %s failed", rid)
+                sources["hilma"] = f"error: {e!r}"
+                notices.update((f"hilma:{n['id']}", n) for n in old_hilma)
+        # Hilma has the county's own notices, including those it sends on to TED. TED is
+        # searched by name, which also finds other counties' notices, so it is only a stand-in
+        # for counties Hilma has not given us yet.
+        if any(n["source"] == "hilma" for n in notices.values()):
+            sources["ted"] = "not needed (Hilma)"
+        else:
+            try:
+                got = fetch_ted(fetcher, name)
+                notices.update((f"ted:{n['id']}", n) for n in got)
+                sources["ted"] = f"ok ({len(got)})"
+            except Exception as e:  # noqa: BLE001 - keep last week's notices
+                log.exception("TED for %s failed", rid)
+                sources["ted"] = f"error: {e!r}"
+                notices.update((f"ted:{n['id']}", n) for n in old.get("notices", []) if n.get("source") == "ted")
         doc = {"region": rid, "ytunnus": ytunnus, "sources": {"hilma": HILMA_SOURCE, "ted": TED_SOURCE},
                "status": sources, "fetched_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
                "notices": sorted(notices.values(), key=lambda n: (n.get("date") or "", n["id"]), reverse=True)}
