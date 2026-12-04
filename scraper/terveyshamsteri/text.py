@@ -68,6 +68,7 @@ DEFAULT_EXCLUDE_BODIES = [
     r"individ",                # sv: individsektion
     r"personalsektion",
     r"testi",
+    r"salainen",               # Tweb: 'Päijät-Hämeen aluehallitus SALAINEN'
     r"työsuojelu",
     r"yhteistoiminta",
 ]
@@ -146,7 +147,7 @@ def soup(html: str) -> BeautifulSoup:
 # Headings used in Finnish and Swedish minutes. Matched against whole lines.
 SECTION_HEADINGS = {
     "proposal": [r"päätösehdotus", r"ehdotus", r"esitys", r"förslag", r"beslutsförslag",
-                 r"[\wåäö-]+n (?:päätös)?ehdotus", r"esittelijän ehdotus", r"päätösesitys",
+                 r"[\wåäö-]+n (?:päätös)?ehdotus", r"[\wåäö-]+n esitys", r"esittelijän ehdotus", r"päätösesitys",
                  r"[\wåäö-]+n päätösesitys"],
     "decision": [r"päätös", r"beslut"],
     "discussion": [r"kokouskäsittely", r"käsittely", r"behandling", r"behandling under mötet"],

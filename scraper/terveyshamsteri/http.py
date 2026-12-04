@@ -114,6 +114,14 @@ class Fetcher:
 
     # ------------------------------------------------------------------ fetching
     def get(self, url: str) -> requests.Response:
+        return self.request("GET", url)
+
+    def post(self, url: str, data: dict[str, str]) -> requests.Response:
+        """A form POST, paced and retried like a GET (Tweb lists meetings only through a
+        search form)."""
+        return self.request("POST", url, data)
+
+    def request(self, method: str, url: str, data: dict[str, str] | None = None) -> requests.Response:
         parts = urlsplit(url)
         host = parts.netloc
         if host in self._gave_up:
@@ -127,7 +135,7 @@ class Fetcher:
             self._wait(host, delay)
             try:
                 self.requests_made += 1
-                r = self.session.get(url, timeout=self.timeout)
+                r = self.session.request(method, url, data=data, timeout=self.timeout)
                 if r.status_code in (429, 500, 502, 503, 504):
                     raise requests.HTTPError(f"{r.status_code} for {url}", response=r)
                 r.raise_for_status()
@@ -153,7 +161,7 @@ class Fetcher:
                     delay = max(delay, retry_after)
                 if gentle and status in (429, 503):
                     delay *= 2
-                log.warning("GET %s failed (%s), retrying in %ss", url, e, backoff)
+                log.warning("%s %s failed (%s), retrying in %ss", method, url, e, backoff)
                 time.sleep(backoff)
         assert err is not None
         self._failures[host] = self._failures.get(host, 0) + 1
