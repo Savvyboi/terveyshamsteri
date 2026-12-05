@@ -1,0 +1,986 @@
+{
+ "meetings": {
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11765": {
+   "id": "aluehallitus/2026-12-07",
+   "date": "2026-12-07",
+   "stage": "agenda",
+   "hash": "78989c14aaf2aa4d",
+   "fetched_at": "2026-12-04T20:27:27+00:00",
+   "first_seen": "2026-12-04T20:27:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11630": {
+   "id": "aluehallitus/2026-12-01",
+   "date": "2026-12-01",
+   "stage": "agenda",
+   "hash": "53a9ea23cfd9550e",
+   "fetched_at": "2026-12-04T20:29:07+00:00",
+   "first_seen": "2026-12-04T20:29:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11616": {
+   "id": "tarkastuslautakunta/2026-12-01",
+   "date": "2026-12-01",
+   "stage": "agenda",
+   "hash": "42ebc7e428ec660a",
+   "fetched_at": "2026-12-04T20:30:07+00:00",
+   "first_seen": "2026-12-04T20:30:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11524": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-11-26",
+   "date": "2026-11-26",
+   "stage": "agenda",
+   "hash": "6fb470ca6bf2e006",
+   "fetched_at": "2026-12-04T20:31:12+00:00",
+   "first_seen": "2026-12-04T20:31:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11624": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-11-25",
+   "date": "2026-11-25",
+   "stage": "agenda",
+   "hash": "73008e178e69a449",
+   "fetched_at": "2026-12-04T20:32:22+00:00",
+   "first_seen": "2026-12-04T20:32:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11542": {
+   "id": "aluevaltuusto/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "e72ae9d41f305bb9",
+   "fetched_at": "2026-12-04T20:33:37+00:00",
+   "first_seen": "2026-12-04T20:33:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11599": {
+   "id": "nuorisovaltuusto/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "86151d6f03667035",
+   "fetched_at": "2026-12-04T20:34:47+00:00",
+   "first_seen": "2026-12-04T20:34:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11517": {
+   "id": "tarkastuslautakunta/2026-11-10",
+   "date": "2026-11-10",
+   "stage": "minutes",
+   "hash": "2fb8c819f3c88573",
+   "fetched_at": "2026-12-04T20:35:47+00:00",
+   "first_seen": "2026-12-04T20:35:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11495": {
+   "id": "aluehallitus/2026-11-09",
+   "date": "2026-11-09",
+   "stage": "minutes",
+   "hash": "e46dfad0ae761f78",
+   "fetched_at": "2026-12-04T20:37:22+00:00",
+   "first_seen": "2026-12-04T20:37:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11059": {
+   "id": "vammaisneuvosto/2026-11-05",
+   "date": "2026-11-05",
+   "stage": "minutes",
+   "hash": "b4043757ae770f3a",
+   "fetched_at": "2026-12-04T20:38:37+00:00",
+   "first_seen": "2026-12-04T20:38:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11482": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-11-04",
+   "date": "2026-11-04",
+   "stage": "minutes",
+   "hash": "4df70ca955c1a2d8",
+   "fetched_at": "2026-12-04T20:39:37+00:00",
+   "first_seen": "2026-12-04T20:39:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11319": {
+   "id": "aluevaltuusto/2026-11-02",
+   "date": "2026-11-02",
+   "stage": "minutes",
+   "hash": "5671ae597c6ed2f0",
+   "fetched_at": "2026-12-04T20:41:07+00:00",
+   "first_seen": "2026-12-04T20:41:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11338": {
+   "id": "turvallisuuslautakunta/2026-10-29",
+   "date": "2026-10-29",
+   "stage": "minutes",
+   "hash": "e822979ed805d34f",
+   "fetched_at": "2026-12-04T20:41:47+00:00",
+   "first_seen": "2026-12-04T20:41:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11237": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-10-29",
+   "date": "2026-10-29",
+   "stage": "minutes",
+   "hash": "f713f576fb5f7ffb",
+   "fetched_at": "2026-12-04T20:42:42+00:00",
+   "first_seen": "2026-12-04T20:42:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11271": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-10-28",
+   "date": "2026-10-28",
+   "stage": "minutes",
+   "hash": "a48f8650f89751be",
+   "fetched_at": "2026-12-04T20:43:47+00:00",
+   "first_seen": "2026-12-04T20:43:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11334": {
+   "id": "aluehallitus/2026-10-26",
+   "date": "2026-10-26",
+   "stage": "minutes",
+   "hash": "d8e071318fbb7aa6",
+   "fetched_at": "2026-12-04T20:45:12+00:00",
+   "first_seen": "2026-12-04T20:45:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11182": {
+   "id": "tarkastuslautakunta/2026-10-20",
+   "date": "2026-10-20",
+   "stage": "minutes",
+   "hash": "366998f4faa61644",
+   "fetched_at": "2026-12-04T20:46:12+00:00",
+   "first_seen": "2026-12-04T20:46:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11186": {
+   "id": "aluehallitus/2026-10-05",
+   "date": "2026-10-05",
+   "stage": "minutes",
+   "hash": "fb3c922e19ac8d87",
+   "fetched_at": "2026-12-04T20:47:47+00:00",
+   "first_seen": "2026-12-04T20:47:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11105": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-09-30",
+   "date": "2026-09-30",
+   "stage": "minutes",
+   "hash": "a42636f7f0a0f545",
+   "fetched_at": "2026-12-04T20:48:42+00:00",
+   "first_seen": "2026-12-04T20:48:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11065": {
+   "id": "aluevaltuusto/2026-09-28",
+   "date": "2026-09-28",
+   "stage": "minutes",
+   "hash": "c4444945ef75450b",
+   "fetched_at": "2026-12-04T20:49:52+00:00",
+   "first_seen": "2026-12-04T20:49:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11196": {
+   "id": "nuorisovaltuusto/2026-09-28",
+   "date": "2026-09-28",
+   "stage": "minutes",
+   "hash": "f943864ba2fea4cf",
+   "fetched_at": "2026-12-04T20:50:57+00:00",
+   "first_seen": "2026-12-04T20:50:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10419": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "82dd8b57fe7f9061",
+   "fetched_at": "2026-12-04T20:52:02+00:00",
+   "first_seen": "2026-12-04T20:52:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11149": {
+   "id": "vanhusneuvosto/2026-09-22",
+   "date": "2026-09-22",
+   "stage": "minutes",
+   "hash": "acc7d1d2e066daf6",
+   "fetched_at": "2026-12-04T20:52:52+00:00",
+   "first_seen": "2026-12-04T20:52:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10972": {
+   "id": "tarkastuslautakunta/2026-09-15",
+   "date": "2026-09-15",
+   "stage": "minutes",
+   "hash": "be2a2515b835d305",
+   "fetched_at": "2026-12-04T20:53:47+00:00",
+   "first_seen": "2026-12-04T20:53:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11055": {
+   "id": "aluehallitus/2026-09-14",
+   "date": "2026-09-14",
+   "stage": "minutes",
+   "hash": "b3a92e2e501e54c8",
+   "fetched_at": "2026-12-04T20:55:17+00:00",
+   "first_seen": "2026-12-04T20:55:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11028": {
+   "id": "nuorisovaltuusto/2026-09-12",
+   "date": "2026-09-12",
+   "stage": "minutes",
+   "hash": "ba6f142d43ed1296",
+   "fetched_at": "2026-12-04T20:56:32+00:00",
+   "first_seen": "2026-12-04T20:56:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10929": {
+   "id": "aluehallitus/2026-08-31",
+   "date": "2026-08-31",
+   "stage": "minutes",
+   "hash": "5c083833a9a54554",
+   "fetched_at": "2026-12-04T20:57:57+00:00",
+   "first_seen": "2026-12-04T20:57:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10658": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "1215cfc5c5afc22f",
+   "fetched_at": "2026-12-04T20:59:07+00:00",
+   "first_seen": "2026-12-04T20:59:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10541": {
+   "id": "tarkastuslautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "e043df68c9ef8b78",
+   "fetched_at": "2026-12-04T21:00:07+00:00",
+   "first_seen": "2026-12-04T21:00:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10776": {
+   "id": "aluevaltuusto/2026-08-24",
+   "date": "2026-08-24",
+   "stage": "minutes",
+   "hash": "3fe807cea27e49f5",
+   "fetched_at": "2026-12-04T21:01:07+00:00",
+   "first_seen": "2026-12-04T21:01:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10878": {
+   "id": "vanhusneuvosto/2026-08-18",
+   "date": "2026-08-18",
+   "stage": "minutes",
+   "hash": "985bb9bba3c13142",
+   "fetched_at": "2026-12-04T21:01:57+00:00",
+   "first_seen": "2026-12-04T21:01:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10831": {
+   "id": "aluehallitus/2026-08-17",
+   "date": "2026-08-17",
+   "stage": "minutes",
+   "hash": "35b8b54b245d011e",
+   "fetched_at": "2026-12-04T21:03:37+00:00",
+   "first_seen": "2026-12-04T21:03:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10802": {
+   "id": "tartuntatautiasioiden-jaosto/2026-08-13",
+   "date": "2026-08-13",
+   "stage": "minutes",
+   "hash": "d88fc1c3a72db37a",
+   "fetched_at": "2026-12-04T21:04:27+00:00",
+   "first_seen": "2026-12-04T21:04:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10578": {
+   "id": "vammaisneuvosto/2026-08-04",
+   "date": "2026-08-04",
+   "stage": "minutes",
+   "hash": "86ad7e96634810f5",
+   "fetched_at": "2026-12-04T21:05:22+00:00",
+   "first_seen": "2026-12-04T21:05:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10738": {
+   "id": "aluehallitus/2026-06-22",
+   "date": "2026-06-22",
+   "stage": "minutes",
+   "hash": "dfceb7042e5f1004",
+   "fetched_at": "2026-12-04T21:06:37+00:00",
+   "first_seen": "2026-12-04T21:06:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10551": {
+   "id": "aluevaltuusto/2026-06-15",
+   "date": "2026-06-15",
+   "stage": "minutes",
+   "hash": "5c0574e63c112232",
+   "fetched_at": "2026-12-04T21:07:52+00:00",
+   "first_seen": "2026-12-04T21:07:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10672": {
+   "id": "nuorisovaltuusto/2026-06-15",
+   "date": "2026-06-15",
+   "stage": "minutes",
+   "hash": "8f59de3a82ea2d5a",
+   "fetched_at": "2026-12-04T21:09:02+00:00",
+   "first_seen": "2026-12-04T21:09:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10547": {
+   "id": "aluehallitus/2026-06-09",
+   "date": "2026-06-09",
+   "stage": "minutes",
+   "hash": "1ec1e73cc20aa32b",
+   "fetched_at": "2026-12-04T21:10:42+00:00",
+   "first_seen": "2026-12-04T21:10:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10372": {
+   "id": "aluevaltuusto/2026-05-25",
+   "date": "2026-05-25",
+   "stage": "minutes",
+   "hash": "005f45730729c695",
+   "fetched_at": "2026-12-04T21:12:52+00:00",
+   "first_seen": "2026-12-04T21:12:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10325": {
+   "id": "turvallisuuslautakunta/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "f7297318a55d2be2",
+   "fetched_at": "2026-12-04T21:13:37+00:00",
+   "first_seen": "2026-12-04T21:13:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10406": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-05-20",
+   "date": "2026-05-20",
+   "stage": "minutes",
+   "hash": "df77960038668f0b",
+   "fetched_at": "2026-12-04T21:14:37+00:00",
+   "first_seen": "2026-12-04T21:14:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10308": {
+   "id": "tarkastuslautakunta/2026-05-19",
+   "date": "2026-05-19",
+   "stage": "minutes",
+   "hash": "9a86b79470487b6f",
+   "fetched_at": "2026-12-04T21:15:32+00:00",
+   "first_seen": "2026-12-04T21:15:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10197": {
+   "id": "vammaisneuvosto/2026-05-18",
+   "date": "2026-05-18",
+   "stage": "minutes",
+   "hash": "9c0b4d46e76f675f",
+   "fetched_at": "2026-12-04T21:16:32+00:00",
+   "first_seen": "2026-12-04T21:16:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10348": {
+   "id": "aluehallitus/2026-05-11",
+   "date": "2026-05-11",
+   "stage": "minutes",
+   "hash": "378c47715c9f8910",
+   "fetched_at": "2026-12-04T21:19:17+00:00",
+   "first_seen": "2026-12-04T21:19:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10335": {
+   "id": "nuorisovaltuusto/2026-05-11",
+   "date": "2026-05-11",
+   "stage": "minutes",
+   "hash": "087d90ae10d582e7",
+   "fetched_at": "2026-12-04T21:21:07+00:00",
+   "first_seen": "2026-12-04T21:21:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10209": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-04-30",
+   "date": "2026-04-30",
+   "stage": "minutes",
+   "hash": "35fb9a73544fda49",
+   "fetched_at": "2026-12-04T21:22:02+00:00",
+   "first_seen": "2026-12-04T21:22:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10072": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-04-29",
+   "date": "2026-04-29",
+   "stage": "minutes",
+   "hash": "8ba5e0bd0e3670e5",
+   "fetched_at": "2026-12-04T21:23:07+00:00",
+   "first_seen": "2026-12-04T21:23:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10172": {
+   "id": "aluehallitus/2026-04-27",
+   "date": "2026-04-27",
+   "stage": "minutes",
+   "hash": "f6d923d1d7eacd6f",
+   "fetched_at": "2026-12-04T21:25:17+00:00",
+   "first_seen": "2026-12-04T21:25:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10193": {
+   "id": "tarkastuslautakunta/2026-04-21",
+   "date": "2026-04-21",
+   "stage": "minutes",
+   "hash": "c4c0a020de64c71c",
+   "fetched_at": "2026-12-04T21:26:12+00:00",
+   "first_seen": "2026-12-04T21:26:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10156": {
+   "id": "vanhusneuvosto/2026-04-20",
+   "date": "2026-04-20",
+   "stage": "minutes",
+   "hash": "4b76b23194075157",
+   "fetched_at": "2026-12-04T21:27:17+00:00",
+   "first_seen": "2026-12-04T21:27:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9814": {
+   "id": "aluevaltuusto/2026-04-13",
+   "date": "2026-04-13",
+   "stage": "minutes",
+   "hash": "aae307855b633eb2",
+   "fetched_at": "2026-12-04T21:28:52+00:00",
+   "first_seen": "2026-12-04T21:28:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=10031": {
+   "id": "nuorisovaltuusto/2026-03-30",
+   "date": "2026-03-30",
+   "stage": "minutes",
+   "hash": "3cfa12e894ca3627",
+   "fetched_at": "2026-12-04T21:29:57+00:00",
+   "first_seen": "2026-12-04T21:29:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9769": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-03-27",
+   "date": "2026-03-27",
+   "stage": "minutes",
+   "hash": "c04f62c597157afa",
+   "fetched_at": "2026-12-04T21:31:07+00:00",
+   "first_seen": "2026-12-04T21:31:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9842": {
+   "id": "turvallisuuslautakunta/2026-03-26",
+   "date": "2026-03-26",
+   "stage": "minutes",
+   "hash": "1cb071545b5f7b96",
+   "fetched_at": "2026-12-04T21:32:17+00:00",
+   "first_seen": "2026-12-04T21:32:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9948": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-03-25",
+   "date": "2026-03-25",
+   "stage": "minutes",
+   "hash": "104da3986402b832",
+   "fetched_at": "2026-12-04T21:33:22+00:00",
+   "first_seen": "2026-12-04T21:33:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9644": {
+   "id": "vammaisneuvosto/2026-03-25",
+   "date": "2026-03-25",
+   "stage": "minutes",
+   "hash": "6edaa5e07aaa729a",
+   "fetched_at": "2026-12-04T21:34:27+00:00",
+   "first_seen": "2026-12-04T21:34:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9981": {
+   "id": "aluehallitus/2026-03-24",
+   "date": "2026-03-24",
+   "stage": "minutes",
+   "hash": "a033913ee26ad8e6",
+   "fetched_at": "2026-12-04T21:37:12+00:00",
+   "first_seen": "2026-12-04T21:37:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9952": {
+   "id": "tarkastuslautakunta/2026-03-24",
+   "date": "2026-03-24",
+   "stage": "minutes",
+   "hash": "05b340968d717aec",
+   "fetched_at": "2026-12-04T21:38:12+00:00",
+   "first_seen": "2026-12-04T21:38:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9838": {
+   "id": "aluehallitus/2026-03-17",
+   "date": "2026-03-17",
+   "stage": "minutes",
+   "hash": "89140db3386b6150",
+   "fetched_at": "2026-12-04T21:39:37+00:00",
+   "first_seen": "2026-12-04T21:39:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9820": {
+   "id": "nuorisovaltuusto/2026-03-06",
+   "date": "2026-03-06",
+   "stage": "minutes",
+   "hash": "6536f0c49497b6db",
+   "fetched_at": "2026-12-04T21:40:42+00:00",
+   "first_seen": "2026-12-04T21:40:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9810": {
+   "id": "vanhusneuvosto/2026-02-25",
+   "date": "2026-02-25",
+   "stage": "minutes",
+   "hash": "854e676b3a48e728",
+   "fetched_at": "2026-12-04T21:41:47+00:00",
+   "first_seen": "2026-12-04T21:41:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9525": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-02-19",
+   "date": "2026-02-19",
+   "stage": "minutes",
+   "hash": "868e9757f8bd590b",
+   "fetched_at": "2026-12-04T21:42:57+00:00",
+   "first_seen": "2026-12-04T21:42:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9583": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-02-18",
+   "date": "2026-02-18",
+   "stage": "minutes",
+   "hash": "d79dd54985ae92e7",
+   "fetched_at": "2026-12-04T21:44:02+00:00",
+   "first_seen": "2026-12-04T21:44:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9621": {
+   "id": "aluehallitus/2026-02-16",
+   "date": "2026-02-16",
+   "stage": "minutes",
+   "hash": "841925033a3839f0",
+   "fetched_at": "2026-12-04T21:45:52+00:00",
+   "first_seen": "2026-12-04T21:45:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9574": {
+   "id": "tarkastuslautakunta/2026-02-10",
+   "date": "2026-02-10",
+   "stage": "minutes",
+   "hash": "1c073507c486d40e",
+   "fetched_at": "2026-12-04T21:46:47+00:00",
+   "first_seen": "2026-12-04T21:46:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9513": {
+   "id": "aluevaltuusto/2026-02-09",
+   "date": "2026-02-09",
+   "stage": "minutes",
+   "hash": "7651b3bc49e29ec8",
+   "fetched_at": "2026-12-04T21:48:12+00:00",
+   "first_seen": "2026-12-04T21:48:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9552": {
+   "id": "nuorisovaltuusto/2026-01-31",
+   "date": "2026-01-31",
+   "stage": "minutes",
+   "hash": "af9597e3ae3d6f4a",
+   "fetched_at": "2026-12-04T21:49:17+00:00",
+   "first_seen": "2026-12-04T21:49:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9312": {
+   "id": "vammaisneuvosto/2026-01-29",
+   "date": "2026-01-29",
+   "stage": "minutes",
+   "hash": "d5c2c937efa88197",
+   "fetched_at": "2026-12-04T21:50:17+00:00",
+   "first_seen": "2026-12-04T21:50:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9486": {
+   "id": "aluehallitus/2026-01-26",
+   "date": "2026-01-26",
+   "stage": "minutes",
+   "hash": "ea42c16922e6222e",
+   "fetched_at": "2026-12-04T21:52:02+00:00",
+   "first_seen": "2026-12-04T21:52:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9439": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-01-22",
+   "date": "2026-01-22",
+   "stage": "minutes",
+   "hash": "6eae31fd2d73f220",
+   "fetched_at": "2026-12-04T21:53:12+00:00",
+   "first_seen": "2026-12-04T21:53:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9425": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2026-01-21",
+   "date": "2026-01-21",
+   "stage": "minutes",
+   "hash": "7d261d9def4de447",
+   "fetched_at": "2026-12-04T21:54:17+00:00",
+   "first_seen": "2026-12-04T21:54:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9316": {
+   "id": "tarkastuslautakunta/2026-01-20",
+   "date": "2026-01-20",
+   "stage": "minutes",
+   "hash": "141a144b6ccffebf",
+   "fetched_at": "2026-12-04T21:55:17+00:00",
+   "first_seen": "2026-12-04T21:55:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9344": {
+   "id": "aluehallitus/2026-01-13",
+   "date": "2026-01-13",
+   "stage": "minutes",
+   "hash": "b6f8ee90b0e5a668",
+   "fetched_at": "2026-12-04T21:57:12+00:00",
+   "first_seen": "2026-12-04T21:57:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9376": {
+   "id": "turvallisuuslautakunta/2026-01-13",
+   "date": "2026-01-13",
+   "stage": "minutes",
+   "hash": "8bced4792d005f63",
+   "fetched_at": "2026-12-04T21:57:52+00:00",
+   "first_seen": "2026-12-04T21:57:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9605": {
+   "id": "vanhusneuvosto/2026-01-13",
+   "date": "2026-01-13",
+   "stage": "minutes",
+   "hash": "a0402909a27f7516",
+   "fetched_at": "2026-12-04T21:58:52+00:00",
+   "first_seen": "2026-12-04T21:58:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9159": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "ea3ab8d8aa764951",
+   "fetched_at": "2026-12-04T21:59:47+00:00",
+   "first_seen": "2026-12-04T21:59:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8683": {
+   "id": "aluevaltuusto/2025-12-15",
+   "date": "2025-12-15",
+   "stage": "minutes",
+   "hash": "9cecefe92ddba42a",
+   "fetched_at": "2026-12-04T22:01:37+00:00",
+   "first_seen": "2026-12-04T22:01:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9172": {
+   "id": "nuorisovaltuusto/2025-12-10",
+   "date": "2025-12-10",
+   "stage": "minutes",
+   "hash": "5d9382c331229064",
+   "fetched_at": "2026-12-04T22:02:42+00:00",
+   "first_seen": "2026-12-04T22:02:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9043": {
+   "id": "tarkastuslautakunta/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "3b71f82a9e4ce320",
+   "fetched_at": "2026-12-04T22:03:42+00:00",
+   "first_seen": "2026-12-04T22:03:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9154": {
+   "id": "aluehallitus/2025-12-08",
+   "date": "2025-12-08",
+   "stage": "minutes",
+   "hash": "599b27f45cc982ab",
+   "fetched_at": "2026-12-04T22:05:32+00:00",
+   "first_seen": "2026-12-04T22:05:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9051": {
+   "id": "aluehallitus/2025-12-02",
+   "date": "2025-12-02",
+   "stage": "minutes",
+   "hash": "1dc4dc9458786db1",
+   "fetched_at": "2026-12-04T22:07:42+00:00",
+   "first_seen": "2026-12-04T22:07:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8679": {
+   "id": "aluevaltuusto/2025-11-24",
+   "date": "2025-11-24",
+   "stage": "minutes",
+   "hash": "eaf2fa4ef4bc31e9",
+   "fetched_at": "2026-12-04T22:09:07+00:00",
+   "first_seen": "2026-12-04T22:09:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9060": {
+   "id": "nuorisovaltuusto/2025-11-24",
+   "date": "2025-11-24",
+   "stage": "minutes",
+   "hash": "0069a2874b22bb8e",
+   "fetched_at": "2026-12-04T22:09:47+00:00",
+   "first_seen": "2026-12-04T22:09:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=9021": {
+   "id": "vammaisneuvosto/2025-11-24",
+   "date": "2025-11-24",
+   "stage": "minutes",
+   "hash": "920f824874193165",
+   "fetched_at": "2026-12-04T22:10:48+00:00",
+   "first_seen": "2026-12-04T22:10:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8990": {
+   "id": "turvallisuuslautakunta/2025-11-20",
+   "date": "2025-11-20",
+   "stage": "minutes",
+   "hash": "bbc1cafc9657b63d",
+   "fetched_at": "2026-12-04T22:11:42+00:00",
+   "first_seen": "2026-12-04T22:11:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8966": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "8dc8ce040298ee4c",
+   "fetched_at": "2026-12-04T22:12:37+00:00",
+   "first_seen": "2026-12-04T22:12:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8898": {
+   "id": "tarkastuslautakunta/2025-11-11",
+   "date": "2025-11-11",
+   "stage": "minutes",
+   "hash": "50c9a48def8eaf97",
+   "fetched_at": "2026-12-04T22:13:37+00:00",
+   "first_seen": "2026-12-04T22:13:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8906": {
+   "id": "aluehallitus/2025-11-10",
+   "date": "2025-11-10",
+   "stage": "minutes",
+   "hash": "1b36d23d66a52fbd",
+   "fetched_at": "2026-12-04T22:15:17+00:00",
+   "first_seen": "2026-12-04T22:15:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8878": {
+   "id": "nuorisovaltuusto/2025-11-04",
+   "date": "2025-11-04",
+   "stage": "minutes",
+   "hash": "b29db9812fc62d49",
+   "fetched_at": "2026-12-04T22:16:37+00:00",
+   "first_seen": "2026-12-04T22:16:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8745": {
+   "id": "tartuntatautiasioiden-jaosto/2025-10-31",
+   "date": "2025-10-31",
+   "stage": "minutes",
+   "hash": "8c1ead400d1e35ec",
+   "fetched_at": "2026-12-04T22:17:32+00:00",
+   "first_seen": "2026-12-04T22:17:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8687": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-10-31",
+   "date": "2025-10-31",
+   "stage": "minutes",
+   "hash": "3ddcbbbe18305cbd",
+   "fetched_at": "2026-12-04T22:18:37+00:00",
+   "first_seen": "2026-12-04T22:18:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8839": {
+   "id": "aluehallitus/2025-10-28",
+   "date": "2025-10-28",
+   "stage": "minutes",
+   "hash": "6f02a0150ab9445b",
+   "fetched_at": "2026-12-04T22:19:42+00:00",
+   "first_seen": "2026-12-04T22:19:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8288": {
+   "id": "turvallisuuslautakunta/2025-10-23",
+   "date": "2025-10-23",
+   "stage": "minutes",
+   "hash": "0018143ecbcba976",
+   "fetched_at": "2026-12-04T22:20:42+00:00",
+   "first_seen": "2026-12-04T22:20:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8721": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "b1217341a061db71",
+   "fetched_at": "2026-12-04T22:21:38+00:00",
+   "first_seen": "2026-12-04T22:21:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8691": {
+   "id": "tarkastuslautakunta/2025-10-09",
+   "date": "2025-10-09",
+   "stage": "minutes",
+   "hash": "1468914738039bd2",
+   "fetched_at": "2026-12-04T22:22:37+00:00",
+   "first_seen": "2026-12-04T22:22:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8614": {
+   "id": "aluehallitus/2025-10-06",
+   "date": "2025-10-06",
+   "stage": "minutes",
+   "hash": "cb30122ddea7a87e",
+   "fetched_at": "2026-12-04T22:24:28+00:00",
+   "first_seen": "2026-12-04T22:24:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8463": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2025-09-30",
+   "date": "2025-09-30",
+   "stage": "minutes",
+   "hash": "621ca42a07043271",
+   "fetched_at": "2026-12-04T22:25:28+00:00",
+   "first_seen": "2026-12-04T22:25:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8343": {
+   "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "356c52e916e9b66b",
+   "fetched_at": "2026-12-04T22:26:48+00:00",
+   "first_seen": "2026-12-04T22:26:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8453": {
+   "id": "tarkastuslautakunta/2025-09-16",
+   "date": "2025-09-16",
+   "stage": "minutes",
+   "hash": "9905324f041413ce",
+   "fetched_at": "2026-12-04T22:27:48+00:00",
+   "first_seen": "2026-12-04T22:27:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8098": {
+   "id": "aluevaltuusto/2025-09-15",
+   "date": "2025-09-15",
+   "stage": "minutes",
+   "hash": "899fc3cce339142f",
+   "fetched_at": "2026-12-04T22:29:08+00:00",
+   "first_seen": "2026-12-04T22:29:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8374": {
+   "id": "aluehallitus/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "8cccaa47a4f068ab",
+   "fetched_at": "2026-12-04T22:30:48+00:00",
+   "first_seen": "2026-12-04T22:30:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8242": {
+   "id": "aluehallitus/2025-08-26",
+   "date": "2025-08-26",
+   "stage": "minutes",
+   "hash": "5c6cf2e40f49e2db",
+   "fetched_at": "2026-12-04T22:31:38+00:00",
+   "first_seen": "2026-12-04T22:31:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8207": {
+   "id": "tarkastuslautakunta/2025-08-22",
+   "date": "2025-08-22",
+   "stage": "minutes",
+   "hash": "54c28dbc161a84b3",
+   "fetched_at": "2026-12-04T22:32:53+00:00",
+   "first_seen": "2026-12-04T22:32:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8201": {
+   "id": "asiakkuus-kehittamis-ja-henkilostolautakunta/2025-08-20",
+   "date": "2025-08-20",
+   "stage": "minutes",
+   "hash": "115814330db1ec71",
+   "fetched_at": "2026-12-04T22:33:58+00:00",
+   "first_seen": "2026-12-04T22:33:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8225": {
+   "id": "nuorisovaltuusto/2025-08-19",
+   "date": "2025-08-19",
+   "stage": "minutes",
+   "hash": "f5ac3eba5e7bec65",
+   "fetched_at": "2026-12-04T22:34:58+00:00",
+   "first_seen": "2026-12-04T22:34:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8115": {
+   "id": "aluehallitus/2025-08-12",
+   "date": "2025-08-12",
+   "stage": "minutes",
+   "hash": "2ec17542d8fb3709",
+   "fetched_at": "2026-12-04T22:36:28+00:00",
+   "first_seen": "2026-12-04T22:36:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=8046": {
+   "id": "aluehallitus/2025-06-17",
+   "date": "2025-06-17",
+   "stage": "minutes",
+   "hash": "ff87c162f0432a99",
+   "fetched_at": "2026-12-04T22:38:28+00:00",
+   "first_seen": "2026-12-04T22:38:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7919": {
+   "id": "nuorisovaltuusto/2025-06-07",
+   "date": "2025-06-07",
+   "stage": "minutes",
+   "hash": "42105ea0074fe936",
+   "fetched_at": "2026-12-04T22:39:38+00:00",
+   "first_seen": "2026-12-04T22:39:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7853": {
+   "id": "aluevaltuusto/2025-06-02",
+   "date": "2025-06-02",
+   "stage": "minutes",
+   "hash": "d8fd13a815fa7ad7",
+   "fetched_at": "2026-12-04T22:41:23+00:00",
+   "first_seen": "2026-12-04T22:41:23+00:00",
+   "parser_version": "0.1.0"
+  }
+ },
+ "last_run": "2026-12-04T22:41:23+00:00"
+}

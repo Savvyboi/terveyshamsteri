@@ -1,0 +1,802 @@
+{
+ "id": "aluevaltuusto/2026-09-28",
+ "region": "etela-pohjanmaa",
+ "body_id": "aluevaltuusto",
+ "body_name": "Aluevaltuusto",
+ "date": "2026-09-28",
+ "stage": "minutes",
+ "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11065",
+ "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=837274",
+ "time": "10:00 - 11:33",
+ "place": "Seinäjoen keskussairaalan auditorio, C-osa 3. kerros ja sähköinen kokous (Teams)",
+ "language": "fi",
+ "items": [
+  {
+   "number": "80",
+   "title": "Kokouksen avaus",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839101",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839101",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 80\nAluevaltuuston puheenjohtaja Paula Risikko avasi kokouksen klo 10:00."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "81",
+   "title": "Läsnäolijoiden, laillisuuden ja päätösvaltaisuuden toteaminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839103",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839103",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Toimitetaan nimenhuuto ja todetaan läsnä olevat aluevaltuutetut. Todetaan kokous laillisesti koolle kutsutuksi ja päätösvaltaiseksi.",
+   "decision": "Kokouksessa oli läsnä 58 aluevaltuutettua ja 1 varavaltuutettu liitteen ALUEV 28.9.2026 § 81 nimenhuutoluettelon mukaisesti. Kokous todettiin lailliseksi ja päätösvaltaiseksi.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 81\nEtelä-Pohjanmaan hyvinvointialueen hallintosäännön 112 § mukaisesti läsnä olevat valtuutetut ja varavaltuutetut todetaan sähköisesti tai nimenhuudolla, joka toimitetaan aakkosjärjestyksessä.\n\nTodettuaan läsnä olevat valtuutetut puheenjohtaja toteaa esteen ilmoittaneet valtuutetut ja läsnä olevat varavaltuutetut sekä, onko kokous laillisesti koolle kutsuttu ja päätösvaltainen.\n\nValtuutetun, joka saapuu nimenhuudon jälkeen on ilmoittauduttava välittömästi puheenjohtajalle. Poistumisesta kesken kokouksen on ilmoitettava puheenjohtajalle.\n\nKun varavaltuutettu osallistuu kokoukseen, ja asianosaisen vaaliliiton, puolueen tai yhteislistan valtuutettu saapuu kesken kokouksen, tulee valtuutettu välittömästi varavaltuutetun tilalle.\n\nPuheenjohtaja voi kokouksen kestäessä tai kokoustauon päätyttyä tarvittaessa todeta uudelleen läsnäolijat.\n\nMikäli puheenjohtaja toteaa aluevaltuuston menettäneen päätösvaltaisuuden, hänen on keskeytettävä tai lopettava kokous."
+    },
+    {
+     "heading": "Päätösesitys",
+     "text": "Toimitetaan nimenhuuto ja todetaan läsnä olevat aluevaltuutetut. Todetaan kokous laillisesti koolle kutsutuksi ja päätösvaltaiseksi."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Kokouksessa oli läsnä 58 aluevaltuutettua ja 1 varavaltuutettu liitteen ALUEV 28.9.2026 § 81 nimenhuutoluettelon mukaisesti. Kokous todettiin lailliseksi ja päätösvaltaiseksi."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEV 28.9.2026 § 81 Nimenhuutoluettelo"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=839103"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "82",
+   "title": "Pöytäkirjan tarkastaminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839105",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839105",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Aluevaltuusto valitsee kaksi pöytäkirjan tarkastajaa. Aakkosjärjestyksessä seuraavina tarkastusvuorossa ovat Antti Knuuttila ja Harri Koskela.",
+   "decision": "Pöytäkirjan tarkastajiksi valittiin Antti Knuuttila ja Harri Koskela.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 82\nEtelä-Pohjanmaan hyvinvointialueen hallintosäännön 126 §:n mukaan aluevaltuuston pöytäkirjaan sovelletaan, mitä pöytäkirjan laatimisesta määrätään hyvinvointialuelain (611/2021) 112 §:ssä. Pöytäkirja voidaan tarkastaa sähköisesti. Aluevaltuusto valitsee jokaisessa kokouksessaan kaksi valtuutettua tarkastamaan kokouksesta laaditun pöytäkirjan siltä osin kuin pöytäkirjaa ei tarkasteta kokouksessa."
+    },
+    {
+     "heading": "Päätösesitys",
+     "text": "Aluevaltuusto valitsee kaksi pöytäkirjan tarkastajaa. Aakkosjärjestyksessä seuraavina tarkastusvuorossa ovat Antti Knuuttila ja Harri Koskela."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Pöytäkirjan tarkastajiksi valittiin Antti Knuuttila ja Harri Koskela."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "83",
+   "title": "Esityslistan hyväksyminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839107",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839107",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Aluevaltuusto hyväksyy esityslistan.",
+   "decision": "Aluevaltuusto hyväksyi esityslistan.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 83"
+    },
+    {
+     "heading": "Päätösesitys",
+     "text": "Aluevaltuusto hyväksyy esityslistan."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluevaltuusto hyväksyi esityslistan."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "84",
+   "title": "Etelä-Pohjanmaan hyvinvointialueen osavuosikatsaus 1-6/2026",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839109",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839109",
+   "diary_number": "HYVAEP/5976/2026",
+   "preparer": "Talousjohtaja Anu Helin, henkilöstöjohtaja Terhi Haapala, puh. ja talouspäällikkö Heli Hämeenniemi, .",
+   "presenter": null,
+   "proposal": "Aluehallitus esittää aluevaltuustolle, että aluevaltuusto merkitsee tiedoksi Etelä-Pohjanmaan hyvinvointialueen osavuosikatsauksen 1-6/2026.",
+   "decision": "Päätettiin esityksen mukaisesti.",
+   "discussion": "Kuultiin talouspäällikkö Heli Hämeenniemen esitys aiheesta.\n\nAluevaltuutettu Pentti Ahopelto saapui kokouspaikalle etäyhteydestä klo 10:11.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aiempi käsittely\n\nAluehallitus 31.8.2026 § 227\n\nHyvinvointialueen kolmannen toimintavuoden toisen kvartaalin osavuosikatsaus 1-6/2026 on pykälän 227 liitteenä. Raporttiin on kerätty osavuosikatsausraportoinnin hyväksytyn ohjeen mukaiset tiedot. Konserniyhtiöiden raportointia on laajennettu raportoitavien asioiden osalta sekä raportointi on laajennettu koskemaan myös osakkuusyhtiöitä.\n\nKoko vuoden talousennuste on heikentynyt keväisestä ennusteesta ja tällä hetkellä näyttää siltä, että hyvinvointialue tekee vuodelta 2026 noin 8,5 milj. euron ylijäämän. Ennuste on tehty pohjautuen kesäkuun toteumaan. Ennuste sisältää tässä vaiheessa vuotta vielä epävarmuustekijöitä. UTV-ohjelmien toimenpiteiden eurovaikutukset näkyvät toteumassa vasta osittain, joten kokonaistoteuma selviää vuoden edetessä. Vuokrasopimusneuvottelut ovat osavuosikatsausta laadittaessa kesken ja vuokrakustannusten arvio perustuu varovaisuusperiaatteella tehtyyn arvioon. Henkilöstökulujen ja palveluiden ostojen toteuman kehittyminen vaikuttaa merkittävästi koko vuoden lopulliseen toteumaan.\n\nVuoden 2026 talouden toteuma vaikuttaa olennaisesti hyvinvointialueen talouden sopeuttamisen haastavuuteen. Tiukkaa talouskuria ja talouden suunnittelua ja seurantaa on jatkettava pitkäjänteisesti koko organisaatiossa. Esimerkinomaisesti tämä koskettaa muun muassa hankintoja, henkilöstösuunnittelua ja kaikkea, missä taloudellisia kustannuksia on mahdollista arvioida.\n\nValmistelijat: Talousjohtaja Anu Helin, henkilöstöjohtaja Terhi Haapala, puh. ja talouspäällikkö Heli Hämeenniemi, ."
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": ""
+    },
+    {
+     "heading": "Hyvinvointialuejohtajan esitys",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle, että aluevaltuusto merkitsee tiedoksi Etelä-Pohjanmaan hyvinvointialueen osavuosikatsauksen 1-6/2026."
+    },
+    {
+     "heading": "Käsittely",
+     "text": "Talousjohtaja Anu Helin ja talouspäällikkö Heli Hämeenniemi olivat läsnä asian esittelyn aikana.\n\nPykälän käsittelyn jälkeen kokouksessa pidettiin kokoustauko klo 12:07-12:45 puheenjohtajan päätöksen mukaisesti.\n\nAluehallituksen jäsen Piia Kattelus-Kilpeläinen siirtyi etäyhteyteen kokoustauon aikana.\n\nAluevaltuuston 2. varapuheenjohtaja Harri Jokiranta poistui kokouksesta kokoustauon aikana.\n\nAluevaltuuston 3. varapuheenjohtaja Toni Juurakko poistui kokouksesta klo 12:04.\n\nMuutettu esitys"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätettiin esityksen mukaisesti."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEH 31.8.2026 § 227 Osavuosikatsaus 1-6/2026\n\nALUEH 31.8.2026 § 227 Liite 1 HR-raportointi Q2\n\nALUEH 31.8.2026 § 227 Liite 2 tytär- ja osakkuusyhtiöraportointi Q2\n\nAluevaltuusto 28.9.2026 § 84"
+    },
+    {
+     "heading": "Aluehallituksen esitys",
+     "text": "Aluehallitus esittää aluevaltuustolle, että aluevaltuusto merkitsee tiedoksi Etelä-Pohjanmaan hyvinvointialueen osavuosikatsauksen 1-6/2026."
+    },
+    {
+     "heading": "Käsittely",
+     "text": "Kuultiin talouspäällikkö Heli Hämeenniemen esitys aiheesta.\n\nAluevaltuutettu Pentti Ahopelto saapui kokouspaikalle etäyhteydestä klo 10:11."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätettiin esityksen mukaisesti."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEV 28.9.2026 § 84 Osavuosikatsaus 1-6/2026\n\nALUEV 28.9.2026 § 84 Liite 1 HR-raportointi Q2\n\nALUEV 28.9.2026 § 84 Liite 2 tytär- ja osakkuusyhtiöraportointi Q2"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=839109"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "85",
+   "title": "Etelä-Pohjanmaan hyvinvointialueen vastuullisen tilintarkastajan vaihtuminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839111",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839111",
+   "diary_number": "HYVAEP/5802/2026",
+   "preparer": "",
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Aluevaltuusto merkitsee tiedoksi, että Etelä-Pohjanmaan hyvinvointialueen vastuullisena tilintarkastajana KPMG Oy Ab:n nimeämänä 1.7.2026 alkaen toimii JHT, KHT Mari Säynätjoki.",
+   "decision": "Päätettiin esityksen mukaisesti.",
+   "discussion": "Muutettu esitys",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aiempi käsittely\n\nTarkastuslautakunta 26.8.2026 § 52\n\nAluevaltuusto on päätöksellään 19.12.2022 § 176 valinnut hyvinvointialueen tilintarkastusyhteisöksii KPMG Oy Ab:n vuosille 2023-2024 ja vuosittaisena optiona vuosille 2025 ja 2026.Aluvaltuusto on tehnyt päätökset vuosien 2025 ja 2026 optioiden käytöstä aiemmin. Aluevaltuusto on tehnyt päätöksen Vuoden 2026 optiovuoden käytöstä 15.9.2025 § 105. Vuosi 2026 on viimeinen nykyisen sopimuksen sisältämä optiovuosi. Tilintarkastusyhteisön nimeämänä vastuullisena tilintarkastajana on toiminut JHT, KHT Elina Pesonen.\n\nKPMG Oy Ab esittää Etelä-Pohjanmaan hyvinvointialueen tarkastuslautakunnalle, että uutena KPMG Oy Ab:n nimeämänä vastuullisena tilintarkastajana toimii 1.7.2026 alkaen JHT, KHT Mari Säynätjoki."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "laki hyvinvointialueesta 125§, hallintosääntö 91§"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Esittelijä Kari Jokinen, tarkastuspäällikkö\n\nTarkastuslautakunta\n\nmerkitsee tiedoksi, että Etelä-Pohjanmaan hyvinvointialueen vastuullisena tilintarkastajana KPMG Oy Ab:n nimeämänä 1.7.2026 alkaen toimii JHT, KHT Mari Säynätjoki\n\nesittää vastuullisen tilintarkastajan vaihtumisen aluevaltuustolle tiedoksi"
+    },
+    {
+     "heading": "Käsittely",
+     "text": "Muutettu esitys"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "TARKLTK 26.8.2026 § 52 Vastuunalaisen tarkastajan vaihdos EPHVA 2026\n\nAluevaltuusto 28.9.2026 § 85"
+    },
+    {
+     "heading": "Tarkastuslautakunnan esitys",
+     "text": "Aluevaltuusto merkitsee tiedoksi, että Etelä-Pohjanmaan hyvinvointialueen vastuullisena tilintarkastajana KPMG Oy Ab:n nimeämänä 1.7.2026 alkaen toimii JHT, KHT Mari Säynätjoki."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätettiin esityksen mukaisesti."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEV 28.9.2026 § 85 Vastuunalaisen tarkastajan vaihdos"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=839111"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "86",
+   "title": "Aluevaltuustoaloite: Influenssarokote koko henkilöstölle",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839113",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839113",
+   "diary_number": "HYVAEP/5757/2025",
+   "preparer": "HR-asiantuntija Piia Äijö, .",
+   "presenter": null,
+   "proposal": "Aluehallitus esittää aluevaltuustolle, että\n\n1. aluevaltuusto merkitsee tiedoksi aloitteeseen annetun selvityksen;\n\n2. aloite katsotaan loppuun käsitellyksi.",
+   "decision": "Päätettiin esityksen mukaisesti.",
+   "discussion": "Muutettu esitys",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aiempi käsittely\n\nAluehallitus 14.9.2026 § 246\n\nHyvinvointialueella on tehty aluevaltuustoaloite 24.11.2025 influenssarokotteen mahdollistamiseksi koko henkilöstölle. Aloitteessa todetaan, että joka talvi influenssaan sairastuu 5-10 % aikuisväestöstä ja että influenssarokote on paras keino ehkäistä influenssaa.\n\nHyvinvointialueen johtoryhmä käsitteli asian kokouksessaan 2.9.2026, ja päätti jatkaa influenssarokotusten tarjoamista henkilöstölle nykyisen toimintalinjan mukaisesti. Influenssarokotuksia tarjotaan sosiaali- ja terveysministeriön rokotuksista annetun asetuksen (149/2017) 2 §:n mukaisesti potilaiden tai asiakkaiden välittömään hoitoon tai huoltoon liittyvälle sosiaali- ja terveydenhuollon henkilöstölle sekä lääkehuollon henkilöstölle. Asetuksen tarkoituksena on erityisesti suojata influenssalle alttiita asiakkaita ja potilaita.\n\nTyöntekijät, jotka kuuluvat influenssan riskiryhmiin, voivat saada influenssarokotteen maksutta oman sosiaali- ja terveyskeskuksensa kautta kansallisen rokotusohjelman mukaisesti. Muut työntekijät voivat halutessaan hankkia influenssarokotteen omakustanteisesti.\n\nInfluenssarokotusten toteutuksesta tullaan antamaan vielä tarkemmat ohjeistukset yksiköille.\n\nValmistelija: HR-asiantuntija Piia Äijö, ."
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": ""
+    },
+    {
+     "heading": "Hyvinvointialuejohtajan esitys",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle, että\n\n1. aluevaltuusto merkitsee tiedoksi aloitteeseen annetun selvityksen;\n\n2. aloite katsotaan loppuun käsitellyksi."
+    },
+    {
+     "heading": "Käsittely",
+     "text": "Muutettu esitys"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätettiin esityksen mukaisesti."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEH 14.9.2026 § 246 Aluevaltuustoaloite\n\nAluevaltuusto 28.9.2026 § 86"
+    },
+    {
+     "heading": "Aluehallituksen esitys",
+     "text": "Aluehallitus esittää aluevaltuustolle, että\n\n1. aluevaltuusto merkitsee tiedoksi aloitteeseen annetun selvityksen;\n\n2. aloite katsotaan loppuun käsitellyksi."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätettiin esityksen mukaisesti."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEV 28.9.2026 § 86 Aluevaltuustoaloite"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=839113"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "87",
+   "title": "Informaatio ajankohtaisista asioista",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839115",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839115",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 87\nKuultiin lautakuntien puheenjohtajien ajankohtaiskatsaukset lukuun ottamatta turvallisuuslautakuntaa, jolla ei ole ollut kokousta edellisen ajankohtaiskatsauksen jälkeen."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "88",
+   "title": "Tiedoksi merkittävät asiat",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839117",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839117",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 88\nPuheenjohtaja Paula Risikko kertoi, että aluevaltuuston ylimääräinen kokous pidetään 2.11.2026 klo 9:00.\n\nJärjestöneuvosto on toivonut voivansa tulla kertomaan toiminnastaan aluevaltuuston kokoukseen.\n\nFocus silmäsairaala käynnistää toimintansa 1.10.2026.\n\nLisäksi kokouksessa tuotiin esiin, että asiakas- ja potilaturvallisuuskeskus on vuotuisessa palkitsemisessaan antanut Etelä-Pohjamaan hyvinvointialueelle palkinnon teemassa asiakas- ja potilasturvallisuuden kehittäminen."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "89",
+   "title": "Muut asiat",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839119",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839119",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 89\nAluevaltuutettu Jenni Kuisti toivoi, että asiakasmaksujen määräytymisessä ei otettaisi käyttöön maksullisuuden erottelua sen perusteella, mikä on raskaudenkeskeytyksen syy, lääketieteellinen vai muu syy.\n\nAluevaltuutettu Helena Lahtinen nosti esiin kysymyksen, onko henkilöstöllä yhdenvertaiset mahdollisuudet opintovapaaseen ja muihin itsensä kehittämisen toimiin. Lisäksi hän ehdotti myös Etelä-Pohjanmaan hyvinvointialueella toteutettavaksi toimielinten itsearviointi.\n\nPuheenjohtaja Paula Risikko totesi, että henkilöstöpolitiikasta otetaan laajempi informaatio ja keskustelu joko aluevaltuuston kokouksen yhteyteen tai erikseen."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "90",
+   "title": "Aloitteet",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839121",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839121",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": "Aloitteet lähetettiin hallintosäännön 137 §:n 2 momentin mukaisesti aluehallituksen valmisteltavaksi enempää käsittelemättä.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 90\nAluevaltuutettu Annu Ridanpää-Taittonen esitti kokoomuksen aluevaltuustoryhmän liitteen ALUEV 28.9.2026 § 90 A mukaisen aloitteen koskien OLKA-toiminnan jatkuvuutta.\n\nAluevaltuutettu Niina Ylinen esitti liitteen ALUEV 28.9.2026 § 90 B mukaisen aloitteen automaattisesta asiakasmaksukaton seurannasta Etelä-Pohjanmaan hyvinvointialueella.\n\nNuorisovaltuuston edustaja Harri Heikkilä esitti liitteen ALUEV 28.9.2026 § 90 C mukaisen aloitteen alle 21-vuotiaiden asiakasmaksujen puolittamisesta."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aloitteet lähetettiin hallintosäännön 137 §:n 2 momentin mukaisesti aluehallituksen valmisteltavaksi enempää käsittelemättä."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "ALUEV 28.9.2026 § 90 B Aluevaltuustoaloite asiakasmaksujen maksukatto\n\nALUEV 28.9.2026 § 90 C Alle 21-vuotiaiden asiakasmaksujen puolittaminen\n\nALUEV 28.9.2026 § 90 A Aluevaltuustoaloite OLKA-toiminnan jatkuvuudesta"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=839121"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "91",
+   "title": "Kokouksen päättäminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=839123",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=839123",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Aluevaltuusto 28.9.2026 § 91\nAluevaltuuston puheenjohtaja Paula Risikko päätti kokouksen klo 11:33."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [
+  {
+   "name": "Rami Aalto",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Anne Ahonen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pentti Ahopelto",
+   "role": "jäsen, etäyhteydellä, saapui kokouspaikalle etäyhteydestä klo 10:11",
+   "group": "member"
+  },
+  {
+   "name": "Tuulia Alanko",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Juha Alkio",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jaakko Anttila",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Niina Behm",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Marko Hakala",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Lasse Hautala",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Antti Joensuu",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Harri Jokiranta",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Petri Juurakko",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Toni Juurakko",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Olavi Kandolin",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Piia Kattelus-Kilpeläinen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Matti Saarikoski",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Sami Keskinen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Helli Kitinoja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Emma Kivikangas",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Juha-Matti Kiviluoma",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Antti Knuuttila",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Harri Koskela",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jenni Kuisti",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Mervi Kujanpää-Mannila",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Sami Kuula",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Elina Kärnä",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Helena Lahtinen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Esko Lehtimäki",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Riitta Lehtola",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jesse Luhtala",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Risto Mattila",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Esa Niemistö",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jaakko Niemistö",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kati Nummensalo",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Sari Oja-Lipasti",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kati Ojaniemi",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Harri Ojanperä",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Sari Palmu",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Margit Parkkamäki",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Hanna Peräaho",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jaakko Pukkinen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jenni Puoliväli",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Kai Pöntinen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Annu Ridanpää-Taittonen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Esa Rintala",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Paula Risikko",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Tiina Roumio",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Lasse Ruotsala",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Sirpa Salomäki",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Harri Salonen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Markus Sulkava",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Erkki Syväoja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Marcus Toppari",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Helena Tuuri-Tammela",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jouni Vallin",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Juha Viitasaari",
+   "role": "jäsen, etäyhteydellä",
+   "group": "member"
+  },
+  {
+   "name": "Raimo Vistbacka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Gita Yli-Hannuksela",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Niina Ylinen",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Tommi Niemi",
+   "role": "konsernipalvelujohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Regina Ollila",
+   "role": "hallintojohtaja, pöytäkirjanpitäjä",
+   "group": "other"
+  },
+  {
+   "name": "Anna Savolainen",
+   "role": "hallintosihteeri",
+   "group": "other"
+  },
+  {
+   "name": "Arja Salli",
+   "role": "hallintosihteeri",
+   "group": "other"
+  },
+  {
+   "name": "Heli Hämeenniemi",
+   "role": "talouspäällikkö",
+   "group": "other"
+  },
+  {
+   "name": "Tiina Perä",
+   "role": "terveyspalvelujohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Kaija-Riitta Suonsyrjä",
+   "role": "hoitotyön johtaja, etäyhteydellä",
+   "group": "other"
+  },
+  {
+   "name": "Tanja Penninkangas",
+   "role": "sosiaalijohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Terhi Haapala",
+   "role": "henkilöstöjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Anna Lindholm",
+   "role": "viestintäjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Harri Heikkilä",
+   "role": "nuorisovaltuuston edustaja",
+   "group": "other"
+  },
+  {
+   "name": "Pauli Kankaanpää",
+   "role": "vanhusneuvoston edustaja",
+   "group": "other"
+  },
+  {
+   "name": "Virpi Kanth",
+   "role": "vammaisneuvoston edustaja",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11065",
+  "fetched_at": "2026-12-04T20:49:52+00:00",
+  "content_hash": "c4444945ef75450b",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-04T20:49:52+00:00"
+ }
+}

@@ -1,0 +1,884 @@
+{
+ "id": "sote-palvelulautakunta/2025-12-17",
+ "region": "varsinais-suomi",
+ "body_id": "sote-palvelulautakunta",
+ "body_name": "Sote-palvelulautakunta",
+ "date": "2025-12-17",
+ "stage": "minutes",
+ "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6241",
+ "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1285180",
+ "time": "17:06",
+ "place": "Monipalvelukeskus Toivo, Luolavuorentie 2, Turku",
+ "language": "fi",
+ "items": [
+  {
+   "number": "157",
+   "title": "Kokouksen laillisuus ja päätösvaltaisuus",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271744",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271744",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": "Todettiin kokous laillisesti koolle kutsutuksi ja päätösvaltaiseksi.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "Selostus",
+     "text": "Kutsu sote-palvelulautakunnan kokoukseen on hallintosäännön 161 §:n mukaan annettava vähintään kaksi päivää ennen kokousta, mikäli mahdollista. Kutsussa on ilmoitettava kokouksen aika ja paikka sekä käsiteltävät asiat. Kutsu tähän kokoukseen on lähetetty 12.12.2025.\n\nHyvinvointialuelain 108 §:n 2 momentin mukaan sote-palvelulautakunta on päätösvaltainen, kun yli puolet jäsenistä on läsnä.\n\nHallintosäännön 169 §:n mukaan kokouksen puheenjohtaja toteaa läsnä olevat sekä sen, onko kokous laillisesti koolle kutsuttu ja päätösvaltainen.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta toteaa kokouksen laillisuuden ja päätösvaltaisuuden."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Todettiin kokous laillisesti koolle kutsutuksi ja päätösvaltaiseksi."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "158",
+   "title": "Pöytäkirjantarkastajien valinta",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271746",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271746",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": "Pöytäkirjantarkastajiksi valittiin Anu Aaltonen ja Essi Lindberg.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "Selostus",
+     "text": "Pöytäkirjan tarkastaa kaksi kullakin kerralla valittavaa pöytäkirjantarkastajaa.\n\nPöytäkirjantarkastusvuorossa ovat Riku-Mikael Leppänen ja Essi Lindberg.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nValitaan pöytäkirjantarkastajat."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Pöytäkirjantarkastajiksi valittiin Anu Aaltonen ja Essi Lindberg."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "159",
+   "title": "Työjärjestyksen hyväksyminen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271748",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271748",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "Selostus",
+     "text": "Asiat käsitellään esityslistan mukaisessa järjestyksessä, jollei sote-palvelulautakunta toisin päätä.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää käsitellä asiat esityslistan mukaisessa järjestyksessä."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "160",
+   "title": "Sosiaalihuollon tekoälyassistentin esittely",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271750",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271750",
+   "diary_number": "VARHA/29903/05.00.00/2025",
+   "preparer": "Asiakasohjausjohtaja Jenni Kiviluoto",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": "Maarit Koivisto poistui etänä tämän pykälän käsittelyn aikana ennen päätöksentekoa.\n\nJani Kurvinen poistui tämän pykälän käsittelyn ja päätöksenteon jälkeen.\n\nKalle Hjerppe poistui tämän pykälän käsittelyn ja päätöksenteon jälkeen.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29903/05.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Asiakasohjausjohtaja Jenni Kiviluoto"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Varha on pilotoinut tekoälyassistenttia sosiaalihuollon kirjausten automatisoinnissa puoli vuotta. Vuoden 2025 aikana pilottiin on osallistunut yli 500 sosiaalihuollon ammattilaista ja työkalulla on tuotettu tähän mennessä yli 15 000 asiakasasiakirjan merkintäluonnosta. Työkalu \"Gosta\" on ollut käytössä asiakasohjaus Soihdussa, työikäisten sosiaalipalveluissa, ikääntyneiden gerontologisessa sosiaalityössä, lasten, nuorten ja perheiden palveluissa, sekä jälkihuollossa. Toimintatapa on todettu hyväksi; assistentin käytön on havaittu tekevän asiakastapaamisista läsnäolevampia ja säästävän aikaa kirjaamistyöltä. Vakiintunut hankinta on valmistelussa.\n\nAsiakasohjausjohtaja Jenni Kiviluoto ja kehittämispäällikkö Kalle Hjerppe esittelevät pilotoinnin tuloksia ja havainnollistavat työkalun käyttöä käytännön simulaatiolla.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta merkitsee asian tiedoksi."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Maarit Koivisto poistui etänä tämän pykälän käsittelyn aikana ennen päätöksentekoa.\n\nJani Kurvinen poistui tämän pykälän käsittelyn ja päätöksenteon jälkeen.\n\nKalle Hjerppe poistui tämän pykälän käsittelyn ja päätöksenteon jälkeen."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "161",
+   "title": "Varsinais-Suomen hyvinvointialueen palvelustrategian päivitys",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271752",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271752",
+   "diary_number": "VARHA/18402/00.01.02.00/2025",
+   "preparer": "Johtava asiantuntija Leena Setälä",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": "Maarit Koivisto saapui paikalle tämän pykälän käsittelyn aikana.\n\nKati Siira kirjasi kokouksessa palvelustrategialuonnoksesta esille nostetut merkittävät asiat, jotka otetaan huomioon palvelustrategian jatkovalmistelussa.\n\nAntti Parpo ja Kati Siira poistuivat tämän pykälän käsittelyn jälkeen ennen päätöksentekoa.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/18402/00.01.02.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Johtava asiantuntija Leena Setälä"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Hyvinvointialuelain 41 §:n mukaan hyvinvointialuestrategia tulee päivittää vähintään kerran valtuustokausittain. Sosiaali- ja terveydenhuollon järjestämislain 11 §:n mukaan hyvinvointialueen on laadittava taloutensa ja toimintansa suunnittelua ja johtamista varten sosiaali- ja terveydenhuollon palvelustrategia osana hyvinvointialuestrategiaa.\n\nStrategiatyöskentely on aloitettu virkavalmisteluna vuoden 2025 alussa mm. megatrendien kartoituksena ja toimintaympäristön analyyseilla. Ensimmäinen osallistava viranhaltijaseminaari pidettiin 2.6.2025. Aluehallitus on pitänyt strategiaseminaarin yhdessä Varsinais-Suomen hyvinvointialueen johtoryhmän kanssa 18.8.2025 ja aluevaltuusto 24.9.2025.\n\nPalvelustrategiaa intensiivisempi valmistelu on aloitettu syksyllä 2025. Palvelustrategiasta on pidetty aluehallituksen (10.11.2025) ja aluevaltuuston (19.11.2025) seminaari.\n\nPalvelustrategiassa otetaan strategiaa konkreettisemin kantaa palveluihin seuraavalla neljällä eri ulottuvuudella:\n\nPalveluvalikoima ja palvelurakenne\n\nPalvelujen yhteensovittaminen\n\nPalvelun tuottajan valinnan periaatteet\n\nPalveluverkon muodostamisen periaatteet\n\nLautakunnilla on mahdollisuus kommentoida uutta valmisteilla olevaa palvelustrategiaa. Käsittely tapahtuu kokouksessa keskustelevasti. Lautakunnan kommentit kirjataan kokouksessa ylös. Kommentit huomioidaan soveltuvin osin palvelustrategian jatkovalmistelussa.\n\nLautakunnan jäseniä pyydetään tutustumaan kokousmateriaaliin etukäteen ja pohtimaan palvelustrategiasta annettavia kommentteja ennakkoon.\n\nTavoitteena on, että aluevaltuusto tekisi päätöksen hyvinvointialuestrategiasta, ml. palvelustrategia, helmikuussa 2026.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta merkitsee tiedoksi palvelustrategialuonnoksen ja esittää, että kokouksessa esille nostetut merkittävät asiat kirjataan ylös ja otetaan huomioon palvelustrategian jatkovalmistelussa."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Maarit Koivisto saapui paikalle tämän pykälän käsittelyn aikana.\n\nKati Siira kirjasi kokouksessa palvelustrategialuonnoksesta esille nostetut merkittävät asiat, jotka otetaan huomioon palvelustrategian jatkovalmistelussa.\n\nAntti Parpo ja Kati Siira poistuivat tämän pykälän käsittelyn jälkeen ennen päätöksentekoa."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "Liite 1. Voimassa oleva palvelustrategia\n\nLiite 2. Luonnos Varsinais-Suomen hyvinvointialueen uudeksi palvelustrategiaksi\n\nLiite 3. Palvelustrategian uudelleenmuotoilut SOTE"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271752"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "162",
+   "title": "Talousarvion 2025 muutokset",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271754",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271754",
+   "diary_number": "VARHA/18702/02.02.00/2024",
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/18702/02.02.00/2024"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Tulosalueen toiminnasta ja taloudesta on raportoitu tilivuoden aikana laadituissa osavuosikatsauksissa. Lisäksi lautakunnalle on raportoitu toiminnasta ja taloudesta myös sen muiden kokouksien yhteydessä tiedoksiantoasioissa. Seurantatietojen perusteella talousarviossa on ollut poikkeamia. Aluevaltuusto on 3.12.2025 §118 muuttanut aluehallituksen esityksen mukaisesti hyvinvointialueen vuoden 2025 talousarviota. Samalla aluevaltuusto päätti muutetun talousarvion mukaisista sitovuustasoista. Aluevaltuuston muuttama tulosalueen talousarvio 2025 on liitteenä.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta\n\nmerkitsee tiedoksi aluevaltuuston 3.12.2025 päätöksen talousarvion 2025 muuttamisesta\n\npäättää, ettei muutoksia tulosalueen käyttösuunnitelmiin 2025 edellytetä."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "Liite 1. Esitys talousarvion 2025 muutoksista"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271754"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "163",
+   "title": "Sote-palvelujen käyttösuunnitelma 2026",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271756",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271756",
+   "diary_number": "VARHA/14216/02.02.00/2025",
+   "preparer": "Tulosaluejohtaja Mikko Pakarinen; Erikoissuunnittelija Janne Pirinen",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/14216/02.02.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Tulosaluejohtaja Mikko Pakarinen\n\nErikoissuunnittelija Janne Pirinen"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Aluevaltuusto on päättänyt hyvinvointialueen talousarviosta ja -suunnitelmasta 2026-2028 kokouksessaan 3.12.2025 § 121. Sote-palvelulautakunta teki esityksen tulosalueen talousarvioksi kokouksessaan 9.10.2025 § 98. Samalla lautakunta päätti tulosryhmätasoiset käyttösuunnitelmat jatkosuunnittelun pohjaksi siten, että ne vahvistetaan aluevaltuuston talousarviokäsittelyn jälkeen.\n\nHallintosäännön § 90 mukaan aluehallitus ja lautakunnat hyväksyvät talousarvioon perustuvat käyttösuunnitelmansa. Aluevaltuuston vahvistaman talousarvion käyttötalousosan mukaan tulosalueelle laaditaan lautakunnan johdolla erilliset käyttösuunnitelmat tulosryhmätasolla.\n\nTulosryhmäkohtaisien käyttösuunnitelmien tulee toteuttaa tulosalueen talousarvion toiminnallisia ja taloudellisia tavoitteita. Talousarvio ja käyttösuunnitelma sisältää lautakunnan 9.10.2025 kokouksessaan päättämät muutokset.\n\nHallintosäännön §43 mukaisesti lautakunta päättää tulosalueen talousarvioon perustuvasta käyttösuunnitelmasta ja sen sitovuustasoista. Tulosaluejohtajaa koskeviksi käyttösuunnitelman sitovuustasoiksi esitetään kuluvaa vuotta mukaillen tulosryhmäkohtaiset ulkoisten erien toimintakatteet ja investointimenot.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta\n\nhyväksyy liitteen 1 mukaiset tulosryhmien käyttösuunnitelmat 2026\n\npäättää tulosaluejohtajaa koskeviksi käyttösuunnitelmien sitovuustasoiksi tulosryhmäkohtaiset ulkoisten erien toimintakatteet ja investointimenot\n\nvaltuuttaa tulosaluejohtajan päättämään liitteen 1 mukaisien käyttösuunnitelmien jakautumisen alemmille organisaatiotasoille\n\nvaltuuttaa tulosaluejohtajan päättämään äkillisiin laite- ja kalustotarpeisiin liittyvistä talousarvion mukaisista investointimäärärahojen käytöstä."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "Liite 1. Sote-palveluiden tulosalueen talousarvio ja käyttösuunnitelma 2026, LTK 17.12"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271756"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "164",
+   "title": "Lastensuojelun lyhytaikaisen perhehoidon varallaolokorvaus",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271758",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271758",
+   "diary_number": "VARHA/29947/02.04.00.00/2024",
+   "preparer": "Lapsiperheiden erityispalvelujen johtaja Paula Laukamo, sijaishuollon palvelupäällikkö Eira Virolainen, johtava sosiaalityöntekijä Sirpa Vainio, controller Tommi Haapala sekä lasten ja nuorten palvelujen integraatiopäällikkö Sirpa Kuronen",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29947/02.04.00.00/2024"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Lapsiperheiden erityispalvelujen johtaja Paula Laukamo, sijaishuollon palvelupäällikkö Eira Virolainen, johtava sosiaalityöntekijä Sirpa Vainio, controller Tommi Haapala sekä lasten ja nuorten palvelujen integraatiopäällikkö Sirpa Kuronen"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Perhehoidon osuuden kasvattaminen lastensuojelun sijoituksissa on toimenpiteenä osa lapsiperhepalveluiden talouden tuottavuus- ja tasapainotusohjelmaa. Perhehoidon lisäämiseksi on tarpeen vahvistaa lastensuojelun päivystysperhetoimintaa, jotta yhä useampi lapsi voidaan sijoittaa perhehoitoon laitoksen sijaan.\n\nPitkäaikaisen perhehoidon ohella tarvetta on sijaisperheistä, jotka ovat valmiita ottamaan lapsia lyhytaikaisiin sijoituksiin (päivystysperheet). Palkkiojärjestelmän kehittäminen on tarpeen, jotta päivystysperhepankissa olisi nykyistä enemmän perheitä, joilla on mahdollisuus ottaa sijoitukseen myös muita kuin alle kouluikäisiä lapsia.\n\nPerhehoidon osuuden kasvattamista edistäisi varallaolokorvauksen käyttöönotto. Tämä on käytössä mm. Satakunnan, Pirkanmaan ja Länsi-Uusimaan hyvinvointialueilla, jotka Varsinais-Suomeen rajautuvina rekrytoivat perhehoitajia myös Varhan alueelta. Varallaolokorvaus on hyvinvointialueille kilpailutekijä sijaisperheitä rekrytoitaessa. Tässä esitetään varallaolokorvauksen käyttöönottamista Varhassa lyhytaikaisessa perhehoidossa.\n\nLastensuojelulain mukaan perhesijoitus on lapsen edun toteutumisen näkökulmasta ensisijainen sijoitusmuoto laitossijoitukseen nähden, näin myös lyhytaikaisissa sijoituksissa. Mitä pienempi lapsi on, sitä tärkeämpää on myös kiireellisen sijoituksen tilanteessa pystyä järjestämään hoito mahdollisimman normaaleissa olosuhteissa perheessä.\n\nPerhesijoitusten nykyistä laajempi mahdollistaminen on taloudellisesti perusteltua. Lapsen kiireellisen sijoituksen (30 vrk) kustannus ostopalvelulaitokseen on noin 15 000-20 000 € ja päivystysperhesijoituksen kustannus, hoitopalkkio ja kulukorvaus sekä perhehoitajan eläkemaksu huomioiden, on 4 000-5 000 €. Kymmenen lapsen 30 vrk kiireellisen sijoituksen ostopalvelukustannus on noin 150 €. Kymmenen lapsen 30 vrk sijoituskustannus päivystysperheeseen on noin 40 000-50 000 €. Osa kiireellisistä sijoituksista jatkuu myös 30 vrk jälkeen.\n\nVarallaolokorvaukseen vuodessa menevä kustannus vastaa 10 lapsen kiireellisen laitossijoituksen ja päivystysperhesijoituksen kustannusten erotusta. Varallaolokorvaus muuttuu ns. kannattavaksi siinä kohtaa, kun kiireellisiä laitossijoituksia pystytään korvaamaan päivystysperhesijoituksilla yli 10 lapsen kohdalla vuositasolla. Perhehoitajien nykyistä parempi saatavuus on edellytyksenä myös huostaanotettujen lasten perhehoidon osuuden kasvamiselle, mikä niin ikään on tuottavuus-taloudellisuussuunnitelman tavoitteena.\n\nVarallaolokorvauksen maksamisella tavoitellaan vuoden aikana 10-15 uutta päivystysperhettä, ostopalvelulaitokseen kiireellisesti sijoitettujen lasten määrän vähenemistä yli 10 lapsella vuoden aikana ja päivystysperhesijoitusten lisääntymistä. Lisäksi tavoitellaan yhä useamman lapsen sijoittamista perhehoitoon laitoshoidon sijaan.\n\nTällä hetkellä päivystysperhepankissa on valmennettuja perheitä 40, joista n. 10 on ilmoittanut kiinnostuksensa toimia varallaolokorvauksella toimivana päivystysperheenä. Osa päivystysperheistä jatkaa toimintaa ilman varallaolokorvausta nykyisen käytännön mukaisesti, jossa heillä on mahdollisuus määritellä tarkoin lapsen ikä ja etäisyys lapsen asuinpaikasta.\n\nLähimpien hyvinvointialueiden varallaolokorvaukset:\n\nvarallaolokorvaus €/kk varallaolokorvaus €/vrk\n\nPirkanmaa 1683,54 €/kk 56 €/vrk\n\nSatakunta 1286,48 €/kk 43 €/vrk\n\nLänsi-Uusimaa 1300 €/kk 43 €/vrk\n\n1.1.-31.12.2024 ja 30.11.2025 mennessä päivystysperheisiin ja ostopalvelulaitoksiin sijoitettujen lasten määrät:\n\n2024 Kiireellinen sijoitus Avohuollon sijoitus\n\npäivystysperhe (25.11.) 108 18\n\nostopalvelulaitos (26.11.) 49 22\n\n2025\n\npäivystysperhe (30.11.) 92 28\n\nostopalvelulaitos (30.11.) 74* 14*\n\n*asiakasohjaukseen varmennetut toteutuneet sijoitukset\n\nLastensuojelun sijaishuollon yksikkö pilotoi varallaolokorvauksen käyttöä 1.1.2026 - 31.12.2026. Mikäli pilotin tavoitteet saavutetaan, toiminta on tarkoitus vakinaistaa. Pilotti toteutetaan sijaishuollon yksikön resurssilla ja lapsiperheiden erityispalvelujen talousarviomäärärahalla.\n\nVarallaolokorvausta maksetaan samanaikaisesti arviolta 5-15 perheelle, jotka ovat aktiivisessa valmiudessa vastaanottamaan sijoituksen ympärivuorokautisesti. Etusijalla ovat perheet, joilla on valmius ottaa sijoitukseen eri ikäisiä ja myös vanhempia lapsia. Käytännössä varalla olevia perheitä on yhtäaikaisesti arviolta 5-10 kpl.\n\nVarallaolokorvauksen määräksi ehdotetaan 44 €/vrk 0-12-vuotiaan lapsen sijoituksen ottaville perheille ja 57 €/vrk 13-17-vuotiaan lapsen sijoitukseen ottaville perheille. Käytännössä varallaolon kustannus tulee olemaan noin 100 €/vuosi.\n\nVarallaolokorvauksen piirissä oleville perhehoitajille järjestetään työnohjausta ryhmämuotoisesti. Työnohjauskustannus on max. 10 000 €/vuosi."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön (aluevaltuusto 20.5.2025) 43 §:n mukaan lautakunta hyväksyy tulosalueen palvelujen palvelukuvaukset, palvelutason ja palvelujen laatukriteerit sekä muut vastaavat palvelujen ohjausasiakirjat. Lastensuojelun varallaolokorvaus koskee vain sote-palvelujen tulosaluetta, joten sote-palvelulautakunta on hallintosäännön 43 §:n mukaisesti toimivaltainen tekemään asiassa päätöksen.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää hyväksyä edellä kuvatun pilotoinnin käynnistämisen vuodelle 2026 sekä vahvistaa lastensuojelun lyhytaikaisen perhehoidon varallaolokorvaukseksi vuodelle 2026\n\n44 €/vrk 0-12-vuotiaan lapsen sijoitukseen ottavalle perheelle\n\n57 €/vrk 13-17-vuotiaan lapsen sijoitukseen ottavalle perheelle"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "165",
+   "title": "Katkaisu- ja selviämishoitoyksikköjen sairaansijojen vähentäminen ja yksiköiden K1 ja K2 yhdistäminen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271760",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271760",
+   "diary_number": "VARHA/29888/06.00.00/2025",
+   "preparer": "Tommi Väyrynen, päihde- ja mielenterveyspalveluiden johtaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29888/06.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Tommi Väyrynen, päihde- ja mielenterveyspalveluiden johtaja"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Mielenterveys- ja päihdepalveluiden palvelualueelle perustettiin 3.2.2025 Katkaisu- ja selviämishoitoyksikkö K1 ja 3.3.2025 Katkaisu- ja selviämishoitoyksikkö K2. Näiden laitosyksiköiden perustaminen oli osa aluevaltuuston talousarvion yhteydessä päättämää strategista hanketta 2 sekä laitoshoidon kustannusten alenemiseen tähtäävää tuottavuus- ja taloudellisuusohjelmaa. Sote-palvelulautakunta päätti yksiköiden perustamisesta 29.1.2025/ §9. Laitoskatkaisuhoito ja selviämishoito olivat Varhan alueella vielä tammikuussa 2025 täysin ostopalveluiden varassa. Oman palvelutuotannon käynnistämisen tavoitteena oli palvelustrategian mukaisesti tuottaa pääosin itse laitoskatkaisuhoito ja selviämishoito sekä saavuttaa samalla tuottavuus- ja taloudellisuusohjelman mukaisesti säästöjä. Oman palvelutuotannon puuttuminen oli lisäksi ongelmallista sosiaali- ja terveydenhuollon järjestämisestä annetun lain 8§:n näkökulmasta.\n\nYksityisten palvelutuottajien antamien katkaisu- ja selviämishoidon vuoden 2023 tuotantolukujen perusteella Mielenterveys- ja päihdepalveluiden palvelualueelle päätettiin perustaa kaksi Katkaisu- ja selviämishoitoyksikköä (K1 ja K2) siten, että yksikössä K1 on 2 selviämishoidon paikkaan ja 14 sairaansijaa laitoskatkaisuhoitoa ja yksikössä K2 16 sairaansijaan laitoskatkaisuhoitoa. Käytännössä toimintavuoden aikana selviämishoidon paikkoja on ollut yksikössä K1 joustavasti käytössä 2 - 4 ja vastaavasti laitoskatkaisuhoidon paikkoja 12 - 14. Vuoden 2025 tuotantosuunnitelma laadittiin olettaen laitoskatkaisuhoidon kotiuttamisen yhteydessä tehdyn hoitoon pääsyn kriteerien tarkistamisen (sisältäen mm. avokatkaisuhoidon lisääntymisen, hoidon tarpeen arviointi ja lääkärin hoitosuunnitelma laitoskatkaisuhoidosta) tuovan 12 % vähenemän hoitopäiviin vuoden 2023 ostopalveluiden toteumaan verrattuna. Hoitopäivien tuotantotarpeeksi koko vuodelle arvioitiin 13 300 hoitopäivää, josta oman palvelutuotannon osuudeksi arvioitiin 10100 hoitopäivää (hpv) ja ostopalveluiden osuudeksi 3200 hpv. Selviämishoidon tuotantosuunnitelmassa lähdettiin siitä, että sitä tuotetaan yhtä paljon kuin vuonna 2023. Oman tuotannon osuudeksi suunniteltiin 600 selviämishoitojaksoa ja ostopalveluiden osuudeksi 550 jaksoa.\n\nPalvelutuotanto ja hoitoonpääsy vuonna 2025\n\nKatkaisu- ja selviämishoitoyksiköt K1 ja K2 ovat tuottaneet ajalla 1.2. - 30.11.25 yhteensä 6753 hpv laitoskatkaisuhoitoa ja selviämisasemahoitoa. Näiden kahden erottaminen toisistaan ei ole ollut mahdollista vuonna 2025 käytössä olevasta kirjaamis- ja tilastointitavasta johtuen. Ostopalveluita on hankittu samalla ajalla 574 hpv (sisältäen selviämishoidon ostot). Huhtikuun 2025 jälkeen ostopalveluita ei ole ollut tarvetta ostaa käytännössä ollenkaan; hoitojaksoja on ostettu vain kolmelle eri potilaalle erityisistä syistä. Hoitoonpääsy on toteutunut hyvin siten, että kiireelliseen laitoskatkaisuhoitoon on koko ajan päässyt päivystyksellisesti ja kiireettömään hoitoon pääosin 3 vrk sisällä tarpeen toteamisesta, ellei potilaan tarpeista ole muuta johtunut. Oman palvelutuotannon kuormitusaste ilmenee oheisesta kuviosta. Se oli korkeimmillaan helmikuussa, jolloin toiminnassa oli vain yksikkö K1, ja matalimmillaan maaliskuussa, jolloin yksikkö K2 avautui.\n\nAjalla 1.2. - 30.11.25 olisi laskennallisesti pitänyt toteutua 83 % koko vuoden palvelutuotannosta eli laitoskatkaisuhoito ja selviämishoito yhteenlaskettuna 11 994 hpv tuotantosuunnitelman mukaan. Toteuma (oma ja ostopalvelut yhteensä) on kuitenkin vain 7327 hpv, mikä tarkoittaa 61,1 %:n toteumaa suhteessa tuotantosuunnitelmaan. Ottaen huomioon matalan toteumaprosentin sekä ostopalveluiden tarpeen loppumisen lähes tyystin on ilmeistä, että Mielenterveys- ja päihdepalveluiden oma palvelutuotanto laitoskatkaisuhoidon ja selviämishoidon osalta on ylimitoitettua.\n\nMielenterveys- ja päihdepalveluiden palvelualueella hoitoonpääsy avohoidon palveluihin ei ole toteutunut vuonna 2025 aluevaltuuston päätösten mukaan. 14 vrk:ssa hoitoon pääsi OVK3:n mukaan syyskuussa 2025 vain 70 % potilaista mielenterveyshoidossa. Päihde- ja riippuvuushoidon avohoidon osalta vastaava luku oli 86 %. Mielenterveys- ja päihdepalveluiden palvelualueen tehtävänä on palvelustrategian mukaisesti vähentää tarvetta kalliimmille palveluille eli psykiatriselle erikoissairaanhoidolle ja mielenterveys- ja päihdekuntoutujien asumispalveluille. Edellä mainittuihin tavoitteisiin pääseminen ja hoitoonpääsyn toteutuminen tavoitteiden mukaan edellyttää avohoidon mielenterveys- ja päihdeyksiköiden vahvistamista erityisesti Turussa, jossa asumispalveluiden ostopalvelut ja psykiatrisen erikoissairaanhoidon tarve ja jonot ovat olleet suurimmat. Mielenterveys- ja päihdepalveluiden palvelualueella on tunnistettu lisäksi tarve päihde- ja riippuvuushoidon osalta käynnistää matalan kynnyksen vastaanottotoimintaa, joka helpottaa hoitoon pääsyä haavoittuvassa asemassa oleville henkilöille.\n\nPalvelutuotantosuunnitelma laitoskatkaisuhoidolle ja selviämishoidolle vuodeksi 2026\n\nVuoden 2026 tuotantosuunnitelmaa tehtäessä on lähdetty siitä, että laitoskatkaisuhoidon tarve lisääntyy noin 10 % kuluvaan vuoteen verrattuna siten, että laitoskatkaisuhoitoa tuotetaan yhteensä 8670 hpv, josta omana tuotantona 6570 hpv ja ostopalveluna 2100 hpv. Tämän lisäksi selviämishoitoa tuotetaan omana tuotantona 650 jaksoa. Oman palvelutuotannon täydentäminen ostopalveluilla on tarkoituksenmukaista, koska sen avulla pystytään tasaamaan hoitoonpääsyä kysyntähuippuina ja turvaamaan kiireettömään laitoskatkaisuhoitoon pääsy. Potilaiden hoitopolkuja pystytään myös sujuvoittamaan ostamalla laitoskatkaisuhoitoa sellaisille potilaille, jotka jatkavat suunnitelmallisesti laitoskatkaisuhoidon jälkeen laitosmuotoisessa päihdekuntoutuksessa samassa yksikössä. Kahden osaston mallilla jatkaminen aiempaa pienemmällä sairaansijalla johtaisi myös hoitopäiväkohtaisten tuotantokustannusten selvään kasvuun.\n\nKatkaisu- ja selviämishoitoyksikköjen esitetyt muutokset\n\nVuodeksi 2026 suunniteltu oma palvelutuotanto edellyttää 20 sairaansijaa katkaisuhoitoa ja 2 paikkaa selviämishoitoa varten, mikä on 10 paikkaa vähemmän laitoskatkaisuhoitoa ja selviämishoitoa kuin nykyään. Tämänsuuruinen sairaansijojen vähennys mahdollistaa yksiköiden K1 ja K2 toiminnan yhdistämisen yhdeksi osastoksi nykyisen Katkaisu- ja selviämishoitoyksikön K1 tiloihin siten, että yksikön yläkerrassa sijaitseviin nykyisiin yksikön K2 tiloihin sijoitetaan lisäksi ryhmähuoneita ja tiettyjen asiantuntijoiden (osastonlääkäri, sosiaaliohjaaja), esihenkilöiden (osastonhoitaja, ylilääkäri) ja sihteerin työhuoneet. Potilas- ja työturvallisuuden näkökulmasta tämä on perusteltua, koska yksiköissä tarvitaan henkilöstöä kolmessa vuorossa ja riittävän henkilöstön takaaminen kaikkiin vuoroihin nykyisellä mitoituksella (0,8 sote-ammattilaista / potilas) olisi hyvin hankalaa, jos vähennyksen jälkeen jäljelle jäisi kaksi erillistä yksikköä. Vapautuviin Katkaisu- ja selviämishoitoyksikkö K2:n tiloihin sijoitettaisiin lisäksi matalan kynnyksen päihdevastaanotto, mistä lautakunnalle on tässä kokouksessa oma päätösehdotus (§ 166). Kolmanneksi vapautuviin tiloihin siirtyisi Intensiivisen avopäihdekuntoutuksen yksikkö K4. Keskitetyt päihde- ja riippuvuuspalvelujen tilatarve näin ollen pienenisi nykyiseen nähden.\n\nHenkilöstövaikutukset\n\nLaskennallinen hoitohenkilöstön tarve 22-paikkaisella uudella Katkaisu- ja selviämishoitoyksikölle on em. mitoituksen (0,8 hoitajaa/potilas) mukaan laskettuna 18 työntekijää. Yksiköissä K1 ja K2 työskentelee nyt yhteensä 24 hoitajaa ja lisäksi varahenkilöstönä 4 hoitajaa. Yksiköissä K1 ja K2 on työskennellyt lisäksi kaksi työikäisten sosiaalipalveluiden henkilökuntaan kuuluvaa sosiaaliohjaajaa. Toisen sosiaaliohjaan työpanos on suunnitellusti siirtymässä toisaalle. Vuonna 2025 sosiaaliohjaajien työpanos on laskettu osaksi osastojen henkilöstömitoitusta. Tästä on kuitenkin tarpeen luopua, koska katkaisu- ja selviämishoitoyksiköt eivät ole ns. sote-yhteisiä yksiköitä ja koska sosiaaliohjaajien määrä yksiköissä on vähenemässä.\n\nKatkaisu- ja selviämishoitoyksiköiden K1 ja K2 yhdistämisen myötä tarjoutuisi mahdollisuus siirtää Mielenterveys- ja päihdepalveluiden palvelualueella henkilöstöä laitoshoidosta avohoitoon, mikä edistäisi hoitoon pääsyn toteutumista avohoidossa ja edistäisi myös hoidon porrastuksen ja tehtäväjaon kehittymistä toivottuun suuntaan niin psykiatrisen erikoissairaanhoidon kuin myös työikäisten sosiaalipalveluiden kanssa. Osana Sote-palveluiden tulosalueen 20.10. - 1.12.2025 käytyjä yhteistoimintamenettelyjä käsiteltiin sairaansijojen vähentämistä ja yhden sairaanhoitajan ja kolmen lähihoitajan työpanoksen siirtymistä Mielenterveys- ja päihdepalveluissa avohoitoon Turun palveluyksikköön. Yhdistyneen katkaisu- ja selviämishoitoyksikön henkilöstömitoitus jätettäisiin yli tavoitteena olevan 0,8 hoitajaa/potilas, koska osaston henkilöstöä käytettäisiin jatkossa matalan kynnyksen päihdevastaanoton perustamiseen lautakunnalle erikseen esitettävällä tavalla. Asiaa on käsitelty yhdessä henkilöstön kanssa 8.12.25 pidetyssä ylimääräisessä työpaikkakokouksessa.\n\nVaikutukset potilaille\n\nVerrattuna vuoteen 2025 aiempaa suurempi osa potilaista ohjautuisi muutoksen jälkeen laitoskatkaisuhoitoon ostopalveluihin. Kuitenkin verrattuna vuoteen 2024 aiempaa suurempi osa potilaista saa laitoskatkaisuhoidon Varhan omista palveluista. Terveydenhuoltolain 50 §:n 1. momentin mukainen kiireellinen laitoskatkaisuhoito toteutettaisiin jatkossakin ensisijaisesti omassa yksikössä. Kiireettömän hoidon osalta ostopalveluita käytettäisiin täydentämään omaa palvelutuotantoa talousarviovalmistelussa päätetyn tavoitteen toteutumiseksi sekä sujuvoittamaan potilaiden hoitoketjuja siten, että laitoskatkaisuhoito ja laitosmuotoinen päihdekuntoutus ostettaisiin mahdollisuuksien mukaan samasta paikasta. Tällä hetkellä Varsinais-Suomen alueella ei ole yksityisiä laitoskatkaisuhoidon palvelutuottajia. Lähimmät palvelutuottajat ovat tällä hetkellä naapurihyvinvointialueilla Siuntiossa ja Espoossa. Potilaiden näkökulmasta matkustusaika ja mahdollisesti matkakustannukset (potilailla on oikeus Kelan matkakorvauksiin) ostopalveluihin siis kasvavat, minkä takia onkin tärkeää kohdentaa ostopalveluita niille potilaille, jotka joka tapauksessa olisivat lähdössä laitosmuotoiseen päihdekuntoutukseen ostopalveluihin Varhan ulkopuolelle."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön 43 § mukaan sote-palvelulautakunta päättää alaisensa organisaation palvelutuotannon toimipaikoista tai niissä tuotettavien palveluiden merkittävistä muutoksista noudattaen aluevaltuuston palvelustrategiassa hyväksymiä palveluverkkoa koskevia periaatteita.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää, että\n\nKatkaisu- ja selviämishoitoyksiköt K1 ja K2 yhdistyvät 16.2.2026 alkaen tai mahdollisimman pian tämän jälkeen\n\nyhdistynyt Katkaisu- ja selviämishoitoyksikkö sijoittuu nykyisen yksikkö K1:n tiloihin siten, että yksikkö saa käyttöönsä tiloja myös nykyisen yksikön K2 tiloista\n\nyhdistyneessä yksikössä K1 on 20 sairaansijaa laitoskatkaisuhoitoon ja 2 paikkaa selviämishoitoon."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "166",
+   "title": "Matalan kynnyksen päihdevastaanoton perustaminen Turkuun",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271762",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271762",
+   "diary_number": "VARHA/29889/06.00.00/2025",
+   "preparer": "Tommi Väyrynen, päihde- ja mielenterveyspalveluiden johtaja; Minna Mild, päihde- ja mielenterveyspalveluiden päällikkö; Tuuli Kormano, päihdepalveluiden ylilääkäri",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29889/06.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Tommi Väyrynen, päihde- ja mielenterveyspalveluiden johtaja\n\nMinna Mild, päihde- ja mielenterveyspalveluiden päällikkö\n\nTuuli Kormano, päihdepalveluiden ylilääkäri"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Perustelut uudelle toiminnalle\n\nTerveydenhuoltolain 28 §:n 1. momentin mukaan päihde- ja riippuvuushoitoon ja riippuvuushoitoon kuuluu päihdehäiriöiden ja muiden riippuvuushäiriöiden ehkäiseminen, tutkimus, hoito ja kuntoutus ja 2. momentin mukaan tämä hoito tulee järjestää monimuotoisina palveluina. Samaisen pykälän 4. momentin mukaan päihde- ja riippuvuushoito on suunniteltava ja toteutettava siten, että se muodostaa toimivan kokonaisuuden muun sosiaali- ja terveydenhuollon kanssa. Terveydenhuoltolain 28 §:n nykyinen muotoilu perustuu hallituksen esitykseen HE 197/2022, jossa pykälän perusteluissa määritellään monimuotoiset palvelut seuraavasti: \"Monimuotoisilla palveluilla tarkoitettaisiin avosairaanhoidon ja laitoshoidon lisäksi esimerkiksi potilaan kotiin ja arkiympäristöihin vietäviä terveydenhuollon palveluja, kuten kotiin vietävää vieroitustilan hoitoa. Täydennys korostaisi tavanomaisimpien palvelumuotojen lisäksi sellaisia, joilla voidaan tavoittaa muuten vaikeasti tavoitettavia potilasryhmiä.\"\n\nVarsinais-Suomen hyvinvointialueella (Varha) perusterveydenhuollon päihde- ja riippuvuushoidon aikuisille järjestää Mielenterveys- ja päihdepalveluiden palvelualue. Koska kyse on perusterveydenhuollon palvelusta, hoitoon tullaan lakisääteisen hoidon tarpeen arvioinnin perusteella (terveydenhuoltolaki 51 §). Vuosien 2024-2025 aikana päihde- ja riippuvuushoidossa on tapahtunut merkittäviä muutoksia palveluiden tuotantotavassa siten, että aluevaltuuston hyväksymän palvelustrategian mukaisesti palvelut tuotetaan nyt ensisijaisesti itse ja omaa tuotantoa täydennetään ostopalveluin. Varhan alueella on kattava 17 mielenterveys- ja päihdeyksiköin verkko, joka tuottaa päihde- ja riippuvuushoidon avohoitopalveluita. Varhassa on lisäksi omat osastoyksiköt katkaisu- ja selviämishoidolle ja laitosmuotoiselle päihdekuntoutukselle. Keskistettynä palveluna on tämän lisäksi tarjolla intensiivistä avopäihdekuntoutusta.\n\nSelvyyden vuoksi on syytä todeta, että osana haittoja vähentävää toimintaa matalalla kynnyksellä järjestettävä suonenesisäisesti huumausaineita käyttävien terveysneuvonta on eri asia kuin matalalla kynnyksellä tarjottava päihdehoito, jonka fokus on infektioiden torjunnan ja haittojen vähentämisen sijaan päihde- ja riippuvuushoitoon kiinnittymisen tukemisessa ja sen tarjoamisessa matalalla kynnyksellä.\n\nHoitoonpääsy päihde- ja riippuvuusongelmissa avohoitoon on ollut hyvällä tasolla siten, että 14 vrk:ssa hoitoon on vuonna päässyt noin 85 % potilaista. Kiireelliseen vieroitushoitoon potilaat ovat päässeet päivystyksellisesti ja kiireettömäänkin vieroitushoitoon muutamassa päivässä. Laitoskuntoutukseen pääsy on toteutunut hoitotakuun puitteissa. Kuitenkin yhteistyössä työikäisten sosiaalipalveluiden kanssa on todettu, että sosiaalihuollon palveluissa on asiakkaita, joilla on vaikeuksia päästä päihde- ja riippuvuushoitoon yleisen hoidon tarpeen arvioinnin kautta tai joilla on vaikeuksia kiinnittyä ajanvarauksiin perustuvaan hoitoon vaikean riippuvuussairauden vuoksi. Näitä ongelmia on pyritty ratkaisemaan Varhassa kehitetyn sote-työpari mallin avulla, mutta edelleen Mielenterveys- ja päihdepalveluiden palvelualueella on tunnistettu tarve mahdollistaa päihde- ja riippuvuushoitoon hakeutuminen ilman erillistä ajanvarausta, jotta Terveydenhuoltolain 28 §:n 4. momentin mukainen monimuotoinen hoito toteutuisi siten, että vaikeasti tavoitettavien potilasryhmien hoitoon pääsy mahdollistuisi. Tämä on tärkeää, koska sosiaalihuollon palveluiden kanssa yhteensovitetulla ja oikea-aikaisella päihde- ja riippuvuushoidolla pystytään myös vähentämään raskaampien ja kalliimpien sosiaalihuollon palveluiden tarvetta.\n\nAluevaltuusto on 3.12.2025 vuoden 2026 talousarvion käsittelyn yhteydessä hyväksynyt Strategisen hankkeen 2 osaprojektit sekä niiden sisällöt ja tavoitteet. Tässä yhteydessä yhdeksi tavoitteeksi on päätetty matalan kynnyksen päihdevastaanottotoiminnan käynnistyminen.\n\nToiminnan kuvaus ja tilat\n\nMatalan kynnyksen päihdevastaanoton varsinaiset tilat sijoittuisivat Mäntymäen sairaala-alueella Taloon 4 Katkaisu- ja selviämishoitoyksiköltä K2 vapautuvaan tilaan. Yksikölle kaavailluissa tiloissa on neljä kahdenkeskisiin tapaamisiin ja potilaiden tutkimiseen soveltuvaa huonetta, yksi odotustilaksi soveltuva isompi huone sekä käytävä- ja wc-tilat. Tilaan on erillinen sisäänkäynti ja se on muusta yksikön K2 tilasta suljetuin ovin eriytetty.\n\nMatalan kynnyksen päihdevastaanoton hoitajat jalkautuisivat arkipäivisin aamupäivällä samalla alueella sijaitsevaan Monipalvelukeskus Toivoon, jossa he käyvät tarpeen mukaan tilapäismajoituksessa, päiväkeskuksessa ja Terveysneuvontapiste Millissä. Jalkautumisen avulla pyritään tavoittamaan ja saamaan päihde- ja riippuvuushoidon piiriin sellaisia päihde- ja riippuvuusongelmista kärsiviä henkilöitä, jotka asioivat Toivossa eivätkä ole kyenneet hakeutumaan tavanomaisien reittien kautta hoitoon. Matalan kynnyksen päihdevastaanoton henkilöstö työskentelisi sote-työparimallin mukaisella työotteella Toivossa työskentelevien sosiaalihuollon työntekijöiden kanssa.\n\nVarsinainen matalan kynnyksen päihdevastaanotto toteutuisi arkipäivinä iltapäivisin (klo 12-15). Tuolloin matalan kynnyksen vastaanotolla työskentelee yksi sairaanhoitaja ja yksi lähihoitaja. Hoitohenkilöstön on suunniteltu olevan osa yhdistyneen katkaisu- ja selviämishoitoyksikön henkilöstöä, jotta yksiköstä ei tulisi henkilöstöltään liian pientä ja toiminnasta näin ollen liian haavoittuvaista. Tämän lisäksi paikalla olisi mahdollisuuksien mukaan päivittäin kokemusasiantuntija, jolla on oma toipumiskokemus ja joka tähän perustuen pystyy keskustelemaan potilaiden kanssa heidän mahdollisista esteistään hoidolle. Sosiaaliohjaajan työpanoksen saamisesta matalan kynnyksen päihdevastaanotolle sovitaan jatkossa yhdessä sosiaalipalveluiden kanssa. Matalan kynnyksen päihdevastaanotolle tulevat potilaat voivat asioida, joko pelkästään terveydenhuollon ammattihenkilön tai kokemusasiantuntijan vastaanotolla tai yksilöllisen tarpeen mukaan yhteisvastaanotolla. Matalan kynnyksen päihdevastaanotolla tehtäisiin hoidon tarpeen arviointia, kartoitetaan potilaiden hoidon ja palveluiden tarpeita, työskennellään muutosmotivaation syntymiseksi, tehdään verkostoyhteistyötä sosiaalipalveluiden ja muiden terveydenhuollon palveluiden kanssa, tarjotaan soveltuvia päihde- ja riippuvuushoidon interventioita ja tehdään korvaushoidon arvioita sekä muita hoitosuunnitelmia. Matalan kynnyksen päihdevastaanoton henkilöstö ohjaisi saattaen vaihtaen -periaatteella potilaita tarvittaessa jatkohoitoon soveltuvaan päihde- ja riippuvuushoidon yksikköön. Mielenterveys- ja päihdepalveluiden päihdelääkärit tukisivat matalan kynnyksen päihdevastaanoton hoitohenkilöstöä em. tehtävissä. Tarvittaessa yksilöllisen tarpeen mukaan myös muuta mielenterveys- ja päihdepalveluiden henkilöstöä voitaisiin kutsua tapaamaan potilaita matalan kynnyksen vastaanotolle.\n\nVaikutukset asiakkaille\n\nMatalan kynnyksen päihdevastaanotto helpottaisi erityisesti haavoittuvassa asemassa olevien päihde- ja riippuvuusongelmista kärsivien mahdollisuuksia päästä päihde- ja riippuvuushoitoon, kun hoitoon pääsy mahdollistuu ilman ajanvarausta ja edeltävää hoidon tarpeen arviointia. Matalan kynnyksen päihdevastaanoton suunniteltu sijainti Turussa Mäntymäen sairaala-alueella tukee toiminta-ajatusta, koska alueella sijaitsee myös useita muita päihde- ja riippuvuushoitoa, terveysneuvontaa ja päihde- ja riippuvuustyön sosiaalipalveluita toteuttavia yksiköitä, kuten Terveysneuvontapiste Milli, Etapin tilapäismajoitus ja päiväkeskus, tuettu asuminen, Mäntymäen mielenterveys- ja päihdeyksikön päihde- ja riippuvuustiimi sekä keskitetyt päihdehoitoyksiköt. Alueella sijaitsee myös Mäntymäen pääterveysasema. Sijainti Mäntymäessä helpottaa sosiaalihuollon palveluissa ja pääterveysasemalla asioivien hakeutumista matalalla kynnyksellä päihdehoitoon.\n\nVaikutukset henkilöstölle\n\nMatalan kynnyksen päihdevastaanotolla tarvitaan 1 sairaanhoitajan ja 1 lähihoitajan työpanos arkipäivinä yhdessä vuorossa. Päihdelääkärin konsultaatiotuki järjestyy palvelualueen sisältä. Matalan kynnyksen päihdevastaanoton hoitohenkilöstö tulisi Turussa Katkaisu- ja selviämishoitoyksikkö K1:ltä, jonka henkilöstömitoituksessa tämä toiminta on huomioitu ylimääräisenä mitoituksena. Muutosta on käsitelty Sote-palveluiden tulosaluetta koskevissa yhteistoimintaneuvotteluissa 20.10. - 1.12.25. Koska matalan kynnyksen päihdevastaanotossa kyse on pienestä yksiköstä, jolla on pieni henkilöstö, on toimintavarmuuden turvaamiseksi tarkoituksenmukaista ottaa henkilöstö toimintaan isommasta yksiköstä, jossa on yllättävien poissaolojen sattuessa työjärjestelyin mahdollista turvata vastaanoton toiminta. Käytännössä osaston työvuorosuunnittelussa osalle sairaanhoitajista ja lähihoitajista suunniteltaisiin siis työvuoroja matalan kynnyksen päihdevastaanotolla työskentelyyn. Vastaanoton sijainti Mäntymäen sairaala-alueella mahdollistaa myös jalkautumisen Monipalvelukeskus Toivoon sekä sujuvan jatkohoitoon ohjaamisen saattaen vaihtaen -periaatteella. Sijoittuminen samaan taloon psykiatrian vuodeosastojen ja keskitettyjen päihdehoidon yksiköiden kanssa parantaa henkilöstön työturvallisuutta. Asiaa on lisäksi käsitelty Mielenterveys- ja päihdepalveluiden palvelualueen keskitettyjen palveluiden henkilöstön kanssa 8.12.2025 pidetyssä ylimääräisessä työpaikkakokouksessa.\n\nTaloudelliset vaikutukset\n\nUuden yksikön perustamiselle ei ole merkittäviä kustannuksia lisääviä vaikutuksia, koska esitetyssä muodossa toiminta sijoittuisi Mielenterveys- ja päihdepalveluiden nykyisin käyttämiin tiloihin ja henkilökunta olisi nykyistä henkilökuntaa. Uuden yksikön kalustaminen saattaa edellyttää vähäisiä hankintoja. Kokemusasiantuntijoiden palkkiot ja matkakulut aiheuttavat lisäkustannuksia arviolta noin 20 000 euroa, jotka sisällytetään palvelualueen käyttösuunnitelmaan."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön 43 § mukaan sote-palvelulautakunta päättää alaisensa organisaation palvelutuotannon toimipaikoista tai niissä tuotettavien palveluiden merkittävistä muutoksista noudattaen aluevaltuuston palvelustrategiassa hyväksymiä palveluverkkoa koskevia periaatteita.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää perustaa Matalan kynnyksen päihdevastaanoton Turkuun 16.2.2026 alkaen tai viimeistään 1.4.2026 alkaen Mäntymäen sairaala-alueelle taloon 4."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "167",
+   "title": "Turun Työikäisten monialaisen palvelupaikan mukaisten toimintojen siirtyminen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271764",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271764",
+   "diary_number": "VARHA/29993/05.00.00/2025",
+   "preparer": "Tilapalvelupäällikkö Hanna Kuiko; Työllistymistä edistävien palvelujen päällikkö Irina Lindroos; Aikuisten sosiaalipalvelujen päällikkö Salla Salmenniemi; Avoterveydenhuollon ylihoitaja Maija Kaapo",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29993/05.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Tilapalvelupäällikkö Hanna Kuiko\n\nTyöllistymistä edistävien palvelujen päällikkö Irina Lindroos\n\nAikuisten sosiaalipalvelujen päällikkö Salla Salmenniemi\n\nAvoterveydenhuollon ylihoitaja Maija Kaapo"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Työllistymistä edistävän monialaisen tuen yhteistoimintamalli (suomenkielinen lyhenne TYM) on lakisääteinen yhteistoimintamalli, jossa työvoimaviranomainen, hyvinvointialue ja Kansaneläkelaitos yhdessä arvioivat työttömän palvelutarpeen ja suunnittelevat hänelle tarkoituksenmukaiset palvelukokonaisuudet.\n\nPalvelujen yhteensovittaminen on tarpeen silloin, kun työttömän työllistymisvaikeudet eivät johdu yksinomaan avointen työpaikkojen tai ammatillisen osaamisen puutteista, vaan työttömällä on lisäksi sellaisia työllistymiseen vaikuttavia työ- tai toimintakyvyn rajoitteita tai elämänhallintaan liittyviä ongelmia, jotka eivät ratkea yksinomaan viranomaisten välisellä konsultaatiolla tai kahden viranomaisen välisessä yhteistyössä, vaan edellyttävät monialaista yhteistyötä. Toiminta koostuu kaupungin työvoimaviranomaisen, Kelan ja Varhan tarjoamista palveluista, joita ovat pääsääntöisesti työllistymistä edistävät palvelut, työikäisten peruspalvelut ja terveydenhuollon palvelut.\n\nVarha on käynyt neuvotteluja Turun kaupungin kanssa yhteisen monialaisen palvelupaikan perustamisesta. Sote-palvelulautakunta on 23.10.2024 § 106 hyväksynyt työikäisten monialaisen palvelupaikan toiminnallisen suunnitelman.\n\nSote-palvelulautakunta päätti työllistymistä edistävien palvelujen viranhaltijoiden ja Turun kuntouttavan työtoimipisteen väliaikaisista tiloista 19.11.2025 § 148 Mäntyrinteen Virvoituksentien väliaikaiseksi tarkoitetun toimipisteen loppuessa 31.12.2025.\n\nPalveluverkkosuunnitelma\n\nAluehallitus on 10.9.2024 hyväksynyt palveluverkkosuunnitelman, jonka mukaisesti Turussa on työllistymistä edistävien palvelujen ja terveyspalvelujen toimipisteet. Sote-palvelulautakunta on 30.10.2025 § 110 päättänyt merkitä aluehallituksen päätöksen palveluverkkosuunnitelmasta tiedoksi ja päättänyt huomioida sen omissa toimipaikkoja koskevissa päätöksissään. Palveluverkkosuunnitelman mukaisesti Turussa on työllistymistä edistäviä palveluita ja terveyspalveluita.\n\nSote-palvelulautakunta on 23.10.2024 § 106 hyväksynyt työikäisten monialaisen palvelupaikan toiminnallisen suunnitelman. Monialaisen palvelupaikan tarkoituksena on, että työllistymistä edistävän monialaisen tuen yhteistoimintamallin (TYM) mukaista toimintaa toteutetaan Turun kaupungin työvoimaviranomaisen kanssa sellaisissa yhteisissä tiloissa, joissa mahdollistuu myös työikäisten peruspalvelujen sosiaalityöntekijöiden jalkautuminen, työttömien terveystarkastusten toteuttaminen ja Kelan jalkautuminen. Lisäksi osana palvelukokonaisuutta samoihin tiloihin on suunniteltu kuntouttavan työtoiminnan ja sosiaaliseen kuntoutuksen järjestämiseen tarvittavat tilat. Toiminnallisen suunnitelman tilaohjelman mukaisesti on käynnistetty uusien vuokratilojen kartoitus Turussa yhteistoiminnassa Turun kaupungin kanssa.\n\nToimipisteen ja toiminnan nykykuvaus\n\nTyöllistymistä edistävien palvelujen työntekijöiden väliaikaiset tilat ovat olleet Mäntyrinteen vanhuskeskuksessa osoitteessa Virvoituksentie 5. Näissä tiloissa ei kuitenkaan ole voitu tavata asiakkaita, eikä tehdä yhteistyötä muiden toimijoiden kanssa. Myös kuntouttava työtoiminta on toiminut väliaikaisesti Mäntyrinteen vanhuskeskuksen tiloissa. Työttömien terveyspalveluilla ei myöskään ole ollut pysyviä tiloja, vaan toiminta on järjestetty muista toimijoista erillään Mäntymäen sote-keskuksen tiloissa. Mäntymäen sote-keskus tarvitsee tilat omaan käyttöön.\n\nAluehallitus on 10.9.2024 hyväksynyt palveluverkkosuunnitelman, joka sisältää Mäntyrinteen vanhuskeskuksen vuokratiloista luopumisen. Mäntyrinteen vanhuskeskuksen vuokrasopimus päättyy 31.12.2025. Sote-palvelulautakunta päätti 19.11.2025 § 148 työllistymistä edistävien palvelujen väliaikaisistä tiloista, koska Turun kaupungin ei ollut vielä tehnyt päätöstä yhteisestä monialaisesta palvelupaikasta Varhan kanssa. Sote-palvelulautakunnan päätöksellä työllistymistä edistävien palvelujen viranhaltijatyö siirrettiin väliaikaisesti Eskelin kiinteistöön osoitteeseen Linnankatu 23, Turku, ja Turun kuntouttavan työtoiminnan toimipiste Kaarinaan osoitteeseen Mäkitupalaisenkuja 2. Nämä toimipistemuutokset ovat tarkoitettu väliaikaisiksi. Samassa pykälässä on päätetty, että kuntouttavan työtoiminnan Turun toimipiste siirretään osoitteeseen Linnankatu 50, 20100 Turku 1.2.2026 mennessä tai kun tila on käytettävissä remontin jälkeen.\n\nPerustelut toiminnan muutokselle ja palvelut jatkossa\n\nTurun kaupunki on päättänyt 19.11.2025 tilapalvelujohtajan päätöksellä 9346-2025 hyväksyä Varsinais-Suomen hyvinvointialueen esittämän monialaisen palvelupaikan toimitilojen käyttöoikeussopimuksen. Yhteisissä neuvotteluissa on sovittu, että Varha on tilojen päävuokralainen ja Turun kaupungin työllisyyspalveluilla on tiloihin käyttöoikeus.\n\nTyöllistymistä edistävät palvelujen viranhaltijoiden Turun toimipisteen ja työttömien terveyspalvelujen uusi toimitila yhteistyössä Turun kaupungin työllisyyspalvelujen kanssa esitetään vuokrattavaksi Kevan toimitilakiinteistöstä osoitteessa Linnankatu 50, Turku:\n\nToimitila A3 3.krs Linnankatu 50: 686 m2\n\nVuokra-aika: Vuokra-ajan alkamispäivä alustavasti 1.2.2026 riippuen vuokrasopimuksen allekirjoitusajankohdasta ja muutostöiden valmistumisesta.\n\nVuokrasopimus toistaiseksi voimassa olevana molemminpuolisella 6 kuukauden irtisanomisajalla. Ensimmäinen mahdollinen irtisanomispäivä 31.7.2027. Tilojen päävuokralainen on Varha, joka tekee sopimuksen vuokranantaja Kevan kanssa. Varha ja Turun kaupunki tekevät tilankäytöstä keskinäisen erillisen käyttöoikeussopimuksen samoilla ehdoilla kuin päävuokrasopimus.\n\nToimitilan vuokra:\n\nPerusvuokra 14 207 €/kk, neliövuokra 20,71 €. Määräaikainen lisävuokra 3.kerroksen muutostöistä (ajalle 1.2.2026-31.1.2028) 5576 €/kk, 133 824 €/vuosi. Muutostyön kustannusarvio lisätyövarauksineen 125 800 € + 6 % korko annuiteetti. Lopullinen lisävuokra on muutostöiden toteuman mukainen.\n\nVuokran määrä yhteensä toimitilasta (sisältäen investoinnin) 19 783 €/kk (237 396 €) ajalle 1.2.2026-31.1.2028), jonka jälkeen vuokra on 14 207 €/kk.\n\nTurun kaupungin osuus vuokrakuluista yhteensä; 8 637,43 €/kk.\n\nVaikutukset asiakkaille\n\nTyöllistymistä edistävien palvelujen viranhaltijatyön, työttömien terveystarkastuksen ja lääkärin vastaanoton, sosiaalisen kuntoutuksen ja kuntouttavan työtoiminnan toimintojen siirtäminen esitettyyn toimipisteeseen osoitteeseen Linnankatu 50, Turku pitää sisällään Turun monialaisesta palvelupaikasta tehdyn toiminnallisen suunnitelman tärkeimmät elementit. Alkuperäiseen suunnitelman mukaan tiloihin oli tarkoitus siirtää myös Turun työikäisten peruspalvelujen työntekijät (ent. Aikuissosiaalityö), mutta tilakatselmusten myötä kävi ilmi, ettei kustannustehokkaita toiminnallista suunnitelmaa vastaavia tiloja löydy Turusta hyvien kulkuyhteyksien päästä. Turun työikäisten peruspalvelujen työntekijöillä on tällä hetkellä hyvät ja riittävät tilat Eskelin kiinteistössä osoitteessa Linnankatu 23. Turun monialaisen palvelupaikan tilat osoitteessa Linnankatu 50 mahdollistavat kuitenkin työikäisten peruspalvelujen työntekijöiden jalkautumisen tarvittaessa.\n\nTerveyspalveluiden osalta vaikutukset potilaille ovat merkityksellisiä. Kun useat eri potilaan hoitoon liittyvät toimijat työskentelevät samoissa tiloissa, potilaat hyötyvät monin tavoin. Yhteinen toimintaympäristö nopeuttaa palvelujen saatavuutta, kun eri ammattilaiset ovat helposti tavoitettavissa ja voivat tarvittaessa konsultoida toisiaan saman käynnin aikana. Tämä parantaa hoidon jatkuvuutta ja vähentää potilaan tarvetta siirtyä paikasta toiseen. Monialainen yhteistyö tuo myös laajemman osaamisen potilaan käyttöön, mikä voi johtaa parempiin hoitoratkaisuihin.\n\nTyöllistymistä edistävän monialaisen tuen yhteistoimintamallin asiakkaiden palvelut keskittyisivät jatkossa samaan toimipisteeseen työllistymistä edistävien sosiaalipalvelujen viranhaltijatyön ja palvelutuotannon (ml. kuntouttava työtoiminta ja sosiaalinen kuntoutus), työttömien terveystarkastusten, lääkärin vastaanoton ja työvoimaviranomaisen ja hyvinvointialueen yhteisvastaanoton osalta. Nyt vuokrattavaksi esitettävät tilat nivovat yhteen työttömien työnhakijoiden keskeiset sosiaali- ja terveydenhuollon palvelut. Asiakkaiden asiointi helpottuu ja palveluprosessit sujuvoituvat, kun keskeiset palvelut pyritään järjestämään yhdessä toimipisteessä.\n\nVaikutukset henkilöstölle\n\nTyöllistymistä edistävien palvelujen viranhaltijat ovat toimineet epäsopivissa väistötiloissa keväästä 2023 lähtien. Uudet tilat ovat välttämättömät. Uuden toimitilan vaikutukset ovat ehdottoman positiiviset - myös henkilöstön työhyvinvoinnin näkökulmasta. Tämä on ilmennyt mm. sekä tiimin esihenkilön että työsuojelun kanssa käydyissä keskusteluissa. Mikäli uudet tilat toteutuvat yhteistyössä Turun kaupungin kanssa, sillä on suuri positiivinen vaikutus työntekijöiden työajankäyttöön siirtymien vähetessä, yhteistyön toimivuuteen ja yhteistyön kehittämismahdollisuuksiin sekä asiakasprosessien sujuvuuteen.\n\nTyöllistymistä edistävien palvelujen viranhaltijoiden ja Turun työttömien terveyspalvelujen toteuttaminen samoissa tiloissa lisää sosiaali- ja terveyspalvelujen yhteistyötä sekä ymmärrystä eri sektorien toiminnasta ja niiden vaikutuksista työttömän työnhakijan palveluprosessiin. Yhteiset tilat edistävät henkilöstön osaamisen kehittymistä. Turun työllistymistä edistävien palvelujen henkilöstö on ollut keväästä 2023 asti joko kokonaan ilman tiloja tai toimintaan huonosti soveltuvissa ja väliaikaiseksi tarkoitetuissa tiloissa. Henkilöstön toimipisteeksi osoitettiin 31.12.2025 asti alun alkaenkin väliaikaisiksi tarkoitetut tilat Mäntyrinteen tiloista Virvoituksentieltä. Tiloissa ei ole pystynyt tekemään lainkaan asiakasvastaanottoa, vaan henkilöstö on varannut työtiloja Eskelin kiinteistöstä ja lain velvoittama yhteistyö työvoimaviranomaisen kanssa monialaisten työllistymissuunnitelmien ja aktivointisuunnitelmien osalta on toteutettu Turun kaupungin tiloissa Yliopistonkadulla. Työllistymistä edistävien palvelujen viranhaltijat ovat siis olleet yli 2 vuotta ilman toimintaan ja työhön soveltuvia tarkoituksenmukaisia tiloja. Pysyvien tilojen saamisen vaikutukset henkilöstöön ovat erittäin positiiviset.\n\nTyöttömien terveyspalvelut on järjestetty aiemmin yhteisissä tiloissa työllisyyden kuntakokeilun ja sosiaalihuollon kanssa huhtikuuhun 2023 asti, jonka jälkeen terveyspisteen työntekijät ovat toimineet muista toimijoista erillään väistötiloissa Mäntymäessä. Tiloja kaivataan kipeästi Mäntymäen terveysaseman käyttöön. Välttämätöntä vaikuttavien ja sujuvien palvelujen tuottamiseksi on, että kaikki työllisyyden toimijat toimivat samoissa tiloissa, sillä asiakaskunta on samaa. Mikäli uudet tilat toteutuvat ja monialainen yhteistyö voi toteutua, lisää se merkittävästi sote-yhteistyön lisääntymistä. Terveyspalveluiden työntekijöille se tarkoittaa käytännössä tiedonsiirron helpottumista, mahdollisen päällekkäisen työn vähentymistä ja mahdollistaa nopean konsultoinnin arjen tilanteissa. Lisäksi työntekijät saavat tukea toisiltaan, mikä vahvistaa ammatillista osaamista ja lisää työn mielekkyyttä. Pysyvien tilojen saaminen lisää myös henkilöstön työssä viihtymistä ja työn pitovoimaa."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön 43 § mukaan sote-palvelulautakunta päättää alaisensa organisaation palvelutuotannon toimipaikoista tai niissä tuotettavien palveluiden merkittävistä muutoksista noudattaen aluevaltuuston palvelustrategiassa hyväksymiä palveluverkkoa koskevia periaatteita.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää palveluverkkosuunnitelman mukaisesti, että Turun työikäisten monialaisen palvelupaikan mukaiset toiminnot koskien työllistymistä edistävien palvelujen viranhaltijatyötä ja terveydenhoitoa koskien siirretään kevään 2026 aikana osoitteeseen Linnankatu 50, 20100 Turku."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "168",
+   "title": "Vammaisten asumispalvelut, asumisyksikkö Ruusurinteen lakkauttaminen Loimaan Alastarolla",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271766",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271766",
+   "diary_number": "VARHA/29891/05.00.00/2025",
+   "preparer": "Laura Loikkanen, vammaispalvelupäällikkö; Else Paju, palvelupäällikkö; Sari Hietala, vammaispalvelujen johtaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": "Maarit Koivisto ilmoitti olevansa esteellinen (yhteisöjääviys) ja poistui kokouksesta tämän pykälän käsittelyn ja päätöksenteon ajaksi.\n\nKokouksessa pidettiin tauko klo 18.50-18.53.\n\nVarajäsen Lotta Laaksonen saapui kokoukseen etänä tämän pykälän käsittelyn ja päätöksenteon ajaksi.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29891/05.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Laura Loikkanen, vammaispalvelupäällikkö\n\nElse Paju, palvelupäällikkö\n\nSari Hietala, vammaispalvelujen johtaja"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Palveluverkkosuunnitelma\n\nAluehallitus on 10.9.2024 hyväksynyt palveluverkkosuunnitelman, joka sisältää vammaisten asumispalvelut. Sote-palvelulautakunta on 30.10.2025 § 110 päättänyt merkitä aluehallituksen päätöksen palveluverkkosuunnitelmasta tiedoksi ja päättänyt huomioida sen omissa toimipaikkoja koskevissa päätöksissään.\n\nRuusurinteen asumispalveluyksikön lakkauttaminen ei ollut hyväksytyssä palveluverkkosuunnitelmassa, joten lakkautus ehdotetaan tehtäväksi toiminnallisten ja taloudellisten seikkojen vuoksi, kuitenkin palveluverkkosuunnitelman periaatteita noudattaen. Ruusurinteen lakkauttaminen on sisältynyt aluehallituksen hyväksymään tuottavuus- ja taloudellisuusohjelmaan vuodelle 2026, joka on osa aluevaltuuston 3.12.2025 (§ 121) hyväksymää talousarviota vuodelle 2026.\n\nLoimaalla on kolme vammaisten asumispalveluyksikköä, joista kaksi jatkaa toimintaansa. Palveluverkkosuunnitelman 2024-2026 mukaisesti vammaisten asumispalvelujen tavoitteena on kehittää uusia ympärivuorokautisen hoidon ja asumispalveluiden yksikköjä niin, että palveluiden laatu, turvallisuus ja kielelliset oikeudet voidaan turvata kustannustehokkaasti. Yksiköiden pääasiallinen tavoitekoko on 12-15 asukaspaikkaa. Toimipisteiden kielellisellä profiloinnilla varmistetaan, että asiakas löytää kulloinkin tarpeidensa mukaisen palvelun ja palvelupisteen.\n\nYksikön toiminnan kuvaus\n\nRuusurinne on 8-paikkainen yhteisöllisen asumisen yksikkö Loimaan Alastarolla. Yksikkö on ollut vajaatäytöllä koko Varhan toiminnan ajan, ja sitä ennen Loimaan kaupungin aikana. Vuoden 2025 alkupuolella asiakkaita on ollut viisi (5), joista kahdella (2) asiakkaalla on tullut tarve ympärivuorokautiseen hoitoon ikääntymisen tuoman toimintakyvyn laskun vuoksi. Asiakkaille on löytynyt sopiva asuinpaikka toisesta asumisyksiköstä. Lisäksi yksi (1) asiakas on muuttanut toiseen yksikköön. Edellä mainittujen muuttojen myötä, asiakkaita jäisi Ruusurinteen asumisyksikköön vain kaksi (2). Uusia asiakkaita ei ole löytynyt yksikköön.\n\nYksikön tilat on vuokrattu Loimaan kaupungilta. Tilat ovat vanhat ja asuinhuoneet eivät täytä nykyvaatimuksia, koska huoneissa ei ole asukkaille omia wc-/ pesutiloja. Yksikössä olohuone, keittiö ja wc sekä pesutilat ovat asukkaille yhteiset. Yksikön sijainti on melko syrjäinen. Loimaan keskustaan on noin 20 km matkaa.\n\nRuusurinteen vuokrasopimus kuuluu Tammi-Mirjakodin kanssa samaan sopimuspakettiin, josta parhaillaan on käynnissä sopimusneuvotteluja. Vuokrasopimukset ovat katkolla 2025 vuodenvaihteessa.\n\nRuusurinteen kanssa samassa pihapiirissä on Varhan kehitysvammaisten päivätoimintayksikkö (Alastaron työtupa), jonne Ruusurinteen yksi työntekijä on siirtynyt asiakkaiden mukana. Ikääntyviä asiakkaita on siirtynyt päivätoimintayksikköön työntekijän mukana, koska muutoin he olisivat jääneet yksin koko päiväksi yksikköön tai työntekijän olisi pitänyt jäädä kolmen asiakkaan kanssa yksikköön. Vanhuuseläkeikäisille ei päivätoimintaa järjestetä oman kodin ulkopuolella.\n\nRuusurinteessä asiakkailla on ollut aiemmin mahdollista hälyttää apua samassa pihapiirissä olevasta ikääntyneiden asumisyksiköstä yöaikaan. Ikääntyneiden asumisyksikkö (Ilolakoti) on lakkautettu ja toiminta on siirtynyt marraskuun alusta uuteen yksikköön Loimaan keskustaan. Jatkossa Ruusurinteen asiakkaat ovat turvarannekkeiden varassa. Turvallisuusriskinä on, ettei asiakas osaa käyttää turvaranneketta ja avun saaminen asumisyksikköön veisi paljon aikaa syrjäisen sijainnin vuoksi.\n\nTyöntekijöitä Ruusurinteen asumisyksikössä on 3 lähihoitajaa. Työvuorossa työskennellään yksin. Yksikön palveluvastaava toimii myös Loimaan Mellilässä sijaitsevan asumisyksikkö Tammi- ja Mirjakodin lähiesihenkilönä. Asumisyksiköiden välimatka on 28 km, eikä palveluvastaava käy Ruusurinteellä viikoittain. Ruusurinteen poissaoloja paikataan Tammi-Mirjakodista, jonne on helpompi ottaa sijainen.\n\nPerustelut toiminnan muutokselle ja palvelut jatkossa\n\nVammaisten asumispalveluissa on tullut tarve muuttaa palveluverkkoa suunnitelmaan kirjattujen toimenpiteiden lisäksi Ruusurinteen asumisyksikön lopettamisella. Ruusurinteen lopettaminen sisältyy aluehallituksessa päätettyihin Tuta-toimenpiteisiin vuodelle 2026. Päätöksen taustalla on vaikuttanut asiakaskunnan tarpeiden viimeaikaiset muutokset, josta on seurannut asiakkaiden väheneminen yksiköissä sekä tilojen soveltumattomuus toiminnan jatkumiselle.\n\nRuusurinteen vuokrasopimus on päättymässä vuoden 2025 lopussa, joten toimipaikan toiminnan lopettaminen myös sen suhteen on ajankohtainen. Asumisyksikön jatkaminen kahden asukkaan asumispalvelun vuoksi ei ole perusteltua tilojen, henkilöstön eikä talouden suhteen. Ruusurinteen asukaspaikkoja on ollut haasteellista täyttää jo aiemmin tilojen ollessa puutteelliset asumispalvelua ajatellen.\n\nKustannusvaikutukset\n\nRuusurinteen lopettamisen kustannusvaikutukset kohdentuvat vuokrasopimuskustannusten vähennykseen 38 864,76 €/vuosi. Kokonaissäästöksi on arvioitu noin 80 000 €/vuosi kun henkilöstö siirretään muihin vammaisten asumisyksiköiden vapaisiin tehtäviin tai jätetään täyttämättä työsuhteen päätyttyä.\n\nVaikutukset asiakkaille\n\nRuusurinteen asukkaiden muuttojen myötä asumisyksiköön jäljelle jääville kahdelle asukkaalle on löydetty uudet asuinpaikat Varhan omista vammaisten asumispalveluyksiköistä ja asiakkaiden palvelutarpeen arvioinnit on tehty lokakuussa. Uusien asumispaikkojen valinnassa on huomioitu Ruusurinteen asukkaiden palvelun tarpeet ja yksilöllinen, mielekäs ja turvallinen arki. Yhteistyötä on tehty omaisten kanssa.\n\nVaikutukset henkilöstölle\n\nYksikössä järjestettiin työpaikkakokous 15.10.2025 ja yksikön sulkemiseen liittyvät yhteistoimintaneuvottelut aloitettiin 5. marraskuuta 2025. Neuvottelut päättyivät erimielisinä. Neuvotteluita käytiin 5.11.-20.11.2025 välisenä aikana. Muutokset koskevat yhteensä kolmea vakituista tehtävää ja yhtä sijaista. Työntekijöille tarjottiin muita tehtäviä vammaispalveluista sekä ikääntyneiden palveluista. Kaikki työntekijät ottivat vastaan heille tarjotut tehtävät 1.1.2026 alkaen."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön 43 § mukaan sote-palvelulautakunta päättää alaisensa organisaation palvelutuotannon toimipaikoista tai niissä tuotettavien palveluiden merkittävistä muutoksista noudattaen aluevaltuuston palvelustrategiassa hyväksymiä palveluverkkoa koskevia periaatteita.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää tuottavuus- ja taloudellisuusohjelman mukaisesti, että Loimaan Alastaron Ruusurinteen asumispalveluyksikön toiminta päättyy viimeistään 31.12.2025."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Maarit Koivisto ilmoitti olevansa esteellinen (yhteisöjääviys) ja poistui kokouksesta tämän pykälän käsittelyn ja päätöksenteon ajaksi.\n\nKokouksessa pidettiin tauko klo 18.50-18.53.\n\nVarajäsen Lotta Laaksonen saapui kokoukseen etänä tämän pykälän käsittelyn ja päätöksenteon ajaksi."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "169",
+   "title": "Alastaron suun terveydenhuollon toimintojen siirtäminen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271768",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271768",
+   "diary_number": "VARHA/29983/06.00.00/2025",
+   "preparer": "Suunterveydenhuolto: ylihoitaja Maarit Palttala, ylihammaslääkäri Tuulikki Tammiala-Salonen ja suun terveydenhuollon johtaja Marina Merne-Grafström sekä palvelujohtaja Jane Marttila",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": "Maarit Koivisto oli esteellinen (yhteisöjääviys) ja oli poissa tämän pykälän käsittelyn ja päätöksenteon ajan.\n\nVarajäsen Lotta Laaksonen oli paikalla kokouksessa etänä tämän pykälän käsittelyn ja päätöksenteon ajan.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29983/06.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Suunterveydenhuolto: ylihoitaja Maarit Palttala, ylihammaslääkäri Tuulikki Tammiala-Salonen ja suun terveydenhuollon johtaja Marina Merne-Grafström sekä palvelujohtaja Jane Marttila"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Palveluverkkosuunnitelma\n\nAluehallitus on 10.9.2024 hyväksynyt palveluverkkosuunnitelman, joka sisältää Alastaron suun terveydenhuollon toiminnan. Sote-palvelulautakunta on 30.10.2025 § 110 päättänyt merkitä aluehallituksen päätöksen palveluverkkosuunnitelmasta tiedoksi ja päättänyt huomioida sen omissa toimipaikkoja koskevissa päätöksissään.\n\nYksikön toiminnan kuvaus\n\nAlastaron terveysasema sijaitsee Alastarolla osoitteessa Virttaantie 6. Sote-pisteen lisäksi kiinteistössä toimii suun terveydenhuollon yksikkö. Tilat ovat vuokralla Loimaan kaupungilta ja vuokrasopimus päättyy vuoden 2025 lopussa.\n\nSuun terveydenhuollon osalta Alastarolla toimii yksi hammaslääkäri-hammashoitaja-työpari kolmena päivänä viikossa sekä suuhygienisti vaihtelevin resurssein. Tämä henkilöstö työskentelee myös Loimaan muissa yksiköissä. Toimintaa on arkipäivisin klo 8-16 välillä. Toiminnallisesti hoitolan käyntimäärät ovat vähentyneet viime vuosina. Vuoden 2024 avohilmotietojen mukaan käyntejä oli 884, joka on alle yhden hoitohuoneen laskennallinen määrä Varhan suun terveydenhuollon toiminnassa. Korvaavat tilat tarvitaan palveluntarjonnan ylläpitämiseksi hoitotakuun määrittelemien enimmäisaikojen puitteissa.\n\nPerustelut toiminnan muutokselle ja palvelut jatkossa\n\nSuun terveydenhuollon palvelut siirretään palveluverkkosuunnitelman mukaisesti seuraavasti: Alastaron hammashoitolan (2 hoitohuonetta) lakkauttaminen ja yhden hoitohuoneen siirtäminen Hirvikosken terveysasemalle osoitteeseen Kanta-Loimaantie 3, 32210 Loimaa. Suunniteltu aikataulu muutokselle on vuoden 2025 loppuun mennessä.\n\nMuutoksen perusteluina on tehokas tilojen käyttö, talouden reunaehdot sekä henkilöstön saatavuus, henkilöstöresurssien ja osaamisen tarkoituksenmukainen jakaminen/hyödyntäminen sekä osaamisen varmistaminen.\n\nAlastaron suun terveydenhuollon toimipisteen lakkauttaminen ja toiminnan siirtäminen Hirvikosken hammashoitolaan on palveluverkkosuunnitelman mukainen eli pienistä yksiköistä luopuminen ja keskittäminen suuremmiksi yksiköiksi. Suuremmissa yksiköissä toiminta on kustannustehokkaampaa ja toiminnallisesti vähemmän haavoittuvaa. Isommasta yksiköstä voidaan tarjota laajempia palveluita ja mm. hyödyntää laitteita ja instrumentteja yhteiskäyttöisinä.\n\nKustannusvaikutukset\n\nSuun terveydenhuollon vuokrakustannukset ovat olleet Alastaron hammashoitolan osalta 4 117,28 €/kk. Vuosivuokran kustannussäästö on 49 407 €/vuosi. Suun terveydenhuollon osalta korvaavan tilan muutoskustannus Hirvikoskella vähentää säästöä. Pitkällä tähtäimellä muutos on kustannuksia säästävä, sillä yhden huoneen laskennallinen perustamiskustannus on vuosivuokraa vähäisempi.\n\nSubstanssikohtaista investointia vähentää se, että vain toinen huone kahdesta siirretään Hirvikoskelle (toisesta huoneesta luopuminen). Lisäksi kustannuksia vähentävänä tekijänä on suun terveydenhuollon hoitoyksikön (unit), röntgenputken sekä irtaimiston siirrettävyys uuteen yksikköön. Hoitohuoneen kaapisto ei mahdollisesti sellaisenaan ole siirrettävissä. Työntekijöiden matkakustannuskorvauksissa säästetään pieniä summia.\n\nVaikutukset asiakkaille\n\nSuun terveydenhuollon osalta palvelut tarjotaan jatkossa Hirvikosken hammashoitolassa (etäisyys Alastarolle 13 km) tai Loimaan pääterveysasemalla (etäisyys Alastarolle 17 km). Koululaisten asetuksen mukaisten käyntien toteutettavuutta turvataan mm. liikkuvan matkalaukkumallin (pop up) turvin. Vaikutukset asiakkaille ovat lähinnä matkojen pidentyminen osalle asiakkaista palveluihin pääsemiseksi.\n\nVaikutukset henkilöstölle\n\nSuun terveydenhuollon kolmen työntekijän henkilöstö siirtyy tämän muutoksen myötä Hirvikosken hammashoitolaan. Henkilöstö on jo nykytilanteessa työskennellyt siellä osan viikosta. Yhdellä hoitajalla on työsopimuksen mukaisena toimipisteenä myös Alastaro, mutta se muuttuu tämän muutoksen myötä. Muutoksista on tiedotettu henkilöstölle, työpaikkakokous on pidetty 28.10.2025."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön 43 § mukaan sote-palvelulautakunta päättää alaisensa organisaation palvelutuotannon toimipaikoista tai niissä tuotettavien palveluiden merkittävistä muutoksista noudattaen aluevaltuuston palvelustrategiassa hyväksymiä palveluverkkoa koskevia periaatteita.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää palveluverkkosuunnitelman mukaisesti, että Alastaron hammashoitola lakkautetaan 31.12.2025 mennessä ja yksikön toiminta korvataan perustamalla hoitohuone Hirvikosken hammashoitolaan (Kanta-Loimaantie 3, Loimaa)."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Maarit Koivisto oli esteellinen (yhteisöjääviys) ja oli poissa tämän pykälän käsittelyn ja päätöksenteon ajan.\n\nVarajäsen Lotta Laaksonen oli paikalla kokouksessa etänä tämän pykälän käsittelyn ja päätöksenteon ajan."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "170",
+   "title": "Pöytyän Riihikosken suun terveydenhuollon toimipisteen siirtäminen Auran toimipisteeseen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271770",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271770",
+   "diary_number": "VARHA/29901/06.00.00/2025",
+   "preparer": "Suun terveydenhuolto: ylihoitaja Maarit Palttala, ylihammaslääkäri Tuulikki Tammiala-Salonen ja suun terveydenhuollon johtaja Marina Merne-Grafström sekä palvelujohtaja Jane Marttila",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29901/06.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Suun terveydenhuolto: ylihoitaja Maarit Palttala, ylihammaslääkäri Tuulikki Tammiala-Salonen ja suun terveydenhuollon johtaja Marina Merne-Grafström sekä palvelujohtaja Jane Marttila"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Palveluverkkosuunnitelma\n\nAluehallitus on 10.9.2024 hyväksynyt palveluverkkosuunnitelman, joka sisältää Riihikosken suun terveydenhuollon toiminnan. Sote-palvelulautakunta on 30.10.2025 § 110 päättänyt merkitä aluehallituksen päätöksen palveluverkkosuunnitelmasta tiedoksi ja päättynyt huomioida sen omissa toimipaikkoja koskevissa päätöksissään.\n\nToimipisteen toiminnan kuvaus\n\nRiihikosken terveysasema sijaitsee Pöytyällä osoitteessa Yläneentie 1, Riihikoski. Soteaseman sekä mielenterveys- ja päihdetyön yksikön lisäksi kiinteistössä toimii suun terveydenhuollon yksikkö. Tilat ovat vuokralla Pöytyän kunnalta. Tavoitteena on, että suunnitelman ja tilapalveluiden toteutuksen mukainen tilamuutos Riihikoskelta Auraan toteutuu huhtikuussa 2026.\n\nSuun terveydenhuollon osalta Riihikoskella toimii yksi hammaslääkäri-hammashoitaja-työpari ja suuhygienisti viitenä päivänä viikossa sekä asiakaspalvelussa toimiva hammashoitaja. Toimintaa on arkipäivisin klo 8-16 välillä. Avohilmotietojen perusteella yksikössä toteutui 2 488 käyntiä vuonna 2024. Laskennallisesti käyntimäärätarkastelulla korvaavat tilat tarvitaan palveluntarjonnan ylläpitämiseksi hoitotakuun määrittelemien enimmäisaikojen puitteissa.\n\nPerustelut toiminnan muutokselle ja palvelut jatkossa\n\nSuunterveydenhuollon palvelut siirretään palveluverkkosuunnitelman mukaisesti seuraavasti: Riihikosken hammashoitolan (2 hoitohuonetta sekä asiakaspalvelun ja esihenkilön toimistotilat) lakkauttaminen ja siirtäminen Auran terveysasemalle osoitteeseen Tuulentie 3, 21380 Aura, huhtikuuhun 2026 mennessä.\n\nMuutoksen perusteluina on ollut tehokas tilojen käyttö, talouden reunaehdot sekä henkilöstön saatavuus, henkilöstöresurssien ja osaamisen tarkoituksenmukainen jakaminen/hyödyntäminen sekä osaamisen varmistaminen.\n\nRiihikosken suun terveydenhuollon toimipisteen lakkauttaminen ja toiminnan siirtäminen Auran hammashoitolaan on palveluverkkosuunnitelman mukainen eli pienistä yksiköistä luopuminen ja keskittäminen suuremmiksi yksiköiksi. Suuremmissa yksiköissä toiminta on kustannustehokkaampaa ja toiminnallisesti vähemmän haavoittuvaa. Isommasta yksiköstä voidaan tarjota laajempia palveluita ja mm. hyödyntää laitteita ja instrumentteja yhteiskäyttöisinä.\n\nKustannusvaikutukset\n\nSuun terveydenhuollon vuokrakustannusten osuus Pöytyän Riihikosken soteasemalla ovat olleet 450 €/kk. Vuosivuokran kustannussäästö on 5400 €/vuosi. Suun terveydenhuollon osalta korvaavan tilan muutoskustannus vähentää säästöä.\n\nSubstanssikohtaista investointia vähentävänä tekijänä on suunterveydenhuollon röntgenputken, kompressorin sekä irtaimiston siirrettävyys uuteen yksikköön. Hoitohuoneen kaapistot ja hoitoyksiköt (unit) eivät ole siirrettävissä niiden ollessa käyttöikänsä loppupäässä. Työntekijöiden matkakustannuskorvauksissa säästetään pieniä summia.\n\nVaikutukset asiakkaille\n\nSuun terveydenhuollon osalta palvelut tarjotaan jatkossa Auran hammashoitolassa (etäisyys 9 km). Koululaisten asetuksen mukaisten käyntien toteutettavuutta turvataan mm. liikkuvan matkalaukkumallin (pop up) turvin. Vaikutukset asiakkaille ovat lähinnä matkojen muuttuminen, osalle pidemmäksi, palveluihin pääsemiseksi\n\nVaikutukset henkilöstölle\n\nSuun terveydenhuollon henkilöstö siirtyy tämän muutoksen myötä Auran hammashoitolaan. Muutos koskee neljää työntekijää. Asiaa on käsitelty henkilöstön kokouksissa, ja henkilöstö on tietoinen muutoksista. Työpaikkakokous on pidetty 11.12.2025."
+    },
+    {
+     "heading": "Toimivalta",
+     "text": "Hallintosäännön 43 § mukaan sote-palvelulautakunta päättää alaisensa organisaation palvelutuotannon toimipaikoista tai niissä tuotettavien palveluiden merkittävistä muutoksista noudattaen aluevaltuuston palvelustrategiassa hyväksymiä palveluverkkoa koskevia periaatteita.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää palveluverkkosuunnitelman mukaisesti, että Riihikosken suun terveydenhuollon toimipiste lakkautetaan ja toiminta siirretään Auran sotepisteen hammashoitolaan (Tuulentie 3, Aura) suunnitelman mukaisesti huhtikuussa 2026."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "171",
+   "title": "Vastaus valtuustoaloitteeseen koskien yhdenvertaisia mahdollisuuksia vammaisten lasten osallistumiseen kesäkerhotoimintaan",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271772",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271772",
+   "diary_number": "VARHA/13966/00.02.10/2025",
+   "preparer": "Vammaispalvelupäällikkö Kaisa Kiiski, vammaispalvelupäällikkö Liisa Kuttila, vammaispalvelupäällikkö Sari Pönkä, vammaispalvelujen johtaja Sari Hietala, integraatiopäällikkö Sirpa Kuronen",
+   "presenter": null,
+   "proposal": "Aluehallitus päättää esittää aluevaltuustolle, että aluevaltuusto päättää merkitä aloitteeseen annetun vastauksen tiedoksi ja todeta aloitteen loppuun käsitellyksi.",
+   "decision": "Lautakunta päätti palauttaa asian valmisteltavaksi edellä mainituin perusteluin.",
+   "discussion": "Niina Piippo ehdotti, että asia palautetaan valmisteluun seuraavin perusteluin:\n\n\"Esitän, että asia palautetaan sote-palvelulautakuntaan uudelleen valmisteltavaksi siten, että selvitetään kuljetusjärjestelyjen ja niistä perittävien maksujen vaikutus vammaisten lasten osallistumiseen kesäkerhotoimintaan, erityisesti kustannussyistä peruttujen tai tekemättä jääneiden hakemusten osalta, sekä pyydetään konkreettiset ehdotukset lasten yhdenvertaisen osallistumisen parantamiseksi.\n\nLisäksi valmistelussa arvioidaan ruokailukäytäntöjen kehittäminen siten, että omien eväiden tuonti mahdollistetaan hankkimalla jääkaapit kesäkerhotiloihin, erityisesti lasten, joilla on ARFID tai muita yksilöllisiä ravitsemuksellisia tarpeita, yhdenvertaisen osallistumisen turvaamiseksi.\"\n\nPuheenjohtaja kannatti Piipon ehdotusta.\n\nPuheenjohtajan tiedusteltua sote-palvelulautakunnan kantaa tehtyyn ehdotukseen, jäsenet päättivät yksimielisesti hyväksyä tehdyn ehdotuksen.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/13966/00.02.10/2025\n\nAiempi käsittely:\n\nAluehallitus 17.11.2025 § 358"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Vammaispalvelupäällikkö Kaisa Kiiski, vammaispalvelupäällikkö Liisa Kuttila, vammaispalvelupäällikkö Sari Pönkä, vammaispalvelujen johtaja Sari Hietala, integraatiopäällikkö Sirpa Kuronen"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Niina Piippo ja 44 muuta aluevaltuutettua ovat tehneet 4.6.2025 (79§) aloitteen koskien yhdenvertaisia mahdollisuuksia vammaisten lasten osallistumiseen kesäkerhotoimintaan. Aloitteessa esitetään, että Varsinais-Suomen hyvinvointialue selvittää, miten vammaisten lasten osallistuminen kesäkerhoihin on kesällä 2025 toteutunut ja arvioi, aiheuttavatko nykyiset ruokailu- ja kuljetuskäytännöt esteitä osallistumiselle sekä tarkastelee mahdollisuuksia järjestää eväiden säilytys tai vaihtoehtoisia maksuttomia ruokailuratkaisuja. Lisäksi hyvinvointialueen tulee valmistella toimenpiteet sen varmistamiseksi, että kaikki lapset voivat osallistua kesäkerhoihin yhdenvertaisesti- riippumatta perheen taloudellisesta tilanteesta tai lapsen erityistarpeista.\n\nAloitteessa tuodaan esille huoli siitä, että kerhojen aterioiden sekä kuljetusten maksullisuus kuormittaa perheitä. Lisäksi aloitteessa esitetään, että Varhan tulkinta erityishuolto-ohjelmien (EHO) voimassaolosta on hallinnollisesti kyseenalainen ja inhimillisesti kestämätön.\n\nVastaus valtuustoaloitteeseen\n\nVammaisten koululaisten ryhmämuotoista kesäkerhotoimintaa on järjestetty Varhan seitsemässä oman päiväaikaisen toiminnan yksikössä sekä loma-ajan toimintaa tuottavien kuntien kahdessa yksikössä. Vammaispalvelun sosiaalityön ja -ohjauksen työyksikön asiakastietojärjestelmästä saadun tiedon mukaan vammaisten lasten kesäkerhoa on haettu 158 lapselle kesälomakuukausiksi 2025. Vammaispalveluiden käytettävissä olevan tiedon mukaan kahdeksan lapsen huoltajat ovat peruneet kesäkerhohakemuksensa saatuaan tietää, että kesäkerhotoiminta ei ole täysin maksutonta. Viidelle hakijalle tehtiin kielteinen palvelupäätös kesäkerhotoiminnasta, koska palvelun myöntämisen kriteerit eivät täyttyneet. Vammaispalveluiden tiedossa ei ole, miten ja millä tavalla lasten kesäaikainen hoito on toteutunut peruutusten jälkeen. Kesällä 2025 vammaisten lasten kesäkerhotoimintaa myönnettiin 145 lapselle. Ryhmämuotoista kesäkerhotoimintaa myönnettiin 121 lapselle. Näistä 121 ryhmämuotoiseen kesäkerhoon osallistuneesta lapsesta 102 lasta tarvitsi kesäkerhotoiminnan lisäksi kuljetuspalvelun kesäkerhon ja kodin välille. 24 lapselle myönnettiin kesällä 2025 kesäaikainen hoito kotiin annettavana palveluna, koska soveltuvaa ryhmämuotoista palvelua ei ollut saatavilla lapsen tarpeiden mukaisesti.\n\nVammaispalvelujen päiväaikaisen toiminnan palvelussa sekä yhteistyössä loma-ajan toimintaa tuottavien kuntien kanssa on tarkasteltu mahdollisuuksia järjestää omien eväiden säilytys kesäkerhotoiminnassa. Esteeksi omien eväiden tuomiselle nähdään muun muassa säilytykseen liittyvät haasteet. Toimipaikoissa ei ole mahdollisuutta riittävästi kylmäsäilytykselle eikä tiloja eväiden säilyttämiseen. Eväiden säilytyksen esteeksi koetaan tilanteet, joissa on mahdollista, että esimerkiksi allerginen lapsi syö vahingossa toisen lapsen eväät. Eväiden tuomisen koetaan lisäävän valvonnan tarvetta, koska riski väärin annetuista eväistä kasvaa. Keittiön omavalvonnan näkökulmasta on haasteena sen varmistaminen, että eväänä tuotu ruoka on säilytetty tai valmistettu siten, ettei siitä aiheudu riskiä muille lapsille ja että se on valmistettu yksilölliseen tarpeeseen valmiina, kuten soseena. Lisäksi on mahdollista, että ruoan kylmäketju katkeaa tai eväät ovat unohtuneet kotiin, jolloin lapselle ei olisi mahdollisesti tarjolla hänelle soveltuvaa ateriaa.\n\nToimipaikoissa ei ole mahdollisuutta likaisten eväsastioiden pesemiselle eikä säilytykselle. Kesäkerhoissa tarjottava ateria mahdollistaa jokaiselle lapselle terveellisen ja monipuolisen lämpimän aterian päivässä. Omien eväiden tuominen on kuitenkin mahdollista esimerkiksi välttämättömästä terveydellisestä syystä.\n\nKesäkerhotoiminnan päätyttyä perheille on tehty asiakastyytyväisyyskysely, jonka vastausprosentti (alle 10 %) jäi varsin alhaiseksi. Kyselyyn vastanneet perheet ovat olleet toimintaan hyvin tyytyväisiä mm. kysymyksiin onko kerhossa kiva käydä (93 %) ja kuuntelevatko aikuiset sinua (79 %) saatujen kyllä -vastausten perusteella.\n\nUusi vammaispalvelulaki tuli voimaan 1.1.2025. Lakiin sisältyy kolmen vuoden siirtymäaika. Uusi vammaispalvelulaki sisältää säännökset vammaisille henkilöille järjestettävistä sosiaalihuollon erityispalveluista. Kehitysvammalakia on vuoden 2025 alusta alkaen muutettu siten, että lakiin on jäänyt vain itsemääräämisoikeuden vahvistamista ja perusoikeuksien rajoittamista sekä tahdosta riippumatonta erityishuoltoa koskevat säännökset. Palvelut ja tukitoimet järjestetään kaikille vammaisille henkilöille vammaispalvelulain nojalla. Ennen vuoden 2025 lainsäädännön muutosta kehitysvammalain mukainen erityishuolto-ohjelma on ollut lain mukaan päätös, mutta käytännössä se on muodostunut suunnitelmaksi, jossa mainituista palveluista päätökset on tehty erikseen.\n\nVammaispalvelulain 675/2023 ja kehitysvammaisten erityishuollosta annetun lain 519/1977 (muutokset 14.4.2023/676) siirtymäsäännösten mukaan tämän lain voimaan tullessa vireillä olleet hakemukset on käsiteltävä noudattaen tämän lain voimaan tullessa voimassa olleita säännöksiä.\n\nKesäkerhotoimintaan järjestetään vammaispalvelulain 24 § mukaisena lyhytaikaisena huolenpitona. Lyhytaikaisen huolenpidon tarkoitus on turvata vammaisen henkilön lyhytaikainen avun ja tuen saaminen, jotta vammaisesta henkilöstä huolehtivat läheiset voivat hoitaa omaan elämäänsä liittyvät velvoitteet ja huolehtia hyvinvoinnistaan. Varsinais-Suomen hyvinvointialueella palvelua myönnetään asiakkaille, jotka ovat vammaispalvelulain mukaisia vammaisia henkilöitä ja täyttävät palvelun myöntämisen kriteerit.\n\nKesäkerhotoimintaa on myönnetty ennen vuoden 2025 lainsäädännön muutostakin erityishuolto-ohjelmaan sisällytettynä määräaikaisesti, koska kesäkerholle tai muulle loma-ajan hoidolle ei ole ympärivuotista katkeamatonta jatkuvaa tarvetta ja palvelua on haettu määräaikaisesti lomajakso kerrallaan. 1.1.2025 alkaen asiakkaan hakiessa palvelua uudestaan, palvelutarve arvioidaan uuden vammaispalvelulain lain mukaan.\n\nVammaispalveluhakemukset, jotka ovat tulleet vireille 1.1.2025 tai sen jälkeen, käsitellään noudattaen uuden vammaispalvelulain säännöksiä. Erityishuolto-ohjelma purkautuu siirtymäajalla palveluittain niiden palvelujen osalta, jossa palvelutarve muuttuu tai kyse on ollut määräaikaisesta päätöksestä. Erityishuolto-ohjelmia ei 1.1.2025 tai sen jälkeen vireille tulleiden palveluhakemuksien osalta päivitetä tai laadita.\n\nVammaisten koululaisten kesäkerhojen voidaan katsoa toteutuneen lainsäädännön sekä perheiden ja lasten yksilöllisten tarpeiden mukaisesti. Palvelu on pystytty järjestämään sitä tarvitseville.\n\nLaki ja asetus sosiaalihuollon asiakasmaksuista (asiakasmaksulaki) velvoittaa ottamaan huomioon perheiden taloudellisen tilanteen. Asiakasmaksulain 11 § (13.3.2003/221) mukaan sosiaalihuollon palveluista määrätty maksu ja terveydenhuollon palveluista henkilön maksukyvyn mukaan määrätty maksu on jätettävä perimättä tai sitä on alennettava siltä osin kuin maksun periminen vaarantaa henkilön tai perheen toimeentulon edellytyksiä tai henkilön lakisääteisen elatusvelvollisuuden toteuttamista. Asiakasmaksulain 15 § (30.12.2020/1201) mukaan maksua koskevaan päätökseen ja laskuun saa vaatia oikaisua. Varsinais-Suomen hyvinvointialueen asiakasmaksutoimiston lähettämien laskujen liitteenä on muutoksenhakuohje asiakasmaksuihin. Hakemuksia maksualennuksista tai maksuvapautuksista ei ole kesäkerhojen asiakaslaskutuksista tehty. Hyvinvointialue varmistaa kaikkien palvelua tarvitsevien lasten lyhytaikaisen huolenpidon palvelun niinä aikoina, kun se on tarpeellista. Kesäkerhon asiakasmaksuun voi hakea maksun alennusta tai maksun poistoa, mikäli perheen taloudellinen tilanne niin edellyttää."
+    },
+    {
+     "heading": "Hyvinvointialuejohtajan päätösehdotus",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle, että aluevaltuusto päättää merkitä aloitteeseen annetun vastauksen tiedoksi ja todeta aloitteen loppuun käsitellyksi."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Merkittiin, että Niina Alho teki Sofia Maleike-Ruoholan ja Otto Bruunin kannattamana ehdotuksen asian palauttamisesta sote-palvelulautakuntaan uudelleen valmisteltavaksi.\n\nPuheenjohtajan tiedusteltua aluehallituksen jäsenten kantaa tehtyyn ehdotukseen, jäsenet päättivät yksimielisesti hyväksyä tehdyn ehdotuksen."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluehallitus päätti yksimielisesti palauttaa asian sote-palvelulautakuntaan uudelleen valmisteltavaksi.\n\n__________\n\nSote-palvelulautakunta 17.12.2025 § 171"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Vammaispalvelupäällikkö Kaisa Kiiski, vammaispalvelupäällikkö Liisa Kuttila, vammaispalvelupäällikkö Sari Pönkä, vammaispalvelujen johtaja Sari Hietala, integraatiopäällikkö Sirpa Kuronen"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Niina Piippo ja 44 muuta aluevaltuutettua ovat tehneet 4.6.2025 (79§) aloitteen koskien yhdenvertaisia mahdollisuuksia vammaisten lasten osallistumiseen kesäkerhotoimintaan. Aloitteessa esitetään, että Varsinais-Suomen hyvinvointialue selvittää, miten vammaisten lasten osallistuminen kesäkerhoihin on kesällä 2025 toteutunut ja arvioi, aiheuttavatko nykyiset ruokailu- ja kuljetuskäytännöt esteitä osallistumiselle sekä tarkastelee mahdollisuuksia järjestää eväiden säilytys tai vaihtoehtoisia maksuttomia ruokailuratkaisuja. Lisäksi hyvinvointialueen tulee valmistella toimenpiteet sen varmistamiseksi, että kaikki lapset voivat osallistua kesäkerhoihin yhdenvertaisesti- riippumatta perheen taloudellisesta tilanteesta tai lapsen erityistarpeista.\n\nAloitteessa tuodaan esille huoli siitä, että kerhojen aterioiden sekä kuljetusten maksullisuus kuormittaa perheitä. Lisäksi aloitteessa esitetään, että Varhan tulkinta erityishuolto-ohjelmien (EHO) voimassaolosta on hallinnollisesti kyseenalainen ja inhimillisesti kestämätön.\n\nVastaus valtuustoaloitteeseen\n\nMiten vammaisten lasten osallistuminen kesäkerhoihin on kesällä 2025 toteutunut, ja arvio aiheuttavatko nykyiset ruokailu- ja kuljetuskäytännöt esteitä osallistumiselle\n\nVammaisten koululaisten ryhmämuotoista kesäkerhotoimintaa on järjestetty Varhan seitsemässä oman päiväaikaisen toiminnan yksikössä sekä loma-ajan toimintaa tuottavien kuntien kahdessa yksikössä. Vammaispalvelun sosiaalityön ja -ohjauksen työyksikön asiakastietojärjestelmästä saadun tiedon mukaan vammaisten lasten kesäkerhoa on haettu 158 lapselle kesälomakuukausiksi 2025. Vammaispalveluiden käytettävissä olevan tiedon mukaan kahdeksan lapsen huoltajat ovat peruneet kesäkerhohakemuksensa saatuaan tietää, että kesäkerhotoiminta ei ole täysin maksutonta. Viidelle hakijalle tehtiin kielteinen palvelupäätös kesäkerhotoiminnasta, koska palvelun myöntämisen kriteerit eivät täyttyneet. Vammaispalveluiden tiedossa ei ole, miten ja millä tavalla lasten kesäaikainen hoito on toteutunut peruutusten jälkeen.\n\nKesällä 2025 vammaisten lasten kesäkerhotoimintaa myönnettiin 145 lapselle. Ryhmämuotoista kesäkerhotoimintaa myönnettiin 121 lapselle. Näistä 121 ryhmämuotoiseen kesäkerhoon osallistuneesta lapsesta 102 lasta tarvitsi kesäkerhotoiminnan lisäksi kuljetuspalvelun kesäkerhon ja kodin välille. 24 lapselle myönnettiin kesällä 2025 kesäaikainen hoito kotiin annettavana palveluna, koska soveltuvaa ryhmämuotoista palvelua ei ollut saatavilla lapsen tarpeiden mukaisesti.\n\nKesäkerhotoiminnan päätyttyä perheille on tehty asiakastyytyväisyyskysely, jonka vastausprosentti (alle 10 %) jäi varsin alhaiseksi. Kyselyyn vastanneet perheet ovat olleet toimintaan hyvin tyytyväisiä mm. kysymyksiin onko kerhossa kiva käydä (93 %) ja kuuntelevatko aikuiset sinua (79 %) saatujen kyllä -vastausten perusteella.\n\nVammaisten koululaisten kesäkerhojen voidaan katsoa toteutuneen lainsäädännön sekä perheiden ja lasten yksilöllisten tarpeiden mukaisesti. Palvelu on pystytty järjestämään sitä tarvitseville. Eväitä ja ruokailua koskevia käytäntöjä avataan alla.\n\nEväiden säilytys tai vaihtoehtoiset maksuttomat ruokailuratkaisut\n\nVammaispalvelujen päiväaikaisen toiminnan palvelussa sekä yhteistyössä loma-ajan toimintaa tuottavien kuntien kanssa on tarkasteltu mahdollisuuksia järjestää omien eväiden säilytys kesäkerhotoiminnassa. Esteeksi omien eväiden tuomiselle nähdään muun muassa säilytykseen liittyvät haasteet. Toimipaikoissa ei ole mahdollisuutta riittävästi kylmäsäilytykselle eikä tiloja eväiden säilyttämiseen.\n\nEväiden säilytyksen esteeksi koetaan tilanteet, joissa on mahdollista, että esimerkiksi allerginen lapsi syö vahingossa toisen lapsen eväät. Eväiden tuomisen koetaan lisäävän valvonnan tarvetta, koska riski väärin annetuista eväistä kasvaa.\n\nKeittiön omavalvonnan näkökulmasta on haasteena sen varmistaminen, että eväänä tuotu ruoka on säilytetty tai valmistettu siten, ettei siitä aiheudu riskiä muille lapsille ja että se on valmistettu yksilölliseen tarpeeseen valmiina, kuten soseena. Lisäksi on mahdollista, että ruoan kylmäketju katkeaa tai eväät ovat unohtuneet kotiin, jolloin lapselle ei olisi mahdollisesti tarjolla hänelle soveltuvaa ateriaa.\n\nToimipaikoissa ei ole mahdollisuutta likaisten eväsastioiden pesemiselle eikä säilytykselle. Kesäkerhoissa tarjottava ateria mahdollistaa jokaiselle lapselle terveellisen ja monipuolisen lämpimän aterian päivässä. Omien eväiden tuominen on kuitenkin mahdollista esimerkiksi välttämättömästä terveydellisestä syystä.\n\nVarhan tulkinta erityishuolto-ohjelmien (EHO) voimassaolosta\n\nUusi vammaispalvelulaki tuli voimaan 1.1.2025. Lakiin sisältyy kolmen vuoden siirtymäaika. Uusi vammaispalvelulaki sisältää säännökset vammaisille henkilöille järjestettävistä sosiaalihuollon erityispalveluista. Kehitysvammalakia on vuoden 2025 alusta alkaen muutettu siten, että lakiin on jäänyt vain itsemääräämisoikeuden vahvistamista ja perusoikeuksien rajoittamista sekä tahdosta riippumatonta erityishuoltoa koskevat säännökset. Palvelut ja tukitoimet järjestetään kaikille vammaisille henkilöille vammaispalvelulain nojalla. Ennen vuoden 2025 lainsäädännön muutosta kehitysvammalain mukainen erityishuolto-ohjelma on ollut lain mukaan päätös, mutta käytännössä se on muodostunut suunnitelmaksi, jossa mainituista palveluista päätökset on tehty erikseen.\n\nVammaispalvelulain 675/2023 ja kehitysvammaisten erityishuollosta annetun lain 519/1977 (muutokset 14.4.2023/676) siirtymäsäännösten mukaan tämän lain voimaan tullessa vireillä olleet hakemukset on käsiteltävä noudattaen tämän lain voimaan tullessa voimassa olleita säännöksiä.\n\nKesäkerhotoimintaan järjestetään vammaispalvelulain 24 § mukaisena lyhytaikaisena huolenpitona. Lyhytaikaisen huolenpidon tarkoitus on turvata vammaisen henkilön lyhytaikainen avun ja tuen saaminen, jotta vammaisesta henkilöstä huolehtivat läheiset voivat hoitaa omaan elämäänsä liittyvät velvoitteet ja huolehtia hyvinvoinnistaan. Varsinais-Suomen hyvinvointialueella palvelua myönnetään asiakkaille, jotka ovat vammaispalvelulain mukaisia vammaisia henkilöitä ja täyttävät palvelun myöntämisen kriteerit.\n\nKesäkerhotoimintaa on myönnetty ennen vuoden 2025 lainsäädännön muutostakin erityishuolto-ohjelmaan sisällytettynä määräaikaisesti, koska kesäkerholle tai muulle loma-ajan hoidolle ei ole ympärivuotista katkeamatonta jatkuvaa tarvetta ja palvelua on haettu määräaikaisesti lomajakso kerrallaan. 1.1.2025 alkaen asiakkaan hakiessa palvelua uudestaan, palvelutarve arvioidaan uuden vammaispalvelulain lain mukaan.\n\nVammaispalveluhakemukset, jotka ovat tulleet vireille 1.1.2025 tai sen jälkeen, käsitellään noudattaen uuden vammaispalvelulain säännöksiä. Erityishuolto-ohjelma purkautuu siirtymäajalla palveluittain niiden palvelujen osalta, jossa palvelutarve muuttuu tai kyse on ollut määräaikaisesta päätöksestä. Erityishuolto-ohjelmia ei 1.1.2025 tai sen jälkeen vireille tulleiden palveluhakemuksien osalta päivitetä tai laadita.\n\nLasten mahdollisuus osallistua kesäkerhoihin yhdenvertaisesti - riippumatta perheen taloudellisesta tilanteesta tai lapsen erityistarpeista.\n\nEdellä kuvatun mukaisesti vammaisten koululaisten kesäkerhojen voidaan katsoa toteutuneen lainsäädännön sekä perheiden ja lasten yksilöllisten tarpeiden mukaisesti. Palvelu on pystytty järjestämään sitä tarvitseville.\n\nLaki ja asetus sosiaalihuollon asiakasmaksuista (asiakasmaksulaki) velvoittaa ottamaan huomioon perheiden taloudellisen tilanteen. Asiakasmaksulain 11 § (13.3.2003/221) mukaan sosiaalihuollon palveluista määrätty maksu ja terveydenhuollon palveluista henkilön maksukyvyn mukaan määrätty maksu on jätettävä perimättä tai sitä on alennettava siltä osin kuin maksun periminen vaarantaa henkilön tai perheen toimeentulon edellytyksiä tai henkilön lakisääteisen elatusvelvollisuuden toteuttamista.\n\nAsiakasmaksulain 15 § (30.12.2020/1201) mukaan maksua koskevaan päätökseen ja laskuun saa vaatia oikaisua. Varsinais-Suomen hyvinvointialueen asiakasmaksutoimiston lähettämien laskujen liitteenä on muutoksenhakuohje asiakasmaksuihin. Hakemuksia maksualennuksista tai maksuvapautuksista ei ole kesäkerhojen asiakaslaskutuksista tehty.\n\nHyvinvointialue varmistaa kaikkien palvelua tarvitsevien lasten lyhytaikaisen huolenpidon palvelun niinä aikoina, kun se on tarpeellista. Kesäkerhon asiakasmaksuun voi hakea maksun alennusta tai maksun poistoa, mikäli perheen taloudellinen tilanne niin edellyttää.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää esittää aluehallitukselle, että se päättää esittää edelleen aluevaltuustolle, että aluevaltuusto päättää merkitä aloitteeseen annetun vastauksen tiedoksi ja todeta aloitteen loppuun käsitellyksi."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Niina Piippo ehdotti, että asia palautetaan valmisteluun seuraavin perusteluin:\n\n\"Esitän, että asia palautetaan sote-palvelulautakuntaan uudelleen valmisteltavaksi siten, että selvitetään kuljetusjärjestelyjen ja niistä perittävien maksujen vaikutus vammaisten lasten osallistumiseen kesäkerhotoimintaan, erityisesti kustannussyistä peruttujen tai tekemättä jääneiden hakemusten osalta, sekä pyydetään konkreettiset ehdotukset lasten yhdenvertaisen osallistumisen parantamiseksi.\n\nLisäksi valmistelussa arvioidaan ruokailukäytäntöjen kehittäminen siten, että omien eväiden tuonti mahdollistetaan hankkimalla jääkaapit kesäkerhotiloihin, erityisesti lasten, joilla on ARFID tai muita yksilöllisiä ravitsemuksellisia tarpeita, yhdenvertaisen osallistumisen turvaamiseksi.\"\n\nPuheenjohtaja kannatti Piipon ehdotusta.\n\nPuheenjohtajan tiedusteltua sote-palvelulautakunnan kantaa tehtyyn ehdotukseen, jäsenet päättivät yksimielisesti hyväksyä tehdyn ehdotuksen."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Lautakunta päätti palauttaa asian valmisteltavaksi edellä mainituin perusteluin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "1. Valtuustoaloite"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271772"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "172",
+   "title": "Henkilöstöpulssi-kyselyn tulokset 2025",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271774",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271774",
+   "diary_number": "VARHA/29908/01.00.00/2025",
+   "preparer": "Tulosaluejohtaja Mikko Pakarinen",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/29908/01.00.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Tulosaluejohtaja Mikko Pakarinen"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Henkilöstöpulssi-kysely toteutettiin tänä syksynä 24.9.-8.10.2025 yhteistyössä Innolinkin kanssa. Kyselyyn vastausprosentti oli koko Varhan tasolla 60 %, ja sote-palveluiden tulosalueen osalta 64 %.\n\nKyselyn tulokset osoittavat, että hyvin toimivat työyhteisöt ja laadukas lähiesihenkilötyö ovat edelleen Varhan sekä sote-palveluiden tulosalueen vahvuuksia. Positiivista kehitystä näkyy myös siinä, että työstään hyvin palautuvien henkilöiden osuus on kasvussa. Myös työntekijöiden kokemus omasta työkyvystään on edelleen nousussa.\n\nKehitettävää on edelleen arvostuksen ja palkitsemisen kokemuksessa sekä yleisesti työnantajamielikuvassa. Vaikka kiusaamisen kokemus on selvästi myös vähentynyt, edelleen 12 % varhalaisista on kokenut kiusaamista (sote-palveluiden tulosalueella 10 %).\n\nOsana henkilöstöpulssi-kyselyä toteutettiin ensimmäistä kertaa myös esihenkilötyönarviointi, joka toimii työkaluna esihenkilötyön kehittämiseen. Esihenkilötyö sai kyselyssä arvosanan 3,78 (asteikolla 1-5) ja on Varhassa hyvällä tasolla. Esihenkilöt saavat oman tarkemman tuloksensa arvioinnista ja sen pohjalta pääsevät kehittämään omaa esihenkilötyötään.\n\nHenkilöstöpulssin tulokset on julkaistu Varhan intrassa 30.10.2025, ja tulokset on käsitelty sote-palveluiden yhteistyötoimikunnan 17.11.2025 kokouksessa.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta merkitsee tiedoksi henkilöstökyselyn 2025 tulokset."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "Liite 1. VARHA Henkilöstöpulssi 2025_Tulokset tulosalueelle Sote-palvelut"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271774"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "173",
+   "title": "Sote-palvelulautakunnan tarvittavien virkojen perustaminen, lakkauttaminen ja muuttaminen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271776",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271776",
+   "diary_number": "VARHA/19120/01.01.00/2025",
+   "preparer": "Tulosaluejohtaja Mikko Pakarinen; Henkilöstöjohtaja Noora Nordberg",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/19120/01.01.00/2025"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Tulosaluejohtaja Mikko Pakarinen\n\nHenkilöstöjohtaja Noora Nordberg"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Aluehallitus on päättänyt aiemmin hyvinvointialueen talousarviota ja -suunnitelmaa koskevan päätöksensä yhteydessä, että talousarvion osana perustettavien uusien virkojen osalta virkojen perusteet esitetään käyttösuunnitelmien yhteydessä. Perusteissa tulee olla arvio kustannusvaikuttavimmasta toteutustavasta yksikkökustannusten vertailun avulla. Sote-palvelulautakunta on hyväksynyt tulosalueensa talousarvioon perustuvan käyttösuunnitelman vuodelle 2025 kokouksessaan 11.12.2024 (§ 128), ja käsittelee vuoden 2026 talousarvioon perustuvaa käyttösuunnitelmaa vuodelle 2026 kokouksessaan 17.12.2025 (§ 163).\n\nVarhan johtotiimi on linjannut, että esitykset uusien virkojen perustamiseksi esitetään niiden aiheuttaman kustannusvaikutuksen perusteella eroteltuina. Virkojen perustamisesta tuodaan sen vuoksi lautakunnan päätettäväksi kaksi eri liitettä. Liitteenä 1 a ovat perustettavaksi esitettävät virat, jotka eivät aiheuta lisäkustannuksia. Pääasiassa kyse on siitä, että viran kustannusvaikutus katetaan esittämällä toisen viran lakkauttamista tai tehtävä on aiemmin hoidettu työsopimussuhteisena, eikä viran perustaminen muuta tehtävän palkkausta. Liitteenä 1b on esitys sellaisten virkojen perustamisesta, joiden kustannusta ei miltään osin ole huomioitu talousarviossa eikä sitä kateta muilla järjestelyillä. Lisäksi liitteessä 2 ovat muutettavaksi esitetyt virat.\n\nSosiaali- ja vammaispalvelut\n\nSosiaali- ja vammaispalveluiden työikäisten palveluissa sekä työllistymistä edistävissä palveluissa toimii tällä hetkellä työsuhteinen työntekijä, joka hoitaa tehtäviä, joihin sisältyy sosiaalihuoltolain mukaisia viranhaltijapäätöksiä. Toiminnan selkeyttämiseksi ja tehostamiseksi esitetään, että kyseinen työntekijä siirretään virkasuhteeseen perustamalla yksi (1) sosiaaliohjaajan virka. Viranhaltijapäätösten tekeminen edellyttää virkasuhdetta, jotta palveluprosessit voidaan hoitaa lain edellyttämällä tavalla alusta loppuun. Työntekijällä on sosiaalihuoltolain (1301/2014) ja ammattihenkilölain (817/2015) § 8 mukainen pätevyys.\n\nViran vuosittainen kustannus, 53 600 € sivukuluineen on jo huomioitu talousarviossa. Viran perustamisella ei siten ole lisäkustannusvaikutuksia. Muutos mahdollistaa toiminnan tehostamisen ja päätöksenteon sujuvoittamisen. Laki sosiaalihuollon ammattihenkilöistä (817/2015) § 9 edellyttää, että viranhaltijapäätöksiä tekee virkasuhteinen henkilö.\n\nSosiaali- ja vammaispalveluiden työikäisten palveluissa, mielenterveys- ja päihdepalveluiden asumispalveluissa (Etappi) esitetään perustettavaksi yksi (1) sosiaaliohjaajan virka. Tehtäviin kuuluu viranhaltijapäätösten tekeminen tilapäisen asumisen osalta. Laki sosiaalihuollon ammattihenkilöistä (817/2015) § 9 edellyttää, että viranhaltijapäätöksiä tekee virkasuhteinen henkilö. Lisäksi Varhan yhtenäinen linjaus edellyttää, että tehtävät, joihin sisältyy viranhaltijapäätöksiä, hoidetaan virkasuhteessa. Viran perustamisella ei olisi kustannusvaikutuksia, sillä tehtävässä on jo työsuhteisen henkilön täyttölupa, mutta viranhaltijana tehtävän suorittaminen olisi monialaisempaa ja tehokkaampaa, koska viranhaltijana ei itse päätöksentekoa tarvitse siirtää toiselle työntekijälle. Vuosikustannukset olisivat 53 600 € ja kustannukset on huomioitu talousarviossa.\n\nSosiaali- ja vammaispalveluiden Turun mielenterveys- ja päihdepalvelujen palvelurakenteen muutoksen yhteydessä johtamisrakennetta kevennetään ja selkeytetään. Tämän vuoksi esitetään perustettavaksi yksi (1) vastaavan sosiaaliohjaajan virka työikäisten palveluihin, päihde- ja mielenterveyspalveluihin kustannusneutraalisena eli johtavan sosiaalityöntekijän virka tullaan lakkauttamaan myöhemmässä vaiheessa. Vastaava sosiaaliohjaaja vastaa mielenterveys- ja päihdepalveluiden sosiaaliohjauksesta sekä toimii esihenkilönä. Tehtäviin kuuluu asiakkaiden palveluntarpeen mukaisista palveluista vastaaminen sekä päätöksenteko. Viran kustannusvaikutukset ovat noin 62 000 € vuosi sivukuluineen ja nämä ovat huomioitu talousarviossa. Laki sosiaalihuollon ammattihenkilöistä (817/2015) § 9 edellyttää, että viranhaltijapäätöksiä tekee virkasuhteinen henkilö.\n\nSosiaali- ja vammaispalveluiden vammaispalveluissa arjen tuen sosiaaliohjaajan virkanimike esitetään muutettavaksi perhehoidon koordinaattori -nimikkeeksi. Esitys perustuu Ikäihmisten perhehoidon vastaavassa tehtävässä toimivan perhehoidon koordinaattorin viranhaltijan käyttämää nimikettä. Tarkoituksena on yhdenmukaistaa nimikkeet organisaation sisällä, jotta vastaavissa tehtävissä käytetään samaa nimikettä. Muutos koskee ainoastaan virkanimikettä, eikä vaikuta tehtävänkuvaan, palkkaukseen tai työsuhteen muihin ehtoihin.\n\nEdelleen sosiaali- ja vammaispalveluiden työikäisten palveluissa, työllistymistä edistävissä palveluissa toimivan sosiaaliohjaajan virkanimike esitetään muutettavaksi vastaava sosiaaliohjaaja -nimikkeeksi. Nykyinen nimike sosiaaliohjaaja on jäänyt kunta-ajoilta eikä vastaa työnkuvaa. Työntekijä tekee sosiaaliohjaajan työtä, mutta vastuualueet ja tehtävät edellyttävät nimikettä, joka on yhteneväinen Varhan käytäntöjen kanssa. Muutos koskee ainoastaan virkanimikettä, eikä vaikuta tehtävänkuvaan, palkkaukseen tai työsuhteen muihin ehtoihin sekä yhtenäistää nimikkeet Varhan linjauksen mukaisesti.\n\nSote-keskuspalvelut\n\nKokouksessaan 22.9.2025 aluehallitus kohdensi muutoksia talousarvioon suunniteltuihin panostuksiin, lisäämällä fyysisiin hoitaja- ja lääkärivastaanottoihin 1,25 miljoonaa euroa. Tavoitteena on saatavuuden parantaminen ja omatiimimallin mahdollistaminen. Lääkärin virkoja perustetaan alueille, joihin väestön kasvu keskittyy, Turkuun kolme (3), Keskiselle alueelle kaksi (2) ja Läntiselle alueelle yksi (1). Yhden virkalääkärin kustannus on keskimäärin 120 000 euroa vuodessa.\n\nAluevaltuuston 3.12.2026 hyväksymään vuoden 2026 talousarvioon sisältyy yliopistollisen sote-keskuksen 3 erikoislääkärin sivuvirkaa ja yksi 50 % sivuvirka. YO-sote-keskuksessa on nyt 3 sivuvirkaa Turun yliopiston yleislääketieteen kliinisille opettajille, vaikka heitä on yliopistolla 6 kpl 100 % työajalla + yksi 50 % työajalla. Kaikki tekevät Varhassa potilastyötä lääkäreinä, kun he opettavat lääketieteen opiskelijoita opetussote-asemalla käytännön potilastyössä ja jossa he vastaavat näiden potilaiden hoidosta. Lisäksi heille on osoitettu Varhassa lääkärien jatkokoulutukseen liittyviä erillisiä opetustöitä tehtävään sisällytettävissä olevin määrin. Kaikilla kliinisillä opettajilla tulee olla sivuvirka Varhassa, jotta työn suorittamisen lisäksi potilasvakuutus ja työntekijävakuutukset ovat kunnossa (Laki sosiaali- ja terveydenhuollon järjestämisestä 34b § ja Lääkärisopimus).\n\nIkääntyneiden palveluiden lääkärityö tuotetaan avoterveydenhuollon lääkärien sektorityönä ja Turussa osittain keskitetystä lääkäripoolista. Tavoitteena on lisätä ikääntyneiden palveluihin kohdistuvaa lääkärityötä alueellisesti, esimerkiksi arviointiyksiköissä, ympärivuorokautisessa ja yhteisöllisessä asumisessa sekä kotihoidossa. Virkoja perustetaan kolme (3) Turun ikääntyneidenlääkäripalveluihin, joista palvellaan jatkossa muitakin Varhan alueita TAI virkoja perustetaan yksi Turun ikääntyneiden lääkäripalveluihin, yksi itäisen alueen avoterveydenhuoltoon ja yksi keskisen alueen avoterveydenhuoltoon. Keskimäärin yhden virkalääkärin kustannus on noin 120 000 euroa vuodessa.\n\nLasten, nuorten ja perheiden palvelut (Lanupe)\n\nTerapiatakuu, joka tuli voimaan 1.5.2025, sekä kasvava lasten ja nuorten mielenterveyspalveluiden tarve, edellyttävät merkittäviä lisäresursseja. Valtuusto hyväksyi 3.12.2025 talousarvion vuodelle 2026, johon sisältyy terapiatakuun toteuttamiseen osoitettu valtion rahoitus, josta Lanupen osuus on 2,2 miljoona euroa. Lanupen vastuulla on lakisääteisten neuvola-, koulu ja opiskeluterveydenhuollon terveystarkastusten lisäksi lasten ja nuorten mielenterveys- ja päihdehoito (Laki sosiaali- ja terveydenhuollon järjestämisestä 612/2021; Terveydenhuoltolaki 1326/2010, § 15-17).\n\nOrganisaatiomuutokset ovat laajentaneet perhekeskuksen lääkäreiden tehtäväkenttää, mikä edellyttää joustavia lähete- ja palautekäytäntöjä sekä hoidon porrastusta. Yleislääkärin työ keskittyy lapsen, nuoren ja perheen kokonaisvaltaiseen hoitoon, huomioiden arkiympäristön ja yhteistyötahot. Tehtäviin kuuluu osallistuminen moniammatillisiin työryhmiin, kuntoutusasioiden käsittely sekä arviointi- ja konsultaatiotiimit. Lanupen toiminnan kehittäminen, perustason ja erikoissairaanhoidon palveluiden välillä on keskeistä. Lääkärijäseneltä se edellyttää aktiivista osallistumista kehittämishankkeisiin ja poikkihallinnolliseen yhteistyöhön. Apulaisylilääkäreiden tehtäväkenttä on laajentunut koskemaan koko Varhan aluetta, ja lähiesihenkilötehtävien suunnittelu vaatii reagointia muutoksiin. Uusi apulaisylilääkärin virka luo edellytyksiä näiden tehtävien hoitamiseen.\n\nVirkojen perustaminen on välttämätöntä, sillä palvelutarve kasvaa ADHD- ja päihdeongelmaisten lasten hoitopolkujen sekä terapiatakuun toteuttamisen myötä. Uudet virat parantavat palvelujen saavutettavuutta lähellä perheitä ja vähentävät erikoissairaanhoidon kuormitusta. Lisäksi lakivelvoitteet, kuten terapiatakuu (Terveydenhuoltolaki §53), edellyttävät riittävää henkilöstöä.\n\nEsitämme kahdeksan (8) yleislääkärin viran ja yhden (1) apulaisylilääkärin viran perustamista. Yhden yleislääkärin viran kustannus on noin 120 000 euroa vuodessa ja apulaisylilääkärin viran noin 140 000 euroa vuodessa, sisältäen sivukulut. Nämä kustannukset on huomioitu vuoden 2026 talousarviossa. Päätöksellä turvataan terapiatakuun toteutuminen, lakisääteiset palvelut ja lasten, nuorten sekä perheiden hoito lähellä arkea.\n\nAsiakasohjaus\n\nTyöikäisten palveluissa ilmoitusten ja yhteydenottojen määrä on kasvanut vuonna 2024 peräti 40 prosenttia, ja ennuste vuodelle 2025 osoittaa edelleen 20 prosentin lisäkasvua. Tämä kehitys kuormittaa nykyisiä resursseja ja vaarantaa palvelujen oikea-aikaisen toteutumisen. Uusilla sosiaalityöntekijän viroilla pyritään vastaamaan lisääntyneeseen työmäärään erityisesti ilmoitusten käsittelyssä, palvelutarpeen arvioinnissa ja palveluiden myöntämisessä. Näiden prosessien sujuvuus on kriittistä, jotta asiakkaat saavat tarvitsemansa tuen ajoissa.\n\nRiittävä sosiaalityöntekijäresurssi vaikuttaa suoraan asunnottomuuden ehkäisyyn ja vähentää riskiä, että ongelmat kärjistyvät ja johtavat raskaampiin palveluihin, kuten kriisimajoitukseen tai pitkäaikaiseen laitoshoitoon. Varhainen puuttuminen säästää kustannuksia ja parantaa asiakkaiden elämänlaatua.\n\nSosiaali- ja terveydenhuollon järjestämislaki (612/2021) sekä Sosiaalihuoltolaki (1301/2014) velvoittavat hyvinvointialueita turvaamaan palvelujen saatavuuden ja yhdenvertaisuuden. Ilman lisäresursseja on riski, että lakisääteiset määräajat ja velvoitteet eivät täyty. Kolmen uuden viran avulla voidaan varmistaa palvelujen saavutettavuus, yhdenvertaisuus ja oikea-aikainen tuki koko alueella.\n\nAsiakasohjauksessa esitetään perustettavaksi kolme (3) sosiaalityöntekijä virkaa. Yhden viran kustannusvaikutukset ovat noin 69 000 €/vuosi sisältäen sivukulut. Nämä ovat huomioitu vuoden 2026 talousarviossa.\n\nAsiakasohjauksen taloussosiaalityöhön esitetään yhden (1) vastaavan etuuskäsittelijän viran perustamista. Vastaavan etuuskäsittelijän tehtävänkuvaan kuuluisi lakisääteisen täydentävän ja ehkäisevän toimeentulotuen toimeenpano sekä substanssin johtaminen. Täydentävän ja ehkäisevän toimeentulotuen toimeenpano perustuu Lakiin toimeentulotuesta (1412/1997). Lain 1 § määrittelee tuen tarkoituksen: edistää henkilön ja perheen sosiaalista turvallisuutta ja omatoimista suoriutumista sekä ehkäistä syrjäytymistä ja pitkäaikaista riippuvuutta toimeentulotuesta. Tämä korostaa ennaltaehkäisevän työn merkitystä ja tuen kohdentamista oikea-aikaisesti.\n\nLaki toimeentulosta (1412/1997) 4 § säätää toimeenpanosta; tehtävää hoitaa kunnassa tai hyvinvointialueella sosiaalihuoltolain mukainen monijäseninen toimielin. Tämä toimielin vastaa päätöksenteosta ja substanssin johtamisesta, mikä tarkoittaa käytännössä prosessien ohjausta, yhdenvertaisuuden varmistamista ja lakisääteisten velvoitteiden täyttämistä.\n\nTäydentävän ja ehkäisevän toimeentulotuen substanssiosaaminen on keskeinen osa sosiaalipalvelujen kokonaisuutta. Se edellyttää selkeitä toimintamalleja, riittävää asiantuntijaosaamista ja yhteistyötä muiden palveluiden kanssa, jotta tuen tavoitteet syrjäytymisen ehkäisy, sosiaalisen turvallisuuden vahvistaminen ja omatoimisuuden tukeminen toteutuvat. Viran vuosittaiset kustannukset olisivat noin 52 000 € sisältäen sivukulut ja tämä on huomioitu vuoden 2026 talousarviossa.\n\nLisäksi asiakasohjaukseen esitetään perustettavaksi kolme (3) vastaavaa sosiaaliohjaajan virkaa, joista kaksi Soihtuun ja yksi taloussosiaalityöhön.\n\nVastaavat sosiaaliohjaajat ovat välttämättömiä, koska yksiköiden työryhmät ovat suuria ja toiminnan sujuvuus edellyttää selkeää lähiesihenkilöllisyyttä. Näiden virkojen avulla varmistetaan, että työntekijöillä on tukea arjen asiakastyössä ja että toiminta pysyy yhtenäisenä ja laadukkaana.\n\nVastaavat sosiaaliohjaajat toimivat sosiaaliohjaajien ja sosiaalisen luoton työntekijöiden lähiesihenkilöinä. Heidän tehtävänsä on varmistaa, että työskentely perustuu ajantasaiseen lainsäädäntöön ja hyviin käytäntöihin. He tukevat työntekijöitä asiakastyön vaativissa tilanteissa, ohjaavat prosesseja ja kehittävät toimintaa niin, että palvelut ovat asiakaslähtöisiä ja yhdenvertaisia.\n\nVirkojen perustaminen on tärkeää myös siksi, että substanssin hallinta vaatii syvällistä osaamista. Vastaavat sosiaaliohjaajat varmistavat, että yksikön toiminta on johdonmukaista ja että työntekijöillä on selkeät toimintamallit. Tämä lisää työhyvinvointia, vähentää epäselvyyksiä ja parantaa palvelujen laatua.\n\nTehtävät pohjautuvat lakiin sosiaalihuollon ammattihenkilöistä (817/2015), joka edellyttää, että sosiaalihuollon tehtävissä toimivilla on asianmukainen koulutus ja pätevyys. Lisäksi Sosiaalihuoltolaki (1301/2014) ja Laki sosiaali- ja terveydenhuollon järjestämisestä (612/2021) velvoittavat hyvinvointialueita turvaamaan palvelujen saatavuuden, laadun ja yhdenvertaisuuden. Näiden lakien toteutuminen edellyttää riittävää lähiesihenkilöllisyyttä ja substanssin osaamista yksiköissä.\n\nVirat esitetään perustettavaksi 1.1.2026 alkaen: yksi virka palvelupäällikön alaisuuteen ja kaksi virkaa johtavan sosiaalityöntekijän alaisuuteen. Näin varmistetaan, että yksiköissä on riittävä lähiesihenkilöllisyys ja substanssin hallinta. Yhden viran kustannusvaikutukset vuositasolla ovat noin 62 000 € ja kustannukset on huomioitu talousarviossa vuodelle 2026.\n\n1.6.2025 voimaan tulleen, uudistetun Varhan hallintosäännön 58 § mukaan lautakunta päättää alaisensa henkilöstön virkojen perustamisesta, muuttamisesta ja lakkauttamisesta sekä virkanimikkeen muuttamisesta.\n\nHallintosäännön 63 § mukaan viran kelpoisuusvaatimuksista päättää sen perustava viranomainen, ellei niitä ole laissa, asetuksessa tai hallintosäännössä määrätty. Kelpoisuuksiin on sisällytettävä kielitaitovaatimus, mikäli tehtävän tai työn luonne sitä edellyttää.\n\nSote-palvelulautakunnassa perustettuihin virkoihin ei tarvitse erikseen hakea täyttölupaa, jos tehtävä täytetään 6 kuukauden sisällä viran perustamisesta. Mikäli tehtävä täytetään yli puoli vuotta viran perustamisen jälkeen, tulee täyttölupa hakea hyväksyntäketjun mukaisesti.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää\n\nperustaa liitteen 1 a mukaiset virat, joilla ei ole kustannusvaikutusta ja vahvistaa niille liitteen mukaiset kelpoisuusehdot\n\nperustaa liitteen 1 b mukaiset virat, joilla on merkittävä kustannusvaikutus ja vahvistaa niille liitteen mukaiset kelpoisuusehdot\n\ntehdä liitteen 2 mukaiset muutokset virkoihin"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "Liite 1a. Perustettavat virat_ei kustannuksia 17.12.2025 SOTE\n\nLiite 1b. Perustettavat virat_suuri kustannus 17.12.2025 SOTE\n\nLiite 2. Virkamuutokset 17.12.2025 SOTE"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271776"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "174",
+   "title": "Sote-palvelulautakunnan otto-oikeuden käyttäminen",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271778",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271778",
+   "diary_number": "VARHA/16803/00.02.04/2023",
+   "preparer": "Lakimies Tomi Tarkiainen",
+   "presenter": null,
+   "proposal": null,
+   "decision": "Sote-palvelulautakunta päätti, että se ei käytä otto-oikeuttaan edellä mainittuihin päätöksiin.",
+   "discussion": "Elisa Viitasalo poistui kokouksesta tämän pykälän käsittelyn ja päätöksenteon jälkeen.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/16803/00.02.04/2023"
+    },
+    {
+     "heading": "Valmistelija ja lisätietojen antaja",
+     "text": "Lakimies Tomi Tarkiainen"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Hyvinvointialueen hallintosäännön mukaan sote-palvelulautakunta voi ottaa käsiteltäväkseen alaistensa viranhaltijoiden päätöksiä. Asian ottamisesta lautakunnan käsiteltäväksi voi päättää lautakunta, lautakunnan puheenjohtaja ja tulosalueen johtaja. Asia on otettava lautakunnan käsiteltäväksi oikaisuvaatimusajan kuluessa.\n\nTulosalueen lautakunnan alaisen viranomaisen on ilmoitettava lautakunnalle tekemistään ottokelpoisista päätöksistä. Poikkeuksena on hyvinvointialuelain 97 §:n 5 momentissa luetellut asiaryhmät, joihin ei voi käyttää otto-oikeutta (mm. yksilöön kohdistuvat terveydenhuollon ja sosiaalitoimen asiat) sekä hallintosäännön 52 §:ssä luetellut päätökset, joista ei ilmoiteta toimielimelle (mm. työsopimuksen solmiminen). Lisäksi lautakunta voi hallintosäännön 53 §:n nojalla erikseen päättää, että tietyistä asiaryhmistä ei ilmoiteta lautakunnalle.\n\nPäätökset tuodaan päätösluetteloina lautakunnalle aina seuraavaan lautakunnan kokoukseen. Koska lautakunta on kokoontunut viimeksi 19.11.2025, lautakunnan kokoukseen nyt tiedoksi tuotavassa luettelossa osassa päätöksistä otto-oikeuden 14 päivän määräaika on kulunut umpeen jo ennen kokousta.\n\nLautakunnalle ilmoitettavat ottokelpoiset päätökset lähetetään lautakunnan puheenjohtajalle ja tulosalueen johtajalle sähköisesti päätöksen tiedoksiannon yhteydessä, kuitenkin viimeistään neljän päivän kuluessa päätöksen tekemisestä. He voivat tarvittaessa päättää asian ottamisesta lautakunnan käsiteltäväksi jo ennen lautakunnan kokousta.\n\nHyvinvointialuelain 145 §:n mukaisesti hyvinvointialueen päätöspöytäkirjat pidetään yleisesti nähtävänä hyvinvointialueen verkkosivuilla osoitteessa https://varha-julkaisu.triplancloud.fi siltä osin kuin julkaisun on katsottu olevan tarpeellista eikä salassapitoa koskevista säännöksistä muuta johdu.\n\nLautakunnalle toimitetaan ohessa luettelo viranhaltijapäätöksistä ajanjaksolta 14.11.-11.12.2025.\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta päättää olla käyttämättä otto-oikeutta luettelossa mainittuihin viranhaltijapäätöksiin."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Elisa Viitasalo poistui kokouksesta tämän pykälän käsittelyn ja päätöksenteon jälkeen."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Sote-palvelulautakunta päätti, että se ei käytä otto-oikeuttaan edellä mainittuihin päätöksiin."
+    },
+    {
+     "heading": "Liitteet",
+     "text": "Liite 1. Viranhaltijapäätökset 14.11.-11.12.2025"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_attn_tweb.htm?id=1271778"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "175",
+   "title": "Tiedoksiantoasiat",
+   "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=7&docid=1271780",
+   "pdf_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/fileshow?doctype=3&docid=1271780",
+   "diary_number": "VARHA/22872/07.02.00/2024",
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": "Sote-palvelulautakunta merkitsi annetut selvitykset tiedokseen.",
+   "discussion": "Merkittiin, sote-palvelulautakunnan 5.3.2026 kokous siirretään tiistaille 3.3.2026 klo 17.00. Asia käsitellään lautakunnan kokouksessa 29.1.2026.",
+   "sections": [
+    {
+     "heading": "",
+     "text": "Diaarinumero\n\nVARHA/22872/07.02.00/2024"
+    },
+    {
+     "heading": "Selostus",
+     "text": "Sote-palvelulautakunnalle esitetään kokouksessa seuraavat tiedoksiannot ja selvitykset:\n\nSosiaali- ja vammaispalvelujen yleisesittely\n\nAVIn ratkaisu lastensuojelun sosiaalityöntekijätilanteesta - valvonta-asian käsittely päättyy\n\nVammaisten asumispalvelujen kilpailutus\n\nToiminnan ja talouden ajankohtaiskatsaus\n\nSote-palveluiden tulosaluejohtajan päätösehdotus\n\nSote-palvelulautakunta merkitsee edellä mainitut selvitykset tiedokseen."
+    },
+    {
+     "heading": "Kokouskäsittely",
+     "text": "Merkittiin, sote-palvelulautakunnan 5.3.2026 kokous siirretään tiistaille 3.3.2026 klo 17.00. Asia käsitellään lautakunnan kokouksessa 29.1.2026."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Sote-palvelulautakunta merkitsi annetut selvitykset tiedokseen."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [
+  {
+   "name": "Mari Lahti",
+   "role": "pj",
+   "group": "member"
+  },
+  {
+   "name": "Jussi Mertsola",
+   "role": "vpj.",
+   "group": "member"
+  },
+  {
+   "name": "Niina Piippo",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Janne Sjölund",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Anne Heikkinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Anu Aaltonen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Rauno Aaltonen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Riitta Karjalainen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Essi Lindberg",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Petteri Mäkitalo",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Maarit Koivisto",
+   "role": "etänä klo 17.06-7.18, paikalla klo 17.36-18.53, 18.58-20.17 Lotta Laaksonen, etänä, paikalla klo 18.54-18.57",
+   "group": "member"
+  },
+  {
+   "name": "Sini Laine",
+   "role": "etänä",
+   "group": "member"
+  },
+  {
+   "name": "Jani Kurvinen",
+   "role": "etänä, poistui klo 17.34 Aluehallituksen 1. varapj.",
+   "group": "other"
+  },
+  {
+   "name": "Päivi Maisila Aluehallituksen",
+   "role": "edustaja",
+   "group": "other"
+  },
+  {
+   "name": "Mikko Pakarinen Sote-palvelut",
+   "role": "tulosaluejohtaja, esittelijä",
+   "group": "other"
+  },
+  {
+   "name": "Emilia Heikkilä Sosiaali-",
+   "role": "ja vammaispalvelut, palvelujohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Jenni Kiviluoto Asiakasohjausjohtaja",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Jane Marttila Sote-keskuspalvelut",
+   "role": "palvelujohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Krista Ryödi Lasten",
+   "role": "nuorten ja perheiden palvelut, palvelujohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Janne Pirinen",
+   "role": "etänä Erikoissuunnittelija",
+   "group": "other"
+  },
+  {
+   "name": "Elisa Viitasalo",
+   "role": "poistui klo 19.22 Konsernilakimies",
+   "group": "other"
+  },
+  {
+   "name": "Satu Monnonen",
+   "role": "sihteeri",
+   "group": "other"
+  },
+  {
+   "name": "Kalle Hjerppe",
+   "role": "poistui klo 17.34 Kehittämispäällikkö",
+   "group": "other"
+  },
+  {
+   "name": "Antti Parpo",
+   "role": "poistui klo 18.03 Strategia- ja integraatiojohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Kati Siira",
+   "role": "poistui klo 18.03 Projektipäällikkö",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6241",
+  "fetched_at": "2026-12-05T03:54:27+00:00",
+  "content_hash": "5a4a11c2fb7ab0bb",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-05T03:54:27+00:00"
+ }
+}

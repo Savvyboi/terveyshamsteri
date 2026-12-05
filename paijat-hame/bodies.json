@@ -1,0 +1,100 @@
+[
+ {
+  "id": "aluevaalilautakunta",
+  "name": "Aluevaalilautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3070",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-aluehallitus",
+  "name": "Päijät-Hämeen aluehallitus",
+  "type": "board",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3337",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-aluevaltuusto",
+  "name": "Päijät-Hämeen aluevaltuusto",
+  "type": "council",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3330",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-asiakas-ja-osallisuuslautakunta",
+  "name": "Päijät-Hämeen hyvinvointialueen asiakas- ja osallisuuslautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3739",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta",
+  "name": "Päijät-Hämeen hyvinvointialueen hyvinvoinnin ja terveyden edistämisen lautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3669",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta",
+  "name": "Päijät-Hämeen hyvinvointialueen järjestöneuvottelukunta",
+  "type": "advisory",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=4120",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta",
+  "name": "Päijät-Hämeen hyvinvointialueen kokonaisturvallisuuden lautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6457",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto",
+  "name": "Päijät-Hämeen hyvinvointialueen nuorisovaltuusto",
+  "type": "advisory",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=4595",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
+  "name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3344",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta",
+  "name": "Päijät-Hämeen hyvinvointialueen tulevaisuuslautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6464",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-turvallisuuden-ja-varautumisen-lautakunta",
+  "name": "Päijät-Hämeen hyvinvointialueen turvallisuuden ja varautumisen lautakunta",
+  "type": "committee",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3698",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto",
+  "name": "Päijät-Hämeen hyvinvointialueen vammaisneuvosto",
+  "type": "advisory",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=4614",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto",
+  "name": "Päijät-Hämeen hyvinvointialueen vanhusneuvosto",
+  "type": "advisory",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=4581",
+  "language": "fi"
+ },
+ {
+  "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta",
+  "name": "Päijät-Hämeen hyvinvointialueen yhdyspintaneuvottelukunta",
+  "type": "advisory",
+  "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=4448",
+  "language": "fi"
+ }
+]

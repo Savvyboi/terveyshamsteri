@@ -1,0 +1,50 @@
+{
+ "id": "valfardsomradesstyrelsen/2026-03-10",
+ "region": "kymenlaakso",
+ "body_id": "valfardsomradesstyrelsen",
+ "body_name": "Välfärdsområdesstyrelsen",
+ "date": "2026-03-10",
+ "stage": "minutes",
+ "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6093",
+ "pdf_url": null,
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "1",
+   "title": "Protokoll 100326",
+   "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=600078",
+   "pdf_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=3&docid=600078",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "{Kymenlaakson hyvinvointialue}\n\nVälfärdsområdesstyrelsen\n\n10.3.2026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_attn_tweb.htm?id=600078"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [],
+ "provenance": {
+  "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6093",
+  "fetched_at": "2026-12-04T21:59:42+00:00",
+  "content_hash": "2436dcc2a43d7b80",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-04T21:59:42+00:00"
+ }
+}

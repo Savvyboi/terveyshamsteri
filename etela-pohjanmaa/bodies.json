@@ -1,0 +1,93 @@
+[
+ {
+  "id": "aluehallitus",
+  "name": "Aluehallitus",
+  "type": "board",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=232",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaalilautakunta",
+  "name": "Aluevaalilautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=448",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaltuusto",
+  "name": "Aluevaltuusto",
+  "type": "council",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=115",
+  "language": "fi"
+ },
+ {
+  "id": "asiakkuus-kehittamis-ja-henkilostolautakunta",
+  "name": "Asiakkuus-, kehittämis- ja henkilöstölautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=7982",
+  "language": "fi"
+ },
+ {
+  "id": "henkilosto-ja-kehittamislautakunta",
+  "name": "Henkilöstö- ja kehittämislautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=332",
+  "language": "fi"
+ },
+ {
+  "id": "nuorisovaltuusto",
+  "name": "Nuorisovaltuusto",
+  "type": "advisory",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=2684",
+  "language": "fi"
+ },
+ {
+  "id": "talous-ja-investointilautakunta",
+  "name": "Talous- ja investointilautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=339",
+  "language": "fi"
+ },
+ {
+  "id": "tarkastuslautakunta",
+  "name": "Tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=318",
+  "language": "fi"
+ },
+ {
+  "id": "tartuntatautiasioiden-jaosto",
+  "name": "Tartuntatautiasioiden jaosto",
+  "type": "section",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3740",
+  "language": "fi"
+ },
+ {
+  "id": "turvallisuuslautakunta",
+  "name": "Turvallisuuslautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=346",
+  "language": "fi"
+ },
+ {
+  "id": "vammaisneuvosto",
+  "name": "Vammaisneuvosto",
+  "type": "advisory",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=1703",
+  "language": "fi"
+ },
+ {
+  "id": "vanhusneuvosto",
+  "name": "Vanhusneuvosto",
+  "type": "advisory",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=2878",
+  "language": "fi"
+ },
+ {
+  "id": "yhdyspintatyon-seka-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta",
+  "name": "Yhdyspintatyön sekä hyvinvoinnin ja terveyden edistämisen lautakunta",
+  "type": "committee",
+  "url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=285",
+  "language": "fi"
+ }
+]
