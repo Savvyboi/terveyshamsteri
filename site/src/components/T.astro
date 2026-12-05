@@ -1,8 +1,10 @@
 ---
-// One UI string in every language; CSS shows the reader's choice. The <u-i> wrapper keeps
-// these labels out of the search index (pagefind --exclude-selectors u-i).
+// One UI string. The HTML holds only the Finnish text; ui.css (one cached stylesheet, built from
+// i18n.ts) puts the Swedish or English text in its place. With ~80,000 pages, repeating three
+// languages in every label cost >100 MB against the 1 GB GitHub Pages limit. The <u-i> wrapper
+// also keeps labels out of the search index (pagefind --exclude-selectors u-i).
 import { S, type Key } from '../lib/i18n';
 interface Props { k: Key }
-const s = S[Astro.props.k] as { fi: string; sv: string; en?: string };
+const k = Astro.props.k;
 ---
-<u-i><span class="fi" lang="fi">{s.fi}</span><span class="sv" lang="sv">{s.sv}</span>{s.en && s.en !== s.fi && <span class="en" lang="en">{s.en}</span>}</u-i>
+<u-i k={k}><t-l>{S[k].fi}</t-l></u-i>
