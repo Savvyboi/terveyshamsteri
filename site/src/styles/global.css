@@ -118,6 +118,7 @@ html[data-lang="sv"] :is(.fi, .en):not(.sv) { display: none !important; }
 html[data-lang="en"] .sv:not(.fi):not(.en),
 html[data-lang="en"] .fi:not(.en):has(+ .en),
 html[data-lang="en"] .fi:not(.en):has(+ .sv + .en) { display: none !important; }
+/* <T> labels: ui.css swaps in the Swedish and English text */
 /* Meetings published in both languages: each language shows its own copy. */
 html:not([data-lang="sv"]) [data-twin="sv"], html[data-lang="sv"] [data-twin="fi"], [data-twin="dup"] { display: none !important; }
 

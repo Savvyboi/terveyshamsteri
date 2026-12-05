@@ -47,8 +47,21 @@
     w.appendChild(b); w.appendChild(h); e.appendChild(c); e.appendChild(w); panel.appendChild(e);
   }
   document.querySelectorAll('[data-display-panel]').forEach(buildPanel);
+
+  // The search dialog and the back-to-top button only work with scripts, so they are built
+  // here rather than repeated in the HTML of every page (the site is near the Pages size limit).
+  var tpl = document.createElement('template');
+  tpl.innerHTML = '<button type="button" class="to-top" data-to-top data-js-ui hidden>'
+    + '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>'
+    + '<span class="sr-only" data-ui="backToTop"></span></button>'
+    + '<dialog class="search-dialog" data-js-ui><div class="dialog-head"><p data-ui="searchHint"></p>'
+    + '<button type="button" class="tool" data-search-close data-ui="close"></button></div>'
+    + '<div class="dialog-body"><div id="search-modal" class="pf"></div></div></dialog>';
+  document.body.appendChild(tpl.content);
   function panelText() {
-    document.querySelectorAll('[data-display-panel] [data-ui]').forEach(function (el) { el.textContent = t(el.getAttribute('data-ui')); });
+    var sd = document.querySelector('.search-dialog');
+    if (sd) sd.setAttribute('aria-label', t('search'));
+    document.querySelectorAll('[data-display-panel] [data-ui], [data-js-ui] [data-ui], [data-js-ui][data-ui]').forEach(function (el) { el.textContent = t(el.getAttribute('data-ui')); });
   }
   panelText();
   document.addEventListener('langchange', panelText);
@@ -168,6 +181,16 @@
 
   // ------------------------------------------------------------ table labels
   // Phones show table rows as cards; number and date cells then carry their column name.
+  // A <T> label's Swedish or English text lives in ui.css as ::before content.
+  function label(el, l) {
+    var u = el.querySelector('u-i[k]');
+    if (u && l !== 'fi') {
+      var c = getComputedStyle(u, '::before').content;
+      if (c && c !== 'none' && c !== 'normal') { try { return JSON.parse(c); } catch (e) { return c.slice(1, -1); } }
+    }
+    var h = u || el.querySelector('.' + l) || el.querySelector('.fi') || el;
+    return h.textContent.trim();
+  }
   function labelTables() {
     var l = lang();
     document.querySelectorAll('table.data.stack').forEach(function (table) {
@@ -176,8 +199,7 @@
       table.querySelectorAll('tbody tr').forEach(function (tr) {
         Array.prototype.forEach.call(tr.children, function (td, i) {
           if (i === 0 || !heads[i] || !td.matches('.num, .date') || td.hasAttribute('data-nolabel')) return;
-          var h = heads[i].querySelector('.' + l) || heads[i].querySelector('.fi') || heads[i];
-          td.setAttribute('data-label', h.textContent.trim());
+          td.setAttribute('data-label', label(heads[i], l));
         });
       });
     });
