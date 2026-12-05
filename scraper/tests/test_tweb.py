@@ -140,3 +140,11 @@ def test_attendance_on_other_sites():
     assert groups["Anne Heikkilä"] == "member" and groups["Jenni Aikio"] == "absent"
     assert groups["Ismo Korhonen"] == "other"                 # 'Toimialajohtaja Ismo Korhonen'
     assert "Pöytäkirja" not in " ".join(groups)
+
+
+def test_item_with_only_a_pdf_is_read_as_text():
+    raw = (FIX / "paijat-hame" / "pk-04-item3-pdf-2a7305.pdf").read_bytes()
+    text = tweb.document_text(raw)
+    assert "%PDF" not in text and "endobj" not in text
+    assert "Osallistujat" in text and len(text) > 300
+    assert tweb.document_text(b"%PDF-1.4 broken") == ""

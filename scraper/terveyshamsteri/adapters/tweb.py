@@ -29,6 +29,7 @@ from ..models import Attachment, Body, Item, Meeting, MeetingRef, Participant
 from ..text import body_type, html_text, parse_fi_date, slugify, soup
 from .base import _STAFF_ROLE, Adapter, fill_item_from_text
 from .cloudnc import _status
+from .sttinfo import pdf_text
 
 log = logging.getLogger(__name__)
 
@@ -112,7 +113,7 @@ class TwebAdapter(Adapter):
 
         # The attendance document of minutes says who was there; an agenda's lists the invited.
         if attendance and ref.stage != "agenda":
-            text = item_text(decode_doc(self.fetcher.get(attendance[0].source_url).content))
+            text = document_text(self.fetcher.get(attendance[0].source_url).content)
             meeting.participants, meeting.time, meeting.place = parse_attendance(text)
 
         for item in meeting.items:
@@ -124,7 +125,7 @@ class TwebAdapter(Adapter):
                     raise
                 log.warning("item document gone, keeping title only: %s (%s)", item.source_url, e)
                 continue
-            text = item_text(decode_doc(raw), item)
+            text = document_text(raw, item)
             if not text.strip():
                 item.redacted = True
                 continue
@@ -174,6 +175,30 @@ def parse_item_list(doc, page: str) -> tuple[list[Item], str | None]:
                 item.attachments.append(Attachment(title=f"Liitteet ({count})", url=urljoin(page, att["href"])))
         items.append(item)
     return items, pdf_url
+
+
+def document_text(raw: bytes, item: Item | None = None) -> str:
+    """Text of an item document. Most items have an HTML version (doctype=7); some, e.g. older
+    Päijät-Häme committee minutes, only a PDF (doctype=3), which is read in memory."""
+    if raw[:5] == b"%PDF-":
+        try:
+            text = pdf_text(raw)
+        except Exception as e:  # noqa: BLE001 - a broken PDF keeps the item's title
+            log.warning("item PDF unreadable: %s", e)
+            return ""
+        text = re.sub(r"[ \t]+\n", "\n", text)
+        if item is not None and not item.diary_number:
+            m = re.search(r"\b([A-ZÅÄÖ]{2,}[\w-]*/\d+/(?:[\d.]+/)?\d{4})\b", text[:1500])
+            if m:
+                item.diary_number = m.group(1)
+        if item is not None and item.title:
+            # Drop the page header and the heading up to the item title.
+            words = item.title.split()[:6]
+            m = re.search(r"\s+".join(map(re.escape, words)), text) if words else None
+            if m and m.start() < 1500:
+                text = text[m.end():]
+        return re.sub(r"\n{3,}", "\n\n", text).strip()
+    return item_text(decode_doc(raw), item)
 
 
 def item_text(html: str, item: Item | None = None) -> str:
