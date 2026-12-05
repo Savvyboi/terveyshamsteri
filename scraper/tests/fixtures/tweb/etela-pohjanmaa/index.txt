@@ -1,0 +1,24 @@
+# file	url	http_status	content_type	note
+00-robots.txt	https://hyvaep-julkaisu.tweb.fi/robots.txt	200	text/plain	disallows all crawlers; fetched gently per project policy (README: Hosts that disallow crawlers)
+pk-01-entry.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm	200	text/html	pk entry page; contains <form>, contains <script>, JS handlers/links; meeting search is a POST form (no links): POST *_kokl_tweb.htm oper=where&kirjaamo=<body id>&pvm1=&pvm2=
+pk-02-meetings-aluehallitus.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_kokl_tweb.htm [POST oper=where&kirjaamo=232&pvm1=&pvm2=]	200	text/html	meeting list: Aluehallitus (POST search form, kirjaamo=body id)
+pk-03-items-aluehallitus-9-11-2026-09-00.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11495	200	text/html	item list: Aluehallitus / 9.11.2026 09:00; contains <script>, JS handlers/links
+pk-04-item1-tarkastuslautakunnan-ja-tilintarkas-f5ece8.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=862534	200	text/html; charset=utf-16	item: Tarkastuslautakunnan ja tilintarkastuksen talousarvio vuodelle 2027; JS handlers/links
+pk-04-item2-lasnaolijat-d5cb8a.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=862516	200	text/html; charset=utf-16	item: Läsnäolijat; JS handlers/links
+pk-04-item3-kokouksen-avaus-dccbd8.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=862522	200	text/html; charset=utf-16	item: Kokouksen avaus; JS handlers/links
+-	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=860008	200	application/pdf	skipped: PDF 8999835 bytes > 2 MB; whole-meeting document: Aluehallitus esityslista 9.11.2026 9:00 15/2026
+pk-06-attachments-d60c66.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=862524	200	text/html	attachment list (1 kpl); contains <script>, JS handlers/links
+pk-02-meetings-aluevaltuusto.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_kokl_tweb.htm [POST oper=where&kirjaamo=115&pvm1=&pvm2=]	200	text/html	meeting list: Aluevaltuusto (POST search form, kirjaamo=body id)
+pk-03-items-aluevaltuusto-23-11-2026-10-30.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11542	200	text/html	item list: Aluevaltuusto / 23.11.2026 10:30; contains <script>, JS handlers/links
+pk-04-item1-tarkastuslautakunnan-ja-tilintarkas-b4e703.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=868971	200	text/html; charset=utf-16	item: Tarkastuslautakunnan ja tilintarkastuksen talousarvio vuodelle 2027; JS handlers/links
+pk-04-item2-lasnaolijat-6946d6.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=868955	200	text/html; charset=utf-16	item: Läsnäolijat; JS handlers/links
+pk-04-item3-kokouksen-avaus-1ddb68.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=868961	200	text/html; charset=utf-16	item: Kokouksen avaus; JS handlers/links
+-	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=867202	200	application/pdf	skipped: PDF 8418016 bytes > 2 MB; whole-meeting document: Aluevaltuusto esityslista 23.11.2026 10:00 8/2026
+pk-06-attachments-f9a172.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=868963	200	text/html	attachment list (1 kpl); contains <script>, JS handlers/links
+epj-01-entry.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/epj_tek_tweb.htm	200	text/html	epj entry page; contains <form>, contains <script>, JS handlers/links; meeting search is a POST form (no links): POST *_kokl_tweb.htm oper=where&kirjaamo=<body id>&pvm1=&pvm2=
+epj-02-meetings-aluehallitus.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/epj_kokl_tweb.htm [POST oper=where&kirjaamo=232&pvm1=&pvm2=]	200	text/html	meeting list: Aluehallitus (POST search form, kirjaamo=body id)
+epj-03-items-aluehallitus-7-12-2026-09-00.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/epj_asil_tweb.htm?bid=11765	200	text/html	item list: Aluehallitus / 7.12.2026 09:00; contains <script>, JS handlers/links
+epj-04-item1-etela-pohjanmaan-hyvinvointialueen--9e540b.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=875286	200	text/html; charset=utf-16	item: Etelä-Pohjanmaan hyvinvointialueen talousarvion 2026 muuttaminen; JS handlers/links
+epj-04-item2-etela-pohjanmaan-hyvinvointialueen--f6ce78.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=875299	200	text/html; charset=utf-16	item: Etelä-Pohjanmaan hyvinvointialueen talousarvioesitys vuodelle 2027 ja taloussuunnitelma vuosille 2028-2030; JS handlers/links
+epj-04-item3-kokouskutsu-6bfdbf.html	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=874805	200	text/html; charset=utf-16	item: Kokouskutsu; JS handlers/links
+-	https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=876024	200	application/pdf	skipped: PDF 48272110 bytes > 2 MB; whole-meeting document: Aluehallitus esityslista 7.12.2026 9:00 17/2026, julkinen

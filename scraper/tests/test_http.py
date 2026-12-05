@@ -31,6 +31,9 @@ class Session:
         page = self.pages.get(url, Resp(404))
         return page.pop(0) if isinstance(page, list) else page
 
+    def request(self, method, url, data=None, timeout=None):
+        return self.get(url, timeout)
+
 
 @pytest.fixture
 def no_sleep(monkeypatch):

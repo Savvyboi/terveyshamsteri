@@ -68,6 +68,7 @@ DEFAULT_EXCLUDE_BODIES = [
     r"individ",                # sv: individsektion
     r"personalsektion",
     r"testi",
+    r"salainen",               # Tweb: 'Päijät-Hämeen aluehallitus SALAINEN'
     r"työsuojelu",
     r"yhteistoiminta",
 ]
@@ -146,15 +147,16 @@ def soup(html: str) -> BeautifulSoup:
 # Headings used in Finnish and Swedish minutes. Matched against whole lines.
 SECTION_HEADINGS = {
     "proposal": [r"päätösehdotus", r"ehdotus", r"esitys", r"förslag", r"beslutsförslag",
-                 r"[\wåäö-]+n (?:päätös)?ehdotus", r"esittelijän ehdotus", r"päätösesitys",
+                 r"[\wåäö-]+n (?:päätös)?ehdotus", r"[\wåäö-]+n esitys", r"esittelijän ehdotus", r"päätösesitys",
                  r"[\wåäö-]+n päätösesitys"],
     "decision": [r"päätös", r"beslut"],
     "discussion": [r"kokouskäsittely", r"käsittely", r"behandling", r"behandling under mötet"],
-    "preparer": [r"valmistelija(?:t)?", r"valmistelija(?:t)? ja lisätietojen antaja(?:t)?", r"beredning", r"beredare", r"lisätiedot"],
+    "preparer": [r"valmistelija(?:t)?", r"asian valmistelija(?:t)?(?:\s*/\s*lisätietojen antaja(?:t)?)?",
+                 r"lisätietojen antaja(?:t)?", r"valmistelija(?:t)? ja lisätietojen antaja(?:t)?", r"beredning", r"beredare", r"lisätiedot"],
     "presenter": [r"esittelijä", r"föredragande"],
     "attachments": [r"liitteet", r"bilagor", r"oheismateriaali", r"oheisaineisto"],
     "appeal": [r"muutoksenhaku", r"muutoksenhakuohje", r"sökande av ändring", r"besvärsanvisning"],
-    "basis": [r"perustelut", r"asian tausta", r"motivering", r"toimivalta", r"selostus asiasta", r"selostus",
+    "basis": [r"perustelut", r"perusteluosa", r"toimivallan peruste", r"asian tausta", r"motivering", r"toimivalta", r"selostus asiasta", r"selostus",
               r"ärendebeskrivning", r"redogörelse"],
     "other": [r"tiedoksi", r"toimenpiteet", r"täytäntöönpano", r"för kännedom",
               r"verkställighet"],
@@ -206,7 +208,7 @@ def split_sections(text: str) -> list[Section]:
     heading, buf = "", []
     for line in _label_lines(text):
         stripped = line.strip()
-        if stripped and len(stripped) < 40 and _HEADING_LINE.match(stripped):
+        if stripped and len(stripped) <= 45 and _HEADING_LINE.match(stripped):
             if heading or "".join(buf).strip():
                 sections.append(Section(heading, "\n".join(buf).strip()))
             heading, buf = stripped.rstrip(":").strip(), []

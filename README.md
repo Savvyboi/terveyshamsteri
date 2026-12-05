@@ -44,13 +44,14 @@ within a time budget; anything left over continues the next week.
 | Keski-Suomi, Kanta-Häme, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Keski-Pohjanmaa, Pohjanmaa, Länsi-Uusimaa | Dynasty | enabled |
 | Pirkanmaa, Itä-Uusimaa, Keski-Uusimaa, Vantaa–Kerava, Kainuu, Pohjois-Pohjanmaa, Satakunta | CloudNC | enabled |
 | Etelä-Karjala | M-Files | enabled, fetched gently (robots.txt disallows crawlers) |
-| Varsinais-Suomi | STT Info press releases | enabled: board minutes only, as Varha's own Tweb is unreachable |
-| Päijät-Häme, Lappi, Etelä-Pohjanmaa, Kymenlaakso | Tweb | scraped weekly from a computer in Finland (see below) |
+| Päijät-Häme, Lappi, Etelä-Pohjanmaa, Kymenlaakso, Varsinais-Suomi | Tweb | scraped weekly from a computer in Finland (see below), fetched gently |
 
 The Tweb hosts time out or are turned away by a firewall when contacted from GitHub Actions,
-whatever the User-Agent, so they need the county to open access, or a scraper run from a Finnish
-network (a self-hosted runner). Their configs are ready (`gentle: true`); a Tweb adapter still
-has to be written once a host can be reached.
+whatever the User-Agent, and their robots.txt disallows all crawlers, so they are fetched gently
+from a computer in Finland. The Tweb adapter was written from pages saved from all five sites
+(`scraper/tests/fixtures/tweb/`): the meeting lists are a form POST per body, item documents are
+UTF-16 HTML, and each item's attachment list is linked rather than fetched to save requests.
+Varsinais-Suomi used STT Info press releases (board minutes only) until December 2026.
 
 ## Other open sources
 
@@ -91,7 +92,7 @@ are still fetched, but:
 
 ## Counties scraped from a computer in Finland
 
-Some Tweb servers (Päijät-Häme, Lappi, Etelä-Pohjanmaa, Kymenlaakso) do not answer GitHub's
+The Tweb servers (Päijät-Häme, Lappi, Etelä-Pohjanmaa, Kymenlaakso, Varsinais-Suomi) do not answer GitHub's
 servers at all. Their configs say `runner: local`, so the Weekly scrape skips them and
 `.github/workflows/scrape-local.yml` scrapes them instead, on a self-hosted runner on a Windows
 computer in Finland, every Sunday at 17:00 UTC. It pushes its results to the `data-local` branch

@@ -1,0 +1,22 @@
+# file	url	http_status	content_type	note
+00-robots.txt	https://julkaisut.kymenhva.fi:8443/robots.txt	200	text/plain	disallows all crawlers; fetched gently per project policy (README: Hosts that disallow crawlers)
+pk-01-entry.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm	200	text/html	pk entry page; contains <form>, contains <script>, JS handlers/links; meeting search is a POST form (no links): POST *_kokl_tweb.htm oper=where&kirjaamo=<body id>&pvm1=&pvm2=
+pk-02-meetings-aluehallitus.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_kokl_tweb.htm [POST oper=where&kirjaamo=112&pvm1=&pvm2=]	200	text/html	meeting list: Aluehallitus (POST search form, kirjaamo=body id)
+pk-03-items-aluehallitus-30-11-2026-08-00.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6209	200	text/html	item list: Aluehallitus / 30.11.2026 08:00; contains <script>, JS handlers/links
+pk-04-item1-lasnaolijat-6cba51.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=619962	200	text/html; charset=utf-16	item: Läsnäolijat; JS handlers/links
+pk-04-item2-laillisuus-ja-paatosvaltaisuus-9473f4.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=619964	200	text/html; charset=utf-16	item: Laillisuus ja päätösvaltaisuus; JS handlers/links
+pk-04-item3-poytakirjan-tarkastus-fa1448.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=619966	200	text/html; charset=utf-16	item: Pöytäkirjan tarkastus; JS handlers/links
+pk-06-attachments-f0e6ee.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_attn_tweb.htm?id=619968	200	text/html	attachment list (1 kpl); contains <script>, JS handlers/links
+pk-02-meetings-aluevaltuusto.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_kokl_tweb.htm [POST oper=where&kirjaamo=119&pvm1=&pvm2=]	200	text/html	meeting list: Aluevaltuusto (POST search form, kirjaamo=body id)
+pk-03-items-aluevaltuusto-6-11-2026-08-00.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6114	200	text/html	item list: Aluevaltuusto / 6.11.2026 08:00; contains <script>, JS handlers/links
+pk-04-item1-lasnaolijat-afb4b7.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=606901	200	text/html; charset=utf-16	item: Läsnäolijat; JS handlers/links
+pk-04-item2-laillisuus-ja-paatosvaltaisuus-9e9a6f.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=606903	200	text/html; charset=utf-16	item: Laillisuus ja päätösvaltaisuus; JS handlers/links
+pk-04-item3-poytakirjan-tarkastus-3d908f.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=606905	200	text/html; charset=utf-16	item: Pöytäkirjan tarkastus; JS handlers/links
+pk-06-attachments-d3c00d.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_attn_tweb.htm?id=606909	200	text/html	attachment list (1 kpl); contains <script>, JS handlers/links
+epj-01-entry.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/epj_tek_tweb.htm	200	text/html	epj entry page; contains <form>, contains <script>, JS handlers/links; meeting search is a POST form (no links): POST *_kokl_tweb.htm oper=where&kirjaamo=<body id>&pvm1=&pvm2=
+epj-02-meetings-aluehallitus.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/epj_kokl_tweb.htm [POST oper=where&kirjaamo=112&pvm1=&pvm2=]	200	text/html	meeting list: Aluehallitus (POST search form, kirjaamo=body id)
+epj-03-items-aluehallitus-8-12-2026-09-00.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/epj_asil_tweb.htm?bid=6216	200	text/html	item list: Aluehallitus / 8.12.2026 09:00; contains <script>, JS handlers/links
+epj-04-item1-kymenlaakson-hyvinvointialueen-talo-cd72f9.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=622198	200	text/html; charset=utf-16	item: Kymenlaakson hyvinvointialueen talousarvio vuodelle 2027 ja taloussuunnitelma vuosille 2027–2031; JS handlers/links
+epj-04-item2-lasnaolijat-4dec95.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=620117	200	text/html; charset=utf-16	item: Läsnäolijat; JS handlers/links
+epj-04-item3-laillisuus-ja-paatosvaltaisuus-a5f548.html	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=620119	200	text/html; charset=utf-16	item: Laillisuus ja päätösvaltaisuus; JS handlers/links
+-	https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=3&docid=622204	200	application/pdf	skipped: PDF 2744767 bytes > 2 MB; whole-meeting document: Aluehallitus 8.12.2026 9:00 18/2026 esityslista
