@@ -1,0 +1,50 @@
+{
+ "id": "valfardsomradesfullmaktige/2025-06-04",
+ "region": "kymenlaakso",
+ "body_id": "valfardsomradesfullmaktige",
+ "body_name": "Välfärdsområdesfullmäktige",
+ "date": "2025-06-04",
+ "stage": "minutes",
+ "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4988",
+ "pdf_url": null,
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "1",
+   "title": "Välfärdsområdesfullmäktige 4.6.2025 - 4/2025 protokoll",
+   "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=455104",
+   "pdf_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=3&docid=455104",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "Bilagor",
+     "text": "Välfärdsområdesfullmäktige 040625 protokoll"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_attn_tweb.htm?id=455104"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [],
+ "provenance": {
+  "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4988",
+  "fetched_at": "2026-12-04T23:18:28+00:00",
+  "content_hash": "0dcb5695833bde27",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-04T23:18:28+00:00"
+ }
+}

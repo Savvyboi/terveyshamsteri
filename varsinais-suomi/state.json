@@ -1,0 +1,2291 @@
+{
+ "meetings": {
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6654": {
+   "id": "aluehallitus/2026-01-26",
+   "date": "2026-01-26",
+   "stage": "minutes",
+   "hash": "4c539cc8efc8841c",
+   "fetched_at": "2026-12-04T23:36:23+00:00",
+   "first_seen": "2026-12-04T23:36:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6754": {
+   "id": "aluehallitus/2026-02-09",
+   "date": "2026-02-09",
+   "stage": "minutes",
+   "hash": "bcde4b60b235ba36",
+   "fetched_at": "2026-12-04T23:26:13+00:00",
+   "first_seen": "2026-12-04T23:26:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6875": {
+   "id": "aluehallitus/2026-02-20",
+   "date": "2026-02-20",
+   "stage": "minutes",
+   "hash": "603eea1a639f48e3",
+   "fetched_at": "2026-12-04T23:18:38+00:00",
+   "first_seen": "2026-12-04T23:18:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6829": {
+   "id": "aluehallitus/2026-02-23",
+   "date": "2026-02-23",
+   "stage": "minutes",
+   "hash": "1e1114e695f04a9c",
+   "fetched_at": "2026-12-04T23:16:23+00:00",
+   "first_seen": "2026-12-04T23:16:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6926": {
+   "id": "aluehallitus/2026-03-09",
+   "date": "2026-03-09",
+   "stage": "minutes",
+   "hash": "93d7598b5a0214dc",
+   "fetched_at": "2026-12-04T23:02:18+00:00",
+   "first_seen": "2026-12-04T23:02:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6981": {
+   "id": "aluehallitus/2026-03-23",
+   "date": "2026-03-23",
+   "stage": "minutes",
+   "hash": "7397dea0acb63780",
+   "fetched_at": "2026-12-04T22:54:53+00:00",
+   "first_seen": "2026-12-04T22:54:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7041": {
+   "id": "aluehallitus/2026-04-13",
+   "date": "2026-04-13",
+   "stage": "minutes",
+   "hash": "490a2b1e91c0ee71",
+   "fetched_at": "2026-12-04T22:46:28+00:00",
+   "first_seen": "2026-12-04T22:46:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7116": {
+   "id": "aluehallitus/2026-04-27",
+   "date": "2026-04-27",
+   "stage": "minutes",
+   "hash": "3cab0834e5c72376",
+   "fetched_at": "2026-12-04T22:35:53+00:00",
+   "first_seen": "2026-12-04T22:35:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7191": {
+   "id": "aluehallitus/2026-05-11",
+   "date": "2026-05-11",
+   "stage": "minutes",
+   "hash": "cfff3a7b101e4f80",
+   "fetched_at": "2026-12-04T22:27:13+00:00",
+   "first_seen": "2026-12-04T22:27:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7231": {
+   "id": "aluehallitus/2026-05-18",
+   "date": "2026-05-18",
+   "stage": "minutes",
+   "hash": "3570bb95653c85e2",
+   "fetched_at": "2026-12-04T22:23:13+00:00",
+   "first_seen": "2026-12-04T22:23:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7268": {
+   "id": "aluehallitus/2026-06-01",
+   "date": "2026-06-01",
+   "stage": "minutes",
+   "hash": "6f76cc389314bfee",
+   "fetched_at": "2026-12-04T22:10:33+00:00",
+   "first_seen": "2026-12-04T22:10:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7336": {
+   "id": "aluehallitus/2026-06-15",
+   "date": "2026-06-15",
+   "stage": "minutes",
+   "hash": "3ac6fa8b3d7e8948",
+   "fetched_at": "2026-12-04T22:00:03+00:00",
+   "first_seen": "2026-12-04T22:00:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7448": {
+   "id": "aluehallitus/2026-08-17",
+   "date": "2026-08-17",
+   "stage": "minutes",
+   "hash": "8b4412c6b1a26e2c",
+   "fetched_at": "2026-12-04T21:50:12+00:00",
+   "first_seen": "2026-12-04T21:50:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7519": {
+   "id": "aluehallitus/2026-08-31",
+   "date": "2026-08-31",
+   "stage": "minutes",
+   "hash": "3591e8860876ac2e",
+   "fetched_at": "2026-12-04T21:42:42+00:00",
+   "first_seen": "2026-12-04T21:42:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7580": {
+   "id": "aluehallitus/2026-09-14",
+   "date": "2026-09-14",
+   "stage": "minutes",
+   "hash": "3e5ac6fc5a8eb284",
+   "fetched_at": "2026-12-04T21:30:17+00:00",
+   "first_seen": "2026-12-04T21:30:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7610": {
+   "id": "aluehallitus/2026-09-21",
+   "date": "2026-09-21",
+   "stage": "minutes",
+   "hash": "69e9669296601356",
+   "fetched_at": "2026-12-04T21:27:32+00:00",
+   "first_seen": "2026-12-04T21:27:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7655": {
+   "id": "aluehallitus/2026-09-28",
+   "date": "2026-09-28",
+   "stage": "minutes",
+   "hash": "ddcfe720b449977c",
+   "fetched_at": "2026-12-04T21:22:57+00:00",
+   "first_seen": "2026-12-04T21:22:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7718": {
+   "id": "aluehallitus/2026-10-12",
+   "date": "2026-10-12",
+   "stage": "minutes",
+   "hash": "eca509e2e4005b49",
+   "fetched_at": "2026-12-04T21:09:57+00:00",
+   "first_seen": "2026-12-04T21:09:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7776": {
+   "id": "aluehallitus/2026-10-19",
+   "date": "2026-10-19",
+   "stage": "minutes",
+   "hash": "766044772a0b9a2d",
+   "fetched_at": "2026-12-04T21:07:32+00:00",
+   "first_seen": "2026-12-04T21:07:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7788": {
+   "id": "aluehallitus/2026-10-26",
+   "date": "2026-10-26",
+   "stage": "minutes",
+   "hash": "0bb16531e206be0f",
+   "fetched_at": "2026-12-04T21:01:32+00:00",
+   "first_seen": "2026-12-04T21:01:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7808": {
+   "id": "aluehallitus/2026-11-09",
+   "date": "2026-11-09",
+   "stage": "minutes",
+   "hash": "34f191ff9cfddf59",
+   "fetched_at": "2026-12-04T20:51:22+00:00",
+   "first_seen": "2026-12-04T20:51:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7867": {
+   "id": "aluehallitus/2026-11-16",
+   "date": "2026-11-16",
+   "stage": "minutes",
+   "hash": "d22c617739af2631",
+   "fetched_at": "2026-12-04T20:45:52+00:00",
+   "first_seen": "2026-12-04T20:45:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7891": {
+   "id": "aluehallitus/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "0a369245511b194e",
+   "fetched_at": "2026-12-04T20:40:47+00:00",
+   "first_seen": "2026-12-04T20:40:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7932": {
+   "id": "aluehallitus/2026-12-07",
+   "date": "2026-12-07",
+   "stage": "agenda",
+   "hash": "b62accb81387bafc",
+   "fetched_at": "2026-12-04T20:30:32+00:00",
+   "first_seen": "2026-12-04T20:30:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6973": {
+   "id": "aluevaalilautakunta/2026-03-17",
+   "date": "2026-03-17",
+   "stage": "minutes",
+   "hash": "46d47b9e5aa4ab40",
+   "fetched_at": "2026-12-04T22:57:08+00:00",
+   "first_seen": "2026-12-04T22:57:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6548": {
+   "id": "aluevaltuusto/2026-02-25",
+   "date": "2026-02-25",
+   "stage": "minutes",
+   "hash": "797771d5a3f24949",
+   "fetched_at": "2026-12-04T23:12:33+00:00",
+   "first_seen": "2026-12-04T23:12:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6948": {
+   "id": "aluevaltuusto/2026-04-29",
+   "date": "2026-04-29",
+   "stage": "minutes",
+   "hash": "f7b9a3af4ae518a6",
+   "fetched_at": "2026-12-04T22:32:18+00:00",
+   "first_seen": "2026-12-04T22:32:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7210": {
+   "id": "aluevaltuusto/2026-06-10",
+   "date": "2026-06-10",
+   "stage": "minutes",
+   "hash": "01fb8c493f1132aa",
+   "fetched_at": "2026-12-04T22:04:33+00:00",
+   "first_seen": "2026-12-04T22:04:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7527": {
+   "id": "aluevaltuusto/2026-09-30",
+   "date": "2026-09-30",
+   "stage": "minutes",
+   "hash": "40ecc8b354832fd2",
+   "fetched_at": "2026-12-04T21:19:27+00:00",
+   "first_seen": "2026-12-04T21:19:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7756": {
+   "id": "aluevaltuusto/2026-10-28",
+   "date": "2026-10-28",
+   "stage": "minutes",
+   "hash": "09497404c9725d53",
+   "fetched_at": "2026-12-04T20:57:22+00:00",
+   "first_seen": "2026-12-04T20:57:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7904": {
+   "id": "aluevaltuusto/2026-12-02",
+   "date": "2026-12-02",
+   "stage": "minutes",
+   "hash": "61b87c0e354e3062",
+   "fetched_at": "2026-12-04T20:33:37+00:00",
+   "first_seen": "2026-12-04T20:33:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6593": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-01-28",
+   "date": "2026-01-28",
+   "stage": "minutes",
+   "hash": "e8ce93ccc4c25d87",
+   "fetched_at": "2026-12-04T23:32:33+00:00",
+   "first_seen": "2026-12-04T23:32:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6742": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-03-04",
+   "date": "2026-03-04",
+   "stage": "minutes",
+   "hash": "49e1d01a5fb31897",
+   "fetched_at": "2026-12-04T23:06:33+00:00",
+   "first_seen": "2026-12-04T23:06:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6796": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-04-22",
+   "date": "2026-04-22",
+   "stage": "minutes",
+   "hash": "2d21da32b794d61c",
+   "fetched_at": "2026-12-04T22:39:38+00:00",
+   "first_seen": "2026-12-04T22:39:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6800": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "7c2d34389ed1eaa1",
+   "fetched_at": "2026-12-04T22:17:53+00:00",
+   "first_seen": "2026-12-04T22:17:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6804": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-06-17",
+   "date": "2026-06-17",
+   "stage": "minutes",
+   "hash": "3e59c5b4bb8134fa",
+   "fetched_at": "2026-12-04T21:54:57+00:00",
+   "first_seen": "2026-12-04T21:54:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7332": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "995b20f107ae7d0e",
+   "fetched_at": "2026-12-04T21:45:27+00:00",
+   "first_seen": "2026-12-04T21:45:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7349": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-09-23",
+   "date": "2026-09-23",
+   "stage": "minutes",
+   "hash": "cb5c111a4ca6c3da",
+   "fetched_at": "2026-12-04T21:26:27+00:00",
+   "first_seen": "2026-12-04T21:26:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7353": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-10-21",
+   "date": "2026-10-21",
+   "stage": "minutes",
+   "hash": "6438e3ed9787a40a",
+   "fetched_at": "2026-12-04T21:04:32+00:00",
+   "first_seen": "2026-12-04T21:04:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7357": {
+   "id": "ikaantyneiden-palvelulautakunta/2026-11-19",
+   "date": "2026-11-19",
+   "stage": "minutes",
+   "hash": "92c75f5f0924de73",
+   "fetched_at": "2026-12-04T20:43:17+00:00",
+   "first_seen": "2026-12-04T20:43:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6563": {
+   "id": "konserni-ja-toimitilajaosto/2026-02-10",
+   "date": "2026-02-10",
+   "stage": "minutes",
+   "hash": "8a29af1a27bc328c",
+   "fetched_at": "2026-12-04T23:23:03+00:00",
+   "first_seen": "2026-12-04T23:23:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6868": {
+   "id": "konserni-ja-toimitilajaosto/2026-03-10",
+   "date": "2026-03-10",
+   "stage": "minutes",
+   "hash": "78392b422eedabd2",
+   "fetched_at": "2026-12-04T23:01:03+00:00",
+   "first_seen": "2026-12-04T23:01:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7005": {
+   "id": "konserni-ja-toimitilajaosto/2026-04-21",
+   "date": "2026-04-21",
+   "stage": "minutes",
+   "hash": "685e8242a2648abe",
+   "fetched_at": "2026-12-04T22:41:38+00:00",
+   "first_seen": "2026-12-04T22:41:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7156": {
+   "id": "konserni-ja-toimitilajaosto/2026-05-19",
+   "date": "2026-05-19",
+   "stage": "minutes",
+   "hash": "51d6a58f8264db6a",
+   "fetched_at": "2026-12-04T22:22:13+00:00",
+   "first_seen": "2026-12-04T22:22:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7276": {
+   "id": "konserni-ja-toimitilajaosto/2026-06-09",
+   "date": "2026-06-09",
+   "stage": "minutes",
+   "hash": "da0b05e5c160d545",
+   "fetched_at": "2026-12-04T22:07:38+00:00",
+   "first_seen": "2026-12-04T22:07:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7457": {
+   "id": "konserni-ja-toimitilajaosto/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "1a79e4ebe2fa4b49",
+   "fetched_at": "2026-12-04T21:40:22+00:00",
+   "first_seen": "2026-12-04T21:40:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7627": {
+   "id": "konserni-ja-toimitilajaosto/2026-10-06",
+   "date": "2026-10-06",
+   "stage": "minutes",
+   "hash": "a6595c69d8f3db71",
+   "fetched_at": "2026-12-04T21:17:02+00:00",
+   "first_seen": "2026-12-04T21:17:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7772": {
+   "id": "konserni-ja-toimitilajaosto/2026-11-03",
+   "date": "2026-11-03",
+   "stage": "minutes",
+   "hash": "2beed69a8629782e",
+   "fetched_at": "2026-12-04T20:55:47+00:00",
+   "first_seen": "2026-12-04T20:55:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7850": {
+   "id": "konserni-ja-toimitilajaosto/2026-12-01",
+   "date": "2026-12-01",
+   "stage": "minutes",
+   "hash": "bc5d32cc983e3903",
+   "fetched_at": "2026-12-04T20:38:42+00:00",
+   "first_seen": "2026-12-04T20:38:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7001": {
+   "id": "lansi-suomen-yhteistyoalueen-tutkimustoimikunta/2026-03-16",
+   "date": "2026-03-16",
+   "stage": "minutes",
+   "hash": "4fa930bd89cc0252",
+   "fetched_at": "2026-12-04T22:57:58+00:00",
+   "first_seen": "2026-12-04T22:57:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7568": {
+   "id": "lansi-suomen-yhteistyoalueen-tutkimustoimikunta/2026-09-07",
+   "date": "2026-09-07",
+   "stage": "minutes",
+   "hash": "ae163bc9178c2fb2",
+   "fetched_at": "2026-12-04T21:36:22+00:00",
+   "first_seen": "2026-12-04T21:36:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6552": {
+   "id": "monikulttuurisuusneuvosto/2026-02-11",
+   "date": "2026-02-11",
+   "stage": "minutes",
+   "hash": "068297c8716eaee6",
+   "fetched_at": "2026-12-04T23:22:03+00:00",
+   "first_seen": "2026-12-04T23:22:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6892": {
+   "id": "monikulttuurisuusneuvosto/2026-05-27",
+   "date": "2026-05-27",
+   "stage": "minutes",
+   "hash": "cd227e54b77504dd",
+   "fetched_at": "2026-12-04T22:15:33+00:00",
+   "first_seen": "2026-12-04T22:15:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7482": {
+   "id": "monikulttuurisuusneuvosto/2026-08-12",
+   "date": "2026-08-12",
+   "stage": "minutes",
+   "hash": "6f7b4eb4603a14ae",
+   "fetched_at": "2026-12-04T21:53:37+00:00",
+   "first_seen": "2026-12-04T21:53:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7601": {
+   "id": "monikulttuurisuusneuvosto/2026-10-22",
+   "date": "2026-10-22",
+   "stage": "minutes",
+   "hash": "7548a6b8503bc234",
+   "fetched_at": "2026-12-04T21:03:32+00:00",
+   "first_seen": "2026-12-04T21:03:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7837": {
+   "id": "monikulttuurisuusneuvosto/2026-12-02",
+   "date": "2026-12-02",
+   "stage": "agenda",
+   "hash": "6a1c473ff02602fc",
+   "fetched_at": "2026-12-04T20:34:32+00:00",
+   "first_seen": "2026-12-04T20:34:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6721": {
+   "id": "nationalspraksnamnden/2026-01-28",
+   "date": "2026-01-28",
+   "stage": "minutes",
+   "hash": "0f11189fa8f950dd",
+   "fetched_at": "2026-12-04T23:33:23+00:00",
+   "first_seen": "2026-12-04T23:33:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6914": {
+   "id": "nationalspraksnamnden/2026-03-04",
+   "date": "2026-03-04",
+   "stage": "minutes",
+   "hash": "a0a1dbbe763b513f",
+   "fetched_at": "2026-12-04T23:07:23+00:00",
+   "first_seen": "2026-12-04T23:07:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7124": {
+   "id": "nationalspraksnamnden/2026-04-22",
+   "date": "2026-04-22",
+   "stage": "minutes",
+   "hash": "6c0a31f55aaf42ea",
+   "fetched_at": "2026-12-04T22:40:23+00:00",
+   "first_seen": "2026-12-04T22:40:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7240": {
+   "id": "nationalspraksnamnden/2026-05-20",
+   "date": "2026-05-20",
+   "stage": "minutes",
+   "hash": "1a7c2b935da6577a",
+   "fetched_at": "2026-12-04T22:21:13+00:00",
+   "first_seen": "2026-12-04T22:21:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7421": {
+   "id": "nationalspraksnamnden/2026-06-17",
+   "date": "2026-06-17",
+   "stage": "minutes",
+   "hash": "023068fcbf829053",
+   "fetched_at": "2026-12-04T21:55:52+00:00",
+   "first_seen": "2026-12-04T21:55:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7554": {
+   "id": "nationalspraksnamnden/2026-09-02",
+   "date": "2026-09-02",
+   "stage": "minutes",
+   "hash": "d372a311e096afd0",
+   "fetched_at": "2026-12-04T21:38:12+00:00",
+   "first_seen": "2026-12-04T21:38:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7735": {
+   "id": "nationalspraksnamnden/2026-10-07",
+   "date": "2026-10-07",
+   "stage": "minutes",
+   "hash": "4df96ef00ed46a54",
+   "fetched_at": "2026-12-04T21:16:02+00:00",
+   "first_seen": "2026-12-04T21:16:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7842": {
+   "id": "nationalspraksnamnden/2026-11-11",
+   "date": "2026-11-11",
+   "stage": "minutes",
+   "hash": "b0da9942c1d052f9",
+   "fetched_at": "2026-12-04T20:49:02+00:00",
+   "first_seen": "2026-12-04T20:49:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6694": {
+   "id": "nuorisovaltuusto/2026-01-27",
+   "date": "2026-01-27",
+   "stage": "minutes",
+   "hash": "8a65638a96c40bf3",
+   "fetched_at": "2026-12-04T23:35:28+00:00",
+   "first_seen": "2026-12-04T23:35:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7059": {
+   "id": "nuorisovaltuusto/2026-03-31",
+   "date": "2026-03-31",
+   "stage": "minutes",
+   "hash": "201a67a969fe9115",
+   "fetched_at": "2026-12-04T22:52:33+00:00",
+   "first_seen": "2026-12-04T22:52:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7258": {
+   "id": "nuorisovaltuusto/2026-05-26",
+   "date": "2026-05-26",
+   "stage": "minutes",
+   "hash": "02c0e7c41cc18e59",
+   "fetched_at": "2026-12-04T22:16:38+00:00",
+   "first_seen": "2026-12-04T22:16:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7915": {
+   "id": "nuorisovaltuusto/2026-11-24",
+   "date": "2026-11-24",
+   "stage": "agenda",
+   "hash": "b4f46a5c2bf00709",
+   "fetched_at": "2026-12-04T20:39:42+00:00",
+   "first_seen": "2026-12-04T20:39:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6780": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-02-12",
+   "date": "2026-02-12",
+   "stage": "minutes",
+   "hash": "1bfaf53d191fda77",
+   "fetched_at": "2026-12-04T23:20:03+00:00",
+   "first_seen": "2026-12-04T23:20:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6910": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-03-12",
+   "date": "2026-03-12",
+   "stage": "minutes",
+   "hash": "c765a38ea406247c",
+   "fetched_at": "2026-12-04T22:58:53+00:00",
+   "first_seen": "2026-12-04T22:58:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7053": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-04-09",
+   "date": "2026-04-09",
+   "stage": "minutes",
+   "hash": "681cef77413d521e",
+   "fetched_at": "2026-12-04T22:49:33+00:00",
+   "first_seen": "2026-12-04T22:49:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7138": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-05-07",
+   "date": "2026-05-07",
+   "stage": "minutes",
+   "hash": "bc5a3402f4f29e0d",
+   "fetched_at": "2026-12-04T22:29:03+00:00",
+   "first_seen": "2026-12-04T22:29:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7407": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-09-10",
+   "date": "2026-09-10",
+   "stage": "minutes",
+   "hash": "266bbc3f63b196d2",
+   "fetched_at": "2026-12-04T21:34:22+00:00",
+   "first_seen": "2026-12-04T21:34:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7667": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-10-08",
+   "date": "2026-10-08",
+   "stage": "minutes",
+   "hash": "ce30c91705848493",
+   "fetched_at": "2026-12-04T21:13:22+00:00",
+   "first_seen": "2026-12-04T21:13:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7804": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-11-05",
+   "date": "2026-11-05",
+   "stage": "minutes",
+   "hash": "8d145dfbe3fbfce6",
+   "fetched_at": "2026-12-04T20:53:32+00:00",
+   "first_seen": "2026-12-04T20:53:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7900": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-12-10",
+   "date": "2026-12-10",
+   "stage": "agenda",
+   "hash": "ee865463a2b43606",
+   "fetched_at": "2026-12-04T20:28:02+00:00",
+   "first_seen": "2026-12-04T20:28:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6588": {
+   "id": "sote-palvelulautakunta/2026-01-29",
+   "date": "2026-01-29",
+   "stage": "minutes",
+   "hash": "e6967a5d33192871",
+   "fetched_at": "2026-12-04T23:30:43+00:00",
+   "first_seen": "2026-12-04T23:30:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6792": {
+   "id": "sote-palvelulautakunta/2026-03-03",
+   "date": "2026-03-03",
+   "stage": "minutes",
+   "hash": "69ff32aa8da75b61",
+   "fetched_at": "2026-12-04T23:10:18+00:00",
+   "first_seen": "2026-12-04T23:10:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6991": {
+   "id": "sote-palvelulautakunta/2026-04-23",
+   "date": "2026-04-23",
+   "stage": "minutes",
+   "hash": "9478616126743f12",
+   "fetched_at": "2026-12-04T22:38:03+00:00",
+   "first_seen": "2026-12-04T22:38:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7186": {
+   "id": "sote-palvelulautakunta/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "9ba9bee9efb22544",
+   "fetched_at": "2026-12-04T22:19:03+00:00",
+   "first_seen": "2026-12-04T22:19:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7264": {
+   "id": "sote-palvelulautakunta/2026-06-17",
+   "date": "2026-06-17",
+   "stage": "minutes",
+   "hash": "9a3e0aa52fd0af35",
+   "fetched_at": "2026-12-04T21:57:23+00:00",
+   "first_seen": "2026-12-04T21:57:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7435": {
+   "id": "sote-palvelulautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "dbf24e143bf2728c",
+   "fetched_at": "2026-12-04T21:46:37+00:00",
+   "first_seen": "2026-12-04T21:46:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7542": {
+   "id": "sote-palvelulautakunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "19541560b402171a",
+   "fetched_at": "2026-12-04T21:24:52+00:00",
+   "first_seen": "2026-12-04T21:24:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7693": {
+   "id": "sote-palvelulautakunta/2026-10-21",
+   "date": "2026-10-21",
+   "stage": "minutes",
+   "hash": "1d0820ee8e5d3b8c",
+   "fetched_at": "2026-12-04T21:05:37+00:00",
+   "first_seen": "2026-12-04T21:05:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7827": {
+   "id": "sote-palvelulautakunta/2026-11-18",
+   "date": "2026-11-18",
+   "stage": "minutes",
+   "hash": "b08d477892dee80d",
+   "fetched_at": "2026-12-04T20:44:42+00:00",
+   "first_seen": "2026-12-04T20:44:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6851": {
+   "id": "tarkastuslautakunta/2026-02-12",
+   "date": "2026-02-12",
+   "stage": "minutes",
+   "hash": "a5377517c1c7d604",
+   "fetched_at": "2026-12-04T23:21:03+00:00",
+   "first_seen": "2026-12-04T23:21:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6995": {
+   "id": "tarkastuslautakunta/2026-03-12",
+   "date": "2026-03-12",
+   "stage": "minutes",
+   "hash": "1d4cb40a3c1bcd7f",
+   "fetched_at": "2026-12-04T22:59:48+00:00",
+   "first_seen": "2026-12-04T22:59:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7063": {
+   "id": "tarkastuslautakunta/2026-03-26",
+   "date": "2026-03-26",
+   "stage": "minutes",
+   "hash": "5b3022c0ef5362d7",
+   "fetched_at": "2026-12-04T22:53:33+00:00",
+   "first_seen": "2026-12-04T22:53:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7130": {
+   "id": "tarkastuslautakunta/2026-04-16",
+   "date": "2026-04-16",
+   "stage": "minutes",
+   "hash": "34c689640ed9a056",
+   "fetched_at": "2026-12-04T22:43:08+00:00",
+   "first_seen": "2026-12-04T22:43:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7152": {
+   "id": "tarkastuslautakunta/2026-04-23",
+   "date": "2026-04-23",
+   "stage": "minutes",
+   "hash": "cf6d22e35c43fea4",
+   "fetched_at": "2026-12-04T22:38:53+00:00",
+   "first_seen": "2026-12-04T22:38:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7206": {
+   "id": "tarkastuslautakunta/2026-05-07",
+   "date": "2026-05-07",
+   "stage": "minutes",
+   "hash": "f33df2fc1c9f8bcb",
+   "fetched_at": "2026-12-04T22:29:43+00:00",
+   "first_seen": "2026-12-04T22:29:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7291": {
+   "id": "tarkastuslautakunta/2026-05-28",
+   "date": "2026-05-28",
+   "stage": "minutes",
+   "hash": "a2116aa8917ff97e",
+   "fetched_at": "2026-12-04T22:13:33+00:00",
+   "first_seen": "2026-12-04T22:13:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7501": {
+   "id": "tarkastuslautakunta/2026-08-13",
+   "date": "2026-08-13",
+   "stage": "minutes",
+   "hash": "0f858ba5d34cbe6d",
+   "fetched_at": "2026-12-04T21:52:43+00:00",
+   "first_seen": "2026-12-04T21:52:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7550": {
+   "id": "tarkastuslautakunta/2026-09-03",
+   "date": "2026-09-03",
+   "stage": "minutes",
+   "hash": "eff688e554a8c977",
+   "fetched_at": "2026-12-04T21:37:22+00:00",
+   "first_seen": "2026-12-04T21:37:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7711": {
+   "id": "tarkastuslautakunta/2026-10-08",
+   "date": "2026-10-08",
+   "stage": "minutes",
+   "hash": "b7a81a52fdc8a349",
+   "fetched_at": "2026-12-04T21:14:27+00:00",
+   "first_seen": "2026-12-04T21:14:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7879": {
+   "id": "tarkastuslautakunta/2026-11-10",
+   "date": "2026-11-10",
+   "stage": "minutes",
+   "hash": "73900f0143fc20ca",
+   "fetched_at": "2026-12-04T20:50:12+00:00",
+   "first_seen": "2026-12-04T20:50:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6967": {
+   "id": "tkio-neuvottelukunta/2026-03-05",
+   "date": "2026-03-05",
+   "stage": "minutes",
+   "hash": "aac8b39af8677dd5",
+   "fetched_at": "2026-12-04T23:04:18+00:00",
+   "first_seen": "2026-12-04T23:04:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7302": {
+   "id": "tkio-neuvottelukunta/2026-05-28",
+   "date": "2026-05-28",
+   "stage": "minutes",
+   "hash": "49403f3d42c5291f",
+   "fetched_at": "2026-12-04T22:14:28+00:00",
+   "first_seen": "2026-12-04T22:14:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7641": {
+   "id": "tkio-neuvottelukunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "efb338029183f94b",
+   "fetched_at": "2026-12-04T21:25:37+00:00",
+   "first_seen": "2026-12-04T21:25:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6621": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-01-29",
+   "date": "2026-01-29",
+   "stage": "minutes",
+   "hash": "4b747961b4812dae",
+   "fetched_at": "2026-12-04T23:31:33+00:00",
+   "first_seen": "2026-12-04T23:31:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6810": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-03-05",
+   "date": "2026-03-05",
+   "stage": "minutes",
+   "hash": "0d40466c00940d1b",
+   "fetched_at": "2026-12-04T23:05:28+00:00",
+   "first_seen": "2026-12-04T23:05:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7099": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-04-21",
+   "date": "2026-04-21",
+   "stage": "minutes",
+   "hash": "51bee0ad3c655c1f",
+   "fetched_at": "2026-12-04T22:42:23+00:00",
+   "first_seen": "2026-12-04T22:42:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7178": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "0aae63135f3ae4ca",
+   "fetched_at": "2026-12-04T22:20:28+00:00",
+   "first_seen": "2026-12-04T22:20:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7316": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-06-16",
+   "date": "2026-06-16",
+   "stage": "minutes",
+   "hash": "b1671ae83a9575b6",
+   "fetched_at": "2026-12-04T21:58:38+00:00",
+   "first_seen": "2026-12-04T21:58:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7468": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-09-10",
+   "date": "2026-09-10",
+   "stage": "minutes",
+   "hash": "33fcc91b99ad142e",
+   "fetched_at": "2026-12-04T21:35:32+00:00",
+   "first_seen": "2026-12-04T21:35:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7637": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-10-08",
+   "date": "2026-10-08",
+   "stage": "minutes",
+   "hash": "14459505a304c954",
+   "fetched_at": "2026-12-04T21:15:07+00:00",
+   "first_seen": "2026-12-04T21:15:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7818": {
+   "id": "tyks-sairaalapalvelulautakunta/2026-11-12",
+   "date": "2026-11-12",
+   "stage": "minutes",
+   "hash": "939d93c9053417b1",
+   "fetched_at": "2026-12-04T20:48:12+00:00",
+   "first_seen": "2026-12-04T20:48:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6556": {
+   "id": "valfardsomradesfullmaktige/2026-02-25",
+   "date": "2026-02-25",
+   "stage": "minutes",
+   "hash": "2d2614862d4ed1e9",
+   "fetched_at": "2026-12-04T23:14:53+00:00",
+   "first_seen": "2026-12-04T23:14:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6952": {
+   "id": "valfardsomradesfullmaktige/2026-04-29",
+   "date": "2026-04-29",
+   "stage": "minutes",
+   "hash": "2c6e5d24311b0a3d",
+   "fetched_at": "2026-12-04T22:34:58+00:00",
+   "first_seen": "2026-12-04T22:34:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7214": {
+   "id": "valfardsomradesfullmaktige/2026-06-10",
+   "date": "2026-06-10",
+   "stage": "minutes",
+   "hash": "87de288120e3e45c",
+   "fetched_at": "2026-12-04T22:06:38+00:00",
+   "first_seen": "2026-12-04T22:06:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7531": {
+   "id": "valfardsomradesfullmaktige/2026-09-30",
+   "date": "2026-09-30",
+   "stage": "minutes",
+   "hash": "d1160fcbc1517bc8",
+   "fetched_at": "2026-12-04T21:21:57+00:00",
+   "first_seen": "2026-12-04T21:21:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7760": {
+   "id": "valfardsomradesfullmaktige/2026-10-28",
+   "date": "2026-10-28",
+   "stage": "minutes",
+   "hash": "f0b4a03078ad089b",
+   "fetched_at": "2026-12-04T20:59:02+00:00",
+   "first_seen": "2026-12-04T20:59:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7908": {
+   "id": "valfardsomradesfullmaktige/2026-12-02",
+   "date": "2026-12-02",
+   "stage": "minutes",
+   "hash": "d3cded79dbcf684f",
+   "fetched_at": "2026-12-04T20:37:22+00:00",
+   "first_seen": "2026-12-04T20:37:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6658": {
+   "id": "valfardsomradesstyrelsen/2026-01-26",
+   "date": "2026-01-26",
+   "stage": "minutes",
+   "hash": "c2a912fbdcf6de3a",
+   "fetched_at": "2026-12-04T23:37:23+00:00",
+   "first_seen": "2026-12-04T23:37:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6758": {
+   "id": "valfardsomradesstyrelsen/2026-02-09",
+   "date": "2026-02-09",
+   "stage": "minutes",
+   "hash": "e8041600964c45ed",
+   "fetched_at": "2026-12-04T23:28:18+00:00",
+   "first_seen": "2026-12-04T23:28:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6879": {
+   "id": "valfardsomradesstyrelsen/2026-02-20",
+   "date": "2026-02-20",
+   "stage": "minutes",
+   "hash": "740da66691660665",
+   "fetched_at": "2026-12-04T23:19:23+00:00",
+   "first_seen": "2026-12-04T23:19:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6833": {
+   "id": "valfardsomradesstyrelsen/2026-02-23",
+   "date": "2026-02-23",
+   "stage": "minutes",
+   "hash": "a7f6b43f891b5b59",
+   "fetched_at": "2026-12-04T23:17:58+00:00",
+   "first_seen": "2026-12-04T23:17:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6930": {
+   "id": "valfardsomradesstyrelsen/2026-03-09",
+   "date": "2026-03-09",
+   "stage": "minutes",
+   "hash": "fdd34fab940a90a0",
+   "fetched_at": "2026-12-04T23:03:38+00:00",
+   "first_seen": "2026-12-04T23:03:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6985": {
+   "id": "valfardsomradesstyrelsen/2026-03-23",
+   "date": "2026-03-23",
+   "stage": "minutes",
+   "hash": "2d483ba9aa9585a0",
+   "fetched_at": "2026-12-04T22:56:18+00:00",
+   "first_seen": "2026-12-04T22:56:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7045": {
+   "id": "valfardsomradesstyrelsen/2026-04-13",
+   "date": "2026-04-13",
+   "stage": "minutes",
+   "hash": "7d197b893f9806f2",
+   "fetched_at": "2026-12-04T22:48:53+00:00",
+   "first_seen": "2026-12-04T22:48:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7120": {
+   "id": "valfardsomradesstyrelsen/2026-04-27",
+   "date": "2026-04-27",
+   "stage": "minutes",
+   "hash": "bae8a8bb7d666135",
+   "fetched_at": "2026-12-04T22:36:53+00:00",
+   "first_seen": "2026-12-04T22:36:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7195": {
+   "id": "valfardsomradesstyrelsen/2026-05-11",
+   "date": "2026-05-11",
+   "stage": "minutes",
+   "hash": "7b6cccd8043dd4a0",
+   "fetched_at": "2026-12-04T22:28:08+00:00",
+   "first_seen": "2026-12-04T22:28:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7235": {
+   "id": "valfardsomradesstyrelsen/2026-05-18",
+   "date": "2026-05-18",
+   "stage": "minutes",
+   "hash": "b0fdf044f17c2394",
+   "fetched_at": "2026-12-04T22:24:18+00:00",
+   "first_seen": "2026-12-04T22:24:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7272": {
+   "id": "valfardsomradesstyrelsen/2026-06-01",
+   "date": "2026-06-01",
+   "stage": "minutes",
+   "hash": "3da49ebc120ce66d",
+   "fetched_at": "2026-12-04T22:12:33+00:00",
+   "first_seen": "2026-12-04T22:12:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7340": {
+   "id": "valfardsomradesstyrelsen/2026-06-15",
+   "date": "2026-06-15",
+   "stage": "minutes",
+   "hash": "73d86b76330ab509",
+   "fetched_at": "2026-12-04T22:01:33+00:00",
+   "first_seen": "2026-12-04T22:01:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7452": {
+   "id": "valfardsomradesstyrelsen/2026-08-17",
+   "date": "2026-08-17",
+   "stage": "minutes",
+   "hash": "b4a82aad624af125",
+   "fetched_at": "2026-12-04T21:51:48+00:00",
+   "first_seen": "2026-12-04T21:51:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7523": {
+   "id": "valfardsomradesstyrelsen/2026-08-31",
+   "date": "2026-08-31",
+   "stage": "minutes",
+   "hash": "2e5338d1a85883ce",
+   "fetched_at": "2026-12-04T21:44:07+00:00",
+   "first_seen": "2026-12-04T21:44:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7584": {
+   "id": "valfardsomradesstyrelsen/2026-09-14",
+   "date": "2026-09-14",
+   "stage": "minutes",
+   "hash": "2f877d305766b82e",
+   "fetched_at": "2026-12-04T21:31:57+00:00",
+   "first_seen": "2026-12-04T21:31:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7614": {
+   "id": "valfardsomradesstyrelsen/2026-09-21",
+   "date": "2026-09-21",
+   "stage": "minutes",
+   "hash": "f5960577c6c79d92",
+   "fetched_at": "2026-12-04T21:28:42+00:00",
+   "first_seen": "2026-12-04T21:28:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7659": {
+   "id": "valfardsomradesstyrelsen/2026-09-28",
+   "date": "2026-09-28",
+   "stage": "minutes",
+   "hash": "594a90b642695245",
+   "fetched_at": "2026-12-04T21:24:02+00:00",
+   "first_seen": "2026-12-04T21:24:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7722": {
+   "id": "valfardsomradesstyrelsen/2026-10-12",
+   "date": "2026-10-12",
+   "stage": "minutes",
+   "hash": "c701095f110ec773",
+   "fetched_at": "2026-12-04T21:11:27+00:00",
+   "first_seen": "2026-12-04T21:11:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7780": {
+   "id": "valfardsomradesstyrelsen/2026-10-19",
+   "date": "2026-10-19",
+   "stage": "minutes",
+   "hash": "75651b25f8785990",
+   "fetched_at": "2026-12-04T21:08:32+00:00",
+   "first_seen": "2026-12-04T21:08:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7792": {
+   "id": "valfardsomradesstyrelsen/2026-10-26",
+   "date": "2026-10-26",
+   "stage": "minutes",
+   "hash": "d2da67565f5a30af",
+   "fetched_at": "2026-12-04T21:02:42+00:00",
+   "first_seen": "2026-12-04T21:02:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7812": {
+   "id": "valfardsomradesstyrelsen/2026-11-09",
+   "date": "2026-11-09",
+   "stage": "minutes",
+   "hash": "431157f5a2b38111",
+   "fetched_at": "2026-12-04T20:52:37+00:00",
+   "first_seen": "2026-12-04T20:52:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7871": {
+   "id": "valfardsomradesstyrelsen/2026-11-16",
+   "date": "2026-11-16",
+   "stage": "minutes",
+   "hash": "68932ea7d3e2ca14",
+   "fetched_at": "2026-12-04T20:47:07+00:00",
+   "first_seen": "2026-12-04T20:47:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7895": {
+   "id": "valfardsomradesstyrelsen/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "62d9ae666e5f0be6",
+   "fetched_at": "2026-12-04T20:41:57+00:00",
+   "first_seen": "2026-12-04T20:41:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7936": {
+   "id": "valfardsomradesstyrelsen/2026-12-07",
+   "date": "2026-12-07",
+   "stage": "agenda",
+   "hash": "32550ca33edb9372",
+   "fetched_at": "2026-12-04T20:31:57+00:00",
+   "first_seen": "2026-12-04T20:31:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6771": {
+   "id": "vammaisneuvosto/2026-02-10",
+   "date": "2026-02-10",
+   "stage": "minutes",
+   "hash": "2b9c530ffa2d4a94",
+   "fetched_at": "2026-12-04T23:24:13+00:00",
+   "first_seen": "2026-12-04T23:24:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7075": {
+   "id": "vammaisneuvosto/2026-04-14",
+   "date": "2026-04-14",
+   "stage": "minutes",
+   "hash": "c86ad8d3afbf8444",
+   "fetched_at": "2026-12-04T22:44:18+00:00",
+   "first_seen": "2026-12-04T22:44:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7199": {
+   "id": "vammaisneuvosto/2026-05-12",
+   "date": "2026-05-12",
+   "stage": "minutes",
+   "hash": "7046c30c56651c57",
+   "fetched_at": "2026-12-04T22:26:23+00:00",
+   "first_seen": "2026-12-04T22:26:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7535": {
+   "id": "vammaisneuvosto/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "27a148cc4232f957",
+   "fetched_at": "2026-12-04T21:41:22+00:00",
+   "first_seen": "2026-12-04T21:41:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7800": {
+   "id": "vammaisneuvosto/2026-10-27",
+   "date": "2026-10-27",
+   "stage": "minutes",
+   "hash": "96021bf82fd6e082",
+   "fetched_at": "2026-12-04T21:00:27+00:00",
+   "first_seen": "2026-12-04T21:00:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7928": {
+   "id": "vammaisneuvosto/2026-12-08",
+   "date": "2026-12-08",
+   "stage": "agenda",
+   "hash": "8898296fc129411e",
+   "fetched_at": "2026-12-04T20:29:07+00:00",
+   "first_seen": "2026-12-04T20:29:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6764": {
+   "id": "vanhusneuvosto/2026-02-06",
+   "date": "2026-02-06",
+   "stage": "minutes",
+   "hash": "68c3f4dfc3ecdc3c",
+   "fetched_at": "2026-12-04T23:29:13+00:00",
+   "first_seen": "2026-12-04T23:29:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7079": {
+   "id": "vanhusneuvosto/2026-04-07",
+   "date": "2026-04-07",
+   "stage": "minutes",
+   "hash": "2c0a963e0b71887b",
+   "fetched_at": "2026-12-04T22:50:23+00:00",
+   "first_seen": "2026-12-04T22:50:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7312": {
+   "id": "vanhusneuvosto/2026-06-11",
+   "date": "2026-06-11",
+   "stage": "minutes",
+   "hash": "20ee88dcd8d36013",
+   "fetched_at": "2026-12-04T22:02:33+00:00",
+   "first_seen": "2026-12-04T22:02:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7495": {
+   "id": "vanhusneuvosto/2026-08-21",
+   "date": "2026-08-21",
+   "stage": "minutes",
+   "hash": "9a1a60765fa7f35d",
+   "fetched_at": "2026-12-04T21:47:37+00:00",
+   "first_seen": "2026-12-04T21:47:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7784": {
+   "id": "vanhusneuvosto/2026-10-20",
+   "date": "2026-10-20",
+   "stage": "minutes",
+   "hash": "6c8819b6be243f6e",
+   "fetched_at": "2026-12-04T21:06:37+00:00",
+   "first_seen": "2026-12-04T21:06:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6579": {
+   "id": "varhan-yhteistyotoimikunta/2026-01-28",
+   "date": "2026-01-28",
+   "stage": "minutes",
+   "hash": "bed64da8558c8636",
+   "fetched_at": "2026-12-04T23:34:28+00:00",
+   "first_seen": "2026-12-04T23:34:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6846": {
+   "id": "varhan-yhteistyotoimikunta/2026-03-04",
+   "date": "2026-03-04",
+   "stage": "minutes",
+   "hash": "f25493536355e515",
+   "fetched_at": "2026-12-04T23:08:38+00:00",
+   "first_seen": "2026-12-04T23:08:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7032": {
+   "id": "varhan-yhteistyotoimikunta/2026-04-07",
+   "date": "2026-04-07",
+   "stage": "minutes",
+   "hash": "ee638ce2c0652bdb",
+   "fetched_at": "2026-12-04T22:51:23+00:00",
+   "first_seen": "2026-12-04T22:51:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7164": {
+   "id": "varhan-yhteistyotoimikunta/2026-05-13",
+   "date": "2026-05-13",
+   "stage": "minutes",
+   "hash": "80141245608087ec",
+   "fetched_at": "2026-12-04T22:25:18+00:00",
+   "first_seen": "2026-12-04T22:25:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7320": {
+   "id": "varhan-yhteistyotoimikunta/2026-06-03",
+   "date": "2026-06-03",
+   "stage": "minutes",
+   "hash": "1b25f254a5a13980",
+   "fetched_at": "2026-12-04T22:08:38+00:00",
+   "first_seen": "2026-12-04T22:08:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7509": {
+   "id": "varhan-yhteistyotoimikunta/2026-08-18",
+   "date": "2026-08-18",
+   "stage": "minutes",
+   "hash": "86bd5c7042f5732d",
+   "fetched_at": "2026-12-04T21:48:42+00:00",
+   "first_seen": "2026-12-04T21:48:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7515": {
+   "id": "varhan-yhteistyotoimikunta/2026-09-11",
+   "date": "2026-09-11",
+   "stage": "minutes",
+   "hash": "d22c1369ec59350f",
+   "fetched_at": "2026-12-04T21:33:12+00:00",
+   "first_seen": "2026-12-04T21:33:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7588": {
+   "id": "varhan-yhteistyotoimikunta/2026-10-09",
+   "date": "2026-10-09",
+   "stage": "minutes",
+   "hash": "b59e4d2d4144076f",
+   "fetched_at": "2026-12-04T21:12:32+00:00",
+   "first_seen": "2026-12-04T21:12:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7689": {
+   "id": "varhan-yhteistyotoimikunta/2026-11-04",
+   "date": "2026-11-04",
+   "stage": "minutes",
+   "hash": "cbe3a6b015cd3e11",
+   "fetched_at": "2026-12-04T20:54:42+00:00",
+   "first_seen": "2026-12-04T20:54:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=7875": {
+   "id": "varhan-yhteistyotoimikunta/2026-12-02",
+   "date": "2026-12-02",
+   "stage": "agenda",
+   "hash": "1ad48d58af3ae5d7",
+   "fetched_at": "2026-12-04T20:35:37+00:00",
+   "first_seen": "2026-12-04T20:35:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6632": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2026-01-22",
+   "date": "2026-01-22",
+   "stage": "minutes",
+   "hash": "a2dff3ac94a37a80",
+   "fetched_at": "2026-12-05T03:46:22+00:00",
+   "first_seen": "2026-12-05T03:46:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6540": {
+   "id": "aluehallitus/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "minutes",
+   "hash": "c8c763b476577723",
+   "fetched_at": "2026-12-05T03:47:47+00:00",
+   "first_seen": "2026-12-05T03:47:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6544": {
+   "id": "valfardsomradesstyrelsen/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "minutes",
+   "hash": "fc685280794c9451",
+   "fetched_at": "2026-12-05T03:49:22+00:00",
+   "first_seen": "2026-12-05T03:49:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6491": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-12-18",
+   "date": "2025-12-18",
+   "stage": "minutes",
+   "hash": "7428b47b1a7edeef",
+   "fetched_at": "2026-12-05T03:50:47+00:00",
+   "first_seen": "2026-12-05T03:50:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5885": {
+   "id": "ikaantyneiden-palvelulautakunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "9afb7ca3691e55e5",
+   "fetched_at": "2026-12-05T03:51:57+00:00",
+   "first_seen": "2026-12-05T03:51:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6511": {
+   "id": "nationalspraksnamnden/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "70027fd73ba259e3",
+   "fetched_at": "2026-12-05T03:52:42+00:00",
+   "first_seen": "2026-12-05T03:52:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6241": {
+   "id": "sote-palvelulautakunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "5a4a11c2fb7ab0bb",
+   "fetched_at": "2026-12-05T03:54:27+00:00",
+   "first_seen": "2026-12-05T03:54:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6515": {
+   "id": "vanhusneuvosto/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "aa4cab57b6738410",
+   "fetched_at": "2026-12-05T03:55:27+00:00",
+   "first_seen": "2026-12-05T03:55:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6524": {
+   "id": "vammaisneuvosto/2025-12-16",
+   "date": "2025-12-16",
+   "stage": "minutes",
+   "hash": "7d235f4f3d1b141c",
+   "fetched_at": "2026-12-05T03:56:57+00:00",
+   "first_seen": "2026-12-05T03:56:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6495": {
+   "id": "aluehallitus/2025-12-15",
+   "date": "2025-12-15",
+   "stage": "minutes",
+   "hash": "d79906af976fe89d",
+   "fetched_at": "2026-12-05T03:59:47+00:00",
+   "first_seen": "2026-12-05T03:59:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6499": {
+   "id": "valfardsomradesstyrelsen/2025-12-15",
+   "date": "2025-12-15",
+   "stage": "minutes",
+   "hash": "f5b4f7571b0e5b62",
+   "fetched_at": "2026-12-05T04:02:47+00:00",
+   "first_seen": "2026-12-05T04:02:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6530": {
+   "id": "tarkastuslautakunta/2025-12-11",
+   "date": "2025-12-11",
+   "stage": "minutes",
+   "hash": "229a777825f0027a",
+   "fetched_at": "2026-12-05T04:04:12+00:00",
+   "first_seen": "2026-12-05T04:04:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6507": {
+   "id": "tkio-neuvottelukunta/2025-12-11",
+   "date": "2025-12-11",
+   "stage": "minutes",
+   "hash": "34609962096b40dc",
+   "fetched_at": "2026-12-05T04:05:07+00:00",
+   "first_seen": "2026-12-05T04:05:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6478": {
+   "id": "varhan-yhteistyotoimikunta/2025-12-10",
+   "date": "2025-12-10",
+   "stage": "minutes",
+   "hash": "83cf90e779fadc2d",
+   "fetched_at": "2026-12-05T04:06:07+00:00",
+   "first_seen": "2026-12-05T04:06:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6410": {
+   "id": "monikulttuurisuusneuvosto/2025-12-04",
+   "date": "2025-12-04",
+   "stage": "minutes",
+   "hash": "36ced34fedebe9b4",
+   "fetched_at": "2026-12-05T04:07:02+00:00",
+   "first_seen": "2026-12-05T04:07:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6439": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2025-12-04",
+   "date": "2025-12-04",
+   "stage": "minutes",
+   "hash": "3981bfb174043ef4",
+   "fetched_at": "2026-12-05T04:08:02+00:00",
+   "first_seen": "2026-12-05T04:08:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6385": {
+   "id": "aluevaltuusto/2025-12-03",
+   "date": "2025-12-03",
+   "stage": "minutes",
+   "hash": "f0eb450d3ec71365",
+   "fetched_at": "2026-12-05T04:09:57+00:00",
+   "first_seen": "2026-12-05T04:09:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6393": {
+   "id": "valfardsomradesfullmaktige/2025-12-03",
+   "date": "2025-12-03",
+   "stage": "minutes",
+   "hash": "4ab2c118bbd9d74b",
+   "fetched_at": "2026-12-05T04:11:57+00:00",
+   "first_seen": "2026-12-05T04:11:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6423": {
+   "id": "konserni-ja-toimitilajaosto/2025-12-02",
+   "date": "2025-12-02",
+   "stage": "minutes",
+   "hash": "229f6048bf8773e8",
+   "fetched_at": "2026-12-05T04:12:52+00:00",
+   "first_seen": "2026-12-05T04:12:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6444": {
+   "id": "aluehallitus/2025-12-01",
+   "date": "2025-12-01",
+   "stage": "minutes",
+   "hash": "af9e483d5c47ab42",
+   "fetched_at": "2026-12-05T04:14:17+00:00",
+   "first_seen": "2026-12-05T04:14:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6448": {
+   "id": "valfardsomradesstyrelsen/2025-12-01",
+   "date": "2025-12-01",
+   "stage": "minutes",
+   "hash": "5a1b64e472c2c0d9",
+   "fetched_at": "2026-12-05T04:15:52+00:00",
+   "first_seen": "2026-12-05T04:15:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6463": {
+   "id": "nuorisovaltuusto/2025-11-25",
+   "date": "2025-11-25",
+   "stage": "minutes",
+   "hash": "a7fe9bd8c4adf5ee",
+   "fetched_at": "2026-12-05T04:16:57+00:00",
+   "first_seen": "2026-12-05T04:16:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6401": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-11-20",
+   "date": "2025-11-20",
+   "stage": "minutes",
+   "hash": "cf3ecd01863797a6",
+   "fetched_at": "2026-12-05T04:18:07+00:00",
+   "first_seen": "2026-12-05T04:18:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5881": {
+   "id": "ikaantyneiden-palvelulautakunta/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "8a0936f31768bbb1",
+   "fetched_at": "2026-12-05T04:19:17+00:00",
+   "first_seen": "2026-12-05T04:19:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6237": {
+   "id": "sote-palvelulautakunta/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "c2ca42071d6e9d96",
+   "fetched_at": "2026-12-05T04:20:32+00:00",
+   "first_seen": "2026-12-05T04:20:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6332": {
+   "id": "varhan-yhteistyotoimikunta/2025-11-18",
+   "date": "2025-11-18",
+   "stage": "minutes",
+   "hash": "40707281869f3a90",
+   "fetched_at": "2026-12-05T04:21:42+00:00",
+   "first_seen": "2026-12-05T04:21:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6414": {
+   "id": "aluehallitus/2025-11-17",
+   "date": "2025-11-17",
+   "stage": "minutes",
+   "hash": "8912996c07f8a7a3",
+   "fetched_at": "2026-12-05T04:23:17+00:00",
+   "first_seen": "2026-12-05T04:23:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6418": {
+   "id": "valfardsomradesstyrelsen/2025-11-17",
+   "date": "2025-11-17",
+   "stage": "minutes",
+   "hash": "d7b1f4f8cb2738ad",
+   "fetched_at": "2026-12-05T04:25:02+00:00",
+   "first_seen": "2026-12-05T04:25:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6427": {
+   "id": "tarkastuslautakunta/2025-11-13",
+   "date": "2025-11-13",
+   "stage": "minutes",
+   "hash": "40a97052436668b2",
+   "fetched_at": "2026-12-05T04:26:27+00:00",
+   "first_seen": "2026-12-05T04:26:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6379": {
+   "id": "aluehallitus/2025-11-10",
+   "date": "2025-11-10",
+   "stage": "minutes",
+   "hash": "82fbadcae7410c27",
+   "fetched_at": "2026-12-05T04:27:32+00:00",
+   "first_seen": "2026-12-05T04:27:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6389": {
+   "id": "valfardsomradesstyrelsen/2025-11-10",
+   "date": "2025-11-10",
+   "stage": "minutes",
+   "hash": "b87ad5e98b69e229",
+   "fetched_at": "2026-12-05T04:28:42+00:00",
+   "first_seen": "2026-12-05T04:28:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6317": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2025-11-06",
+   "date": "2025-11-06",
+   "stage": "minutes",
+   "hash": "9b0b86abd0ffc75b",
+   "fetched_at": "2026-12-05T04:29:42+00:00",
+   "first_seen": "2026-12-05T04:29:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6344": {
+   "id": "konserni-ja-toimitilajaosto/2025-11-04",
+   "date": "2025-11-04",
+   "stage": "minutes",
+   "hash": "8245dd86ee5cd056",
+   "fetched_at": "2026-12-05T04:30:32+00:00",
+   "first_seen": "2026-12-05T04:30:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6352": {
+   "id": "aluehallitus/2025-11-03",
+   "date": "2025-11-03",
+   "stage": "minutes",
+   "hash": "5eeba1c5c3403148",
+   "fetched_at": "2026-12-05T04:31:27+00:00",
+   "first_seen": "2026-12-05T04:31:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6356": {
+   "id": "valfardsomradesstyrelsen/2025-11-03",
+   "date": "2025-11-03",
+   "stage": "minutes",
+   "hash": "63b08aa3663673a5",
+   "fetched_at": "2026-12-05T04:32:32+00:00",
+   "first_seen": "2026-12-05T04:32:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6156": {
+   "id": "sote-palvelulautakunta/2025-10-30",
+   "date": "2025-10-30",
+   "stage": "minutes",
+   "hash": "1de0e0e65815f09e",
+   "fetched_at": "2026-12-05T04:35:42+00:00",
+   "first_seen": "2026-12-05T04:35:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5877": {
+   "id": "ikaantyneiden-palvelulautakunta/2025-10-29",
+   "date": "2025-10-29",
+   "stage": "minutes",
+   "hash": "16fb3f3fa4583a68",
+   "fetched_at": "2026-12-05T04:36:47+00:00",
+   "first_seen": "2026-12-05T04:36:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6371": {
+   "id": "monikulttuurisuusneuvosto/2025-10-28",
+   "date": "2025-10-28",
+   "stage": "minutes",
+   "hash": "b6d9fc170abb2528",
+   "fetched_at": "2026-12-05T04:37:43+00:00",
+   "first_seen": "2026-12-05T04:37:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6336": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-10-23",
+   "date": "2025-10-23",
+   "stage": "minutes",
+   "hash": "073bfb23f5ecaabc",
+   "fetched_at": "2026-12-05T04:38:47+00:00",
+   "first_seen": "2026-12-05T04:38:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6199": {
+   "id": "aluevaltuusto/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "f539b20d6f8c92b0",
+   "fetched_at": "2026-12-05T04:40:12+00:00",
+   "first_seen": "2026-12-05T04:40:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6277": {
+   "id": "vammaisneuvosto/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "acfacb931d6219e6",
+   "fetched_at": "2026-12-05T04:41:32+00:00",
+   "first_seen": "2026-12-05T04:41:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6203": {
+   "id": "valfardsomradesfullmaktige/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "4e171b5d43541fc6",
+   "fetched_at": "2026-12-05T04:43:03+00:00",
+   "first_seen": "2026-12-05T04:43:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6321": {
+   "id": "nuorisovaltuusto/2025-10-21",
+   "date": "2025-10-21",
+   "stage": "minutes",
+   "hash": "5d56815d1c873bee",
+   "fetched_at": "2026-12-05T04:44:23+00:00",
+   "first_seen": "2026-12-05T04:44:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6287": {
+   "id": "vanhusneuvosto/2025-10-21",
+   "date": "2025-10-21",
+   "stage": "minutes",
+   "hash": "6282c2d2bb7fcd94",
+   "fetched_at": "2026-12-05T04:45:28+00:00",
+   "first_seen": "2026-12-05T04:45:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6254": {
+   "id": "aluehallitus/2025-10-20",
+   "date": "2025-10-20",
+   "stage": "minutes",
+   "hash": "367e41d1359002e6",
+   "fetched_at": "2026-12-05T04:47:03+00:00",
+   "first_seen": "2026-12-05T04:47:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6258": {
+   "id": "valfardsomradesstyrelsen/2025-10-20",
+   "date": "2025-10-20",
+   "stage": "minutes",
+   "hash": "38ab041a68056f8d",
+   "fetched_at": "2026-12-05T04:48:43+00:00",
+   "first_seen": "2026-12-05T04:48:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6215": {
+   "id": "varhan-yhteistyotoimikunta/2025-10-15",
+   "date": "2025-10-15",
+   "stage": "minutes",
+   "hash": "f5cecee543b0c054",
+   "fetched_at": "2026-12-05T04:49:38+00:00",
+   "first_seen": "2026-12-05T04:49:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6178": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2025-10-09",
+   "date": "2025-10-09",
+   "stage": "minutes",
+   "hash": "0fc94c764abe8166",
+   "fetched_at": "2026-12-05T04:50:33+00:00",
+   "first_seen": "2026-12-05T04:50:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6080": {
+   "id": "sote-palvelulautakunta/2025-10-09",
+   "date": "2025-10-09",
+   "stage": "minutes",
+   "hash": "aea133a047afbf8d",
+   "fetched_at": "2026-12-05T04:51:18+00:00",
+   "first_seen": "2026-12-05T04:51:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6250": {
+   "id": "tarkastuslautakunta/2025-10-09",
+   "date": "2025-10-09",
+   "stage": "minutes",
+   "hash": "b483b1aecd7de26c",
+   "fetched_at": "2026-12-05T04:52:28+00:00",
+   "first_seen": "2026-12-05T04:52:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6224": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-10-09",
+   "date": "2025-10-09",
+   "stage": "minutes",
+   "hash": "a439f10eb4c326eb",
+   "fetched_at": "2026-12-05T04:53:18+00:00",
+   "first_seen": "2026-12-05T04:53:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6207": {
+   "id": "nationalspraksnamnden/2025-10-08",
+   "date": "2025-10-08",
+   "stage": "minutes",
+   "hash": "fbd9802973e7b256",
+   "fetched_at": "2026-12-05T04:54:13+00:00",
+   "first_seen": "2026-12-05T04:54:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6122": {
+   "id": "konserni-ja-toimitilajaosto/2025-10-07",
+   "date": "2025-10-07",
+   "stage": "minutes",
+   "hash": "01ae1b39c45c65a2",
+   "fetched_at": "2026-12-05T04:56:53+00:00",
+   "first_seen": "2026-12-05T04:56:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6182": {
+   "id": "aluehallitus/2025-10-06",
+   "date": "2025-10-06",
+   "stage": "minutes",
+   "hash": "308e0bba6e37bd9a",
+   "fetched_at": "2026-12-05T04:58:23+00:00",
+   "first_seen": "2026-12-05T04:58:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6186": {
+   "id": "valfardsomradesstyrelsen/2025-10-06",
+   "date": "2025-10-06",
+   "stage": "minutes",
+   "hash": "3930d9f66e45d511",
+   "fetched_at": "2026-12-05T05:00:03+00:00",
+   "first_seen": "2026-12-05T05:00:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5873": {
+   "id": "ikaantyneiden-palvelulautakunta/2025-10-01",
+   "date": "2025-10-01",
+   "stage": "minutes",
+   "hash": "b09162846dfd12fb",
+   "fetched_at": "2026-12-05T05:00:48+00:00",
+   "first_seen": "2026-12-05T05:00:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6031": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "c6105a612ac873be",
+   "fetched_at": "2026-12-05T05:01:58+00:00",
+   "first_seen": "2026-12-05T05:01:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5944": {
+   "id": "aluevaltuusto/2025-09-24",
+   "date": "2025-09-24",
+   "stage": "minutes",
+   "hash": "e62407e637215aad",
+   "fetched_at": "2026-12-05T05:03:28+00:00",
+   "first_seen": "2026-12-05T05:03:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5948": {
+   "id": "valfardsomradesfullmaktige/2025-09-24",
+   "date": "2025-09-24",
+   "stage": "minutes",
+   "hash": "98e77e9e9a87c032",
+   "fetched_at": "2026-12-05T05:05:03+00:00",
+   "first_seen": "2026-12-05T05:05:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6130": {
+   "id": "aluehallitus/2025-09-22",
+   "date": "2025-09-22",
+   "stage": "minutes",
+   "hash": "6283a5d60994019f",
+   "fetched_at": "2026-12-05T05:06:33+00:00",
+   "first_seen": "2026-12-05T05:06:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6134": {
+   "id": "valfardsomradesstyrelsen/2025-09-22",
+   "date": "2025-09-22",
+   "stage": "minutes",
+   "hash": "e486048270631577",
+   "fetched_at": "2026-12-05T05:08:08+00:00",
+   "first_seen": "2026-12-05T05:08:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6150": {
+   "id": "tkio-neuvottelukunta/2025-09-18",
+   "date": "2025-09-18",
+   "stage": "minutes",
+   "hash": "104a370eb11a9834",
+   "fetched_at": "2026-12-05T05:08:58+00:00",
+   "first_seen": "2026-12-05T05:08:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6115": {
+   "id": "nationalspraksnamnden/2025-09-17",
+   "date": "2025-09-17",
+   "stage": "minutes",
+   "hash": "3d203b6bb1909796",
+   "fetched_at": "2026-12-05T05:10:03+00:00",
+   "first_seen": "2026-12-05T05:10:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6111": {
+   "id": "varhan-yhteistyotoimikunta/2025-09-17",
+   "date": "2025-09-17",
+   "stage": "minutes",
+   "hash": "a1b12fd37d2980ce",
+   "fetched_at": "2026-12-05T05:10:53+00:00",
+   "first_seen": "2026-12-05T05:10:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6053": {
+   "id": "aluehallitus/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "540d270ca98d4f48",
+   "fetched_at": "2026-12-05T05:12:33+00:00",
+   "first_seen": "2026-12-05T05:12:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6103": {
+   "id": "lansi-suomen-yhteistyoalueen-tutkimustoimikunta/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "4fb0354591ad1e89",
+   "fetched_at": "2026-12-05T05:13:28+00:00",
+   "first_seen": "2026-12-05T05:13:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6057": {
+   "id": "valfardsomradesstyrelsen/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "ec10f3d5bf687df0",
+   "fetched_at": "2026-12-05T05:15:13+00:00",
+   "first_seen": "2026-12-05T05:15:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6035": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2025-09-04",
+   "date": "2025-09-04",
+   "stage": "minutes",
+   "hash": "fafd5105b57b0dcd",
+   "fetched_at": "2026-12-05T05:16:13+00:00",
+   "first_seen": "2026-12-05T05:16:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6071": {
+   "id": "tarkastuslautakunta/2025-09-04",
+   "date": "2025-09-04",
+   "stage": "minutes",
+   "hash": "4dbc76fb23fe4d0a",
+   "fetched_at": "2026-12-05T05:17:18+00:00",
+   "first_seen": "2026-12-05T05:17:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5851": {
+   "id": "konserni-ja-toimitilajaosto/2025-09-02",
+   "date": "2025-09-02",
+   "stage": "minutes",
+   "hash": "1ea8e03be7d925c8",
+   "fetched_at": "2026-12-05T05:18:58+00:00",
+   "first_seen": "2026-12-05T05:18:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5926": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2025-08-28",
+   "date": "2025-08-28",
+   "stage": "minutes",
+   "hash": "c98e1bdc62b94165",
+   "fetched_at": "2026-12-05T05:19:58+00:00",
+   "first_seen": "2026-12-05T05:19:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5901": {
+   "id": "sote-palvelulautakunta/2025-08-28",
+   "date": "2025-08-28",
+   "stage": "minutes",
+   "hash": "f86b386945f432b0",
+   "fetched_at": "2026-12-05T05:22:03+00:00",
+   "first_seen": "2026-12-05T05:22:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5869": {
+   "id": "ikaantyneiden-palvelulautakunta/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "6d63cde1ef6b7960",
+   "fetched_at": "2026-12-05T05:23:53+00:00",
+   "first_seen": "2026-12-05T05:23:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5910": {
+   "id": "nationalspraksnamnden/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "fd9c62f9eef3a166",
+   "fetched_at": "2026-12-05T05:24:48+00:00",
+   "first_seen": "2026-12-05T05:24:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=6006": {
+   "id": "varhan-yhteistyotoimikunta/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "5e10a40f8009bbf8",
+   "fetched_at": "2026-12-05T05:25:38+00:00",
+   "first_seen": "2026-12-05T05:25:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5965": {
+   "id": "aluehallitus/2025-08-25",
+   "date": "2025-08-25",
+   "stage": "minutes",
+   "hash": "93d7b6da217d1647",
+   "fetched_at": "2026-12-05T05:26:53+00:00",
+   "first_seen": "2026-12-05T05:26:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5969": {
+   "id": "valfardsomradesstyrelsen/2025-08-25",
+   "date": "2025-08-25",
+   "stage": "minutes",
+   "hash": "bc851644900b3ec3",
+   "fetched_at": "2026-12-05T05:28:18+00:00",
+   "first_seen": "2026-12-05T05:28:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5863": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-08-20",
+   "date": "2025-08-20",
+   "stage": "minutes",
+   "hash": "855b5a70a09f84a4",
+   "fetched_at": "2026-12-05T05:29:23+00:00",
+   "first_seen": "2026-12-05T05:29:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5798": {
+   "id": "tarkastuslautakunta/2025-08-14",
+   "date": "2025-08-14",
+   "stage": "minutes",
+   "hash": "79a69a672b32b560",
+   "fetched_at": "2026-12-05T05:30:43+00:00",
+   "first_seen": "2026-12-05T05:30:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5855": {
+   "id": "aluehallitus/2025-08-11",
+   "date": "2025-08-11",
+   "stage": "minutes",
+   "hash": "43a748009a4bca6c",
+   "fetched_at": "2026-12-05T05:31:28+00:00",
+   "first_seen": "2026-12-05T05:31:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5859": {
+   "id": "valfardsomradesstyrelsen/2025-08-11",
+   "date": "2025-08-11",
+   "stage": "minutes",
+   "hash": "8e9dc81429882fcc",
+   "fetched_at": "2026-12-05T05:32:23+00:00",
+   "first_seen": "2026-12-05T05:32:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5834": {
+   "id": "aluehallitus/2025-06-24",
+   "date": "2025-06-24",
+   "stage": "minutes",
+   "hash": "b83165341e7c467b",
+   "fetched_at": "2026-12-05T05:33:18+00:00",
+   "first_seen": "2026-12-05T05:33:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5838": {
+   "id": "valfardsomradesstyrelsen/2025-06-24",
+   "date": "2025-06-24",
+   "stage": "minutes",
+   "hash": "fc57959ac3f14c7e",
+   "fetched_at": "2026-12-05T05:34:28+00:00",
+   "first_seen": "2026-12-05T05:34:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5791": {
+   "id": "ikaantyneiden-palvelulautakunta/2025-06-18",
+   "date": "2025-06-18",
+   "stage": "minutes",
+   "hash": "b0781fc5ff88dd3a",
+   "fetched_at": "2026-12-05T05:35:13+00:00",
+   "first_seen": "2026-12-05T05:35:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5754": {
+   "id": "konserni-ja-toimitilajaosto/2025-06-18",
+   "date": "2025-06-18",
+   "stage": "minutes",
+   "hash": "65ba658e6f74a5b6",
+   "fetched_at": "2026-12-05T05:35:53+00:00",
+   "first_seen": "2026-12-05T05:35:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5817": {
+   "id": "nationalspraksnamnden/2025-06-18",
+   "date": "2025-06-18",
+   "stage": "minutes",
+   "hash": "d8db90076eaedd93",
+   "fetched_at": "2026-12-05T05:36:43+00:00",
+   "first_seen": "2026-12-05T05:36:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5758": {
+   "id": "sote-palvelulautakunta/2025-06-18",
+   "date": "2025-06-18",
+   "stage": "minutes",
+   "hash": "b920f8d763078b61",
+   "fetched_at": "2026-12-05T05:37:28+00:00",
+   "first_seen": "2026-12-05T05:37:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5802": {
+   "id": "aluehallitus/2025-06-17",
+   "date": "2025-06-17",
+   "stage": "minutes",
+   "hash": "0796f6c15e0128b7",
+   "fetched_at": "2026-12-05T05:38:43+00:00",
+   "first_seen": "2026-12-05T05:38:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5806": {
+   "id": "valfardsomradesstyrelsen/2025-06-17",
+   "date": "2025-06-17",
+   "stage": "minutes",
+   "hash": "43010bd292bb728d",
+   "fetched_at": "2026-12-05T05:40:03+00:00",
+   "first_seen": "2026-12-05T05:40:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5783": {
+   "id": "pelastus-ja-ensihoitopalvelulautakunta/2025-06-16",
+   "date": "2025-06-16",
+   "stage": "minutes",
+   "hash": "2ecb850fe5b5b9f7",
+   "fetched_at": "2026-12-05T05:40:53+00:00",
+   "first_seen": "2026-12-05T05:40:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5787": {
+   "id": "tyks-sairaalapalvelulautakunta/2025-06-11",
+   "date": "2025-06-11",
+   "stage": "minutes",
+   "hash": "c410305b4bdfe222",
+   "fetched_at": "2026-12-05T05:41:53+00:00",
+   "first_seen": "2026-12-05T05:41:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5762": {
+   "id": "aluehallitus/2025-06-10",
+   "date": "2025-06-10",
+   "stage": "minutes",
+   "hash": "70186eebf40a8cab",
+   "fetched_at": "2026-12-05T05:43:08+00:00",
+   "first_seen": "2026-12-05T05:43:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5766": {
+   "id": "valfardsomradesstyrelsen/2025-06-10",
+   "date": "2025-06-10",
+   "stage": "minutes",
+   "hash": "72fc966cad006b71",
+   "fetched_at": "2026-12-05T05:44:28+00:00",
+   "first_seen": "2026-12-05T05:44:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5746": {
+   "id": "aluevaltuusto/2025-06-04",
+   "date": "2025-06-04",
+   "stage": "minutes",
+   "hash": "3d892dd9c9b5b552",
+   "fetched_at": "2026-12-05T05:47:13+00:00",
+   "first_seen": "2026-12-05T05:47:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5692": {
+   "id": "varhan-yhteistyotoimikunta/2025-06-04",
+   "date": "2025-06-04",
+   "stage": "minutes",
+   "hash": "62fc233927488fa2",
+   "fetched_at": "2026-12-05T05:48:03+00:00",
+   "first_seen": "2026-12-05T05:48:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=5750": {
+   "id": "valfardsomradesfullmaktige/2025-06-04",
+   "date": "2025-06-04",
+   "stage": "minutes",
+   "hash": "31669518b36ed96c",
+   "fetched_at": "2026-12-05T05:50:53+00:00",
+   "first_seen": "2026-12-05T05:50:53+00:00",
+   "parser_version": "0.1.0"
+  }
+ },
+ "last_run": "2026-12-05T05:50:53+00:00"
+}

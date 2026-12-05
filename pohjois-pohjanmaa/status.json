@@ -1,0 +1,15 @@
+{
+ "region": "pohjois-pohjanmaa",
+ "started_at": "2026-12-05T01:13:35+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 25,
+ "changed": 11,
+ "unchanged": 165,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 308,
+ "finished_at": "2026-12-05T01:18:46+00:00",
+ "meetings_total": 190
+}

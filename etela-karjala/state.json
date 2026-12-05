@@ -1,0 +1,680 @@
+{
+ "meetings": {
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/394": {
+   "id": "aluehallitus/2026-11-16",
+   "date": "2026-11-16",
+   "stage": "minutes",
+   "hash": "786bf208a13574f2",
+   "fetched_at": "2026-11-30T04:07:02+00:00",
+   "first_seen": "2026-11-16T02:40:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/393": {
+   "id": "aluevaltuusto/2026-11-10",
+   "date": "2026-11-10",
+   "stage": "minutes",
+   "hash": "01f0ce94e0bef6e7",
+   "fetched_at": "2026-11-30T04:07:53+00:00",
+   "first_seen": "2026-11-16T02:41:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/24/392": {
+   "id": "osallisuus-ja-demokratiajohtokunta/2026-11-03",
+   "date": "2026-11-03",
+   "stage": "minutes",
+   "hash": "fef723b16c99883b",
+   "fetched_at": "2026-11-16T02:42:33+00:00",
+   "first_seen": "2026-11-16T02:42:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/398": {
+   "id": "turvallisuuslautakunta/2026-11-24",
+   "date": "2026-11-24",
+   "stage": "minutes",
+   "hash": "9e6c88c58ae9178f",
+   "fetched_at": "2026-12-05T01:03:01+00:00",
+   "first_seen": "2026-11-23T03:38:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/396": {
+   "id": "tarkastuslautakunta/2026-11-18",
+   "date": "2026-11-18",
+   "stage": "minutes",
+   "hash": "8bc63da0d870968c",
+   "fetched_at": "2026-11-30T04:05:43+00:00",
+   "first_seen": "2026-11-23T03:38:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/400": {
+   "id": "aluehallitus/2026-11-30",
+   "date": "2026-11-30",
+   "stage": "minutes",
+   "hash": "f547b22e2cfd363f",
+   "fetched_at": "2026-12-05T01:02:01+00:00",
+   "first_seen": "2026-11-30T04:04:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/391": {
+   "id": "aluehallitus/2026-11-02",
+   "date": "2026-11-02",
+   "stage": "minutes",
+   "hash": "789c2db140ab29d0",
+   "fetched_at": "2026-11-30T04:10:29+00:00",
+   "first_seen": "2026-11-30T04:10:29+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/388": {
+   "id": "tarkastuslautakunta/2026-10-28",
+   "date": "2026-10-28",
+   "stage": "minutes",
+   "hash": "0be62b1100973950",
+   "fetched_at": "2026-11-30T04:11:14+00:00",
+   "first_seen": "2026-11-30T04:11:14+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/389": {
+   "id": "aluehallitus/2026-10-19",
+   "date": "2026-10-19",
+   "stage": "minutes",
+   "hash": "5c74181299144f04",
+   "fetched_at": "2026-11-30T04:12:32+00:00",
+   "first_seen": "2026-11-30T04:12:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/387": {
+   "id": "aluevaltuusto/2026-10-13",
+   "date": "2026-10-13",
+   "stage": "minutes",
+   "hash": "9c47331e50741d6f",
+   "fetched_at": "2026-11-30T04:13:15+00:00",
+   "first_seen": "2026-11-30T04:13:15+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/385": {
+   "id": "aluehallitus/2026-10-05",
+   "date": "2026-10-05",
+   "stage": "minutes",
+   "hash": "3e60dfcb94fabb21",
+   "fetched_at": "2026-11-30T04:14:37+00:00",
+   "first_seen": "2026-11-30T04:14:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/383": {
+   "id": "tarkastuslautakunta/2026-09-23",
+   "date": "2026-09-23",
+   "stage": "minutes",
+   "hash": "f27f2df4a40da99c",
+   "fetched_at": "2026-11-30T04:15:14+00:00",
+   "first_seen": "2026-11-30T04:15:14+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/378": {
+   "id": "turvallisuuslautakunta/2026-09-22",
+   "date": "2026-09-22",
+   "stage": "minutes",
+   "hash": "6c418608e65bb643",
+   "fetched_at": "2026-11-30T04:15:55+00:00",
+   "first_seen": "2026-11-30T04:15:55+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/382": {
+   "id": "aluehallitus/2026-09-21",
+   "date": "2026-09-21",
+   "stage": "minutes",
+   "hash": "7c97903ac4292a84",
+   "fetched_at": "2026-11-30T04:16:38+00:00",
+   "first_seen": "2026-11-30T04:16:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/371": {
+   "id": "aluevaltuusto/2026-09-08",
+   "date": "2026-09-08",
+   "stage": "minutes",
+   "hash": "6c7d5b0a7857f8ad",
+   "fetched_at": "2026-11-30T04:17:26+00:00",
+   "first_seen": "2026-11-30T04:17:26+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/381": {
+   "id": "aluehallitus/2026-09-07",
+   "date": "2026-09-07",
+   "stage": "minutes",
+   "hash": "87781fd8caf2ea72",
+   "fetched_at": "2026-11-30T04:18:18+00:00",
+   "first_seen": "2026-11-30T04:18:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/24/380": {
+   "id": "osallisuus-ja-demokratiajohtokunta/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "accd0f0fdef7dbfd",
+   "fetched_at": "2026-11-30T04:19:20+00:00",
+   "first_seen": "2026-11-30T04:19:20+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/379": {
+   "id": "tarkastuslautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "3c2f257b21e00e7c",
+   "fetched_at": "2026-11-30T04:19:59+00:00",
+   "first_seen": "2026-11-30T04:19:59+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/377": {
+   "id": "aluehallitus/2026-08-24",
+   "date": "2026-08-24",
+   "stage": "minutes",
+   "hash": "b6980333dd241287",
+   "fetched_at": "2026-11-30T04:21:13+00:00",
+   "first_seen": "2026-11-30T04:21:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/375": {
+   "id": "aluehallitus/2026-08-10",
+   "date": "2026-08-10",
+   "stage": "minutes",
+   "hash": "dc166be6331a698f",
+   "fetched_at": "2026-11-30T04:22:31+00:00",
+   "first_seen": "2026-11-30T04:22:31+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/372": {
+   "id": "turvallisuuslautakunta/2026-06-16",
+   "date": "2026-06-16",
+   "stage": "minutes",
+   "hash": "f1a0c0c2ea084b0d",
+   "fetched_at": "2026-11-30T04:23:04+00:00",
+   "first_seen": "2026-11-30T04:23:04+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/373": {
+   "id": "aluehallitus/2026-06-15",
+   "date": "2026-06-15",
+   "stage": "minutes",
+   "hash": "70cbcb5914b87ac7",
+   "fetched_at": "2026-11-30T04:23:38+00:00",
+   "first_seen": "2026-11-30T04:23:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/363": {
+   "id": "aluevaltuusto/2026-06-09",
+   "date": "2026-06-09",
+   "stage": "minutes",
+   "hash": "e2f4e729c1cf263b",
+   "fetched_at": "2026-11-30T04:25:34+00:00",
+   "first_seen": "2026-11-30T04:25:34+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/370": {
+   "id": "aluehallitus/2026-06-01",
+   "date": "2026-06-01",
+   "stage": "minutes",
+   "hash": "5de7ee1d430832c3",
+   "fetched_at": "2026-11-30T04:27:07+00:00",
+   "first_seen": "2026-11-30T04:27:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/369": {
+   "id": "tarkastuslautakunta/2026-05-27",
+   "date": "2026-05-27",
+   "stage": "minutes",
+   "hash": "4f3452d4ff108b97",
+   "fetched_at": "2026-11-30T04:27:44+00:00",
+   "first_seen": "2026-11-30T04:27:44+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/24/368": {
+   "id": "osallisuus-ja-demokratiajohtokunta/2026-05-26",
+   "date": "2026-05-26",
+   "stage": "minutes",
+   "hash": "0a8c24b03f342585",
+   "fetched_at": "2026-11-30T04:28:41+00:00",
+   "first_seen": "2026-11-30T04:28:41+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/364": {
+   "id": "aluehallitus/2026-05-18",
+   "date": "2026-05-18",
+   "stage": "minutes",
+   "hash": "dae6c6a753740689",
+   "fetched_at": "2026-11-30T04:30:14+00:00",
+   "first_seen": "2026-11-30T04:30:14+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/365": {
+   "id": "tarkastuslautakunta/2026-05-13",
+   "date": "2026-05-13",
+   "stage": "minutes",
+   "hash": "9f55b48de12545d0",
+   "fetched_at": "2026-11-30T04:30:46+00:00",
+   "first_seen": "2026-11-30T04:30:46+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/362": {
+   "id": "aluehallitus/2026-05-04",
+   "date": "2026-05-04",
+   "stage": "minutes",
+   "hash": "5b8c977de89471a7",
+   "fetched_at": "2026-11-30T04:31:55+00:00",
+   "first_seen": "2026-11-30T04:31:55+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/358": {
+   "id": "turvallisuuslautakunta/2026-04-28",
+   "date": "2026-04-28",
+   "stage": "minutes",
+   "hash": "4d04fdaa88095f28",
+   "fetched_at": "2026-11-30T04:32:30+00:00",
+   "first_seen": "2026-11-30T04:32:30+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/361": {
+   "id": "tarkastuslautakunta/2026-04-22",
+   "date": "2026-04-22",
+   "stage": "minutes",
+   "hash": "e544ea465c87a970",
+   "fetched_at": "2026-11-30T04:33:09+00:00",
+   "first_seen": "2026-11-30T04:33:09+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/356": {
+   "id": "aluevaltuusto/2026-04-21",
+   "date": "2026-04-21",
+   "stage": "minutes",
+   "hash": "651fa494c95999f9",
+   "fetched_at": "2026-11-30T04:34:04+00:00",
+   "first_seen": "2026-11-30T04:34:04+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/357": {
+   "id": "aluehallitus/2026-04-13",
+   "date": "2026-04-13",
+   "stage": "minutes",
+   "hash": "0b9fd573b5bf560d",
+   "fetched_at": "2026-11-30T04:35:48+00:00",
+   "first_seen": "2026-11-30T04:35:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/354": {
+   "id": "aluevaltuusto/2026-03-24",
+   "date": "2026-03-24",
+   "stage": "minutes",
+   "hash": "f4cb56717861d80b",
+   "fetched_at": "2026-11-30T04:36:29+00:00",
+   "first_seen": "2026-11-30T04:36:29+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/353": {
+   "id": "aluehallitus/2026-03-23",
+   "date": "2026-03-23",
+   "stage": "minutes",
+   "hash": "1aa54ba0057c0d74",
+   "fetched_at": "2026-11-30T04:37:43+00:00",
+   "first_seen": "2026-11-30T04:37:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/352": {
+   "id": "tarkastuslautakunta/2026-03-18",
+   "date": "2026-03-18",
+   "stage": "minutes",
+   "hash": "72261098eef2e2e4",
+   "fetched_at": "2026-11-30T04:38:20+00:00",
+   "first_seen": "2026-11-30T04:38:20+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/351": {
+   "id": "turvallisuuslautakunta/2026-03-17",
+   "date": "2026-03-17",
+   "stage": "minutes",
+   "hash": "744e1c45fd2db751",
+   "fetched_at": "2026-11-30T04:39:11+00:00",
+   "first_seen": "2026-11-30T04:39:11+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/24/349": {
+   "id": "osallisuus-ja-demokratiajohtokunta/2026-03-10",
+   "date": "2026-03-10",
+   "stage": "minutes",
+   "hash": "79749dad9ebfe962",
+   "fetched_at": "2026-11-30T04:40:12+00:00",
+   "first_seen": "2026-11-30T04:40:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/348": {
+   "id": "aluehallitus/2026-03-09",
+   "date": "2026-03-09",
+   "stage": "minutes",
+   "hash": "42c34ab7c6b56a67",
+   "fetched_at": "2026-11-30T04:41:22+00:00",
+   "first_seen": "2026-11-30T04:41:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/347": {
+   "id": "aluehallitus/2026-02-23",
+   "date": "2026-02-23",
+   "stage": "minutes",
+   "hash": "33d8c7db87ecd1eb",
+   "fetched_at": "2026-11-30T04:42:15+00:00",
+   "first_seen": "2026-11-30T04:42:15+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/346": {
+   "id": "tarkastuslautakunta/2026-02-18",
+   "date": "2026-02-18",
+   "stage": "minutes",
+   "hash": "152b01807b7df0d5",
+   "fetched_at": "2026-11-30T04:42:55+00:00",
+   "first_seen": "2026-11-30T04:42:55+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/344": {
+   "id": "aluevaltuusto/2026-02-17",
+   "date": "2026-02-17",
+   "stage": "minutes",
+   "hash": "30fac7b079fe5079",
+   "fetched_at": "2026-11-30T04:44:00+00:00",
+   "first_seen": "2026-11-30T04:44:00+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/343": {
+   "id": "aluehallitus/2026-02-09",
+   "date": "2026-02-09",
+   "stage": "minutes",
+   "hash": "ce8a6643b5a816c0",
+   "fetched_at": "2026-11-30T04:45:10+00:00",
+   "first_seen": "2026-11-30T04:45:10+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/341": {
+   "id": "aluehallitus/2026-01-26",
+   "date": "2026-01-26",
+   "stage": "minutes",
+   "hash": "fbdb9fa2a36dc7a3",
+   "fetched_at": "2026-11-30T04:45:59+00:00",
+   "first_seen": "2026-11-30T04:45:59+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/340": {
+   "id": "tarkastuslautakunta/2026-01-21",
+   "date": "2026-01-21",
+   "stage": "minutes",
+   "hash": "05fd4d679f754894",
+   "fetched_at": "2026-11-30T04:46:34+00:00",
+   "first_seen": "2026-11-30T04:46:34+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/338": {
+   "id": "aluehallitus/2026-01-12",
+   "date": "2026-01-12",
+   "stage": "minutes",
+   "hash": "11577d4afba84965",
+   "fetched_at": "2026-11-30T04:48:28+00:00",
+   "first_seen": "2026-11-30T04:48:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/335": {
+   "id": "tarkastuslautakunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "dd1e02f2e1a24589",
+   "fetched_at": "2026-11-30T04:49:05+00:00",
+   "first_seen": "2026-11-30T04:49:05+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/336": {
+   "id": "aluehallitus/2025-12-15",
+   "date": "2025-12-15",
+   "stage": "minutes",
+   "hash": "f69e5541b5e00f81",
+   "fetched_at": "2026-11-30T04:50:15+00:00",
+   "first_seen": "2026-11-30T04:50:15+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/332": {
+   "id": "aluevaltuusto/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "2a95d9619a1fc7de",
+   "fetched_at": "2026-11-30T04:51:48+00:00",
+   "first_seen": "2026-11-30T04:51:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/331": {
+   "id": "aluehallitus/2025-12-01",
+   "date": "2025-12-01",
+   "stage": "minutes",
+   "hash": "0d48f40d9e6cf8fe",
+   "fetched_at": "2026-11-30T04:54:09+00:00",
+   "first_seen": "2026-11-30T04:54:09+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/328": {
+   "id": "turvallisuuslautakunta/2025-11-25",
+   "date": "2025-11-25",
+   "stage": "minutes",
+   "hash": "4ef974b30f1f9b88",
+   "fetched_at": "2026-11-30T04:55:04+00:00",
+   "first_seen": "2026-11-30T04:55:04+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/29/330": {
+   "id": "aluevaalilautakunta/2025-11-20",
+   "date": "2025-11-20",
+   "stage": "minutes",
+   "hash": "632ea41ac9115de9",
+   "fetched_at": "2026-11-30T04:55:34+00:00",
+   "first_seen": "2026-11-30T04:55:34+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/19/329": {
+   "id": "etela-karjalan-hyvinvointialueen-yhteistyoryhma/2025-11-20",
+   "date": "2025-11-20",
+   "stage": "minutes",
+   "hash": "672da71b171e7127",
+   "fetched_at": "2026-11-30T04:56:14+00:00",
+   "first_seen": "2026-11-30T04:56:14+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/325": {
+   "id": "tarkastuslautakunta/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "b2346d0f86d687b1",
+   "fetched_at": "2026-11-30T04:56:55+00:00",
+   "first_seen": "2026-11-30T04:56:55+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/24/327": {
+   "id": "osallisuus-ja-demokratiajohtokunta/2025-11-18",
+   "date": "2025-11-18",
+   "stage": "minutes",
+   "hash": "a4be7a0ba0cd8e73",
+   "fetched_at": "2026-11-30T04:57:57+00:00",
+   "first_seen": "2026-11-30T04:57:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/326": {
+   "id": "aluehallitus/2025-11-17",
+   "date": "2025-11-17",
+   "stage": "minutes",
+   "hash": "b51ac3bfde6425b7",
+   "fetched_at": "2026-11-30T04:58:58+00:00",
+   "first_seen": "2026-11-30T04:58:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/312": {
+   "id": "aluevaltuusto/2025-11-11",
+   "date": "2025-11-11",
+   "stage": "minutes",
+   "hash": "9ec459acdb029c2a",
+   "fetched_at": "2026-11-30T05:00:05+00:00",
+   "first_seen": "2026-11-30T05:00:05+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/320": {
+   "id": "aluehallitus/2025-11-03",
+   "date": "2025-11-03",
+   "stage": "minutes",
+   "hash": "ff90cf71ecfbdb38",
+   "fetched_at": "2026-11-30T05:02:06+00:00",
+   "first_seen": "2026-11-30T05:02:06+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/317": {
+   "id": "tarkastuslautakunta/2025-10-29",
+   "date": "2025-10-29",
+   "stage": "minutes",
+   "hash": "e3066d6bcb09b1e4",
+   "fetched_at": "2026-11-30T05:02:42+00:00",
+   "first_seen": "2026-11-30T05:02:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/318": {
+   "id": "turvallisuuslautakunta/2025-10-21",
+   "date": "2025-10-21",
+   "stage": "minutes",
+   "hash": "9dc44ad9b78b9d8b",
+   "fetched_at": "2026-11-30T05:03:25+00:00",
+   "first_seen": "2026-11-30T05:03:25+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/319": {
+   "id": "aluehallitus/2025-10-20",
+   "date": "2025-10-20",
+   "stage": "minutes",
+   "hash": "12ef68aa75a9e464",
+   "fetched_at": "2026-11-30T05:04:47+00:00",
+   "first_seen": "2026-11-30T05:04:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/314": {
+   "id": "aluevaltuusto/2025-10-14",
+   "date": "2025-10-14",
+   "stage": "minutes",
+   "hash": "0f05362d9253b2ca",
+   "fetched_at": "2026-11-30T05:05:47+00:00",
+   "first_seen": "2026-11-30T05:05:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/313": {
+   "id": "aluehallitus/2025-10-06",
+   "date": "2025-10-06",
+   "stage": "minutes",
+   "hash": "b19662e07956a032",
+   "fetched_at": "2026-11-30T05:06:52+00:00",
+   "first_seen": "2026-11-30T05:06:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/26/311": {
+   "id": "turvallisuuslautakunta/2025-10-02",
+   "date": "2025-10-02",
+   "stage": "minutes",
+   "hash": "942872e126fd153f",
+   "fetched_at": "2026-11-30T05:07:43+00:00",
+   "first_seen": "2026-11-30T05:07:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/309": {
+   "id": "tarkastuslautakunta/2025-09-24",
+   "date": "2025-09-24",
+   "stage": "minutes",
+   "hash": "743ba922c3c7cf81",
+   "fetched_at": "2026-11-30T05:08:28+00:00",
+   "first_seen": "2026-11-30T05:08:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/310": {
+   "id": "aluehallitus/2025-09-22",
+   "date": "2025-09-22",
+   "stage": "minutes",
+   "hash": "6614bad5f425ac3e",
+   "fetched_at": "2026-11-30T05:09:34+00:00",
+   "first_seen": "2026-11-30T05:09:34+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/24/302": {
+   "id": "osallisuus-ja-demokratiajohtokunta/2025-09-16",
+   "date": "2025-09-16",
+   "stage": "minutes",
+   "hash": "f8605645f81daca7",
+   "fetched_at": "2026-11-30T05:10:49+00:00",
+   "first_seen": "2026-11-30T05:10:49+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/299": {
+   "id": "aluevaltuusto/2025-09-09",
+   "date": "2025-09-09",
+   "stage": "minutes",
+   "hash": "2a7adaac3589bbb1",
+   "fetched_at": "2026-11-30T05:12:04+00:00",
+   "first_seen": "2026-11-30T05:12:04+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/308": {
+   "id": "aluehallitus/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "d5ee363fcdb9d965",
+   "fetched_at": "2026-11-30T05:13:13+00:00",
+   "first_seen": "2026-11-30T05:13:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/304": {
+   "id": "aluehallitus/2025-09-01",
+   "date": "2025-09-01",
+   "stage": "minutes",
+   "hash": "2de9f73c37fa477e",
+   "fetched_at": "2026-11-30T05:13:34+00:00",
+   "first_seen": "2026-11-30T05:13:34+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/25/303": {
+   "id": "tarkastuslautakunta/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "d91541b8dcce8011",
+   "fetched_at": "2026-11-30T05:14:45+00:00",
+   "first_seen": "2026-11-30T05:14:45+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/298": {
+   "id": "aluehallitus/2025-08-18",
+   "date": "2025-08-18",
+   "stage": "minutes",
+   "hash": "414babf028de2fab",
+   "fetched_at": "2026-11-30T05:16:19+00:00",
+   "first_seen": "2026-11-30T05:16:19+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/296": {
+   "id": "aluehallitus/2025-06-16",
+   "date": "2025-06-16",
+   "stage": "minutes",
+   "hash": "4b582ba91235f2a0",
+   "fetched_at": "2026-11-30T05:17:17+00:00",
+   "first_seen": "2026-11-30T05:17:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/22/294": {
+   "id": "aluehallitus/2025-06-09",
+   "date": "2025-06-09",
+   "stage": "minutes",
+   "hash": "999e9ba72e95a691",
+   "fetched_at": "2026-11-30T05:18:52+00:00",
+   "first_seen": "2026-11-30T05:18:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://mfiles.ekhva.fi/Kokoukset/ekhva/21/293": {
+   "id": "aluevaltuusto/2025-06-03",
+   "date": "2025-06-03",
+   "stage": "minutes",
+   "hash": "ff2266cccace6dd7",
+   "fetched_at": "2026-11-30T05:20:51+00:00",
+   "first_seen": "2026-11-30T05:20:51+00:00",
+   "parser_version": "0.1.0"
+  }
+ },
+ "last_run": "2026-12-05T01:11:11+00:00"
+}

@@ -1,0 +1,594 @@
+[
+ {
+  "name": "id",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "noticeId",
+  "type": "Edm.Int32",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "refOldNoticeTedPublicationId",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "parentNoticeId",
+  "type": "Edm.Int32",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "oldProcurementProjectId",
+  "type": "Edm.Int32",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "procedureId",
+  "type": "Edm.Int32",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "planId",
+  "type": "Edm.Int32",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "contractFolderId",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "eFormsId",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "fullEFormsId",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "sendingSystem",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "procedureType",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "noticeResultTotalAmount",
+  "type": "Edm.Double",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "noticeResultTotalAmountCurrency",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "noticeOjsNumber",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "datePublished",
+  "type": "Edm.DateTimeOffset",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "dateModified",
+  "type": "Edm.DateTimeOffset",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "procurementTypeCode",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "previousTedPublicationId",
+  "type": "Collection(Edm.String)",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "previousNoticeNumber",
+  "type": "Collection(Edm.String)",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "previousEFormsId",
+  "type": "Collection(Edm.String)",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "previousFullEFormsId",
+  "type": "Collection(Edm.String)",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "previousContractFolderId",
+  "type": "Collection(Edm.String)",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "previousSearchIds",
+  "type": "Collection(Edm.String)",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "type",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "mainType",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "titleFi",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "titleSv",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "titleEn",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "titleOther",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "cpvCodes",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "organisationNameFi",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "organisationNameSv",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "organisationNameEn",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "organisationNameOther",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": true
+ },
+ {
+  "name": "organisationNationalRegistrationNumber",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "organisationAddress",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "organisationNutsCode",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "organisationType",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "nutsCodes",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "organisationDepartment",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "descriptionFi",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "descriptionSv",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "descriptionEn",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "descriptionOther",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "expirationDate",
+  "type": "Edm.DateTimeOffset",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "deadline",
+  "type": "Edm.DateTimeOffset",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "isCorrigendum",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "isCancelled",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "includesDynamicPurcharingSystem",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "includesFrameworkAgreement",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "overallMaximumFrameworkContractsAmount",
+  "type": "Edm.Double",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "overallMaximumFrameworkContractsCurrency",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "overallApproximateFrameworkContractsAmount",
+  "type": "Edm.Double",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "overallApproximateFrameworkContractsCurrency",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "isNationalProcurement",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "isEuProcurement",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "isNationalSmallValueProcurement",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "noticeNumber",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "estimatedValue",
+  "type": "Edm.Double",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "currency",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "isEForms",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "winnerOrganisations",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "tedPublicationId",
+  "type": "Edm.String",
+  "searchable": true,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "isPlan",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "procurementDocumentsUrl",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": false,
+  "sortable": false
+ },
+ {
+  "name": "tenderingInHilma",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "linkedNotices",
+  "type": "Edm.String",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "energyEfficiencyConsidered",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "lowCarbon",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "circularEconomy",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "biodiversity",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "sustainableFoodProduction",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "listedGreenCriteriaUsed",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "justWorkingConditions",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "employmentCondition",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "howManyOpportunitiesIsEstimated",
+  "type": "Edm.Int32",
+  "searchable": false,
+  "filterable": true,
+  "sortable": true
+ },
+ {
+  "name": "codeOfConduct",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "innovationConsidered",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "solutionNewToBuyer",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "solutionNewToMarketOrIndustry",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "smeParticipationConsidered",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "endUserInvolved",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": true,
+  "sortable": false
+ },
+ {
+  "name": "lots",
+  "type": "Collection(Edm.ComplexType)"
+ },
+ {
+  "name": "isPrivateSmallValueProcurement",
+  "type": "Edm.Boolean",
+  "searchable": false,
+  "filterable": false,
+  "sortable": false
+ }
+]

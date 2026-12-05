@@ -1,0 +1,121 @@
+[
+ {
+  "id": "aluehallitus",
+  "name": "Aluehallitus",
+  "type": "board",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=112",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaalilautakunta",
+  "name": "Aluevaalilautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=3460",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaltuusto",
+  "name": "Aluevaltuusto",
+  "type": "council",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=119",
+  "language": "fi"
+ },
+ {
+  "id": "hyvinvoinnin-ja-terveyden-edistamisen-lautakunta",
+  "name": "Hyvinvoinnin ja terveyden edistämisen lautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=1001",
+  "language": "fi"
+ },
+ {
+  "id": "kansalliskielilautakunta",
+  "name": "Kansalliskielilautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=919",
+  "language": "fi"
+ },
+ {
+  "id": "konserni-ja-toimitilajaosto",
+  "name": "Konserni- ja toimitilajaosto",
+  "type": "section",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=4598",
+  "language": "fi"
+ },
+ {
+  "id": "nationalspraksnamnden",
+  "name": "Nationalspråksnämnden",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=2497",
+  "language": "fi"
+ },
+ {
+  "id": "nuorisovaltuusto",
+  "name": "Nuorisovaltuusto",
+  "type": "advisory",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=1559",
+  "language": "fi"
+ },
+ {
+  "id": "palvelulautakunta",
+  "name": "Palvelulautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=1474",
+  "language": "fi"
+ },
+ {
+  "id": "sosiaalipalvelujen-palvelulautakunta",
+  "name": "Sosiaalipalvelujen palvelulautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=4515",
+  "language": "fi"
+ },
+ {
+  "id": "tarkastuslautakunta",
+  "name": "Tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=154",
+  "language": "fi"
+ },
+ {
+  "id": "terveyden-ja-sairaanhoidon-palvelulautakunta",
+  "name": "Terveyden ja sairaanhoidon palvelulautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=4567",
+  "language": "fi"
+ },
+ {
+  "id": "turvallisuuslautakunta",
+  "name": "Turvallisuuslautakunta",
+  "type": "committee",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=147",
+  "language": "fi"
+ },
+ {
+  "id": "vammaisneuvosto",
+  "name": "Vammaisneuvosto",
+  "type": "advisory",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=1481",
+  "language": "fi"
+ },
+ {
+  "id": "vanhusneuvosto",
+  "name": "Vanhusneuvosto",
+  "type": "advisory",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=1488",
+  "language": "fi"
+ },
+ {
+  "id": "valfardsomradesfullmaktige",
+  "name": "Välfärdsområdesfullmäktige",
+  "type": "council",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=2903",
+  "language": "fi"
+ },
+ {
+  "id": "valfardsomradesstyrelsen",
+  "name": "Välfärdsområdesstyrelsen",
+  "type": "board",
+  "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_tek_tweb.htm#kirjaamo=2910",
+  "language": "fi"
+ }
+]

@@ -1,0 +1,93 @@
+{
+  "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-11-13",
+  "region": "paijat-hame",
+  "body_id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta",
+  "body_name": "Päijät-Hämeen hyvinvointialueen kokonaisturvallisuuden lautakunta",
+  "date": "2025-11-13",
+  "stage": "agenda",
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/epj_asil_tweb.htm?bid=6825",
+  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072240",
+  "time": null,
+  "place": null,
+  "language": "fi",
+  "items": [
+    {
+      "number": "",
+      "title": "Vakiopykälät_esityslista_Kokonaisturvallisuuden lautakunta",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072053",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072053",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "14",
+      "title": "Tietoturvapolitiikan päivitys",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072070",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072070",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (1 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/epj_attn_tweb.htm?+id=1072070"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "15",
+      "title": "Kokonaisturvallisuuden lautakunnan ajankohtaisasiat",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072090",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072090",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "16",
+      "title": "Kokonaisturvallisuuden lautakunnan muut asiat 13.11.2025",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072093",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1072093",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    }
+  ],
+  "participants": [],
+  "provenance": {
+    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6825",
+    "fetched_at": "2026-12-04T21:48:22+00:00",
+    "content_hash": "6497b046ec187bda",
+    "parser_version": "0.1.0",
+    "platform": "tweb",
+    "first_seen": "2026-12-04T21:48:22+00:00"
+  }
+}

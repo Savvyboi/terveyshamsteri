@@ -1,0 +1,18 @@
+{
+ "region": "etela-karjala",
+ "started_at": "2026-12-05T00:59:00+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 10,
+ "changed": 2,
+ "unchanged": 64,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 146,
+ "robots_ignored": [
+  "mfiles.ekhva.fi"
+ ],
+ "finished_at": "2026-12-05T01:11:11+00:00",
+ "meetings_total": 75
+}

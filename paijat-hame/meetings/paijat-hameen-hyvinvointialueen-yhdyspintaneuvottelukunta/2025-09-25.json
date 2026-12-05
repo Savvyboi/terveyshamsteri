@@ -1,0 +1,135 @@
+{
+  "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2025-09-25",
+  "region": "paijat-hame",
+  "body_id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta",
+  "body_name": "Päijät-Hämeen hyvinvointialueen yhdyspintaneuvottelukunta",
+  "date": "2025-09-25",
+  "stage": "minutes",
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6734",
+  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063802",
+  "time": null,
+  "place": null,
+  "language": "fi",
+  "items": [
+    {
+      "number": "",
+      "title": "Vakiopykälät_pöytäkirja_Yhdyspintaneuvottelukunta",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062836",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062836",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "13",
+      "title": "Yhdyspintaneuvottelukunnan järjestäytyminen",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062838",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062838",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (1 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062838"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "14",
+      "title": "Yhdyspintaneuvottelukunnan tehtävät",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062840",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062840",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (1 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062840"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "15",
+      "title": "Hyvinvoinnin ja terveyden edistämisen neuvottelujen yhteenveto",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062842",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062842",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "16",
+      "title": "Vastauksia esitettyihin hyvinvointialueen palvelutuotantoon liittyviin kysymyksiin",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062844",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062844",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (5 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062844"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "17",
+      "title": "Muut asiat 25.9.2025",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062846",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062846",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    }
+  ],
+  "participants": [],
+  "provenance": {
+    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6734",
+    "fetched_at": "2026-12-04T22:00:20+00:00",
+    "content_hash": "20dd86c1e9cf99be",
+    "parser_version": "0.1.0",
+    "platform": "tweb",
+    "first_seen": "2026-12-04T22:00:20+00:00"
+  }
+}

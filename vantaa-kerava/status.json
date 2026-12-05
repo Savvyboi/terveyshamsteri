@@ -1,0 +1,15 @@
+{
+ "region": "vantaa-kerava",
+ "started_at": "2026-12-05T01:16:41+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 15,
+ "changed": 2,
+ "unchanged": 110,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 174,
+ "finished_at": "2026-12-05T01:19:35+00:00",
+ "meetings_total": 125
+}

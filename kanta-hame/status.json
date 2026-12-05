@@ -1,0 +1,15 @@
+{
+ "region": "kanta-hame",
+ "started_at": "2026-12-05T01:01:13+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 24,
+ "changed": 6,
+ "unchanged": 122,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 287,
+ "finished_at": "2026-12-05T01:06:00+00:00",
+ "meetings_total": 146
+}

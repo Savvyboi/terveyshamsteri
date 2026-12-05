@@ -1,0 +1,307 @@
+{
+ "id": "tarkastuslautakunta/2026-12-01",
+ "region": "etela-pohjanmaa",
+ "body_id": "tarkastuslautakunta",
+ "body_name": "Tarkastuslautakunta",
+ "date": "2026-12-01",
+ "stage": "agenda",
+ "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/epj_asil_tweb.htm?bid=11616",
+ "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=869178",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Kokouskutsu",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864747",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864747",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Etelä-Pohjanmaan hyvinvointialue\n\nTarkastuslautakunta\n\n1.12.2026\n\nKokousaika\n\n1.12.2026 klo 13:00\n\nKokouspaikka\n\nMediwest, Koskenalantie 16, kh. 6 krs / etäyhteys\n\nJäsenet\n\nJäsenet Henkilökohtaiset varajäsenet\n\nHarri Ojanperä, pj Jukka Tietäväinen\n\nKati Nummensalo, vpj Kimmo Rantanen\n\nMatti Saarikoski Päivi Nummijoki\n\nMari Kittilä Siiri Ahopelto\n\nKari Janhunen Jari Latvala\n\nNiina Behm Tapio Varmola\n\nRami Aalto Riitta Kangasluoma\n\nMuut osallistujat\n\nKari Jokinen tarkastuspäällikkö, ulkoinen tarkastus, pöytäkirjanpitäjä\n\nTero Järvinen hyvinvointialuejohtaja, § 91\n\nKaija-Riitta Suonsyrjä hoitotyön johtaja, § 92\n\nHarri Setälä pelastusjohtaja, § 93\n\nTerhi Haapala henkilöstöjohtaja, § 94\n\nAsiat\n\n§ 87-96"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "87",
+   "title": "Kokouksen avaus",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864749",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864749",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 87\nTarkastuslautakunnan puheenjohtaja Harri Ojanperä avaa kokouksen ja toteaa läsnä olevat."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "88",
+   "title": "Kokouksen laillisuuden ja päätösvaltaisuuden toteaminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864751",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864751",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Tarkastuslautakunta päättää todeta kokouksen laillisesti kokoon kutsutuksi ja osallistujien määrään nähden päätösvaltaiseksi.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 88\nHallintosäännön 154 §:n mukaan kokouksen puheenjohtaja toteaa läsnä olevat sekä sen, onko kokous laillisesti koolle kutsuttu ja päätösvaltainen. Hallintosäännön 145 §:n mukaan esityslista, joka sisältää selostuksen käsiteltävistä asioista ja ehdotukset toimielimen päätöksiksi, lähetetään kokouskutsun yhteydessä. Erityisestä syystä esityslista tai yksittäisen asian selostus ja päätösehdotus voidaan lähettää myöhemmin. Kokouskutsu lähetetään toimielimen päättämällä tavalla jäsenille ja muille, joilla on läsnäolo-oikeus tai velvollisuus. Varsinainen kokouskutsu ja esityslista on lähetetty 24.11.2026 lautakunnan jäsenille sähköisesti."
+    },
+    {
+     "heading": "Puheenjohtajan päätösesitys",
+     "text": "Tarkastuslautakunta päättää todeta kokouksen laillisesti kokoon kutsutuksi ja osallistujien määrään nähden päätösvaltaiseksi."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "89",
+   "title": "Pöytäkirjan tarkastaminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864753",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864753",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Tarkastuslautakunta valitsee kaksi pöytäkirjantarkastajaa. Vuorossa ovat: Mari Kittilä ja Kari Janhunen.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 89\nHallintosäännön 165 §:n mukaan pöytäkirja tarkastetaan toimielimen päättämällä tavalla. Pöytäkirja voidaan allekirjoittaa ja tarkastaa sähköisesti. Sähköisessä päätöksentekomenettelyssä tehtyjä päätöksiä koskeva pöytäkirja tai sen osa voidaan tarkastaa erikseen ennen kokousta."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Tarkastuslautakunta valitsee kaksi pöytäkirjantarkastajaa. Vuorossa ovat: Mari Kittilä ja Kari Janhunen."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Kari Jokinen, tarkastuspäällikkö"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "90",
+   "title": "Esityslistan hyväksyminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864755",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864755",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Tarkastuslautakunta hyväksyy esityslistan.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 90"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Tarkastuslautakunta hyväksyy esityslistan."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Kari Jokinen, tarkastuspäällikkö"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "91",
+   "title": "Hyvinvointialuejohtajan katsaus",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=869154",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=869154",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 91\nHyvinvointialuejohtaja Tero järvinen on kutsuttu antamaan tilannekatsaus hyvinvointialueen toiminnasta ja taloudesta."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Kari Jokinen, tarkastuspäällikkö"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "92",
+   "title": "Katsaus hoitotyöhön",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=869156",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=869156",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 92\nHoitotyön johtaja Kaija-Riitta Suonsyrjä on kutsuttu antamaan tilannekatsaus hoitotyön toiminnan kehittämisestä ja vuoden 2026 tavoitteiden toteutumisesta sekä suunnitteilla olevista muutoksista."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Kari Jokinen, tarkastuspäällikkö"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "93",
+   "title": "Katsaus hyvinvointialueen pelastustoimeen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=869158",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=869158",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 93\nPelastustoimen johtaja Harri Setälä on kutsuttu antamaan tilannekatsaus pelastustoimen toiminnan kehittämisestä ja vuoden 2026 tavoitteiden toteutumisesta sekä suunnitteilla olevista muutoksista."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Kari Jokinen, tarkastuspäällikkö"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "94",
+   "title": "Hyvinvointialueen henkilöstö ja HR-palvelut",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=869160",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=869160",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": "Kari Jokinen, tarkastuspäällikkö",
+   "proposal": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen.",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 94\nHenkilöstöjohtaja Terhi Haapala on kutsuttu antamaan tilannekatsaus HR-palveluiden toiminnan kehittämisestä, vuoden 2026 tavoitteiden toteutumisesta ja toteutetuista toimenpiteistä sekä suunnitteilla olevista muutoksista, jotka koskettavat koko henkilöstöä."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Tarkastuslautakunta merkitsee tiedoksi saadun ajankohtaiskatsauksen."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Kari Jokinen, tarkastuspäällikkö"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "95",
+   "title": "Muut asiat",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864757",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864757",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 95\nSeuraava kokous\n\nti 19.1.2027 klo 13.00"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "96",
+   "title": "Kokouksen päättäminen",
+   "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=7&docid=864759",
+   "pdf_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=864759",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Tarkastuslautakunta 1.12.2026 § 96\nTarkastuslautakunnan puheenjohtaja Harri Ojanperä päättää kokouksen."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [],
+ "provenance": {
+  "source_url": "https://hyvaep-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=11616",
+  "fetched_at": "2026-12-04T20:30:07+00:00",
+  "content_hash": "42ebc7e428ec660a",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-04T20:30:07+00:00"
+ }
+}

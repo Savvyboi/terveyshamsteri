@@ -1,0 +1,163 @@
+[
+ {
+  "id": "aluehallitus",
+  "name": "Aluehallitus",
+  "type": "board",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=129",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaalilautakunta",
+  "name": "Aluevaalilautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3251",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaltuusto",
+  "name": "Aluevaltuusto",
+  "type": "council",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=303",
+  "language": "fi"
+ },
+ {
+  "id": "hyvinvoinnin-ja-terveyden-edistamisen-jaosto",
+  "name": "Hyvinvoinnin ja terveyden edistämisen jaosto",
+  "type": "section",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=279",
+  "language": "fi"
+ },
+ {
+  "id": "ikaantyneiden-palvelulautakunta",
+  "name": "Ikääntyneiden palvelulautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=338",
+  "language": "fi"
+ },
+ {
+  "id": "jarjestamisjaosto",
+  "name": "Järjestämisjaosto",
+  "type": "section",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=359",
+  "language": "fi"
+ },
+ {
+  "id": "konserni-ja-toimitilajaosto",
+  "name": "Konserni- ja toimitilajaosto",
+  "type": "section",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=310",
+  "language": "fi"
+ },
+ {
+  "id": "lansi-suomen-yhteistyoalueen-tutkimustoimikunta",
+  "name": "Länsi-Suomen yhteistyöalueen tutkimustoimikunta",
+  "type": "other",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=2810",
+  "language": "fi"
+ },
+ {
+  "id": "monikulttuurisuusneuvosto",
+  "name": "Monikulttuurisuusneuvosto",
+  "type": "advisory",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6325",
+  "language": "fi"
+ },
+ {
+  "id": "nationalspraksnamnden",
+  "name": "Nationalspråksnämnden",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=506",
+  "language": "fi"
+ },
+ {
+  "id": "nuorisovaltuusto",
+  "name": "Nuorisovaltuusto",
+  "type": "advisory",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6310",
+  "language": "fi"
+ },
+ {
+  "id": "pelastus-ja-ensihoitopalvelulautakunta",
+  "name": "Pelastus- ja ensihoitopalvelulautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=5273",
+  "language": "fi"
+ },
+ {
+  "id": "pelastuslautakunta",
+  "name": "Pelastuslautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=345",
+  "language": "fi"
+ },
+ {
+  "id": "sote-palvelulautakunta",
+  "name": "Sote-palvelulautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=331",
+  "language": "fi"
+ },
+ {
+  "id": "tkio-neuvottelukunta",
+  "name": "TKIO-neuvottelukunta",
+  "type": "advisory",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6143",
+  "language": "fi"
+ },
+ {
+  "id": "tarkastuslautakunta",
+  "name": "Tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=317",
+  "language": "fi"
+ },
+ {
+  "id": "tulevaisuuden-tutkimuksen-ja-osaamisen-neuvottelukunta",
+  "name": "Tulevaisuuden, tutkimuksen ja osaamisen neuvottelukunta",
+  "type": "advisory",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=324",
+  "language": "fi"
+ },
+ {
+  "id": "tyks-sairaalapalvelulautakunta",
+  "name": "Tyks/sairaalapalvelulautakunta",
+  "type": "committee",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=352",
+  "language": "fi"
+ },
+ {
+  "id": "vammaisneuvosto",
+  "name": "Vammaisneuvosto",
+  "type": "advisory",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6262",
+  "language": "fi"
+ },
+ {
+  "id": "vanhusneuvosto",
+  "name": "Vanhusneuvosto",
+  "type": "advisory",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=6269",
+  "language": "fi"
+ },
+ {
+  "id": "varhan-yhteistyotoimikunta",
+  "name": "Varhan yhteistyötoimikunta",
+  "type": "other",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=2112",
+  "language": "fi"
+ },
+ {
+  "id": "valfardsomradesfullmaktige",
+  "name": "Välfärdsområdesfullmäktige",
+  "type": "council",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=499",
+  "language": "fi"
+ },
+ {
+  "id": "valfardsomradesstyrelsen",
+  "name": "Välfärdsområdesstyrelsen",
+  "type": "board",
+  "url": "https://varha-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=143",
+  "language": "fi"
+ }
+]

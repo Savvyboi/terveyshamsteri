@@ -1,0 +1,82 @@
+{
+  "id": "aluevaalilautakunta/2026-09-10",
+  "region": "paijat-hame",
+  "body_id": "aluevaalilautakunta",
+  "body_name": "Aluevaalilautakunta",
+  "date": "2026-09-10",
+  "stage": "minutes",
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315",
+  "pdf_url": null,
+  "time": null,
+  "place": null,
+  "language": "fi",
+  "items": [
+    {
+      "number": "",
+      "title": "Vakiopykälät",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155128",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155128",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "1",
+      "title": "Varavaltuutetun nimeäminen",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155130",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155130",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (1 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1155130"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "2",
+      "title": "Aluevaalilautakunnan muut asiat",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155132",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155132",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (1 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1155132"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    }
+  ],
+  "participants": [],
+  "provenance": {
+    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315",
+    "fetched_at": "2026-12-04T20:50:12+00:00",
+    "content_hash": "7af7429dad2d0dba",
+    "parser_version": "0.1.0",
+    "platform": "tweb",
+    "first_seen": "2026-12-04T20:50:12+00:00"
+  }
+}

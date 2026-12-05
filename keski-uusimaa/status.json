@@ -1,0 +1,15 @@
+{
+ "region": "keski-uusimaa",
+ "started_at": "2026-12-05T01:06:16+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 20,
+ "changed": 5,
+ "unchanged": 101,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 194,
+ "finished_at": "2026-12-05T01:09:31+00:00",
+ "meetings_total": 121
+}

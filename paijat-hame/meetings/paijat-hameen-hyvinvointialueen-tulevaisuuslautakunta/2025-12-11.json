@@ -1,0 +1,93 @@
+{
+  "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2025-12-11",
+  "region": "paijat-hame",
+  "body_id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta",
+  "body_name": "Päijät-Hämeen hyvinvointialueen tulevaisuuslautakunta",
+  "date": "2025-12-11",
+  "stage": "minutes",
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883",
+  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083069",
+  "time": null,
+  "place": null,
+  "language": "fi",
+  "items": [
+    {
+      "number": "",
+      "title": "Vakiopykälät_pöytäkirja_Tulevaisuuslautakunta",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083028",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083028",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "12",
+      "title": "Asiakaspalautteen kerääminen ja sen kehittäminen",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083030",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083030",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [
+        {
+          "title": "Liitteet (1 kpl)",
+          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1083030"
+        }
+      ],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "13",
+      "title": "Tulevaisuuslautakunnan ilmoitusasiat 11.12.2025",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083032",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083032",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    },
+    {
+      "number": "14",
+      "title": "Tulevaisuuslautakunnan muut asiat 11.12.2025",
+      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083034",
+      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083034",
+      "diary_number": null,
+      "preparer": null,
+      "presenter": null,
+      "proposal": null,
+      "decision": null,
+      "discussion": null,
+      "sections": [],
+      "attachments": [],
+      "votes": [],
+      "redacted": false
+    }
+  ],
+  "participants": [],
+  "provenance": {
+    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883",
+    "fetched_at": "2026-12-04T21:39:42+00:00",
+    "content_hash": "3768c278bc051180",
+    "parser_version": "0.1.0",
+    "platform": "tweb",
+    "first_seen": "2026-12-04T21:39:42+00:00"
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "valfardsomradesfullmaktige/2026-04-21",
+ "region": "kymenlaakso",
+ "body_id": "valfardsomradesfullmaktige",
+ "body_name": "Välfärdsområdesfullmäktige",
+ "date": "2026-04-21",
+ "stage": "minutes",
+ "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5813",
+ "pdf_url": null,
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Protokoll",
+   "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=551248",
+   "pdf_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=3&docid=551248",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "Bilagor",
+     "text": "Välfärdsområdesfullmäktige 210426 protokoll"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_attn_tweb.htm?id=551248"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [],
+ "provenance": {
+  "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5813",
+  "fetched_at": "2026-12-04T21:43:57+00:00",
+  "content_hash": "83b86b0fbddbb287",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-04T21:43:57+00:00"
+ }
+}

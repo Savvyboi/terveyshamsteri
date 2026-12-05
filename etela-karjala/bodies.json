@@ -1,0 +1,114 @@
+[
+ {
+  "id": "aluehallitus",
+  "name": "Aluehallitus",
+  "type": "board",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/22",
+  "language": "fi"
+ },
+ {
+  "id": "aluehallitus-2022-2025",
+  "name": "Aluehallitus 2022-2025",
+  "type": "board",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/3",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaalilautakunta",
+  "name": "Aluevaalilautakunta",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/29",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaalilautakunta-2022-2025",
+  "name": "Aluevaalilautakunta 2022-2025",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/5",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaltuusto",
+  "name": "Aluevaltuusto",
+  "type": "council",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/21",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaltuusto-2022-2025",
+  "name": "Aluevaltuusto 2022-2025",
+  "type": "council",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/2",
+  "language": "fi"
+ },
+ {
+  "id": "etela-karjalan-hyvinvointialueen-yhteistyoryhma",
+  "name": "Etelä-Karjalan hyvinvointialueen yhteistyöryhmä",
+  "type": "other",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/19",
+  "language": "fi"
+ },
+ {
+  "id": "osallisuus-ja-demokratiajohtokunta",
+  "name": "Osallisuus- ja demokratiajohtokunta",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/24",
+  "language": "fi"
+ },
+ {
+  "id": "osallisuus-ja-demokratiajohtokunta-2022-2025",
+  "name": "Osallisuus- ja demokratiajohtokunta 2022-2025",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/12",
+  "language": "fi"
+ },
+ {
+  "id": "tarkastuslautakunta",
+  "name": "Tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/25",
+  "language": "fi"
+ },
+ {
+  "id": "tarkastuslautakunta-2022-2025",
+  "name": "Tarkastuslautakunta 2022-2025",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/4",
+  "language": "fi"
+ },
+ {
+  "id": "turvallisuuslautakunta",
+  "name": "Turvallisuuslautakunta",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/26",
+  "language": "fi"
+ },
+ {
+  "id": "turvallisuuslautakunta-2022-2025",
+  "name": "Turvallisuuslautakunta 2022-2025",
+  "type": "committee",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/6",
+  "language": "fi"
+ },
+ {
+  "id": "vammaisneuvosto",
+  "name": "Vammaisneuvosto",
+  "type": "advisory",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/11",
+  "language": "fi"
+ },
+ {
+  "id": "vanhusneuvosto",
+  "name": "Vanhusneuvosto",
+  "type": "advisory",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/13",
+  "language": "fi"
+ },
+ {
+  "id": "valiaikainen-valmistelutoimielin",
+  "name": "Väliaikainen valmistelutoimielin",
+  "type": "other",
+  "url": "https://mfiles.ekhva.fi/Kokoukset/ekhva/1",
+  "language": "fi"
+ }
+]
