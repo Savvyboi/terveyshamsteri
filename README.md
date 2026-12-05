@@ -61,7 +61,7 @@ Besides the minutes, the weekly run (`context` job) fetches:
 |---|---|---|
 | Campaign funding of elected councillors and deputies, aluevaalit 2025 | VTV, vaalirahoitusvalvonta.fi (CSV) | councillor pages, `/vaalirahoitus` |
 | Health and welfare indicators per county | THL Sotkanet REST API (CC BY 4.0) | county page, `/palvelut` |
-| Procurement notices | Hilma AVP-Read API (needs a key) and TED Search API | `/{county}/hankinnat` |
+| Procurement notices, matched to procurement decisions in the minutes | Hilma AVP-Read API (CC BY 4.0, Hansel; needs a key), TED Search API as a stand-in | `/{county}/hankinnat`, `/{county}/hankinnat/ilmoitukset.json`, item pages |
 | Purchase invoice summaries (top suppliers, account groups) | counties' datasets on avoindata.fi, fetched by the computer in Finland because avoindata.fi blocks GitHub | `/{county}/hankinnat` |
 
 Links to each county's declarations of interests and monthly waiting-time page come from
@@ -69,8 +69,12 @@ Links to each county's declarations of interests and monthly waiting-time page c
 
 Hilma needs a free AVP-Read subscription key: register at
 https://hns-hilma-prod-apim.developer-azure-api.net, then add it as the repository secret
-`HILMA_API_KEY` (Settings → Secrets and variables → Actions). Without it only TED notices
-(EU-sized procurements) are shown. Sotkanet's robots.txt turns crawlers away, so its API is
+`HILMA_API_KEY` (Settings → Secrets and variables → Actions). The scraper filters Hilma's
+`eformnotices` index on the county's business ID (`organisationNationalRegistrationNumber`)
+and saves the index definition as `procurement/_hilma-index.json`. Without a key, or for a
+county Hilma gives nothing for, a TED name search is shown instead (EU-sized procurements, and
+also other buyers that mention the name). Notices are matched to agenda items whose titles
+share at least two distinctive words, within nine months; pages label these as possible links. Sotkanet's robots.txt turns crawlers away, so its API is
 fetched the gentle way described below (about 30 requests a week).
 
 ## Hosts that disallow crawlers

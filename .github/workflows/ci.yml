@@ -196,4 +196,12 @@ jobs:
           for p in sorted(pathlib.Path("probe").rglob("*.json"))[:6]:
               d = json.loads(p.read_text())
               print(f"::notice title=CONTEXT {p}::{json.dumps(d, ensure_ascii=False)[:900]}")
+          idx = pathlib.Path("probe/procurement/_hilma-index.json")
+          if idx.exists():
+              f = json.loads(idx.read_text())
+              print(f"::notice title=HILMA index::{len(f)} fields; filterable: {[x['name'] for x in f if x.get('filterable')][:80]}")
+          for p in sorted(pathlib.Path("probe/procurement").glob("[!_]*.json")):
+              d = json.loads(p.read_text())
+              h = [n for n in d["notices"] if n["source"] == "hilma"]
+              print(f"::notice title=HILMA {p.stem}::{d['status']} hilma={len(h)} first={json.dumps(h[:2], ensure_ascii=False)[:700]}")
           PY

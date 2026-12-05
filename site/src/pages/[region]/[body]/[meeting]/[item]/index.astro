@@ -8,7 +8,7 @@ import VoterList from '../../../../../components/VoterList.astro';
 import L from '../../../../../components/L.astro';
 import { topicById, topicsOf } from '../../../../../lib/topics';
 import type { Key } from '../../../../../lib/i18n';
-import { counted, initiativeOf, winner, fmtDate, itemSlug, itemUrl, load, meetingSlug, meetingUrl, regionById, url, type Meeting } from '../../../../../lib/data';
+import { counted, initiativeOf, noticeStatus, noticeTitle, noticesOfItem, winner, fmtDate, itemSlug, itemUrl, load, meetingSlug, meetingUrl, regionById, url, type Meeting } from '../../../../../lib/data';
 
 export function getStaticPaths() {
   return load().meetings.flatMap((m) => m.items.map((_, i) => ({
@@ -26,6 +26,7 @@ const citation = `${r.name.fi}, ${m.body_name} ${fmtDate(m.date)}${it.number ? `
 const citeId = `cite-${i}`;
 const topics = topicsOf(it.title).map((id) => topicById(id)!);
 const initiative = initiativeOf(m, i);
+const notices = noticesOfItem(m, i);
 ---
 <Layout title={`${it.number ? `§ ${it.number} ` : ''}${it.title}`} description={(it.decision ?? it.proposal ?? '').slice(0, 200)}>
   <Breadcrumbs trail={[
@@ -151,6 +152,15 @@ const initiative = initiativeOf(m, i);
               ))}
             </ol>
             <p class="note" style="margin:10px 0 0"><a href={`${url('aloitteet')}?region=${m.region}`}><T k="initiatives" /> →</a></p>
+          </div>
+        )}
+        {notices.length > 0 && (
+          <div class="card">
+            <h3 style="margin-top:0"><T k="relatedNotices" /></h3>
+            <ul style="padding-left:1.1em;margin:0">{notices.map((n) => (
+              <li><a href={n.url}>{noticeTitle(n)}</a> <span class="note">{n.source === 'ted' ? 'TED' : 'Hilma'} {fmtDate(n.date)} · <T k={`ns_${noticeStatus(n)}` as Key} /></span></li>
+            ))}</ul>
+            <p class="note" style="margin:10px 0 0"><T k="relatedNoticesNote" /> <a href={`${url(m.region, 'hankinnat')}#ilmoitukset`}><T k="notices" /> →</a></p>
           </div>
         )}
         {it.attachments.length > 0 && (

@@ -4,7 +4,7 @@ from terveyshamsteri.config import load_regions
 from terveyshamsteri.funding import amount, parse_disclosures, parse_donors, read_csv, region_of
 from terveyshamsteri.indicators import county_regions, pick_indicators, series
 from terveyshamsteri.invoices import find_datasets, summarize_rows
-from terveyshamsteri.procurement import hilma_notice, ted_notice
+from terveyshamsteri.procurement import drop_superseded, hilma_notice, ted_notice
 
 REGIONS = load_regions(Path(__file__).resolve().parents[2] / "regions")
 
@@ -86,7 +86,38 @@ def test_notices():
     t = ted_notice({"publication-number": "123-2025", "publication-date": "2025-02-03+01:00",
                     "notice-title": {"fin": "Siivouspalvelut"}, "buyer-name": {"fin": ["Kainuun hyvinvointialue"]}})
     assert t["date"] == "2025-02-03" and t["title"] == "Siivouspalvelut" and t["buyer"] == "Kainuun hyvinvointialue"
-    fields = ["noticeId", "procedureId", "datePublished", "titleFi", "estimatedValue"]
-    h = hilma_notice({"noticeId": 9, "procedureId": 8, "datePublished": "2025-05-01T00:00:00Z",
-                      "titleFi": "Ruokapalvelut", "estimatedValue": 50000}, fields)
+    h = hilma_notice({"id": "E-9", "noticeId": 9, "procedureId": 8, "isEForms": True, "datePublished": "2025-05-01T00:00:00Z",
+                      "titleFi": "Ruokapalvelut", "titleSv": "Mattjänster", "mainType": "ContractNotices",
+                      "deadline": "2025-06-01T12:00:00Z", "cpvCodes": "55520000, 15000000",
+                      "organisationNameFi": "Kainuun hyvinvointialue",
+                      "lots": [{"estimatedValue": 30000, "receivedTenderCount": 3},
+                               {"estimatedValue": "20000", "receivedTenderCount": 1}]}, today="2025-05-10")
     assert h["url"].endswith("/procedure/8/enotice/9/") and h["value"] == 50000 and h["date"] == "2025-05-01"
+    assert h["title_sv"] == "Mattjänster" and h["status"] == "open" and h["cpvs"] == ["55520000", "15000000"]
+    assert h["bids"] == 1 and h["lots"] == 2 and h["buyer"] == "Kainuun hyvinvointialue"
+    a = hilma_notice({"id": "E-10", "noticeId": 10, "procedureId": 8, "datePublished": "2025-08-01T00:00:00Z",
+                      "titleFi": "Ruokapalvelut", "mainType": "ContractAwardNotices", "noticeResultTotalAmount": 48000,
+                      "winnerOrganisations": ["Ruoka Oy"], "previousSearchIds": ["E-9"]}, today="2025-09-01")
+    assert a["status"] == "awarded" and a["awarded"] == 48000 and a["winners"] == ["Ruoka Oy"]
+    assert [n["id"] for n in drop_superseded([h, a])] == ["E-10"]
+    old = hilma_notice({"id": "OLD-1", "noticeId": 77, "oldProcurementProjectId": 55, "isEForms": False,
+                        "datePublished": "2022-12-01", "titleFi": "X", "isCancelled": True})
+    assert old["url"].endswith("/procurement/55/notice/77/overview") and old["status"] == "cancelled"
+
+
+def test_hilma_fallback(monkeypatch):
+    """The business-ID filter is rejected, the searchFields form works and rows are re-checked."""
+    import terveyshamsteri.procurement as p
+
+    calls = []
+
+    def fake(fetcher, key, body):
+        calls.append(body)
+        if "eq" in body.get("filter", ""):
+            raise ValueError("not filterable")
+        return [{"id": "1", "datePublished": "2024-01-02", "titleFi": "A", "organisationNationalRegistrationNumber": "3221331-8"},
+                {"id": "2", "datePublished": "2024-01-03", "titleFi": "B", "organisationNationalRegistrationNumber": "1234567-8"}]
+
+    monkeypatch.setattr(p, "_search", fake)
+    got, how = p.fetch_hilma(None, "k", "3221331-8")
+    assert how == "searchFields" and [n["id"] for n in got] == ["1"] and len(calls) == 2
