@@ -785,13 +785,122 @@ export function latestOf(ind: Indicator, region: string): { year: string; value:
 }
 
 // ------------------------------------------------------------------ procurement and invoices
+export type NoticeStatus = 'open' | 'closed' | 'awarded' | 'planned' | 'cancelled' | 'other';
 export interface Notice {
-  source: 'hilma' | 'ted'; id: string; date: string; title: string; type: string | null; buyer?: string | null;
+  source: 'hilma' | 'ted'; id: string; date: string; title: string; title_sv?: string; type: string | null; buyer?: string | null;
   value?: number | null; cpv?: string | null; deadline?: string | null; winner?: string | null; url: string;
+  /** Hilma only. */
+  status?: NoticeStatus; awarded?: number | null; currency?: string | null; cpvs?: string[]; winners?: string[];
+  procedure?: string | null; lots?: number; bids?: number | null; description?: string | null; procedure_id?: string | number | null;
 }
 export interface Procurement { region: string; ytunnus: string; status: Record<string, string>; fetched_at: string; notices: Notice[] }
-export const procurementOf = (region: string): Procurement | null =>
-  DATA_DIR ? readJson<Procurement | null>(path.join(DATA_DIR, 'procurement', `${region}.json`), null) : null;
+const procCache = new Map<string, Procurement | null>();
+export function procurementOf(region: string): Procurement | null {
+  if (!procCache.has(region)) {
+    procCache.set(region, DATA_DIR ? readJson<Procurement | null>(path.join(DATA_DIR, 'procurement', `${region}.json`), null) : null);
+  }
+  return procCache.get(region)!;
+}
+/** TED notices have no status field; their notice type says roughly the same. */
+const TODAY = new Date().toISOString().slice(0, 10);
+export function noticeStatus(n: Notice): NoticeStatus {
+  // The data is a week old at most; a deadline may have passed since.
+  if (n.status) return n.status === 'open' && n.deadline && n.deadline < TODAY ? 'closed' : n.status;
+  const t = (n.type ?? '').toLowerCase();
+  if (t.startsWith('can') || t === 'veat') return 'awarded';
+  if (t.startsWith('pin')) return 'planned';
+  if (t.startsWith('cn')) {
+    // TED search gives no deadline; few tender periods run longer than six weeks.
+    const end = n.deadline ?? new Date(Date.parse(n.date) + 42 * 86400000).toISOString().slice(0, 10);
+    return end < TODAY ? 'closed' : 'open';
+  }
+  return 'other';
+}
+/** TED titles read "Suomi – CPV name – the buyer's title"; the last part is the one people recognise. */
+export const noticeTitle = (n: Notice) => (n.source === 'ted' ? n.title.split(' – ').slice(2).join(' – ') || n.title : n.title) || n.id;
+
+// Procurement decisions in the minutes, matched to notices by the words of their titles.
+// A procurement shows up in the minutes as e.g. "Vartiointi- ja hälytyskeskuspalveluiden
+// hankinta" and in Hilma as "Vartiointi- ja hälytyskeskuspalvelut", so we compare the first
+// six letters of each longer word, leaving out words every procurement title shares. A match
+// needs two such words, covering half of the shorter title, within nine months either way.
+// It is a suggestion, and the pages say so.
+const PROCUREMENT_ITEM = /hankin|kilpailut|puitejärjest|upphandl|ramavtal/i;
+const NOTICE_STOP = new Set(('hankin hankit kilpai puitej sopimu palvel tuotte tarvik toimit päätös valint ' +
+  'hyvinv alueen uuden vuosil vuodel vuotta optio ajalle lisäks ennakk jälki- tarjou ilmoit kansal ' +
+  'upphan avtal tjänst välfär område för både suomi').split(' '));
+function stems(s: string, extra: Set<string>): Set<string> {
+  const out = new Set<string>();
+  for (const w of s.toLowerCase().match(/[a-zåäöé-]{5,}/g) ?? []) {
+    for (const part of w.split('-').filter((x) => x.length >= 5)) {
+      const k = part.slice(0, 6);
+      if (!NOTICE_STOP.has(k) && !extra.has(k)) out.add(k);
+    }
+  }
+  return out;
+}
+export interface DecisionLink { m: Meeting; i: number }
+const linkCache = new Map<string, { byNotice: Map<string, DecisionLink[]>; byItem: Map<string, Notice[]> }>();
+const DAY = 86400000;
+export function procurementLinks(region: string) {
+  const hit = linkCache.get(region);
+  if (hit) return hit;
+  const byNotice = new Map<string, DecisionLink[]>();
+  const byItem = new Map<string, Notice[]>();
+  const r = regionById(region);
+  // The county's own name is in half the titles.
+  const extra = new Set([...stems(`${r?.name.fi ?? ''} ${r?.name.sv ?? ''} ${r?.short.fi ?? ''} ${r?.short.sv ?? ''}`, new Set())]);
+  const items: { m: Meeting; i: number; t: number; s: Set<string> }[] = [];
+  for (const m of meetingsOf(region)) {
+    m.items.forEach((it, i) => {
+      if (PROCUREMENT_ITEM.test(it.title)) items.push({ m, i, t: Date.parse(m.date), s: stems(it.title, extra) });
+    });
+  }
+  for (const n of procurementOf(region)?.notices ?? []) {
+    const a = stems(`${noticeTitle(n)} ${n.title_sv ?? ''}`, extra);
+    if (a.size < 2 || !n.date) continue;
+    const t = Date.parse(n.date);
+    const found = items
+      .map((x) => {
+        if (Math.abs(x.t - t) > 270 * DAY) return null;
+        const shared = [...a].filter((w) => x.s.has(w)).length;
+        return shared >= 2 && shared / Math.min(a.size, x.s.size) >= 0.5 ? { x, shared } : null;
+      })
+      .filter((y): y is NonNullable<typeof y> => !!y)
+      .sort((p, q) => q.shared - p.shared || Math.abs(p.x.t - t) - Math.abs(q.x.t - t))
+      .slice(0, 3);
+    if (!found.length) continue;
+    byNotice.set(`${n.source}:${n.id}`, found.map(({ x }) => ({ m: x.m, i: x.i })));
+    for (const { x } of found) {
+      const k = `${x.m.id}#${x.i}`;
+      byItem.set(k, [...(byItem.get(k) ?? []), n]);
+    }
+  }
+  const out = { byNotice, byItem };
+  linkCache.set(region, out);
+  return out;
+}
+export const decisionsOfNotice = (region: string, n: Notice) => procurementLinks(region).byNotice.get(`${n.source}:${n.id}`) ?? [];
+export const noticesOfItem = (m: Meeting, i: number) => procurementLinks(m.region).byItem.get(`${m.id}#${i}`) ?? [];
+export const decisionLabel = ({ m, i }: DecisionLink) => `${m.body_name} ${fmtDate(m.date)} § ${m.items[i].number}`.replace('§ §', '§');
+
+/** One notice per row with short keys; see the procurement page's table script. */
+export function noticeRows(region: string) {
+  const r = regionById(region);
+  return (procurementOf(region)?.notices ?? []).map((n) => {
+    const own = n.buyer && r && n.buyer.toLowerCase() === (r.name.fi ?? '').toLowerCase();
+    const row: Record<string, unknown> = {
+      d: n.date, t: noticeTitle(n), s: noticeStatus(n), src: n.source, u: n.url,
+      ts: n.title_sv, b: own ? undefined : n.buyer ?? undefined,
+      v: n.value ?? undefined, a: n.awarded ?? undefined, w: n.winner ?? undefined, c: (n.cpvs?.length ? n.cpvs : n.cpv ? [n.cpv] : undefined),
+      dl: n.deadline ?? undefined, bd: n.bids ?? undefined,
+      k: decisionsOfNotice(region, n).map((x) => ({ u: itemUrl(x.m, x.i), l: decisionLabel(x) })),
+    };
+    if (!(row.k as unknown[]).length) delete row.k;
+    for (const key of Object.keys(row)) if (row[key] === undefined || row[key] === null || row[key] === '') delete row[key];
+    return row;
+  });
+}
 
 export interface InvoiceYear {
   total: number; rows: number; supplier_count: number;

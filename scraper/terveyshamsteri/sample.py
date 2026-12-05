@@ -164,8 +164,12 @@ def write_context(out: Path, rid: str, candidates: list[dict]) -> None:
     dump(out / "procurement" / f"{rid}.json", {
         "region": rid, "ytunnus": "0000000-0", "status": {"hilma": "ok (2)", "ted": "ok (1)"},
         "fetched_at": "2026-10-12T01:00:00+00:00",
-        "notices": [{"source": "hilma", "id": "2", "date": "2026-09-01", "title": "Siivouspalvelut", "type": "Kansallinen",
-                     "value": 120000, "url": "https://example.invalid/2"},
+        "notices": [{"source": "hilma", "id": "2", "date": "2026-09-01", "title": "Siivouspalvelut", "title_sv": "Städtjänster",
+                     "type": "ContractAwardNotices", "status": "awarded", "value": 120000, "awarded": 112000,
+                     "winner": "Puhdas Oy", "winners": ["Puhdas Oy"], "cpv": "90910000", "cpvs": ["90910000"], "bids": 1,
+                     "url": "https://example.invalid/2"},
+                    {"source": "hilma", "id": "3", "date": "2026-10-01", "title": "Ruokapalveluiden hankinta", "type": "ContractNotices",
+                     "status": "open", "value": 900000, "deadline": "2099-01-01", "cpv": "55520000", "url": "https://example.invalid/3"},
                     {"source": "ted", "id": "1-2026", "date": "2026-08-01", "title": "Laboratoriopalvelut", "type": "cn-standard",
                      "url": "https://example.invalid/1"}]})
     dump(out / "invoices" / f"{rid}.json", {
