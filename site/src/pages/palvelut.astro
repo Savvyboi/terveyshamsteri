@@ -11,7 +11,7 @@ const regions = [...load().regions].sort((a, b) => (a.short.fi ?? '').localeComp
 const fmt = (v: number, dec: number | null) => v.toLocaleString('fi-FI', { maximumFractionDigits: dec ?? 1 });
 ---
 <Layout title="Palvelut ja terveys">
-  <div class="page-head">
+  <div class="page-head money-head">
     <p class="kicker"><T k="kicker" /></p>
     <h1><T k="indicatorsTitle" /></h1>
     <p class="lead"><T k="indicatorsLead" /></p>

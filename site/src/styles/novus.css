@@ -1,0 +1,388 @@
+/* Novus: the default look, after Vahtikissa's Novus theme (vahtikissa.fi, same author, MIT).
+   Same layout, type and components: condensed display headings, square corners, framed
+   panels, striped "ribbon" rules under the header and over the footer, a dark front-page hero
+   beside an abstract colour field. Our own palette: deep petrol, teal, berry, coral and gold
+   on a pale mint paper. Every text colour pair below meets WCAG AA (4.5:1) on paper, surface
+   and the subtle surface; borders on controls meet 3:1. */
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/barlow-condensed-700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root { --control-line: var(--line); --display: var(--serif); }
+
+html[data-theme="novus"] {
+  color-scheme: light;
+  --paper: #e4ece7;
+  --header: #f9fbf8;
+  --surface: #f9fbf8;
+  --surface-2: #edf3ef;
+  --ink: #13252a;
+  --muted: #3c5056;
+  --line: #8fa59e;
+  --control-line: #566d68;
+  --blue: #0b5961;
+  --blue-soft: #d3e8e4;
+  --on-blue: #ffffff;
+  --link: #0b5961;
+  --warm: #e8794a;
+  --warm-soft: #fbe9d6;
+  --warn-soft: #f8e3e4; --warn: #a12f37;
+  --jaa: #17704b;
+  --ei: #b0333b;
+  --tyhja: #785300;
+  --poissa: #a3b0ac;
+  --radius: 0px;
+  --shadow: none;
+  --display: "Barlow Condensed", "Arial Narrow", "Franklin Gothic Medium", sans-serif;
+  /* The colour field */
+  --nv-night: #10282e;
+  --nv-teal: #0e6b70;
+  --nv-berry: #9c2f55;
+  --nv-coral: #e8794a;
+  --nv-gold: #f2b941;
+  --nv-linen: #fdebc8;
+  --nv-sage: #6fa58a;
+  --nv-current: #7d2244;
+  --nv-hero-ink: #fdf3e1;
+  --nv-grain: repeating-linear-gradient(86deg, #0a1c200c 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(4deg, #fff8e807 0 1px, transparent 1px 4px);
+}
+@media screen {
+  html[data-theme="novus-dark"] {
+    color-scheme: dark;
+    --paper: #111a1c;
+    --header: #1a2528;
+    --surface: #1a2528;
+    --surface-2: #22302f;
+    --ink: #eef5f1;
+    --muted: #b8c8c3;
+    --line: #5c736e;
+    --control-line: #92aaa3;
+    --blue: #8fd5cf;
+    --blue-soft: #1f3d40;
+    --on-blue: #0c1a1c;
+    --link: #8fd5cf;
+    --warm: #f08a5d;
+    --warm-soft: #3a2a20;
+    --warn-soft: #3f2226; --warn: #ffb0b4;
+    --jaa: #7fd9ae;
+    --ei: #ffa9a6;
+    --tyhja: #f1c879;
+    --poissa: #5e706c;
+    --radius: 0px;
+    --shadow: none;
+    --display: "Barlow Condensed", "Arial Narrow", "Franklin Gothic Medium", sans-serif;
+    --nv-night: #0c1618;
+    --nv-teal: #1d6b70;
+    --nv-berry: #a8466a;
+    --nv-coral: #f08a5d;
+    --nv-gold: #f2bd55;
+    --nv-linen: #ffe7bf;
+    --nv-sage: #5f8f78;
+    --nv-current: #ffc2d1;
+    --nv-hero-ink: #fdf3e1;
+    --nv-grain: repeating-linear-gradient(86deg, #0610122a 0 1px, transparent 1px 5px),
+      repeating-linear-gradient(4deg, #ffe7bf10 0 1px, transparent 1px 4px);
+  }
+}
+
+html[data-theme|="novus"] {
+  /* Stripes: the header ribbon, a page head's edge, and the hero's field. */
+  --nv-ribbon: linear-gradient(90deg, var(--nv-night) 0 23%, var(--nv-gold) 23% 24%,
+    var(--nv-teal) 24% 72%, var(--nv-linen) 72% 73%, var(--nv-berry) 73%);
+  --nv-masthead: linear-gradient(90deg, var(--nv-teal) 0 49%, var(--nv-linen) 49% 53%,
+    var(--nv-berry) 53% 78%, var(--nv-gold) 78% 82%, var(--nv-night) 82%);
+  --nv-hero-field:
+    linear-gradient(90deg, transparent 19%, var(--nv-linen) 19% 21%, transparent 21% 77%,
+      var(--nv-gold) 77% 79%, transparent 79%),
+    linear-gradient(180deg, #1d4a52 0 52%, var(--nv-coral) 52%) right / 28% 100% no-repeat,
+    linear-gradient(90deg, var(--nv-berry) 0 35%, var(--nv-teal) 35%);
+}
+
+/* ================================================================ header (every theme) */
+.site-header {
+  position: sticky; top: 0; z-index: 30; background: var(--header);
+  border-bottom: var(--border-w) solid var(--line);
+}
+.header-inner {
+  display: flex; align-items: center; gap: .75rem; min-height: 70px;
+  padding: 0 max(22px, calc((100vw - 1240px) / 2));
+}
+.brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--ink); white-space: nowrap; margin-right: .2rem; }
+.brand-name { font-family: var(--display); font-size: 1.3rem; font-weight: 700; }
+.brand-mark { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--control-line); background: var(--surface); border-radius: var(--radius); flex: none; }
+.brand-mark img { display: block; }
+.tool {
+  display: inline-flex; align-items: center; gap: .45rem; background: var(--surface); border: var(--border-w) solid var(--control-line);
+  border-radius: 6px; padding: .42rem .7rem; color: var(--ink); font-size: .85rem; cursor: pointer; min-height: 44px; text-decoration: none;
+}
+.tool:hover { border-color: var(--blue); }
+.tool kbd { font: .7rem var(--sans); border: 1px solid var(--control-line); border-radius: 4px; padding: .1rem .35rem; color: var(--muted); }
+select.tool { padding-right: .4rem; }
+.menu-button svg { flex: none; }
+.menu-button .i-close, .menu-button[aria-expanded="true"] .i-open { display: none; }
+.menu-button[aria-expanded="true"] .i-close { display: inline; }
+.menu-button[aria-expanded="true"] { background: var(--blue-soft); }
+/* The theme picker: a native select laid invisibly over a square icon. */
+.theme-control { position: relative; width: 44px; justify-content: center; padding: 0; }
+.theme-control[hidden] { display: none; }
+.theme-icon { width: 18px; height: 18px; border: 2px solid var(--ink); background: linear-gradient(90deg, var(--blue) 0 50%, transparent 50%); }
+.theme-select { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; font-size: 16px; }
+.theme-control:focus-within { outline: 3px solid var(--blue); outline-offset: 2px; }
+/* Easy view switch */
+.view-toggle {
+  display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; padding: .3rem .8rem .3rem .45rem;
+  border: 1px solid var(--control-line); border-radius: 999px; background: var(--surface); color: var(--ink);
+  font-size: .82rem; font-weight: 700; cursor: pointer; white-space: nowrap;
+}
+.view-toggle-track { position: relative; width: 30px; height: 18px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--surface-2); flex: none; }
+.view-toggle-track::after { content: ""; position: absolute; top: 1.5px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--ink); transition: transform .15s; }
+.view-toggle[aria-checked="true"] .view-toggle-track { background: var(--blue); border-color: var(--blue); }
+.view-toggle[aria-checked="true"] .view-toggle-track::after { transform: translateX(11px); background: var(--on-blue); }
+.view-toggle:hover { border-color: var(--blue); }
+
+/* Menu flyout */
+.menu-panel { display: none; }
+.menu-panel.open { display: block; }
+.menu-panel .nav {
+  position: absolute; top: 100%; left: max(0px, calc((100vw - 1240px) / 2 - 22px)); z-index: 40;
+  width: min(340px, 100vw); max-height: calc(100vh - 80px); overflow: auto; padding: .6rem;
+  background: var(--surface-2); border: 1px solid var(--control-line); box-shadow: 0 12px 32px #0a1c2033;
+}
+.menu-panel:not(.built) .nav { display: grid; gap: 2px; }
+.menu-panel .nav a, .menu-panel .nav summary {
+  display: flex; align-items: flex-start; gap: .7rem; padding: .5rem .6rem; border: 1px solid transparent;
+  color: var(--ink); text-decoration: none; border-radius: var(--radius);
+}
+.menu-panel .nav a:hover, .menu-panel .nav summary:hover { background: var(--surface); }
+.menu-panel .nav-icon { margin-top: .15rem; flex: none; color: var(--muted); }
+.nav-copy { display: grid; min-width: 0; }
+.nav-copy > span { font-weight: 700; font-size: .92rem; line-height: 1.3; }
+.nav-copy small { color: var(--muted); font-size: .76rem; line-height: 1.35; }
+.menu-panel .follow-count { margin: .2rem 0 0 auto; }
+.menu-panel details { border-top: 1px solid var(--line); margin-top: .35rem; padding-top: .35rem; }
+.menu-panel details + :not(details) { border-top: 1px solid var(--line); margin-top: .35rem; padding-top: .55rem; }
+.menu-panel summary { cursor: pointer; list-style: none; align-items: center; }
+.menu-panel summary::-webkit-details-marker { display: none; }
+.menu-panel summary::after {
+  content: ""; margin-left: auto; width: 8px; height: 8px; flex: none;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg);
+}
+.menu-panel details[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.menu-panel summary .nav-copy > span { text-transform: uppercase; letter-spacing: .04em; }
+.menu-panel summary .nav-copy small { text-transform: uppercase; font-size: .68rem; letter-spacing: .04em; font-weight: 700; }
+.menu-panel details ul { list-style: none; margin: .2rem 0 .3rem 1.2rem; padding: 0 0 0 .4rem; border-left: 1px solid var(--line); }
+.menu-panel .nav a[aria-current="page"] {
+  background: var(--surface); border-color: var(--control-line); box-shadow: inset .31rem 0 var(--blue); color: var(--blue);
+}
+.menu-panel .nav a[aria-current="page"] .nav-icon { color: inherit; }
+
+@media (max-width: 760px) {
+  .header-inner { flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding-block: 10px; min-height: 0; }
+  .brand { margin-right: auto; }
+  .brand-name { display: none; }
+  .tool kbd { display: none; }
+  .menu-panel .nav { left: 0; width: 100vw; max-height: calc(100vh - 130px); }
+}
+@media (max-width: 380px) { .view-toggle { font-size: .75rem; } }
+@media (min-width: 761px) and (max-width: 900px) { .tool kbd { display: none; } }
+
+/* Footer */
+.site-footer { border-top: var(--border-w) solid var(--line); padding: 36px 0 44px; font-size: .88rem; color: var(--muted); }
+.footer-grid { display: grid; gap: 24px 48px; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.footer-brand { display: flex; align-items: center; gap: .7rem; font-family: var(--display); font-weight: 700; color: var(--ink); font-size: 1.3rem; margin-top: 0; }
+.footer-brand .brand-mark { width: 40px; height: 40px; }
+.footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; align-content: start; }
+.footer-links a { color: var(--ink); text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
+
+/* Front page hero and blocks (every theme; Novus adds the dark panel and colour field) */
+.home-hero { display: grid; margin: 8px 0 0; border: var(--border-w) solid var(--line); background: var(--surface); border-radius: var(--radius); }
+.home-hero > div { min-width: 0; padding: clamp(1.1rem, 3.6vw, 3.2rem); }
+.home-hero h1 { font-size: clamp(2.4rem, 1.5rem + 4vw, 4.4rem); line-height: 1.02; margin-top: .1em; }
+.home-hero .lead { color: inherit; opacity: .92; }
+.home-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.25rem; }
+.home-action {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .55rem 1rem; font-weight: 700; font-size: .92rem;
+  border: 1px solid currentColor; color: inherit; text-decoration: none; border-radius: var(--radius);
+}
+.home-action:hover { background: color-mix(in oklab, currentColor 12%, transparent); color: inherit; }
+.home-action-primary { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.home-action-primary:hover { background: var(--blue); filter: brightness(1.1); color: var(--on-blue); }
+.home-hero .searchbox { margin-top: 1.4rem; }
+.home-grid { display: grid; gap: clamp(1rem, 2.4vw, 2rem); margin-top: clamp(1.15rem, 3vw, 2.5rem); align-items: start; }
+.home-grid > * { min-width: 0; }
+.home-grid h2 { margin: 0 0 .2em; }
+.home-kicker { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .8rem; }
+.home-kicker a { font-weight: 700; font-size: .85rem; white-space: nowrap; }
+.home-vote { background: var(--surface); border: var(--border-w) solid var(--line); border-radius: var(--radius); padding: clamp(1rem, 2vw, 1.4rem); margin-bottom: 1rem; }
+.home-vote-meta { display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .85rem; }
+.home-vote h3 { margin: .4rem 0 .5rem; font-size: clamp(1.25rem, 1rem + 1vw, 1.7rem); line-height: 1.15; }
+.home-vote h3 a { color: inherit; text-decoration: none; }
+.home-vote h3 a:hover { text-decoration: underline; }
+.home-vote .sub { color: var(--muted); font-size: .9rem; }
+.home-vote-totals { display: grid; grid-template-columns: repeat(4, 1fr); margin: .8rem 0 0; }
+.home-vote-totals > div { padding: .35rem .5rem; }
+.home-vote-totals dt { color: var(--muted); font-size: .78rem; }
+.home-vote-totals dd { margin: 0; font: 700 1.7rem/1 var(--display); font-variant-numeric: tabular-nums; }
+.home-vote .votebar-legend { display: none; }
+.home-recent > summary { cursor: pointer; font-weight: 700; font-size: .9rem; padding: .3rem 0; }
+.home-recent .table-wrap { margin-top: .6rem; }
+.home-tools { display: grid; gap: clamp(1rem, 2.4vw, 2rem); margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+.home-tool { background: var(--surface); border: var(--border-w) solid var(--line); border-radius: var(--radius); padding: clamp(1rem, 2vw, 1.5rem); }
+.home-tool h2 { margin: 0 0 .3em; }
+.home-tool p { margin: 0 0 .7rem; color: var(--muted); }
+.home-tool .links { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-weight: 700; font-size: .9rem; }
+.home-band { margin-top: clamp(1.8rem, 4vw, 3rem); padding-top: 1rem; border-top: var(--border-w) solid var(--line); }
+.home-band > h2:first-child, .home-band > .section-head:first-child { margin-top: 0; }
+@media (min-width: 900px) {
+  .home-grid { grid-template-columns: minmax(0, 1.34fr) minmax(0, 1fr); }
+  .home-tools { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* ================================================================ Novus */
+html[data-theme|="novus"] .how li::before { font-family: var(--display); }
+html[data-theme|="novus"] :is(main h1, main h2, main h3, .brand-name, .footer-brand, .stat strong, .hero-num, .profile dd, .region-card .name) {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+html[data-theme|="novus"] main h1 { line-height: .98; letter-spacing: -.014em; }
+html[data-theme|="novus"] main h2 { font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem); line-height: 1; }
+html[data-theme|="novus"] main h3 { font-size: 1.4rem; line-height: 1.08; }
+html[data-theme|="novus"] .brand-name { font-size: 1.65rem; letter-spacing: -.025em; }
+html[data-theme|="novus"] .profile dd .party { font-family: var(--sans); }
+
+/* Square corners and stronger outer borders, as in Novus. */
+html[data-theme|="novus"] :is(.tool, .btn, .searchbox input, .field input[type="search"], .field input[type="date"], .field select,
+  .filters input, .checks label, .topic-grid a, .chip, .topic-chip, .pchip, .side-chip, .map-metrics label, .tile > a, .tile > .tile-in,
+  .to-top, .search-dialog, pre.code, .cite, .follow-count, .view-toggle, .seatbar, .votebar-track, .meter, .tally-bar, .sc-bar, .legend .key i) {
+  border-radius: 0;
+}
+html[data-theme|="novus"] :is(.card, .panel, .table-wrap, .list, details.group, details.section, .vote-card, .stats, .profile, .how,
+  .seat-cards, .surplus-chart, .hbars, .decision-box, .home-vote, .home-tool) {
+  border-color: var(--control-line);
+}
+html[data-theme|="novus"] .btn.secondary { background: var(--surface); border-color: var(--control-line); }
+html[data-theme|="novus"] .btn.secondary:hover { border-color: var(--blue); background: var(--blue-soft); }
+
+/* Header: a striped ribbon under it, as on Vahtikissa. */
+html[data-theme|="novus"] .site-header { border-bottom: 5px solid var(--nv-teal); border-image: var(--nv-ribbon) 1; }
+html[data-theme|="novus"] .menu-panel summary .nav-copy > span { font-family: var(--display); font-size: 1.04rem; letter-spacing: .035em; }
+html[data-theme|="novus"] .menu-panel .nav a[aria-current="page"] { box-shadow: inset .31rem 0 var(--nv-berry); color: var(--nv-current); }
+html[data-theme|="novus"] .site-footer { border-top: .65rem solid var(--nv-teal); border-image: var(--nv-ribbon) 1; }
+
+/* Page heads: a framed panel with a striped field on its right edge. */
+html[data-theme|="novus"] .page-head {
+  --nv-edge: .65rem;
+  position: relative;
+  margin: 8px 0 28px;
+  padding: clamp(.85rem, 2.4vw, 1.8rem);
+  padding-inline-end: calc(var(--nv-edge) + clamp(.85rem, 2.4vw, 1.8rem));
+  border: 1px solid var(--control-line);
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+html[data-theme|="novus"] .page-head::after {
+  content: ""; position: absolute; inset: 0 0 0 auto; width: var(--nv-edge);
+  background: var(--nv-grain), var(--nv-masthead); pointer-events: none;
+}
+html[data-theme|="novus"] .page-head > :first-child { margin-top: 0; }
+html[data-theme|="novus"] .page-head > :last-child { margin-bottom: 0; }
+html[data-theme|="novus"] .page-head h1 { font-size: clamp(2.4rem, 5.35vw, 4.8rem); margin: .05em 0 .25em; }
+html[data-theme|="novus"] .page-head .kicker { margin-top: 0; }
+/* Item and meeting titles can run long. */
+html[data-theme|="novus"] .page-head h1.long { font-size: clamp(1.8rem, 3.1vw, 3.2rem); line-height: 1.04; max-inline-size: 40ch; }
+/* Each section of the site has its own stripe. */
+html[data-theme|="novus"] .page-head.votes-head { --nv-masthead: linear-gradient(90deg, var(--nv-berry) 0 59%, var(--nv-linen) 59% 61%, var(--nv-berry) 61% 83%, var(--nv-night) 83%); }
+html[data-theme|="novus"] .page-head.money-head { --nv-masthead: linear-gradient(90deg, var(--nv-teal) 0 23%, var(--nv-gold) 23% 28%, var(--nv-night) 28% 80%, var(--nv-coral) 80%); }
+@media (min-width: 760px) {
+  html[data-theme|="novus"] .page-head { --nv-edge: clamp(3rem, 13vw, 10rem); }
+}
+
+/* Breadcrumbs sit above the panel. */
+html[data-theme|="novus"] .crumbs ol { margin-bottom: 10px; }
+
+/* Panels and cards: Novus puts a thick coloured rule on top of the important ones. */
+html[data-theme|="novus"] .vote-card { border-top: .4rem solid var(--nv-berry); }
+html[data-theme|="novus"] .columns > .aside > .card { border-top: .36rem solid var(--nv-teal); }
+html[data-theme|="novus"] .decision-box { border-left-width: .4rem; }
+html[data-theme|="novus"] a.card:hover { border-color: var(--blue); box-shadow: inset 0 -.25rem var(--blue); }
+html[data-theme|="novus"] .region-card .name { font-size: 1.45rem; line-height: 1.05; }
+
+/* Tables: a tinted head row and banded rows. */
+html[data-theme|="novus"] table.data th { background: var(--surface-2); color: var(--ink); }
+html[data-theme|="novus"] table.data > tbody > tr:nth-child(even) { background: var(--surface-2); }
+html[data-theme|="novus"] table.data .t { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+html[data-theme|="novus"] .list a.row:hover, html[data-theme|="novus"] table.data > tbody > tr:hover { background: var(--blue-soft); }
+
+/* Filter panels and county groups */
+html[data-theme|="novus"] .panel > summary, html[data-theme|="novus"] details.group > summary { font-weight: 700; }
+html[data-theme|="novus"] details.group[open] > summary { border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+html[data-theme|="novus"] details.group > summary { font-family: var(--display); font-size: 1.3rem; letter-spacing: .01em; }
+html[data-theme|="novus"] details.group > summary .n { font-family: var(--sans); }
+
+/* Stat strips */
+html[data-theme|="novus"] .stats { margin-top: 12px; }
+html[data-theme|="novus"] .stat strong { font-size: clamp(1.8rem, 3.7vw, 2.65rem); line-height: 1; }
+html[data-theme|="novus"] .stat:nth-child(odd) { background: var(--surface-2); }
+html[data-theme|="novus"] .profile dd { font-size: 1.8rem; line-height: 1; }
+
+/* Section heads: a rule under the title */
+html[data-theme|="novus"] .section-head { border-bottom: 1px solid var(--line); margin-bottom: 1rem; padding-bottom: .2rem; }
+html[data-theme|="novus"] .section-head h2 { margin-bottom: .1em; }
+html[data-theme|="novus"] .section-head a, html[data-theme|="novus"] .home-kicker a { text-transform: uppercase; letter-spacing: .05em; font-size: .78rem; }
+
+/* Topic links as square tags */
+html[data-theme|="novus"] .topic-grid a { border-color: var(--control-line); }
+html[data-theme|="novus"] .topic-grid a:hover { background: var(--blue-soft); }
+
+/* Front page */
+html[data-theme|="novus"] .home-hero { border: 0; background: var(--nv-night); color: var(--nv-hero-ink); }
+html[data-theme|="novus"] .home-hero h1 { color: inherit; font-size: clamp(2rem, 9vw, 4.5rem); max-inline-size: 14ch; overflow-wrap: anywhere; line-height: .96; letter-spacing: -.012em; text-transform: uppercase; }
+html[data-theme|="novus"] .home-hero .kicker { color: var(--nv-gold); }
+html[data-theme|="novus"] .home-hero .lead { color: inherit; max-width: 44ch; }
+html[data-theme|="novus"] .home-hero .searchbox input { background: #fff; color: #13252a; border-color: transparent; }
+html[data-theme|="novus"] .home-hero .searchbox .btn { background: var(--nv-linen); border-color: var(--nv-linen); color: var(--nv-night); }
+html[data-theme|="novus"] .home-hero .home-action-primary { background: var(--nv-linen); border-color: var(--nv-linen); color: var(--nv-night); }
+html[data-theme|="novus"] .home-hero :focus-visible { outline-color: var(--nv-linen); }
+html[data-theme|="novus"] .home-hero::after {
+  content: ""; min-block-size: clamp(3rem, 10vw, 5rem);
+  background: var(--nv-grain), var(--nv-hero-field);
+}
+html[data-theme="novus-dark"] .home-hero { background: #19292d; outline: 1px solid var(--line); }
+html[data-theme|="novus"] .home-vote { border-top: .4rem solid var(--nv-berry); }
+html[data-theme|="novus"] .home-vote-totals { border-block: 1px solid var(--line); }
+html[data-theme|="novus"] .home-vote-totals > div + div { border-inline-start: 1px solid var(--line); }
+html[data-theme|="novus"] .home-vote-totals dd { font-size: 2rem; }
+html[data-theme|="novus"] .home-tool { border-top: .36rem solid var(--nv-teal); }
+html[data-theme|="novus"] .home-tool.follow-tool { border-top-color: var(--nv-berry); background: var(--surface-2); }
+html[data-theme|="novus"] .home-band { border-top: .3rem solid var(--nv-teal); border-image: var(--nv-ribbon) 1; }
+html[data-theme|="novus"] .home-band .stats { background: var(--surface); }
+@media (min-width: 900px) {
+  html[data-theme|="novus"] .home-hero { grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr); align-items: stretch; }
+  html[data-theme|="novus"] .home-hero h1 { font-size: clamp(3rem, 5.6vw, 5.4rem); }
+  html[data-theme|="novus"] .home-hero::after { min-block-size: 20rem; }
+}
+
+/* Search dialog and the back-to-top button */
+html[data-theme|="novus"] .search-dialog { border: 1px solid var(--control-line); border-top: .4rem solid var(--nv-teal); }
+html[data-theme|="novus"] .to-top { border-color: var(--control-line); }
+
+/* Easy view keeps Novus's look with bigger type. */
+html[data-easy="1"][data-theme|="novus"] .home-hero h1 { font-size: clamp(2.8rem, 7vw, 5.2rem); }
+
+@media (forced-colors: active), print {
+  html[data-theme|="novus"] :is(.home-hero, .page-head)::after { display: none; }
+  html[data-theme|="novus"] .home-hero { grid-template-columns: minmax(0, 1fr); }
+  html[data-theme|="novus"] :is(.site-header, .site-footer, .home-band) { border-image: none; }
+}
+@media print {
+  html[data-theme|="novus"] .home-hero { background: none; color: var(--ink); }
+  .menu-panel, .view-toggle, .theme-control, .menu-button, .search-button, [data-lang-select] { display: none !important; }
+}
+html[data-theme|="novus"] .columns > * > h2:first-child { margin-top: 0; }

@@ -29,7 +29,7 @@ const ui = strings(['ns_open', 'ns_closed', 'ns_awarded', 'ns_planned', 'ns_canc
 ---
 <Layout title={`Hankinnat – ${r.short.fi}`}>
   <Breadcrumbs trail={[{ href: url('alueet'), fi: 'Hyvinvointialueet', sv: 'Välfärdsområden', en: 'Counties' }, { href: url(r.id), fi: r.short.fi!, sv: r.short.sv }, { fi: 'Hankinnat', sv: 'Upphandlingar', en: 'Procurement' }]} />
-  <div class="page-head">
+  <div class="page-head money-head">
     <p class="kicker"><L fi={r.name.fi!} sv={r.name.sv} en={r.name.en} /></p>
     <h1><T k="procurement" /></h1>
     <p class="lead"><T k="procurementLead" /></p>

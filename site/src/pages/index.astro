@@ -2,12 +2,12 @@
 import Layout from '../layouts/Layout.astro';
 import T from '../components/T.astro';
 import L from '../components/L.astro';
-import Hamster from '../components/Hamster.astro';
+import VoteBar from '../components/VoteBar.astro';
 import CountyMap from '../components/CountyMap.astro';
 import MeetingTable from '../components/MeetingTable.astro';
 import VoteTable from '../components/VoteTable.astro';
 import { topicCounts } from '../lib/topics-count';
-import { bothViews, counted as isCounted, fmtDate, load, url, votesOf } from '../lib/data';
+import { bothViews, counted as isCounted, fmtDate, itemUrl, load, meetingUrl, regionById, url, votesOf } from '../lib/data';
 
 const { regions, meetings, bodies, status } = load();
 const enabled = regions.filter((r) => r.enabled && r.meetings > 0);
@@ -21,9 +21,13 @@ const minutes = meetings.filter((m) => m.stage !== 'agenda');
 const upcoming = bothViews(meetings.filter((m) => m.stage === 'agenda'), 6, (m) => m.twin).reverse();
 const fi = (n: number) => n.toLocaleString('fi-FI');
 const updated = status.updated_at ? fmtDate(status.updated_at.slice(0, 10)) : null;
+// The newest vote gets a card of its own, as on Vahtikissa's front page (one per language copy).
+const featured = bothViews(allVotes, 1, ({ m }) => m.twin);
+const sides = ['jaa', 'ei', 'tyhja', 'poissa'] as const;
+const soon = upcoming.length ? upcoming : bothViews(minutes, 6, (m) => m.twin);
 ---
 <Layout feed={`${url()}rss.xml`}>
-  <section class="hero">
+  <section class="home-hero">
     <div>
       <p class="kicker"><T k="kicker" /></p>
       <h1><T k="heroTitle" /></h1>
@@ -37,28 +41,63 @@ const updated = status.updated_at ? fmtDate(status.updated_at.slice(0, 10)) : nu
           data-en-placeholder="Search decisions, e.g. terveysasema" />
         <button class="btn" type="submit"><T k="search" /></button>
       </form>
-    </div>
-    <div class="hero-card">
-      <div class="hero-art"><Hamster size={150} /></div>
-      <div>
-        <p class="hero-num">{fi(items)}</p>
-        <p><T k="heroStat" /></p>
+      <div class="home-actions">
+        <a class="home-action home-action-primary" href={url('alueet')}><T k="heroFindRegion" /> →</a>
+        <a class="home-action" href={url('aanestykset')}><T k="heroBrowseVotes" /> →</a>
+        <a class="home-action" href={url('seuratut')}><T k="followed" /> →</a>
       </div>
     </div>
   </section>
 
-  <p class="freshness" style="margin-top:24px">
-    {updated && <><T k="dataChecked" />{' '}{updated}. </>}
-    {minutes[0] && <><T k="latestMinutes" />: {fmtDate(minutes[0].date)}. </>}
-    <T k="updateWeekly" />
-  </p>
+  <div class="home-grid">
+    {allVotes.length > 0 && (
+      <section>
+        <div class="home-kicker"><h2><T k="latestVotes" /></h2><a href={url('aanestykset')}><T k="allVotes" /> →</a></div>
+        {featured.map(({ m, i, v }) => {
+          const it = m.items[i];
+          const r = regionById(m.region);
+          return (
+            <article class="home-vote" data-twin={m.twin}>
+              <p class="home-vote-meta"><span>{fmtDate(m.date)}</span><span><L fi={r.short.fi!} sv={r.short.sv} /> · {m.body_name}{it.number && ` § ${it.number}`}</span></p>
+              <h3><a href={itemUrl(m, i)}>{it.title} →</a></h3>
+              {v.question?.jaa && v.question?.ei && <p class="sub"><T k="jaa" />: {v.question.jaa} · <T k="ei" />: {v.question.ei}</p>}
+              <VoteBar vote={v} compact />
+              <dl class="home-vote-totals">
+                {sides.filter((k) => v.counts[k] !== undefined).map((k) => <div><dt><T k={k} /></dt><dd>{v.counts[k]}</dd></div>)}
+              </dl>
+            </article>
+          );
+        })}
+        <details class="home-recent">
+          <summary><T k="recentVotes" /></summary>
+          <VoteTable votes={bothViews(allVotes, 8, ({ m }) => m.twin)} showRegion parties />
+        </details>
+      </section>
+    )}
+    <section>
+      <div class="home-kicker"><h2><T k={upcoming.length ? 'upcoming' : 'latestMeetings'} /></h2><a href={upcoming.length ? `${url('kokoukset')}?stage=agenda` : url('kokoukset')}><T k="showAll" /> →</a></div>
+      <ul class="list">
+        {soon.map((m) => (
+          <li data-twin={m.twin}><a class="row" href={meetingUrl(m)}>
+            <span class="date">{fmtDate(m.date)}</span>
+            <span class="title">{m.body_name}<span class="sub"><L fi={regionById(m.region).short.fi!} sv={regionById(m.region).short.sv} /></span></span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  </div>
 
-  <div class="stats">
-    <a class="stat" href={url('alueet')}><strong>{enabled.length}/21</strong><span><T k="regionsCount" /></span></a>
-    <a class="stat" href={url('kokoukset')}><strong>{fi(counted.length)}</strong><span><T k="meetingsCount" /></span></a>
-    <div class="stat"><strong>{fi(items)}</strong><span><T k="itemsCount" /></span></div>
-    <a class="stat" href={url('aanestykset')}><strong>{fi(voteCount)}</strong><span><T k="votesCount" /></span></a>
-    <div class="stat"><strong>{fi(bodyCount)}</strong><span><T k="bodiesCount" /></span></div>
+  <div class="home-tools">
+    <section class="home-tool follow-tool">
+      <h2><T k="followed" /></h2>
+      <p><T k="homeFollowLead" /></p>
+      <p class="links"><a href={url('seuratut')}><T k="openFollowed" /> →</a><a href={url('aiheet')}><T k="topics" /> →</a></p>
+    </section>
+    <section class="home-tool">
+      <h2><T k="election" /></h2>
+      <p><T k="homeElectionLead" /></p>
+      <p class="links"><a href={url('aluevaalit-2025')}><T k="election" /> →</a><a href={url('vaalirahoitus')}><T k="campaignFunding" /> →</a><a href={url('valtuutetut')}><T k="councillors" /> →</a></p>
+    </section>
   </div>
 
   <div class="section-head"><h2><T k="browseTopics" /></h2><a href={url('aiheet')}><T k="topics" /> →</a></div>
@@ -68,27 +107,33 @@ const updated = status.updated_at ? fmtDate(status.updated_at.slice(0, 10)) : nu
     ))}
   </ul>
 
-  {allVotes.length > 0 && (
-    <>
-      <div class="section-head"><h2><T k="latestVotes" /></h2><a href={url('aanestykset')}><T k="allVotes" /> →</a></div>
-      <VoteTable votes={bothViews(allVotes, 8, ({ m }) => m.twin)} showRegion parties />
-    </>
-  )}
-
   {upcoming.length > 0 && (
     <>
-      <div class="section-head"><h2><T k="upcoming" /></h2><a href={`${url('kokoukset')}?stage=agenda`}><T k="showAll" /> →</a></div>
-      <MeetingTable meetings={upcoming} showRegion />
+      <div class="section-head"><h2><T k="latestMeetings" /></h2><a href={url('kokoukset')}><T k="showAll" /> →</a></div>
+      <MeetingTable meetings={bothViews(minutes, 10, (m) => m.twin)} showRegion />
     </>
   )}
-
-  <div class="section-head"><h2><T k="latestMeetings" /></h2><a href={url('kokoukset')}><T k="showAll" /> →</a></div>
-  <MeetingTable meetings={bothViews(minutes, 10, (m) => m.twin)} showRegion />
 
   <div class="section-head"><h2><T k="regions" /></h2><a href={url('kartta')}><T k="map" /> →</a></div>
   <CountyMap metrics={['coverage', 'meetings', 'votes']} id="home-map">
     <p class="note" style="margin-top:18px"><a href={url('alueet')}><T k="showAll" /> →</a></p>
   </CountyMap>
+
+  <section class="home-band">
+    <h2><T k="dataCoverage" /></h2>
+    <p class="freshness">
+      {updated && <><T k="dataChecked" />{' '}{updated}. </>}
+      {minutes[0] && <><T k="latestMinutes" />: {fmtDate(minutes[0].date)}. </>}
+      <T k="updateWeekly" />
+    </p>
+    <div class="stats">
+      <a class="stat" href={url('alueet')}><strong>{enabled.length}/21</strong><span><T k="regionsCount" /></span></a>
+      <a class="stat" href={url('kokoukset')}><strong>{fi(counted.length)}</strong><span><T k="meetingsCount" /></span></a>
+      <div class="stat"><strong>{fi(items)}</strong><span><T k="itemsCount" /></span></div>
+      <a class="stat" href={url('aanestykset')}><strong>{fi(voteCount)}</strong><span><T k="votesCount" /></span></a>
+      <div class="stat"><strong>{fi(bodyCount)}</strong><span><T k="bodiesCount" /></span></div>
+    </div>
+  </section>
 
   <h2><T k="howTitle" /></h2>
   <ol class="how">
