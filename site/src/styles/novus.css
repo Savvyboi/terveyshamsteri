@@ -184,7 +184,7 @@ select.tool { padding-right: .4rem; }
 @media (max-width: 760px) {
   .header-inner { flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding-block: 10px; min-height: 0; }
   .brand { margin-right: auto; }
-  .brand-name { display: none; }
+  .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .tool kbd { display: none; }
   .menu-panel .nav { left: 0; width: 100vw; max-height: calc(100vh - 130px); }
 }
