@@ -85,7 +85,7 @@ const regions = load().regions.filter((r) => r.meetings > 0);
     <a class="btn small" href={`${repo}/archive/refs/heads/data.zip`}><L fi="Lataa zip" sv="Ladda ner zip" en="Download zip" /></a>
     <a class="btn small secondary" href={`${repo}/tree/data`}><L fi="Selaa GitHubissa" sv="Bläddra på GitHub" en="Browse on GitHub" /> ↗</a>
   </div>
-  <pre class="code"><code>git clone --branch data --depth 1 {repo}.git</code></pre>
+  <pre class="code" tabindex="0"><code>git clone --branch data --depth 1 {repo}.git</code></pre>
 
   <h2><L fi="Syötteet" sv="Flöden" en="Feeds" /></h2>
   <p><L

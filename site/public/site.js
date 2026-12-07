@@ -15,7 +15,7 @@
       el.setAttribute('placeholder', el.getAttribute('data-' + l + '-placeholder') || el.getAttribute('data-fi-placeholder'));
     });
     document.querySelectorAll('[data-lang-select]').forEach(function (s) { s.value = l; });
-    applyTheme();
+    panelText(); themeText(); applyTheme();
   }
   document.querySelectorAll('[data-lang-select]').forEach(function (s) {
     s.addEventListener('change', function () {
@@ -24,29 +24,6 @@
     });
   });
   document.addEventListener('langchange', applyLang);
-
-  // --------------------------------------------------------- display menu
-  // Theme and easy view (both ideas from Vahtikissa), in one small menu in the header.
-  var THEMES = ['light', 'dark', 'forest', 'dusk', 'contrast'];
-  function buildPanel(panel) {
-    var fs = document.createElement('fieldset');
-    var lg = document.createElement('legend'); lg.setAttribute('data-ui', 'theme'); fs.appendChild(lg);
-    THEMES.forEach(function (th) {
-      var l = document.createElement('label'); l.className = 'theme-choice';
-      var r = document.createElement('input'); r.type = 'radio'; r.name = 'theme'; r.value = th; r.setAttribute('data-theme-choice', '');
-      var sw = document.createElement('i'); sw.className = 'swatch'; sw.setAttribute('data-swatch', th);
-      var tx = document.createElement('span'); tx.setAttribute('data-ui', 'theme_' + th);
-      l.appendChild(r); l.appendChild(sw); l.appendChild(tx); fs.appendChild(l);
-    });
-    panel.appendChild(fs);
-    var e = document.createElement('label'); e.className = 'easy-choice';
-    var c = document.createElement('input'); c.type = 'checkbox'; c.setAttribute('data-easy-toggle', '');
-    var w = document.createElement('span');
-    var b = document.createElement('b'); b.setAttribute('data-ui', 'easyView');
-    var h = document.createElement('span'); h.className = 'sub'; h.setAttribute('data-ui', 'easyViewHint');
-    w.appendChild(b); w.appendChild(h); e.appendChild(c); e.appendChild(w); panel.appendChild(e);
-  }
-  document.querySelectorAll('[data-display-panel]').forEach(buildPanel);
 
   // The search dialog and the back-to-top button only work with scripts, so they are built
   // here rather than repeated in the HTML of every page (the site is near the Pages size limit).
@@ -61,51 +38,141 @@
   function panelText() {
     var sd = document.querySelector('.search-dialog');
     if (sd) sd.setAttribute('aria-label', t('search'));
-    document.querySelectorAll('[data-display-panel] [data-ui], [data-js-ui] [data-ui], [data-js-ui][data-ui]').forEach(function (el) { el.textContent = t(el.getAttribute('data-ui')); });
+    document.querySelectorAll('[data-js-ui] [data-ui], [data-js-ui][data-ui]').forEach(function (el) { el.textContent = t(el.getAttribute('data-ui')); });
   }
-  panelText();
-  document.addEventListener('langchange', panelText);
 
+  // ------------------------------------------------- theme and easy view
+  // The Novus look follows Vahtikissa's: a theme picker behind a small square icon and an
+  // "easy view" switch in the header. "system" means no saved choice: Novus, light or dark.
+  var THEMES = ['system', 'novus', 'novus-dark', 'light', 'dark', 'forest', 'dusk', 'contrast'];
+  var themeSelect = null;
+  var themeControl = document.querySelector('[data-theme-control]');
+  if (themeControl) {
+    themeSelect = document.createElement('select');
+    themeSelect.className = 'theme-select';
+    THEMES.forEach(function (th) { var o = document.createElement('option'); o.value = th; themeSelect.appendChild(o); });
+    themeControl.appendChild(themeSelect);
+    themeControl.hidden = false;
+    themeSelect.addEventListener('change', function () {
+      var v = themeSelect.value;
+      if (v === 'system') {
+        try { localStorage.removeItem('theme'); } catch (e) {}
+        v = matchMedia('(prefers-color-scheme: dark)').matches ? 'novus-dark' : 'novus';
+      } else save('theme', v);
+      d.dataset.theme = v; applyTheme();
+    });
+  }
+  function themeText() {
+    if (!themeSelect) return;
+    themeSelect.setAttribute('aria-label', t('colourTheme'));
+    themeSelect.title = t('colourTheme');
+    Array.prototype.forEach.call(themeSelect.options, function (o) { o.textContent = t('theme_' + o.value); });
+  }
   function applyTheme() {
-    var cur = d.dataset.theme || 'light';
-    document.querySelectorAll('[data-theme-choice]').forEach(function (r) { r.checked = r.value === cur; });
-    document.querySelectorAll('[data-easy-toggle]').forEach(function (c) { c.checked = d.dataset.easy === '1'; });
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    if (themeSelect) themeSelect.value = saved && THEMES.indexOf(saved) > 0 ? saved : 'system';
+    document.querySelectorAll('[data-easy-toggle]').forEach(function (b) { b.setAttribute('aria-checked', String(d.dataset.easy === '1')); });
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', getComputedStyle(d).getPropertyValue('--paper').trim() || '#f6f3ec');
+    if (meta) meta.setAttribute('content', getComputedStyle(d).getPropertyValue('--surface').trim() || '#f9fbf8');
   }
-  document.querySelectorAll('[data-theme-choice]').forEach(function (r) {
-    r.addEventListener('change', function () { d.dataset.theme = r.value; save('theme', r.value); applyTheme(); });
-  });
-  document.querySelectorAll('[data-easy-toggle]').forEach(function (c) {
-    c.addEventListener('change', function () {
-      if (c.checked) d.dataset.easy = '1'; else delete d.dataset.easy;
-      save('easy', c.checked ? '1' : '0'); applyTheme();
+  document.querySelectorAll('[data-easy-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = d.dataset.easy !== '1';
+      if (on) d.dataset.easy = '1'; else delete d.dataset.easy;
+      save('easy', on ? '1' : '0'); applyTheme();
     });
   });
-  var displayMenu = document.querySelector('[data-display-menu]');
-  if (displayMenu) {
-    document.addEventListener('click', function (e) { if (displayMenu.open && !displayMenu.contains(e.target)) displayMenu.open = false; });
-    displayMenu.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && displayMenu.open) { displayMenu.open = false; displayMenu.querySelector('summary').focus(); }
-    });
-  }
 
   // -------------------------------------------------------------------- menu
+  // A flyout under the header, grouped like Vahtikissa's: each link has an icon and a line of
+  // explanation, and the group holding the current page starts open.
+  var ICON = {
+    home: 'M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10',
+    star: 'M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z',
+    gavel: 'M4 21h10M14 4l6 6M11 7l6 6M8.5 9.5l6 6M12.5 5.5l-6 6',
+    calendar: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+    ballot: 'M4 12h16v8H4zM7 12V4h10v8M10 8l1.5 1.5L14 7',
+    tag: 'M3 12V4h8l9 9-8 8zM7.5 7.5h.01',
+    bulb: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z',
+    people: 'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c.5-3.5 3.2-6 6.5-6s6 2.5 6.5 6M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14c2 .7 3.3 3 3.5 6',
+    pin: 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
+    map: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14',
+    card: 'M3 5h18v14H3zM7 10h4M7 14h6M15 9h2v4h-2z',
+    flag: 'M5 21V4M5 4h11l-2 4 2 4H5',
+    chart: 'M4 20h16M7 16v-5M12 16V7M17 16v-8',
+    coins: 'M3 7h18v10H3zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+    pie: 'M12 3v9h9A9 9 0 1 1 12 3zM15 3.5A8 8 0 0 1 20.5 9H15z',
+    wallet: 'M4 7h15v12H4zM4 7l11-3v3M15 13h2',
+    heart: 'M12 20s-7.5-4.6-9-9.2C2 7.2 4.3 4.5 7.3 4.5c2 0 3.6 1.2 4.7 2.8 1.1-1.6 2.7-2.8 4.7-2.8 3 0 5.3 2.7 4.3 6.3C19.5 15.4 12 20 12 20z',
+    scale: 'M12 4v16M6 20h12M4 8h16M7 8l-3 7h6zM17 8l-3 7h6z',
+    info: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7.5h.01',
+    data: 'M12 3c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3'
+  };
+  var MENU = [
+    ['', 'overview', 'nav_overview', 'home'],
+    ['seuratut', 'followed', 'nav_followed', 'star'],
+    { g: 'nav_g_decisions', hint: 'nav_g_decisionsHint', icon: 'gavel', items: [
+      ['kokoukset', 'meetings', 'nav_meetings', 'calendar'],
+      ['aanestykset', 'votes', 'nav_votes', 'ballot'],
+      ['aiheet', 'topics', 'nav_topics', 'tag'],
+      ['aloitteet', 'initiatives', 'nav_initiatives', 'bulb']] },
+    { g: 'nav_g_people', hint: 'nav_g_peopleHint', icon: 'people', items: [
+      ['alueet', 'regions', 'nav_regions', 'pin'],
+      ['kartta', 'map', 'nav_map', 'map'],
+      ['valtuutetut', 'councillors', 'nav_councillors', 'card'],
+      ['puolueet', 'parties', 'nav_parties', 'flag'],
+      ['aluevaalit-2025', 'election', 'nav_election', 'chart'],
+      ['vaalirahoitus', 'campaignFunding', 'nav_funding', 'coins']] },
+    { g: 'nav_g_money', hint: 'nav_g_moneyHint', icon: 'pie', items: [
+      ['talous', 'finances', 'nav_finances', 'wallet'],
+      ['palvelut', 'indicatorsTitle', 'nav_indicators', 'heart'],
+      ['vertailu', 'compare', 'nav_compare', 'scale']] },
+    ['tietoa', 'about', 'nav_about', 'info'],
+    ['avoin-data', 'openData', 'nav_openData', 'data']
+  ];
+  function icon(name) {
+    return '<svg class="nav-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + ICON[name] + '"/></svg>';
+  }
+  function copy(label, hint, tag) {
+    return '<span class="nav-copy"><' + tag + ' data-ui="' + label + '"></' + tag + '><small data-ui="' + hint + '"></small></span>';
+  }
+  var here = location.pathname.replace(/index\.html$/, '');
+  function hrefOf(slug) { return TH.base + '/' + (slug ? slug + '/' : ''); }
+  function isHere(slug) { var h = hrefOf(slug); return slug ? here.indexOf(h) === 0 : here === h; }
+  function link(it) {
+    var cur = isHere(it[0]);
+    return '<a href="' + hrefOf(it[0]) + '"' + (cur ? ' aria-current="page"' : '') + '>' + icon(it[3]) + copy(it[1], it[2], 'span')
+      + (it[0] === 'seuratut' ? '<span class="follow-count" data-follow-count hidden></span>' : '') + '</a>';
+  }
   var menuBtn = document.querySelector('.menu-button');
   var panel = document.getElementById('menu-panel');
   if (menuBtn && panel) {
-    menuBtn.addEventListener('click', function () {
-      var list = panel.querySelector('ul');
-      if (list && !list.children.length) {
-        document.querySelectorAll('.nav a').forEach(function (a) {
-          var li = document.createElement('li');
-          li.appendChild(a.cloneNode(true));
-          list.appendChild(li);
-        });
-      }
-      var open = panel.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', String(open));
+    var html = '';
+    MENU.forEach(function (m) {
+      if (Array.isArray(m)) { html += link(m); return; }
+      var open = m.items.some(function (it) { return isHere(it[0]); });
+      html += '<details data-nav-group' + (open ? ' open' : '') + '><summary>' + icon(m.icon) + copy(m.g, m.hint, 'span')
+        + '</summary><ul>' + m.items.map(function (it) { return '<li>' + link(it) + '</li>'; }).join('') + '</ul></details>';
     });
+    var nav = panel.querySelector('nav');
+    nav.innerHTML = html;
+    nav.setAttribute('data-js-ui', '');
+    panel.classList.add('built');
+    function setMenu(open) {
+      panel.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', t(open ? 'closeMenu' : 'openMenu'));
+    }
+    menuBtn.addEventListener('click', function () { setMenu(!panel.classList.contains('open')); });
+    document.addEventListener('click', function (e) {
+      if (panel.classList.contains('open') && !panel.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && panel.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+    });
+    document.addEventListener('langchange', function () { setMenu(panel.classList.contains('open')); });
+    setMenu(false);
   }
 
   // ------------------------------------------------------------------ search

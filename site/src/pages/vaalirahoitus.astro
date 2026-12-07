@@ -20,7 +20,7 @@ const rows = [...f.people].sort((a, b) => (b.costs_total ?? 0) - (a.costs_total 
 const total = rows.reduce((a, d) => a + (d.costs_total ?? 0), 0);
 ---
 <Layout title="Vaalirahoitus">
-  <div class="page-head">
+  <div class="page-head money-head">
     <p class="kicker"><T k="kicker" /> · <L fi="Aluevaalit 2025" sv="Välfärdsområdesvalet 2025" en="Regional elections 2025" /></p>
     <h1><T k="campaignFunding" /></h1>
     <p class="lead"><T k="campaignFundingLead" /></p>

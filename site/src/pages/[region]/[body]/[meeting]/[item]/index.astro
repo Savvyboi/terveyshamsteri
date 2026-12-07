@@ -45,7 +45,7 @@ const notices = noticesOfItem(m, i);
     {topics.map((x) => <span hidden data-pagefind-filter={`Aihe:${x.label.fi}`}></span>)}
     <div class="page-head">
       <p class="kicker">{m.body_name}</p>
-      <h1 data-pagefind-meta="title">{it.number && `§ ${it.number} `}{it.title}</h1>
+      <h1 class="long" data-pagefind-meta="title">{it.number && `§ ${it.number} `}{it.title}</h1>
       <p class="facts">
         <span>{fmtDate(m.date)}</span>
         <span><span class="fi">{r.short.fi}</span><span class="sv" data-pagefind-ignore>{r.short.sv}</span></span>

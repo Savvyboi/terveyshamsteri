@@ -21,7 +21,7 @@ const docName: Record<string, Key> = { HHKNR: 'col_actual', HTAS: 'col_budget', 
 ---
 <Layout title={`Talous – ${r.short.fi}`}>
   <Breadcrumbs trail={[{ href: url('alueet'), fi: 'Hyvinvointialueet', sv: 'Välfärdsområden', en: 'Counties' }, { href: url(r.id), fi: r.short.fi!, sv: r.short.sv }, { fi: 'Talous', sv: 'Ekonomi', en: 'Finances' }]} />
-  <div class="page-head">
+  <div class="page-head money-head">
     <p class="kicker"><L fi={r.name.fi!} sv={r.name.sv} en={r.name.en} /></p>
     <h1><T k="finances" /></h1>
     <p class="lead"><T k="regionFinancesLead" /></p>

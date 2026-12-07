@@ -16,7 +16,7 @@ const maxAbs = Math.max(1, ...bars.map((r) => Math.abs(r.cumulative_per_resident
 const sortedRows = [...rows].sort((a, b) => (a.cumulative_per_resident ?? 0) - (b.cumulative_per_resident ?? 0));
 ---
 <Layout title="Talous">
-  <div class="page-head">
+  <div class="page-head money-head">
     <p class="kicker"><T k="kicker" /></p>
     <h1><T k="financesTitle" /></h1>
     <p class="lead"><T k="financesLead" /></p>
