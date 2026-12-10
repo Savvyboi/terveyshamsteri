@@ -1,167 +1,272 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-10-15",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto",
-  "body_name": "Päijät-Hämeen hyvinvointialueen vanhusneuvosto",
-  "date": "2025-10-15",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6746",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067929",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-10-15",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto",
+ "body_name": "Päijät-Hämeen hyvinvointialueen vanhusneuvosto",
+ "date": "2025-10-15",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6746",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067929",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_vanhusneuvosto",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067556",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067556",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_vanhusneuvosto",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067556",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067556",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "24",
-      "title": "Suunnitelman esittely ikääntyneen väestön tukemiseksi 2026–2029",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067558",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067558",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "25",
-      "title": "Ikääntyneiden palveluiden vuoden 2026 myöntämisperusteet Päijät-Hämeen hyvinvointialueen vanhusneuvoston kommentoitavaksi",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067560",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067560",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "26",
-      "title": "Ikääntyneiden kotiin vietävien ostopalveluiden ajankohtaisten asioiden esittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067562",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067562",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1067562"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "27",
-      "title": "Vanhusneuvoston ajankohtaiset asiat 15.10.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067564",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067564",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "28",
-      "title": "Vanhusneuvoston ennakkoarviointi hyte-kärkien vuosien 2025–2029 tavoitteiden vaikutuksista",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067566",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067566",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1067566"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "29",
-      "title": "LAB WellTech esittely ja yhteistyöehdotus",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067568",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067568",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1067568"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "30",
-      "title": "Vanhusneuvoston muut asiat 15.10.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067570",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067570",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Pekka Kantanen ja Eija\nJokinen."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6746",
-    "fetched_at": "2026-12-04T21:53:12+00:00",
-    "content_hash": "e785e259ac6706cc",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:53:12+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "24",
+   "title": "Suunnitelman esittely ikääntyneen väestön tukemiseksi 2026–2029",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067558",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067558",
+   "diary_number": "HA/3705/00.01.02.03/2025",
+   "preparer": "tulosaluejohtaja Katja Raita; Toimenpiteet ote: Katja Raita; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3705/00.01.02.03/2025\nPerusteluosa Tulosaluejohtaja Katja Raita esittelee Päijät-Hämeen\nhyvinvointialueen vanhusneuvostolle suunnitelmaa ikääntyneen\nväestön tukemiseksi vuosina 2026–2029. Vanhusneuvostolla on\nsuunnitelman luonnos etukäteen tarkasteltavana ja mahdollisuus\nkommentoida sitä kokouksen yhteydessä.\nLiitteenä -\nPäätösehdotus Vanhusneuvosto merkitsee esittelyn tiedoksi ja kommentoi\nsuunnitelman luonnosta.\nPäätös Vanhusneuvosto merkitsi esittelyn tiedoksi ja kävi keskustelua\naiheesta. Aihealueen laajuuden vuoksi vanhusneuvosto toivoi\nlisäaikaa kommentointiin. Vanhusneuvosto toimittaa kommenttinsa\nsuoraan tulosaluejohtaja Katja Raidalle 24.10 mennessä.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tulosaluejohtaja Katja Raita\nToimenpiteet ote: Katja Raita\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "25",
+   "title": "Ikääntyneiden palveluiden vuoden 2026 myöntämisperusteet Päijät-Hämeen hyvinvointialueen vanhusneuvoston kommentoitavaksi",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067560",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067560",
+   "diary_number": "HA/327/00.01.02.03/2022",
+   "preparer": "Katja Raita; Toimenpiteet ote: Katja Raita; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "hyvinvointialueen vanhusneuvoston kommentoitavaksi\nHA/327/00.01.02.03/2022\nPerusteluosa Päijät-Hämeen hyvinvointialueen vanhusneuvostolta pyydetään\nkommentteja ikääntyneiden palveluiden vuoden 2026\nmyöntämisperusteisiin. Vanhusneuvostolla on\nmyöntämisperusteiden luonnos etukäteen tarkasteltavana.\nKommentit pyydetään toimittamaan ikääntyneiden asiakasohjauksen\ntulosaluejohtaja Katja Raidalle 22.10.2025 mennessä.\nLiitteenä -\nPäätösehdotus Vanhusneuvosto keskustelee lyhyesti myöntämisperusteista ja\nkommentoinnin toteuttamisesta.\nPäätös Vanhusneuvosto keskusteli lyhyesti myöntämisperusteista.\nVanhusneuvosto toimittaa kommenttinsa tulosaluejohtaja Katja\nRaidalle 22.10.2025 mennessä.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Katja Raita\nToimenpiteet ote: Katja Raita\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "26",
+   "title": "Ikääntyneiden kotiin vietävien ostopalveluiden ajankohtaisten asioiden esittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067562",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067562",
+   "diary_number": "HA/3706/00.01.02.03/2025",
+   "preparer": "palvelupäällikkö Saila Immonen; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "esittely\nHA/3706/00.01.02.03/2025\nPerusteluosa Palvelupäällikkö Saila Immonen ikääntyneiden asiakasohjauksesta\nesittelee Päijät-Hämeen hyvinvointialueen vanhusneuvostolle\najankohtaisia asioita ikääntyneiden kotiin vietävistä ostopalveluista\nkuten kotihoidosta ja turvapalveluista.\nLiitteenä Liite 1. Ikääntyneiden kotiin vietävien ostopalveluiden ajankohtaisten\nasioiden esittely\nPäätösehdotus Vanhusneuvosto merkitsee esittelyn tiedoksi.\nPäätös Vanhusneuvosto merkitsi esittelyn tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "palvelupäällikkö Saila Immonen\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1067562"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "27",
+   "title": "Vanhusneuvoston ajankohtaiset asiat 15.10.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067564",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067564",
+   "diary_number": "HA/4411/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4411/00.02.03.00/2024\nPerusteluosa Vanhusneuvostojen kuntakohtaiset kuulumiset\nHyvinvointialueen vanhusneuvosto tukee toimintasäännön\nmukaisesti yhteistyötä Päijät-Hämeen kuntien ja niiden\nvanhusneuvostojen välillä. Vanhusneuvosto vaihtaa säännöllisesti\nkuntien vanhusneuvostojen kuulumiset alueellisen vanhusneuvoston\nkokousten yhteydessä.\nHartola: Hartolan vanhus- ja vammaisneuvoston puheenjohtajaksi\nvalittiin Matti Nikupeteri, joka on neuvostossa Eläkeliiton edustajana.\nUutena jäsenenä hyvinvointialueen vanhusneuvostoon tulee Hilkka\nSaarimäki. Hänen varajäsenensä on Matti Nikupeteri.\nVanhustenviikon ohjelmassa on maanantaina Ikäihmisten asumisen\npäivä. Mukana on hyvinvointialue, seurakunta, kunta, Vanhustyön\nkeskus ja Alatalon vanhustentalosäätiö. Keskiviikkona Hartolan\nseniorit järjestävät tilaisuuden, jossa ylikonstaapeli Juha-Matti\nMarttila kertoo turvallisuudesta. Torstaina Jari Puhakka vetää Laula\nkanssain -yhteislaulutilaisuutta. Perjantaina on vuorossa Kotisalon\nasukkaiden ulkoilupäivä. Sunnuntaina kirkossa vietetään yhteiset\nsyntymäpäiväjuhlat 70 / 75 / 80 / 85 / 90 vuotta täyttäneille (2025).\nVanhus- ja vammaisneuvoston kokouksessa oli esillä mm.\ntoimintasuunnitelman päivitys. Ikääntyvien hyvinvointisuunnitelman\nteko jatkuu syksyn aikana pidettävissä kokouksissa.\nHollola: Hollolan hyvinvointisuunnitelma vuosille 2025–2029 on tehty\nja julkaistu. Hyvinvointikertomus noudattaa hyvinvointialueen HyTe-\nkärkiä. Vanhustenviikon juhla on 8.10.2025 Hollolan\nSovituksenkirkossa. Juhlapuheen pitää Jukka Murto Ikäinstituutista.\nHollolan hyvinvointi- ja sivistysvaliokunta on hyväksynyt esityksen\nuimahallikuljetuksista Orimattilaan ennen oman uimahallin\naukeamista.\nKärkölä: Kärkölän vanhus- ja vammaisneuvoston uudet jäsenet on\nvalittu ja samalla neuvoston koko pieneni. Päijät-Hämeen\nhyvinvointialueen vanhus- ja vammaisneuvostoihin valittiin henkilöt\nkaudelle 2026–2029 ja Liikenneturvallisuustyöryhmään kaudelle\n2025–2029.\nSenioritalo Raidan ja Nuorisotalon läheisyyteen toteutettiin\nheijastinpuu, jossa oli 400 heijastinta. Kuntalaiset saivat käydä\nhakemassa tai vaihtamassa heijastimia.\nVanhusten viikolla on ohjelmaa joka päivälle: muun muassa\nulkoiluhetket Erkkilässä ja Attendo Nerolassa, digiohjausta ja Tuulan\ntimanttitöiden näyttely. Pääjuhla järjestetään 9.10.2025 Järvelän\nseurakuntakeskuksessa, jossa on juhlapuhe, musiikkia\n(Varusmiestoimikunnan bändi) ja täytekakkukahvit.\nLahti: Lahden vanhusneuvosto järjesti Ikärikkaiden pop up-\ntapahtuman Lahden Palvelutorilla. Tapahtumassa oli mahdollista\ntutustua kaupungin, järjestöjen ja hyvinvointialueen ikäihmisten\npalveluihin. Lavalla oli musiikkia, esittelyjä, tupajumppaa ja\nkierrätysmuotinäytös. Vanhustenviikon juhlassa Ristinkirkolla\nesiintyjinä olivat Konsta Hietanen, Päijät-Hämeen lausujat sekä\nAnnamaria Karhulahti ja Ilmari Myllynen. Juhlassa esitettiin myös\nviralliset tervehdykset ja palkittiin vuoden vanhusteko. Lopuksi juotiin\nvanhusneuvoston tarjoamat kakkukahvit.\nVanhusneuvosto on päättänyt tehdä seuraavat kannanotot:\njalankulkijoiden ja pyöräilijöiden risteäminen keskustassa sekä\nsähköinen asiointi. Molemmat ovat valmistelussa.\nVanhusneuvosto järjestää avoimen keskustelutilaisuuden\nbussireiteistä ti 21.10.2025 klo 16.30–18.30 kaupungintalon\nsisäpihalla. Mukana on joukkoliikenteen ja palveluliikenne Lempin\nsuunnittelijoita.\nOrimattila: Vanhustenviikon juhla järjestetään 10.10. klo 12–14\nJymylinnassa. Vanhus- ja vammaisneuvoston kokous on 17.10.\nSenioreiden uusi kokoontumispaikka Olotila on otettu käyttöön.\nSeniorikoordinaattori järjestää viisi teatterimatkaa loppuvuoden\naikana.\nLiitteenä -\nPäätösehdotus Vanhusneuvosto käy läpi kuntien kuulumiset ja ajankohtaiset asiat\nsekä merkitsee tiedoksi muut tiedotettavat asiat.\nPäätös Vanhusneuvosto merkitsi tiedoksi kuntien kuulumiset.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\n\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "28",
+   "title": "Vanhusneuvoston ennakkoarviointi hyte-kärkien vuosien 2025–2029 tavoitteiden vaikutuksista",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067566",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067566",
+   "diary_number": "HA/2568/00.01.02.03/2025",
+   "preparer": "hyvinvointikoordinaattori Kirsi Mäkilä; Toimenpiteet ote: Kirsi Mäkilä; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "vaikutuksista\nHA/2568/00.01.02.03/2025\nPerusteluosa Päijät-Hämeen hyvinvointialue laatii hyvinvointisuunnitelmaa vuosille\n2025–2029. Vanhusneuvostolta on pyydetty hyte-kärkien vuosien\n2025–2029 tavoitteiden vaikutusten ennakkoarviointia.\nKommentoinnin helpottamiseksi vanhusneuvoston jäsenten on ollut\nmahdollista osallistua hyvinvointikoordinaattori Kirsi Mäkilän\njärjestämään aiheeseen liittyvään alustukseen.\nVanhusneuvoston jäsenet ovat toimittaneet pöytäkirjanpitäjälle\nalustavat kommentit pohjamateriaalin laatimiseksi.\nLiitteenä Liite 1. Vanhusneuvoston ennakkoarviointi hyte-kärkien vuosien\n2025–2029 tavoitteiden vaikutuksista\nPäätösehdotus Vanhusneuvosto kommentoi etukäteen laadittua pohjamateriaalia ja\ntekee siihen tarvittavat lisäykset keskustelun pohjalta.\nPäätös Vanhusneuvosto keskusteli ennakkovaikutusten arvioinnista, mutta\nei tehnyt muutoksia alustavista kommenteista muodostettuun\npohjamateriaaliin.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "hyvinvointikoordinaattori Kirsi Mäkilä\nToimenpiteet ote: Kirsi Mäkilä\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1067566"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "29",
+   "title": "LAB WellTech esittely ja yhteistyöehdotus",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067568",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067568",
+   "diary_number": "HA/3702/00.04.02.02/2025",
+   "preparer": "kehittämisasiantuntija Anna Lahti; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3702/00.04.02.02/2025\nPerusteluosa Kehittämisasiantuntija Anna Lahti ja asiakkuuspäällikkö Sami\nMakkula esittelevät Päijät-Hämeen hyvinvointialueen\nvanhusneuvostolle LAB WellTechiä ja tekevät ehdotuksen yhteistyön\naloittamiseksi.\nLiitteenä Liite 1. Yhteistyöehdotus: LAB WellTech & Päijät-Hämeen\nhyvinvointialueen vanhusneuvosto\nPäätösehdotus Vanhusneuvosto merkitsee esittelyn tiedoksi ja keskustelee\nhalukkuudesta tehdä yhteistyötä LAB WellTechin kanssa.\nPäätös Vanhusneuvosto merkitsi esittelyn tiedoksi ja kävi keskustelua\nmahdollisuudesta osallistua teknologiaratkaisujen kehittämiseen ja\ntestaamiseen yhteistyössä LAB WellTechin kanssa. Vanhusneuvosto\nkokonaisuudessaan ei sitoutunut yhteistyöhön mutta seuraavat\njäsenet ilmoittautuivat vapaaehtoisiksi yhteistyökumppaneiksi: Eija\nJokinen, Pekka Kantanen, Eeva-Riitta Kusmin sekä Inga-Maija\nHyppölä.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "kehittämisasiantuntija Anna Lahti\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1067568"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "30",
+   "title": "Vanhusneuvoston muut asiat 15.10.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067570",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1067570",
+   "diary_number": "HA/4408/00.02.03.00/2024",
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4408/00.02.03.00/2024\nPäätösehdotus Päijät-Hämeen hyvinvointialueen vanhusneuvoston\ntoimintasuunnitelman laatiminen vuodelle 2026\nVanhusneuvosto keskustelee vuoden 2026 toimintasuunnitelmasta\nja sen painotuksista.\nVanhusneuvoston puheenjohtaja ja varapuheenjohtaja saivat 9/2025\nperehdytyksen Polis-alustaan. Vanhusneuvosto keskustelee\nalustasta sekä halukkuudesta hyödyntää sitä asukkaiden\nosallistamisessa toimintasuunnitelman laatimiseen.\nPäätös Päijät-Hämeen hyvinvointialueen vanhusneuvoston\ntoimintasuunnitelman laatiminen vuodelle 2026\nVanhusneuvosto keskusteli toimintasuunnitelman laatimisesta\nvuodelle 2026. Vanhusneuvosto päätti olla hyödyntämättä Polis-\nalustaa toimintasuunnitelman laatimisessa. Samalla vanhusneuvosto\npäätti nimetä erillisen työryhmän toimintasuunnitelman laadintaan.\n10.11.2025 klo 10 kokoontuvaan työryhmään nimettiin Markku\nViljanen, Inga-Maija Hyppölä, Eeva-Riitta Kusmin, Eija Jokinen ja\nPekka Kantanen.\nPäijät-Hämeen kuntien vanhusneuvostojen yhteistapaaminen\nPäijät-Hämeen kunnista ei ole tullut aihe-ehdotuksia kuntien\nvanhusneuvostojen yhteistapaamisen sisällöksi. Vanhusneuvosto\npäätti pyytää tapaamiseen esittelyä digitaalisiin postilaatikoihin\nliittyen.\nVanhusneuvoston uusien ja vanhojen jäsenten kohtaaminen\nVanhusneuvoston uusi toimintakausi alkaa 1/2026, jolloin\nneuvostossa aloittaa useampi uusi jäsen. Vanhusneuvosto\nsuunnitteli uusien ja vanhojen jäsenten kohtaamista joulukuun\nkokouksen yhteyteen.\nAsian valmistelija / Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi, p. 044\nLisätietojen antaja 482 3576\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Osmo Pieski",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Katja Raita",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Saila Immonen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Anna Lahti",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Sami Makkula",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Sami Rive",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Minna Lampinen",
+   "role": "aluehallituksen puheenjohtaja",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6746",
+  "fetched_at": "2026-12-06T05:55:38+00:00",
+  "content_hash": "2f695bc7feaf0774",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:55:38+00:00"
+ }
 }

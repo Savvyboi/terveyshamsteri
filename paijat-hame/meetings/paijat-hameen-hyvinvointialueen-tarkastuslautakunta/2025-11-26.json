@@ -1,104 +1,210 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-11-26",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
-  "date": "2025-11-26",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6866",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078973",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-11-26",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
+ "date": "2025-11-26",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6866",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078973",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078925",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078925",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078925",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078925",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "56",
-      "title": "Päijät-Hämeen hyvinvointialueen tila-asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078927",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078927",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "57",
-      "title": "Perhe- ja sosiaalipalvelut",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078929",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078929",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "58",
-      "title": "Luottamushenkilöiden ja johtavien viranhaltijoiden sidonnaisuudet 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078931",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078931",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "59",
-      "title": "Tarkastuslautakunnan muut asiat 26.11.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078933",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078933",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Minerva Kastehelmi ja\nTuisku Laukka."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6866",
-    "fetched_at": "2026-12-04T21:43:47+00:00",
-    "content_hash": "238fe5731c28e937",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:43:47+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "56",
+   "title": "Päijät-Hämeen hyvinvointialueen tila-asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078927",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078927",
+   "diary_number": "HA/85/00.03.00.00.02/2022",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/85/00.03.00.00.02/2022\nPerusteluosa Tarkastuslautakunnan kokoukseen on kutsuttu toimitilajohtaja\nJohanna Aitamurto kertomaan hyvinvointialueen tila-asioista.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Toimitilajohtaja Johanna Aitamurron esitys sekä siitä käyty\nkeskustelu merkittiin tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "57",
+   "title": "Perhe- ja sosiaalipalvelut",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078929",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078929",
+   "diary_number": "HA/85/00.03.00.00.02/2022",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/85/00.03.00.00.02/2022\nPerusteluosa Tarkastuslautakunnan kokoukseen on kutsuttu perhe- ja\nsosiaalipalvelujen toimialajohtaja Mika Forsberg kertomaan perhe- ja\nsosiaalipalvelujen toimialasta.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Perhe- ja sosiaalipalvelujen toimialajohtaja Mika Forsbergin esitys\nsekä siitä käyty keskustelu merkittiin tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "58",
+   "title": "Luottamushenkilöiden ja johtavien viranhaltijoiden sidonnaisuudet 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078931",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078931",
+   "diary_number": "HA/3032/00.00.01.03.00/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3032/00.00.01.03.00/2025\nPerusteluosa Hyvinvointialueesta annetun lain 89 §:n 2 momentissa tarkoitetun\nhyvinvointialueen luottamushenkilön ja viranhaltijan on tehtävä\nsidonnaisuusilmoitus johtotehtävistään ja luottamustoimistaan\nelinkeinotoimintaa harjoittavissa yrityksissä ja muissa yhteisöissä\nmerkittävästä varallisuudestaan sekä muistakin sidonnaisuuksista\njoilla voi olla merkitystä luottamus- ja virkatehtävien hoitamisessa.\nSidonnaisuustiedot perustuvat luottamushenkilön tai viranhaltijan\nomaan ilmoitukseen. Ilmoitus on tehtävä kahden kuukauden\nkuluessa siitä, kun henkilö on tehtäväänsä valittu. Henkilön on myös\nviivytyksettä ilmoitettava sidonnaisuuksissa tapahtuneet muutokset.\nSidonnaisuusilmoitus tehdään tarkastuslautakunnalle, joka valvoo\nilmoitusvelvollisuuden noudattamista ja saattaa ilmoitukset\naluevaltuuston tiedoksi. Tarkastuslautakunta voi tarvittaessa\nkehottaa ilmoitusvelvollista tekemään uuden ilmoituksen tai\ntäydentämään jo tehtyä ilmoitusta.\nHyvinvointialueella tietojen kerääminen tapahtuu Silmu-ohjelman\nkautta. Hallintosäännön 80 §:n mukaan tarkastuslautakunta valvoo\nhyvinvointialuelain 89 §:ssä tarkoitetun sidonnaisuuksien\nilmoittamisvelvollisuuden noudattamista ja huolehtii\nsidonnaisuusrekisterin julkisten tietojen julkaisemisesta\nhyvinvointialueen verkkosivuilla. Tarkastuslautakunta on\nsidonnaisuusrekisterin rekisterinpitäjä.\nTarkastuslautakunnan on saatettava sidonnaisuusilmoitukset\naluevaltuustolle tiedoksi kerran vuodessa.\nSidonnaisuusilmoituksen ovat antaneet seuraavat henkilöt:\n- Milla Bruneau\n- Sonja Falk\n- Mika Forsberg\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää merkitä saapuneet\nsidonnaisuusilmoitukset tiedoksi ja lähettää sidonnaisuusilmoitukset\naluevaltuustolle tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "59",
+   "title": "Tarkastuslautakunnan muut asiat 26.11.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078933",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1078933",
+   "diary_number": "HA/219/00.02.11/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/219/00.02.11/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Liitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Ei muita asioita.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Marketta Kitkiöjoki",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pasi Karjalainen",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pertti Arvaja",
+   "role": "poistui klo 10.49 §:n 57 aikana",
+   "group": "member"
+  },
+  {
+   "name": "Saija Granlund",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Minerva Kastehelmi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Tuisku Laukka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Ari Anttila",
+   "role": "varajäsen Rehula saapui klo 9.10 §:n 56 aikana",
+   "group": "member"
+  },
+  {
+   "name": "Fuat Wafin",
+   "role": "poistui klo 11.42 §:n 58 aikana",
+   "group": "member"
+  },
+  {
+   "name": "Juha Rehula",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Tuomas Sorsa",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Mika Forsberg",
+   "role": "toimialajohtaja, perhe- ja sosiaalipalvelut",
+   "group": "other"
+  },
+  {
+   "name": "Johanna Aitamurto",
+   "role": "toimitilajohtaja",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6866",
+  "fetched_at": "2026-12-06T05:46:13+00:00",
+  "content_hash": "48f41683b783aa84",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:46:13+00:00"
+ }
 }

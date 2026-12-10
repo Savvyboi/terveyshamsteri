@@ -1,146 +1,248 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2025-08-14",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto",
-  "body_name": "Päijät-Hämeen hyvinvointialueen nuorisovaltuusto",
-  "date": "2025-08-14",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6641",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053524",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2025-08-14",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto",
+ "body_name": "Päijät-Hämeen hyvinvointialueen nuorisovaltuusto",
+ "date": "2025-08-14",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6641",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053524",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_nuorisovaltuusto",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053115",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053115",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_nuorisovaltuusto",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053115",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053115",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "17",
-      "title": "Vertaisverkko – Nivelvaiheen tukipalvelu lastensuojelun jälkihuollon palveluvalikoimaan -hankkeen esittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053117",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053117",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053117"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "18",
-      "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston ajankohtaiset asiat 14.8.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053119",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053119",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "19",
-      "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston lausunto hyvinvointialueen taloudenpainopisteistä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053121",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053121",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053121"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "20",
-      "title": "Päijät-Hämeen nuorisovaltuuston puheenjohtajan valinta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053123",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053123",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "21",
-      "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston viestintä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053125",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053125",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "22",
-      "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston muut asiat 14.8.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053127",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053127",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Alisa Dahlström ja Sanni\nLiljaniemi."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6641",
-    "fetched_at": "2026-12-04T22:11:32+00:00",
-    "content_hash": "bc54e6ead53a838f",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:11:32+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "17",
+   "title": "Vertaisverkko – Nivelvaiheen tukipalvelu lastensuojelun jälkihuollon palveluvalikoimaan -hankkeen esittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053117",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053117",
+   "diary_number": "HA/3643/00.01.05.02/2023",
+   "preparer": "Projektisuunnittelija Ida Kemi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "palveluvalikoimaan -hankkeen esittely\nHA/3643/00.01.05.02/2023\nPerusteluosa Projektisuunnittelija Ida Kemi ja vertaisohjaaja Tiia Heikkinen\nesittelevät Vertaisverkko – Nivelvaiheen tukipalvelu lastensuojelun\njälkihuollon palveluvalikoimaan -hanketta. Kehittäjänuoret Viivi\nLeinonen, Jutta Marttila ja Nea Virtanen kertovat nuorten\nkokemuksista jälkihuollosta sekä nuorten palveluista.\nLiitteenä Liite 1, Vertaisverkko-hankkeen esittely\nPäätösehdotus Päijät-Hämeen hyvinvointialueen nuorisovaltuusto käy hankkeen\nedustajien kanssa keskustelua jälkihuollosta ja nuorten\nkokemuksista heränneistä ajatuksista sekä\nyhteistyömahdollisuuksista nuorisovaltuuston ja hankkeen välillä.\nNuorisovaltuusto merkitsee käydyn keskustelun tiedoksi.\nPäätös Asian käsittelyn aikana paikalla olivat projektisuunnittelija Ida Kemi\nvertaisohjaaja Tiia Heikkinen ja kehittäjänuori Viivi Leinonen.\nNuorisovaltuusto merkitsi hankkeen esittelyn ja käydyn keskustelun\ntiedoksi.\nNuorisovaltuusto on kiinnostunut yhteistyöstä hankkeen kanssa\nnuorten tavoittamisen näkökulmasta, sillä nuorisovaltuuston\nInstagram-tilillä on mahdollista jakaa tietoa nuorilta nuorille.\nEsimerkiksi aikuistumiseen liittyvät haasteet koskettavat nuoria\nyleisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Projektisuunnittelija Ida Kemi\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053117"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "18",
+   "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston ajankohtaiset asiat 14.8.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053119",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053119",
+   "diary_number": "HA/4410/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4410/00.02.03.00/2024\nPerusteluosa Kuulumiset ja ajankohtaiset asiat\nNuorisovaltuusto vaihtaa säännöllisesti kuntien nuorisovaltuustojen\nkuulumiset alueellisen nuorisovaltuuston kokousten yhteydessä.\nLiitteenä -\nPäätösehdotus Nuorisovaltuusto käy läpi kuntien kuulumiset ja ajankohtaiset asiat\nsekä merkitsee tiedoksi muut tiedotettavat asiat.\nPäätös Nuorisovaltuusto merkitsee tiedoksi kuntien kuulumiset:\nHollola: Nuorisovaltuustossa on uuden kauden myötä aloittanut\nuseita uusia jäseniä.\nIitti: Iitissä on aloittanut kesän alussa uusi nuoriso-ohjaaja.\nLahti: Nuorisovaltuusto on päättänyt esitellä omaa toimintaansa\nMoodFest-tapahtumassa 28.8.2025. Tapahtumaan on tarkoitus\nosallistua viisi nuorisovaltuuston jäsentä.\nOrimattila: Nuorisovaltuustolla on tarkoitus tiivistää yhteistyötä\nvanhusneuvoston kanssa. Lisäksi nuorisovaltuuston tarkoituksena\non tehdä aloite uimavalvonnan järjestämiseksi Kalliojärvelle, sillä\nhukkumiskuolemat ovat lisääntyneet Suomessa.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "19",
+   "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston lausunto hyvinvointialueen taloudenpainopisteistä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053121",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053121",
+   "diary_number": "HA/2088/07.01.03.00.02/2023",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: Antti Niemi; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/2088/07.01.03.00.02/2023\nPerusteluosa Vuoden 2026 talousarviovalmistelun tavoitteena on saavuttaa\ntavoitteellinen ja realistinen talousarvio, jossa tuotot ja kulut ovat\ntalousarviovuonna ja suunnitelmavuosilla vuositasolla tasapainossa.\nHyvinvointialue ei pysty kattamaan taseeseen kertynyttä alijäämää\nhyvinvointialuelain 115 § mukaisessa ajassa ilman lisärahoitusta.\nHyvinvointialueen on tarkoitus hakea lisärahoitusta\nvaltiovarainministeriöltä syksyllä 2025.\nTalousarviokehyksen valmistelun pohjana on tammi-huhtikuun\nosavuosikatsauksessa julkaistu tulosennuste, johon on tehty\nliitemateriaalissa kuvatut oikaisut ja laskennat.\nVaikuttamistoimielimiltä on pyydetty lausunnot talousarvion\nvalmisteluun ja sisältöön liittyen. Lopullinen suunnittelukehys\nhyväksytään aluehallituksen kokouksessa 1.9.2025, jonka pohjalta\nlaaditaan talousarvio 2026.\nLiitteenä Liite 1, TA26 alustava suunnittelukehys ja talousarvion\nlaadintaperiaatteet\nPäätösehdotus Päijät-Hämeen hyvinvointialueen nuorisovaltuusto ottaa kantaa TA26\nalustavaan suunnittelukehykseen ja talousarvion\nlaadintaperiaatteisiin (Liite 1)\nPäätös Nuorisovaltuusto otti kantaa TA26 alustavaan suunnittelukehykseen\nja talousarvion laadintaperiaatteisiin.\nPäijät-Hämeen hyvinvointialueen nuorisovaltuuston lausunto\nhyvinvointialueen taloudenpainopisteistä\nNuorisovaltuusto on pääosin tyytyväinen taloudenpainopisteisiin.\nNuorisovaltuusto haluaa kuitenkin muistuttaa, että investoimalla\nnuoriin, investoidaan myös tulevaisuuteen. Lisäksi nuorisovaltuusto\nkiinnitti huomiota perheryhmäkodin irtisanomiseen 6/26.\nNuorisovaltuusto pitää tärkeänä, että ne nuoret, joihin irtisanominen\nvaikuttaa, tulevat kuulluksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: Antti Niemi\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053121"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "20",
+   "title": "Päijät-Hämeen nuorisovaltuuston puheenjohtajan valinta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053123",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053123",
+   "diary_number": "HA/1225/00.00.01.01.00/2023",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet Ote: Eevaliisa Orelma, kuntien nuorisovaltuustot; Muutoksenhaku Oikaisuvaatimus",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1225/00.00.01.01.00/2023\nPerusteluosa Hyvinvointialueen aluehallitus on 16.6.2025 156 § vahvistanut\nnuorisovaltuuston toimintasäännön. Vahvistetun toimintasäännön\nmukaan nuorisovaltuusto valitsee keskuudestaan puheenjohtajan ja\nvarapuheenjohtajan toimikaudekseen.\nHyvinvointialueen nuorisovaltuuston puheenjohtajana toiminut Lumi\nReichenbach on pyytänyt eroa puheenjohtajan tehtävästä 11.7.2025\nseuraavin perusteluin: ”Tällä kirjeellä haen eroa Päijät-Hämeen\nhyvinvointialueen nuorisovaltuustosta ja siten puheenjohtajuudestani\n14.8.2025 alkaen. Eron syynä on muuttoni ulkomaille jatko-opintojen\nmerkeissä.” Näin ollen hyvinvointialueen nuorisovaltuuston tulee\nnimetä uusi puheenjohtaja ajalle 14.8.-31.12.2025.\nLiitteenä -\nPäätösehdotus Nuorisovaltuusto myöntää eron Lumi Reichenbachille.\nNuorisovaltuusto käy keskustelua uuden puheenjohtajan valinnasta\nja nimeää tilalle uuden.\nPäätös Päijät-Hämeen hyvinvointialueen nuorisovaltuusto järjesti\npuheenjohtajan vaalin, johon asettui ehdolle kaksi jäsentä. Vaalissa\nehdokas Alisa Dahlström sai kolme ääntä ja ehdokas Juuso Saari sai\nkaksi ääntä. Näin ollen nuorisovaltuusto valitsi puheenjohtajakseen\nAlisa Dahlströmin.\nNuorisovaltuusto nimesi edustajat aluevaltuustoon ja\ntulevaisuuslautakuntaan. Aluevaltuuston edustajana toimii Alisa\nDahlström ja varaedustajana Juuso Saari. Tulevaisuuslautakunnan\nedustajana toimii Juuso Saari ja varaedustajana Alisa Dahlström.\nToimivallan peruste Hyvinvointialueen nuorisovaltuuston toimintasääntö 5 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\n\nToimenpiteet Ote: Eevaliisa Orelma, kuntien nuorisovaltuustot\nMuutoksenhaku Oikaisuvaatimus"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "21",
+   "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston viestintä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053125",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053125",
+   "diary_number": "HA/1066/00.01.02.03/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1066/00.01.02.03/2024\nPerusteluosa Päijät-Hämeen hyvinvointialueen nuorisovaltuusto on\nperustanut Instagram-tilin heinäkuussa 2025. Nuorisovaltuusto\nkäyttää tiliä omaan viestintäänsä, kuten kokouskuulumisten\njakamiseen ja tapahtumien mainostamiseen.\n26.5.2025 Päijät-Hämeen hyvinvointialueen nuorisovaltuusto nimesi\nviestintävastaaviksi Lumi Reichenbachin ja Juuso Saaren. Koska\nLumi Reichenbach on anonut eroa nuorisovaltuustosta\nnuorisovaltuusto nimeää hänen tilalleen uuden viestintävastaavan.\nLiitteenä -\nPäätösehdotus Päijät-Hämeen hyvinvointialueen nuorisovaltuusto nimeää uuden\nviestintävastaavan Lumi Reichenbachin tilalle. Lisäksi\nnuorisovaltuusto merkitsee tiedoksi Instagram-tilin perustamisen.\nPäätös Päijät-Hämeen hyvinvointialueen nuorisovaltuusto nimesi uudeksi\nviestintävastaavaksi Sanni Liljaniemen. Toisena viestintävastaavana\njatkaa Juuso Saari. Nuorisovaltuusto merkitsi tiedoksi, että\nnuorisovaltuuston oma Instagram-tili on perustettu ja ensimmäinen\njulkaisu on tehty heinäkuussa 2025. Sähköpostitunnusta\n on lupa jakaa eteenpäin.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "22",
+   "title": "Päijät-Hämeen hyvinvointialueen nuorisovaltuuston muut asiat 14.8.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053127",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053127",
+   "diary_number": "HA/4407/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4407/00.02.03.00/2024\nPäätösehdotus Päijät-Hämeen hyvinvointialueen nuorisovaltuuston\ntoimintakausi 2026\nPäijät-Hämeen hyvinvointialueen nuorisovaltuusto aloittaa\ntoimintakauden 2026 suunnittelun. Nuorisovaltuusto keskustelee\nseuraavan toimintakauden suunnitelmista.\nPäätös Päijät-Hämeen hyvinvointialueen nuorisovaltuusto keskusteli\ntoimintakaudesta 2026 ja päijäthämäläisten nuorten osallistamisesta\nkauden suunnitteluun. Osallistamisessa on mahdollista hyödyntää\nPolis-alustaa tai nuorisovaltuuston Instagram-tiliä. Nuorisovaltuusto\npäätti, että valmistelu- ja tiedonhallinta-asiantuntija Johanna\nRuuhijärvi pyytää osallisuuskoordinaattori Kaisa Nuutilalta Polis-\nalustan esittelyn puheenjohtajalle ja varapuheenjohtajalle.\nNuorisovaltuusto merkitsi käydyn keskustelun tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Osmo Pieski",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Minna Lampinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Viivi Leinonen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Tiia Heikkinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Ida Kemi",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "hyvinvointialuejohtaja",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6641",
+  "fetched_at": "2026-12-06T06:13:53+00:00",
+  "content_hash": "f8b59c4d406cb01d",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:13:53+00:00"
+ }
 }

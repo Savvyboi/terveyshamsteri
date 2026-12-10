@@ -1,109 +1,210 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-06-16",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
-  "date": "2025-06-16",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6645",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1038303",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-06-16",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
+ "date": "2025-06-16",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6645",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1038303",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036769",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036769",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036769",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036769",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "36",
-      "title": "Tarkastuslautakunnan talousarvio 2026",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036771",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036771",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1036771"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "37",
-      "title": "Päijät-Hämeen hyvinvointialueen tilivuosien 2026 - 2028 tilintarkastuspalvelut",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036773",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036773",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "38",
-      "title": "Tarkastuslautakunnan jäsenten koulutus",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036775",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036775",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "39",
-      "title": "Tarkastuslautakunnan muut asiat 16.6.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036777",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036777",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Minerva Kastehelmi ja\nPertti Arvaja.\nTodettiin, että tarkastuslautakunnan sihteerinä toimii KPMG Oy\nAb:n Kirsi Sova."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6645",
-    "fetched_at": "2026-12-04T22:14:32+00:00",
-    "content_hash": "d86278bc26e553c1",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:14:32+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "36",
+   "title": "Tarkastuslautakunnan talousarvio 2026",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036771",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036771",
+   "diary_number": "HA/2252/02.02.00.01/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/2252/02.02.00.01/2025\nPerusteluosa Hyvinvointialuelain 125 §:n mukaan tarkastuslautakunnan tehtävänä\non valmistella aluehallitukselle esitys arvioinnin ja tarkastuksen\ntalousarvioksi.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta esittää aluehallitukselle ja edelleen\naluevaltuustolle tarkastuslautakunnan talousarvioesityksen vuodelle\n2026 ja taloussuunnitelmaesityksen vuosille 2027-2028 liitteen 1\nmukaisesti.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1036771"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "37",
+   "title": "Päijät-Hämeen hyvinvointialueen tilivuosien 2026 - 2028 tilintarkastuspalvelut",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036773",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036773",
+   "diary_number": "HA/2253/02.08.00.00.02/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: hankinta-asiantuntija Amanda Pollari; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "tilintarkastuspalvelut\nHA/2253/02.08.00.00.02/2025\nPerusteluosa Päijät-Hämeen hyvinvointialueen tilivuosien 2026-2028 (+optiovuosi\n2029) tilintarkastuspalveluiden kilpailutuksen käynnistäminen.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta hyväksyy tilintarkastuspalveluiden kilpailutuksen\nkäynnistämisen tarkastuslautakunnalle esitetyn materiaalin ja siihen\nmahdollisesti tehtyjen täsmennysten jälkeen ja tarkastaa pöytäkirjan\ntämän kohdan heti kokouksessa.\nPäätös Pöytäkirjaan merkitään, että Kirsi Sova poistui kokouksesta asian\nkäsittelyn ajaksi klo 9.13–9.45.\nPöytäkirjaan merkitään, että tämän pykälän pöytäkirjanpitäjänä toimi\nSaija Granlund.\nHankintapäällikkö Jarkko Kaskela esitteli asiaa kokouksessa.\nPäätösehdotus hyväksyttiin yksimielisesti.\nPöytäkirja tarkastettiin tämän pykälän osalta tässä kokouksessa.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nToimenpiteet Ote: hankinta-asiantuntija Amanda Pollari\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "38",
+   "title": "Tarkastuslautakunnan jäsenten koulutus",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036775",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036775",
+   "diary_number": "HA/57/00.01.02.03/2022",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiökoski; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/57/00.01.02.03/2022\nPerusteluosa Tarkastuslautakunta käy keskustelun sen jäsenten koulutustarpeista\ntehtävän hoitoon liittyen.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiökoski\nPäätösehdotus Merkitään tiedoksi.\nPäätös Tarkastuslautakunta keskusteli koulutusmahdollisuuksista.\nKeskustelu merkittiin tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiökoski\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "39",
+   "title": "Tarkastuslautakunnan muut asiat 16.6.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036777",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1036777",
+   "diary_number": "HA/219/00.02.11/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/219/00.02.11/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Liitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Tarkastuslautakunta päätti kokoontua seuraavan kerran 25.8.2025.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Marketta Kitkiöjoki",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pasi Karjalainen",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pertti Arvaja",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Saija Granlund",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Minerva Kastehelmi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Tuisku Laukka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Ari Anttila",
+   "role": "varajäsen Rehula",
+   "group": "member"
+  },
+  {
+   "name": "Tuomas Sorsa",
+   "role": "saapui klo 9.06",
+   "group": "member"
+  },
+  {
+   "name": "Fuat Wafin",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Juha Rehula",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Jarkko Kaskela",
+   "role": "hankintapäällikkö, § 37",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6645",
+  "fetched_at": "2026-12-06T06:16:54+00:00",
+  "content_hash": "d518224ff32ae949",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:16:54+00:00"
+ }
 }

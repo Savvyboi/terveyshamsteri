@@ -1,161 +1,325 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-11-13",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen hyvinvoinnin ja terveyden edistämisen lautakunta",
-  "date": "2025-11-13",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6819",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074459",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-11-13",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen hyvinvoinnin ja terveyden edistämisen lautakunta",
+ "date": "2025-11-13",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6819",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074459",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_HyTe-ltk_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074378",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074378",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_HyTe-ltk_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074378",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074378",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "38",
-      "title": "Alueellinen hyvinvointisuunnitelma 2025-2029",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074380",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074380",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074380"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "39",
-      "title": "Alueellinen päivitetty neuvolasuunnitelma",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074382",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074382",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074382"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "40",
-      "title": "Alueellisen opiskeluhuoltosuunnitelman tilannekatsaus 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074384",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074384",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074384"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "41",
-      "title": "Päijät-Hämeen järjestöneuvottelukunnan toimintasäännön päivittäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074386",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074386",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074386"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "42",
-      "title": "Kokousaikataulu vuodelle 2026",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074388",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074388",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074388"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "43",
-      "title": "Muut asiat 13.11.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074390",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074390",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen avaus ja läsnäolijoiden toteaminen\nHallintosäännön 142 §:n mukaisesti puheenjohtaja avasi\nkokouksen.\nKokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nEsityslistan hyväksyminen\nEsityslistaksi hyväksyttiin lautakunnan jäsenille 6.11.2025\nlähetetty esityslista.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Marjo Loponen ja Marju\nMarkkanen."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6819",
-    "fetched_at": "2026-12-04T21:47:57+00:00",
-    "content_hash": "ef6f0d00c00b0dbf",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:47:57+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "38",
+   "title": "Alueellinen hyvinvointisuunnitelma 2025-2029",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074380",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074380",
+   "diary_number": "HA/498/00.01.03.03/2025",
+   "preparer": "Hyvinvointikoordinaattori Kirsi Mäkilä; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Johtaja Raisa Valve",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/498/00.01.03.03/2025\nPerusteluosa Hyvinvointisuunnitelma on osa hyvinvointialueen strategista\njohtamista ja lakisääteistä hyvinvoinnin ja terveyden edistämistyötä.\nSuunnitelma laaditaan valtuustokausittain ja se toimii työvälineenä\ntoimialojen, kuntien, järjestöjen ja asukkaiden yhteisessä\nhyvinvointityössä. Suunnitelma pohjautuu laajaan\nhyvinvointikertomukseen 2021–2025, joka sisältää ajankohtaisen\ntilannekuvan väestön hyvinvoinnista ja terveydestä.\nHyvinvointisuunnitelmassa on kuvattu alueellisen hyte-työn\ntoimintaympäristöä ja rakenteita. Suunnitelman tavoitteet\nmuodostuvat sekä hyvinvoinnin ja terveyden edistämisen kärkien alle\nvalituista, asukkaiden hyvinvoinnin tilaan panostavista, että\ntyöskentelyyn liittyvistä tavoitteista. Tavoitteiden toteutumista\nseurataan valtakunnallisista lähteistä kootuilla tavoitekohtaisilla\nseurantaindikaattoreilla sekä itsearviointina.\nHyvinvointisuunnitelmaa toteutetaan neljän toteutussuunnitelman\navulla. Toteutussuunnitelmia ovat\n alueellinen lasten ja nuorten hyvinvointisuunnitelma 2026–\n2029\n alueellinen suunnitelma ikääntyneen väestön tukemiseksi\n2026–2029\n\n alueellinen ehkäisevän työn toteutussuunnitelma 2025–2029\n Päijät-Hämeen ravitsemusterveyden edistämisen suunnitelma\n2025–2029\nLisäksi suunnitelma sisältää viisi erillisteemaa: liikkuminen, kulttuuri\ntyöllisyys, kotoutuminen ja kestävä kehitys hyvinvoinnin edistäjänä.\nTeemat linkittyvät alueella jo olemassa oleviin suunnitelmiin tai\nohjelmiin.\nHyvinvointisuunnitelma toimii alueellisen hyvinvoinnin ja terveyden\nedistämistyön ohjaavana asiakirjana ja sen toteutumista\nraportoidaan aluevaltuustolle vuosittain suppeana\nhyvinvointiraporttina ja valtuustokauden päättyessä laajana\nhyvinvointikertomuksena.\nHyvinvointisuunnitelmasta on tehty päätösten vaikutusten\nennakkoarviointi, jossa on painotettu suunnitelman hyötyä asukkaille\nsekä sitä, miten suunnitelma palvelee organisaation strategian\ntoteuttamista.\nHyvinvointikoordinaattori Kirsi Mäkilä esittelee alueellisen\nhyvinvointisuunnitelman 2025–2029.\nLiitteenä Liite 1, Alueellinen hyvinvointisuunnitelma 2025–2029\nEsittelijä Johtaja Raisa Valve\nPäätösehdotus Hyvinvoinnin ja terveyden edistämisen lautakunta esittää alueellisen\nhyvinvointisuunnitelman 2025–2029 ja siihen liittyvien\ntoteutussuunnitelmien lähettämistä edelleen aluehallitukselle ja\naluevaltuustolle hyväksyttäväksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 29 § kohta 1\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointikoordinaattori Kirsi Mäkilä\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074380"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "39",
+   "title": "Alueellinen päivitetty neuvolasuunnitelma",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074382",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074382",
+   "diary_number": "HA/3636/00.01.02.03/2023",
+   "preparer": "Toimialajohtaja Mika Forsberg; Toimenpiteet Ote: tulosaluejohtaja Eija Kallio ja tulosyksikköpäällikkö Niina; Viholainen; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3636/00.01.02.03/2023\nPerusteluosa Alueellista neuvolasuunnitelmaa on valmisteltu monialaisessa\ntyöryhmässä.\nAluevaltuusto on hyväksynyt alueellisen neuvolasuunnitelman\n18.12.2023, § 63. Hyvinvoinnin ja terveyden edistämisen lautakunta\non käsitellyt neuvolasuunnitelman tilannekatsausta 15.8.2024, § 22.\nNeuvolatoimintaa ohjaa valtioneuvoston asetus (338/2011)\nneuvolatoiminnasta, koulu- ja opiskeluterveydenhuollosta sekä\nlasten ja nuorten ehkäisevästä suun terveydenhuollosta. Neuvolatyö\non keskeinen osa perusterveydenhuollon ehkäisevää ja terveyttä\nedistävää toimintaa. Tavoitteena on tunnistaa mahdollisimman\nvarhain tuen tarpeet ja kohdentaa tukea sitä tarvitseville ja ehkäistä\nsyrjäytymistä.\nTerveydenhuoltolain 15 § mukaan hyvinvointialueen tulee laatia\nalueellinen neuvolasuunnitelma valtuustokausittain hyvinvointialueen\nvastuulla olevien neuvolapalvelujen toteuttamiseksi. Alueellinen\nneuvolasuunnitelma on hyvinvointialueen neuvolapalvelujen\ntoimintaa kuvaava ja ohjaava asiakirja, joka hyväksytään\nhyvinvointialueen aluevaltuustossa valtuustokausittain ja tarkistetaan\ntarvittaessa. Lasten ja nuorten ehkäisevän suun terveydenhuollon\nkokonaisuus sisältyy alueelliseen neuvolasuunnitelmaan.\nNeuvolasuunnitelma linkittyy tiiviisti vuosille 2026–2029 laadittuun\nalueelliseen lasten ja nuorten hyvinvointisuunnitelmaan.\nVoimassa olevan alueellisen neuvolasuunnitelman tavoitteena oli\nneuvolatyön arviointi ja uudelleen organisointi. Arvioinnissa on\ntarkasteltu nykytilannetta, neuvolapalveluiden kokonaistarvetta\nkäytettävissä olevia ja tulevaisuudessa tarvittavia resursseja\nresurssien kohdentamisesta, erityisen tuen järjestämisestä ja\nhenkilöstön osaamisen varmistamisesta. Lisäksi on tarkasteltu\norganisoinnin eri vaihtoehtoja. Neuvolapalvelujen henkilöstö on\nosallistunut tähän kehittämistyöhön.\nNeuvolatoiminnan tasalaatuisuuden ja palvelujen yhdenvertaisen\nsaatavuuden ja suunnitelmallisen kehittämisen ja valvonnan\nvarmistamiseksi on tärkeää, että neuvolapalvelujen suunnittelu\narviointi ja seuranta on johdonmukaista, suunnitelmallista ja\npohjautuu alueelliseen väestön tarpeisiin ja riittävään ajantasaiseen\ntietopohjaan.\nNeuvolatoiminnan 1.1.2026 voimaantulevan organisointimallin avulla\nvarmistetaan henkilöstön osaamista ja tasalaatuisten palvelujen\ntuottamista alueella. Tavoitteena on myös työn kuormituksen\nvähentäminen, sekä resurssien oikea ja vaikuttava kohdentaminen.\nNeuvolasuunnitelman toteutumista seurataan mm. erilaisten\nmittarien avulla, kuten asiakas-, käynti- ja kotikäyntimäärät\nterveystarkastusten toteutuminen, monialaisen asiantuntijaryhmän\ntapaaminen / alueellinen neuvolasuunnitelman työryhmä, erityisen\ntuen tarpeen käynnit ja tarkastuksista poisjäävien osuus.\nNeuvolatoiminnan laatuun ja vaikuttavuuteen liittyviä säännöllisesti\nseurattavia mittareita kehitetään edelleen. Hyvinvointikertomukseen\nliittyvien hyvinvointi-indikaattoreiden tulosten perusteella kehitetään\nmyös toimintaa ja paneudutaan ongelmakohtiin yhteistyötahojen\nkanssa.\nSuunnitelman toimenpiteiden toteutumisesta raportoidaan kerran\nvuodessa tilinpäätöksen yhteydessä aluehallituksen ja\naluevaltuuston lisäksi hyvinvoinnin ja terveyden edistämisen\nlautakunnalle. Suunnitelma tarkistetaan tarvittaessa.\nNeuvolasuunnitelman seurannassa ja raportoinnissa hyödynnetään\nsuunnitelmassa olevaa vaikutus – tavoite - toimenpidetaulukkoa.\nLasten ja nuorten hyvinvoinnin tulosyksikköpäällikkö Niina Viholainen\nesittelee kokouksessa ehdotusta alueelliseksi neuvolasuunnitelmaksi\n2026–2029.\nLiitteenä Liite 1, Alueellinen neuvolasuunnitelma 2026–2029, luonnos\nLiite 2, Lautakunnan lausuntoluonnos alueellisesta\nneuvolasuunnitelmasta 13.11.2025\nEsittelijä Toimialajohtaja Mika Forsberg\nPäätösehdotus Hyvinvoinnin ja terveyden edistämisen lautakunta antaa lausunnon\nalueellisesta neuvolasuunnitelmasta ja lähettää suunnitelman\naluehallitukselle ja edelleen aluevaltuustolle hyväksyttäväksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 29 § kohta 1\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Mika Forsberg\nToimenpiteet Ote: tulosaluejohtaja Eija Kallio ja tulosyksikköpäällikkö Niina\nViholainen\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074382"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "40",
+   "title": "Alueellisen opiskeluhuoltosuunnitelman tilannekatsaus 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074384",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074384",
+   "diary_number": "HA/3658/00.01.02.03/2023",
+   "preparer": "Toimialajohtaja Mika Forsberg, tulosaluejohtaja; Eija Kallio; Toimenpiteet Ote: tulosaluejohtaja Eija Kallio, tulosyksikköpäällikkö Sanna; Imeläinen; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3658/00.01.02.03/2023\nPerusteluosa Alueellinen opiskeluhuoltosuunnitelma on hyväksytty\naluevaltuustossa 18.12.2023, § 64. Suunnitelman tilannekatsausta\non käsitelty hyvinvoinnin ja terveyden edistämisen lautakunnassa\n15.8.2024, § 23.\nTerveydenhuoltolain 15 a §:n mukaisesti hyvinvointialueella tulee olla\nalueellinen opiskeluhuoltosuunnitelma. Oppilas- ja opiskeluhuoltolain\n13 a §:n mukaan hyvinvointialueella tulee olla valtuustokausittainen\nalueellinen opiskeluhuoltosuunnitelma hyvinvointialueen vastuulla\nolevien opiskeluhuoltopalvelujen järjestämiseksi. Suunnitelma\nhyväksytään hyvinvointialueen aluevaltuustossa ja se on\ntarkistettava tarvittaessa.\nAlueellinen opiskeluhuoltosuunnitelma perustuu hyvinvointialueen\nalueella sijaitsevien koulutuksen järjestäjien\nopiskeluhuoltosuunnitelmiin ja sen tulee sisältää\nopiskeluhuoltopalvelujen alueellisen toteuttamisen tavoitteet ja\nkeskeiset periaatteet, suunnitelma hyvinvointialueen ja koulutuksen\njärjestäjien välisestä yhteistyöstä opiskeluhuollon kokonaisuuden\ntoteuttamiseksi, hyvinvointialueen alueella sijaitsevien koulutuksen\njärjestäjien opiskeluhuoltosuunnitelmista ilmenneet arviot\nopiskeluhuoltopalvelujen kokonaistarpeesta ja muut mahdollisesti\ntarvittavat toimenpiteet, suunnitelma opiskeluhuoltopalvelujen\nvoimavarojen kohdentamisesta, sekä toimenpiteet alueellisen\nopiskeluhuoltosuunnitelman toteuttamiseksi ja seuraamiseksi.\nAlueellisessa opiskeluhuoltosuunnitelmassa on huomioitava\nopiskelijoiden kielellisten oikeuksien toteutuminen\nopiskeluhuoltopalveluissa.\nOpiskeluhuoltosuunnitelma linkittyy lastensuojelulain 12 §:ssä\ntarkoitettuun alueelliseen lasten ja nuorten hyvinvointisuunnitelmaan.\nOpiskeluhuoltopalvelujen kehittämisen painopisteinä vuosina 2025–\n2026 on mm. ammatillisten ja moniammatillisten tiimien toiminta\nsekä opiskeluhuoltopalvelut osana oppilaitosyhteisöä.\nKouluterveyskyselyn 2025 tulokset ovat keskeinen tietopohja, kun\nopiskeluhuoltosuunnitelmaa päivitetään. Samoin huomioidaan Hyte-\nkärkien tavoitteet ja painopisteet, sekä laajan\nhyvinvointisuunnitelman, että alueellisen lasten ja nuorten\nhyvinvointisuunnitelman tavoitteet ja toimenpiteet.\nAlueellinen opiskeluhuoltosuunnitelma päivitetään kevään 2026\naikana siten, että se on aluevaltuuston hyväksyttävänä kesäkuussa\n2026.\nOpiskeluhuoltopalvelujen tulosyksikköpäällikkö Sanna Imeläinen\nesittelee alueellisen opiskeluhuoltosuunnitelman tilannekatsausta.\nLiitteenä Liite 1, Alueellisen opiskeluhuoltosuunnitelman tilannekatsaus\nEsittelijä Toimialajohtaja Mika Forsberg\nPäätösehdotus Hyvinvoinnin ja terveyden edistämisen lautakunta merkitsee\nalueellisen opiskeluhuoltosuunnitelman tilannekatsauksen tiedoksi ja\nantaa evästystä suunnitelman päivittämiseen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 29 § kohta 1\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Mika Forsberg, tulosaluejohtaja\nEija Kallio\nToimenpiteet Ote: tulosaluejohtaja Eija Kallio, tulosyksikköpäällikkö Sanna\nImeläinen\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074384"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "41",
+   "title": "Päijät-Hämeen järjestöneuvottelukunnan toimintasäännön päivittäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074386",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074386",
+   "diary_number": "HA/282/00.02.06.00/2022",
+   "preparer": "Järjestökoordinaattori Helena Haaja; Toimenpiteet Ote: järjestökoordinaattori Helena Haaja ja hallintosihteeri Eevaliisa; Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Johtaja Raisa Valve",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/282/00.02.06.00/2022\nPerusteluosa Päijät-Hämeen aluehallitus on 22.8.2022, 123 § päättänyt\njärjestöneuvottelukunnan asettamisen perusteet.\nJärjestöneuvottelukunnan toimikausi on puolet\naluevaltuustokaudesta, järjestöneuvottelukunta valitsee\nkeskuudestaan puheenjohtajan ja sihteerin sekä kokoonpanon.\nPäijät-Hämeen järjestöneuvottelukunta on käsitellyt kokouksessaan\n14.10.2025 toimintasäännön päivittämistä. Toimintasääntöä\ntoivotaan päivitettävän toimielimen sujuvien käytäntöjen lisäämiseksi.\nPäijät-Hämeen hyvinvointialueen muiden toimielinten toimikausi on\nvaltuustokausi. Järjestöneuvottelukunta esittää toimintasääntöä\npäivitettävän muutamien kirjoitusteknisten muokkausten lisäksi\nseuraavasti.\n Järjestöneuvottelukunnan toimikausi päivitetään kahdesta\nvuodesta valtuustokaudeksi\n Järjestöneuvottelukunnan puheenjohtajan ja\nvarapuheenjohtajan lisäksi järjestöneuvottelukunta valitsee\nkeskuudestaan 2. varapuheenjohtajan\n Järjestöneuvottelukunnan kokoonpanoa järjestöjen\nverkostojen osalta päivitetään ajantasaiseksi\nJärjestöneuvottelukunta esittää hyvinvoinnin ja terveyden\nedistämisen lautakunnalle toimintaäännön päivittämisen esittämistä\naluehallitukselle.\nLiitteenä Liite 1, Päijät-Hämeen järjestöneuvottelukunnan toimintasääntö\nsyksy 2025\nEsittelijä Johtaja Raisa Valve\nPäätösehdotus Hyvinvoinnin ja terveyden edistämisen lautakunta esittää\ntoimintasäännön päivittämistä aluehallitukselle.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 29 § kohta 3\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Järjestökoordinaattori Helena Haaja\nToimenpiteet Ote: järjestökoordinaattori Helena Haaja ja hallintosihteeri Eevaliisa\nOrelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074386"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "42",
+   "title": "Kokousaikataulu vuodelle 2026",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074388",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074388",
+   "diary_number": "HA/4088/00.02.13.00/2025",
+   "preparer": "Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Johtaja Raisa Valve",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4088/00.02.13.00/2025\nPerusteluosa Päijät-Hämeen hyvinvointialueen hyvinvoinnin ja terveyden\nedistämisen ja yhdyspintatyön toimielimille on laadittu liitteenä oleva\nvuosikello vuodelle 2026.\nLakisääteinen hyvinvoinnin ja terveyden edistämisen vuosineuvottelu\njärjestetään syyskuun alussa.\nLiitteenä Liite 1, Hyte-lautakunnan kokousaikataulu 2026\nEsittelijä Johtaja Raisa Valve\nPäätösehdotus Hyvinvoinnin ja terveyden edistämisen lautakunta keskustelee\nvuoden 2026 kokousaikataulusta ja merkitsee aikataulun tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 29 § kohta 1\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Yhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1074388"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "43",
+   "title": "Muut asiat 13.11.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074390",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1074390",
+   "diary_number": "HA/6/00.02.13.00/2025",
+   "preparer": "Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote:; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/6/00.02.13.00/2025\nPerusteluosa Yhdyspintaseminaarin 2.12.2025 ohjelmaa ja miniseminaarien\nohjelmia on päivitetty.\nTilaisuuteen on ilmoittautunut 6.11.2025 mennessä 345 osallistujaa.\nYhdyspintaseminaariin osallistuville järjestetään etkotilaisuus\nkulttuurihyvinvointiteemalla ma 1.12. klo 18 alkaen Kino Iiriksessä\n(Saimaankatu 12, Lahti).\n\nEtkotilaisuuteen ei tarvitse ilmoittautua ennakkoon, paikkoja on 90\nensimmäiselle osallistujalle!\n\nSeminaarin ilmoittautuminen sulkeutuu 21.11.2025. Ilmoittautua voi\nseminaarisivuston kautta Yhdyspintaseminaari 2.12.2025 |\nKuntaliitto.fi.\nLiitteenä\nEsittelijä Toimialajohtaja Mika Forsberg\nPäätösehdotus Hyvinvoinnin ja terveyden edistämisen lautakunta merkitsee asiat\ntiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Yhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote:\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Janne Virrankorpi",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Milla Bruneau",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Kimmo Huvinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Juha Hämäläinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Satu Jaatinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Venla Kalmi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Teemu Laine",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Rami Lehto",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Marjo Loponen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Marju Markkanen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Anna-Maria Mitchell",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Timo Erkkilä",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Veli Penttilä",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Hanna Nohynek",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Raisa Valve",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Mika Forsberg",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kirsi Mäkilä",
+   "role": "38 §",
+   "group": "other"
+  },
+  {
+   "name": "Niina Viholainen",
+   "role": "39 §",
+   "group": "other"
+  },
+  {
+   "name": "Sanna Imeläinen",
+   "role": "40 §",
+   "group": "other"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "hyvinvointialuejohtaja",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6819",
+  "fetched_at": "2026-12-06T05:50:23+00:00",
+  "content_hash": "d474e91f9757129f",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:50:23+00:00"
+ }
 }

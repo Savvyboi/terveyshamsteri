@@ -1,120 +1,226 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-09-17",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
-  "date": "2025-09-17",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6729",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062442",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-09-17",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
+ "date": "2025-09-17",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6729",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062442",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059922",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059922",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059922",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059922",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "47",
-      "title": "Hyvinvointialueen talouskatsaus",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059924",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059924",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "48",
-      "title": "Valtionavustusten käyttö hyvinvointialueella",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059926",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059926",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "49",
-      "title": "Päijät-Hämeen hyvinvointialueen tilintarkastuspalveluiden hankinta tilivuosille 2026–2028, optiona tilivuosi 2029",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059928",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059928",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "50",
-      "title": "Luottamushenkilöiden ja johtavien viranhaltijoiden sidonnaisuudet 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059930",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059930",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "51",
-      "title": "Tarkastuslautakunnan muut asiat 17.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059932",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059932",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Tuisku Laukka ja Pasi Karjalainen.\nTodettiin, että tarkastuslautakunnan sihteerinä toimii KPMG Oy\nAb:n Kirsi Sova § 47, § 48, § 50 ja § 51.\nTodettiin, että Fuat Wafin toimii tarkastuslautakunnan sihteerinä §:ssä 49."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6729",
-    "fetched_at": "2026-12-04T22:01:57+00:00",
-    "content_hash": "cfc632140a7fdb07",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:01:57+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "47",
+   "title": "Hyvinvointialueen talouskatsaus",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059924",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059924",
+   "diary_number": "HA/85/00.03.00.00.02/2022",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/85/00.03.00.00.02/2022\nPerusteluosa Tarkastuslautakunnan kokoukseen on kutsuttu talouspäällikkö Paula\nRyynänen kertomaan hyvinvointialueen taloudesta.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "48",
+   "title": "Valtionavustusten käyttö hyvinvointialueella",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059926",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059926",
+   "diary_number": "HA/85/00.03.00.00.02/2022",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/85/00.03.00.00.02/2022\nPerusteluosa Tarkastuslautakunnan kokoukseen on kutsuttu TKI-johtaja Kirsi\nKuusinen-James ja kehittämispäällikkö Anu Lindfors kertomaan\nPäijät-Hämeen hyvinvointialueen valtionavustusten käytöstä.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "49",
+   "title": "Päijät-Hämeen hyvinvointialueen tilintarkastuspalveluiden hankinta tilivuosille 2026–2028, optiona tilivuosi 2029",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059928",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059928",
+   "diary_number": "HA/2253/02.08.00.00.02/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: talousjohtaja Antti Niemi, hankintapäällikkö Jarkko Kaskela; hankinta-asiantuntija Amanda Pollari, tarjouskilpailuun osallistuneet; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "optiona tilivuosi 2029\nHA/2253/02.08.00.00.02/2025\nPerusteluosa Hyvinvointialuelain § 126 mukaan aluevaltuusto valitsee hallinnon ja\ntalouden tarkastamista varten tilintarkastusyhteisön, jonka on\nmäärättävä vastuunalaiseksi tilintarkastajaksi JHT-tilintarkastaja.\nTilintarkastajaan sovelletaan hänen hoitaessaan tämän lain mukaisia\ntehtäviä rikosoikeudellista virkavastuuta koskevia säännöksiä.\nTilintarkastajan vahingonkorvausvelvollisuudesta säädetään\njulkihallinnon ja -talouden tilintarkastuksesta annetussa laissa\n(1142/2015).\nTilintarkastusyhteisö voidaan valita kerrallaan enintään kuuden\ntilikauden hallinnon ja talouden tarkastamista varten.\nTilintarkastusyhteisöllä ja sen määräämällä vastuunalaisella\ntilintarkastajalla on oltava edellytykset riippumattoman ja riittävän\nlaajan tilintarkastuksen toimittamiseen. Jos edellytykset\nriippumattomaan tarkastukseen puuttuvat, tilintarkastajan on\nkieltäydyttävä vastaanottamasta tehtävää tai luovuttava siitä.\nTarkastuslautakunnan tehtäviin kuuluu tilintarkastusyhteisön\nvalinnan valmistelu.\nTarkastuslautakunta on käynnistänyt tilintarkastusyhteisön\nkilpailutuksen tarkastuslautakunnan kaudelle 1.1.2026 - 31.12.2028\nsekä optiona vuodelle 1.1.2029 – 31.12.2029.\nTarjousten jätön määräaika on päättynyt 22.8.2025 klo 12.00.\nPäijät-Hämeen hyvinvointialue on pyytänyt tarjouksia\ntilintarkastuslain 1141/2015 mukaisesta tilintarkastuksesta siten kuin\nlaissa hyvinvointialueesta 611/2021 on säädetty sekä muista\ntarjouspyynnössä eritellyistä palveluista. Hankinnan kohde käsittää\nedellä mainitun palvelun tuottamisen tilikausien 2026 - 2028 ajalta\nsekä yhden vuoden option.\nTarjouskilpailuun jätti tarjouksen määräaikaan mennessä kaksi\ntarjoajaa: TALVEA Julkishallinnon Palvelut Oy ja KPMG Oy Ab.\nVoittavan tarjouksen valintaperusteena on halvin hinta.\nKokouksessa Päijät-Hämeen hyvinvointialueen hankinta-asiantuntija\nAmanda Pollari esittelee tilintarkastuspalveluiden kilpailutusta ja\ntarjousten vertailutaulukon.\nLiitteenä Liite 1, Tarjousten vertailu (salassa pidettävä, JulkL 621/1999 § 24)\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää kokouksessa kuullun selostuksen sekä\ntehdyn vertailun perusteella esittää aluevaltuustolle, että\nhyvinvointialueen tilintarkastuspalvelut hankitaan KPMG Oy Ab:ltä\ntilivuosina 2026 – 2028 sekä yhden optiovuoden 2029.\nPäätös Päätösehdotus hyväksyttiin.\nKirsi Sova poistui esteellisenä kokouksesta asian käsittelyn ajaksi.\nPöytäkirjanpitäjänä toimi asian käsittelyn ajan Fuat Wafin.\nPöytäkirja tarkastettiin kokouksessa tämän asiakohdan osalta.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: talousjohtaja Antti Niemi, hankintapäällikkö Jarkko Kaskela\nhankinta-asiantuntija Amanda Pollari, tarjouskilpailuun osallistuneet\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": true
+  },
+  {
+   "number": "50",
+   "title": "Luottamushenkilöiden ja johtavien viranhaltijoiden sidonnaisuudet 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059930",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059930",
+   "diary_number": "HA/3032/00.00.01.03.00/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3032/00.00.01.03.00/2025\nPerusteluosa Hyvinvointialueesta annetun lain 89 §:n 2 momentissa tarkoitetun\nhyvinvointialueen luottamushenkilön ja viranhaltijan on tehtävä\nsidonnaisuusilmoitus johtotehtävistään ja luottamustoimistaan\nelinkeinotoimintaa harjoittavissa yrityksissä ja muissa yhteisöissä\nmerkittävästä varallisuudestaan sekä muistakin sidonnaisuuksista\njoilla voi olla merkitystä luottamus- ja virkatehtävien hoitamisessa.\nSidonnaisuustiedot perustuvat luottamushenkilön tai viranhaltijan\nomaan ilmoitukseen. Ilmoitus on tehtävä kahden kuukauden\nkuluessa siitä, kun henkilö on tehtäväänsä valittu. Henkilön on myös\nviivytyksettä ilmoitettava sidonnaisuuksissa tapahtuneet muutokset.\nSidonnaisuusilmoitus tehdään tarkastuslautakunnalle, joka valvoo\nilmoitusvelvollisuuden noudattamista ja saattaa ilmoitukset\naluevaltuuston tiedoksi. Tarkastuslautakunta voi tarvittaessa\nkehottaa ilmoitusvelvollista tekemään uuden ilmoituksen tai\ntäydentämään jo tehtyä ilmoitusta.\nHyvinvointialueella tietojen kerääminen tapahtuu Silmu-ohjelman\nkautta. Hallintosäännön 80 §:n mukaan tarkastuslautakunta valvoo\nhyvinvointialuelain 89 §:ssä tarkoitetun sidonnaisuuksien\nilmoittamisvelvollisuuden noudattamista ja huolehtii\nsidonnaisuusrekisterin julkisten tietojen julkaisemisesta\nhyvinvointialueen verkkosivuilla. Tarkastuslautakunta on\nsidonnaisuusrekisterin rekisterinpitäjä.\nTarkastuslautakunnan on saatettava sidonnaisuusilmoitukset\naluevaltuustolle tiedoksi kerran vuodessa.\nSidonnaisuusilmoituksen ovat antaneet seuraavat henkilöt:\n- Bruneau Milla\n- Ekman Johanna\n- Elomaa Ville-Veikko\n- Halme Juha\n- Heinonen Veera\n- Hyytiä Kari\n- Järvinen Mika\n- Lempinen Kari\n- Nohynek Hanna\n- Penttilä Veli\n- Pikkarainen Harri\n- Rautiainen Ismo\n- Räsänen Antti\n- Savelainen Atte\n- Suhonen Kaarina\nLiitteenä\nEsittelijä Tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää merkitä saapuneet\nsidonnaisuusilmoitukset tiedoksi ja lähettää sidonnaisuusilmoitukset\naluevaltuustolle tiedoksi.\nPäätös Merkittiin pöytäkirjaan lisäyksenä, että myös Marketta Iso-Kuortti on\nantanut sidonnaisuusilmoituksen.\nPäätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "51",
+   "title": "Tarkastuslautakunnan muut asiat 17.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059932",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059932",
+   "diary_number": "HA/219/00.02.11/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/219/00.02.11/2025\nPerusteluosa Tarkastuslautakunnan muut asiat kokouksessa esitetyn mukaisesti.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Merkitään tiedoksi.\nPäätös Ei muita asioita.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Marketta Kitkiöjoki",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pasi Karjalainen",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pertti Arvaja",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Saija Granlund",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Minerva Kastehelmi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Tuisku Laukka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Juha Rehula",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Tuomas Sorsa",
+   "role": "poistui klo 9.38 § 47",
+   "group": "member"
+  },
+  {
+   "name": "Fuat Wafin",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Amanda Pollari",
+   "role": "hankinta-asiantuntija",
+   "group": "other"
+  },
+  {
+   "name": "Juha Rehula",
+   "role": "",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6729",
+  "fetched_at": "2026-12-06T06:04:18+00:00",
+  "content_hash": "c82bf7465c6477a0",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:04:18+00:00"
+ }
 }

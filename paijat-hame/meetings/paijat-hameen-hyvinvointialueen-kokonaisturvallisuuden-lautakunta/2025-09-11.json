@@ -1,130 +1,297 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-09-11",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen kokonaisturvallisuuden lautakunta",
-  "date": "2025-09-11",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6695",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059884",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-09-11",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen kokonaisturvallisuuden lautakunta",
+ "date": "2025-09-11",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6695",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059884",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_Pöytäkirja_Kokonaisturvallisuuden lautakunta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059611",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059611",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_Pöytäkirja_Kokonaisturvallisuuden lautakunta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059611",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059611",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "1",
-      "title": "Kokonaisturvallisuuden lautakunnan järjestäytyminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059613",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059613",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "2",
-      "title": "Kokonaisturvallisuuden lautakunnan tehtävät",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059615",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059615",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1059615"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "3",
-      "title": "Kokonaisturvallisuuden lautakunnan menettelytavat ja kokousaikataulu",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059617",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059617",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1059617"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "5",
-      "title": "Kokonaisturvallisuuden lautakunnan ajankohtaisasiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059621",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059621",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "6",
-      "title": "Kokonaisturvallisuuden lautakunnan muut asiat 11.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059623",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059623",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet\nJohanna Ekman ja Mika Järvinen"
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6695",
-    "fetched_at": "2026-12-04T22:02:37+00:00",
-    "content_hash": "60fedd5e6ea94485",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:02:37+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "1",
+   "title": "Kokonaisturvallisuuden lautakunnan järjestäytyminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059613",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059613",
+   "diary_number": "HA/3005/00.01.02.03/2025",
+   "preparer": "Toimialajohtaja Ismo Rautiainen; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhaku aluehallitus",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3005/00.01.02.03/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluevaltuusto päätti valita kokouksessaan 9.6.2025 28 §\nkokonaisturvallisuuden lautakuntaan toimikautensa ajaksi seuraavat\njäsenet ja varajäsenet, sekä valitsi yhden jäsenistä puheenjohtajaksi\nja yhden varapuheenjohtajaksi:\nVarsinainen jäsen Varajäsen\nJuha Halme Maksim Gladostsuk\nMika Järvinen Mika Erka\nJohanna Ekman Jarmo Ruut\nSeppo Lehtinen Auli Haarala\nRiitta Lonka Paula Ijäs\nJarkko Niemi Abdulkader Jafar\nLasse Pakkanen Mika Mäentalo\nOskari Päätalo Nina Päivärinta\nAntti Räsänen Markku Yli-Kaitala\nNiina Saarinen Eira Leino\nMaarit Tuomi Minna Nieminen\nNiina Varjo Miina Harmaala\nMira Vilkman Tiina Pankka\nPäijät-Hämeen hyvinvointialueen hallintosäännön 146 § mukaan\nesittelijästä määrätään toimielimen päätöksellä. Jos toimielimellä on\nuseampia esittelijöitä, toimielin päättää, miten esittelyvastuu jakautuu\nesittelijöiden kesken.\nEsittelijän ollessa poissa tai esteellinen hänen sijaisekseen määrätty\ntoimii esittelijänä.\nKokonaisturvallisuuden lautakunnassa on kaksi esittelijää:\nPelastusjohtaja ja Tukipalvelujen toimialajohtaja. Esittelijät\nhuolehtivat siitä, että asiat valmistellaan lautakunnan käsittelyyn ja\nsuunnittelevat yhdessä lautakunnan kanssa käsiteltävät asiat.\nEsittelijöiden työnjako on suunniteltu seuraavasti:\n- Pelastusjohtaja vastaa pelastustoimea koskevien asioiden\nvalmistelusta\n- Tukipalvelujen toimialajohtaja vastaa omavalvontaa, asiakas- ja\npotilasturvallisuutta, riskienhallintaa ja varautumista sekä tietoturvaa\nkoskevien asioiden valmistelusta\n Tämän estämättä esittelijät voivat jakaa lautakunnassa\nkäsiteltävien asioiden osalta esittelyvastuuta asiakohtaisen\ntarkoituksenmukaisuus harkinnan perusteella.\nLiitteenä\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Lautakunta päättää, että Kokonaisturvallisuuden lautakunnan\nesittelijöiden työnjako on seuraava:\n- Pelastusjohtaja vastaa pelastustoimea koskevien asioiden\nvalmistelusta\n- Tukipalvelujen toimialajohtaja vastaa omavalvontaa, asiakas- ja\npotilasturvallisuutta, riskienhallintaa ja varautumista sekä tietoturvaa\nkoskevien asioiden valmistelusta\n Tämän estämättä esittelijät voivat jakaa lautakunnassa\nkäsiteltävien asioiden osalta esittelyvastuuta asiakohtaisen\ntarkoituksenmukaisuus harkinnan perusteella.\nLautakunta päättää nimetä pöytäkirjanpitäjäksi hallintosihteeri Anu-\nRiikka Kiurun.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan korjattiin toimivallan peruste Hallintosääntö 11 § kohta\n1, joka oli esityslistassa virheellisesti Hallintosääntö 11 § kohta 2.\nToimivallan peruste Hallintosääntö 11 § kohta 1\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Ismo Rautiainen\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhaku aluehallitus"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "2",
+   "title": "Kokonaisturvallisuuden lautakunnan tehtävät",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059615",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059615",
+   "diary_number": "HA/3003/00.01.02.03/2025",
+   "preparer": "Toimialajohtaja Ismo Rautiainen; Toimenpiteet Ote: Hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3003/00.01.02.03/2025\nPerusteluosa Hallintosäännön 28 § mukaan kokonaisturvallisuuden\nlautakunta\n1. kehittää hyvinvointialueen kokonaisturvallisuutta;\n2. tekee esityksiä ja lausuu aluehallitukselle turvallisuuteen\nvarautumiseen, pelastuspalveluihin, riskien hallintaan ja\nomavalvontaan liittyen;\n3. valmistelee esityksen pelastustoimen palvelutasopäätöksestä\naluehallitukselle ja edelleen aluevaltuustolle;\n4. antaa aluehallitukselle lausunnon valmiussuunnitelmasta ja\nomavalvontaohjelmasta;\n5. toteuttaa pelastustoimen palvelutason arviointia ja valvontaa\nhyvinvointialueen omavalvontaohjelman ja sen liitteenä olevan\npelastuslaitoksen omavalvontasuunnitelman mukaisesti;\n6. seuraa ja raportoi aluehallitukselle pelastustoimen\npalvelutasopäätöksen kehittämissuunnitelman\ntoimeenpanosta;\n7. päättää pelastustoimialan erityislainsäädäntöön perustuvien\npelastuslaitoksen viranhaltijoiden ja pelastusviranomaisen\ntekemiä päätöksiä koskevista oikaisuvaatimuksista;\n8. päättää pelastusviranomaisen käytössä olevien\npakkokeinojen käyttämisestä, kuten uhkasakon asettaminen\nja tuomitseminen niiltä osin, kun yksihenkilöinen viranomainen\nkatsoo asian päätöksentekoon tarvittavan laajempaa\nharkintaa;\n9. päättää muista pelastustoimen viranomaistehtävistä;\n10.päättää pelastustoimintaan liittyvien avustusten\nmyöntämisestä yhteisöille talousarvioon varatun määrärahan\npuitteissa;\n11.edistää yhteistyötä lautakunnan tehtäväsisällöissä YTA-\nalueella.\nLiitteenä Liite 1 Hallintosääntö\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee tehtävät tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti\nToimivallan peruste Hallintosääntö 28 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Ismo Rautiainen\nToimenpiteet Ote: Hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1059615"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "3",
+   "title": "Kokonaisturvallisuuden lautakunnan menettelytavat ja kokousaikataulu",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059617",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059617",
+   "diary_number": "HA/3004/00.01.02.03/2025",
+   "preparer": "Toimialajohtaja Ismo Rautiainen; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3004/00.01.02.03/2025\nPerusteluosa Hallintosäännön 133 §:n mukaan toimielin päättää kokoustensa ajan\nja paikan. Kokous pidetään myös, milloin puheenjohtaja katsoo\nkokouksen tarpeelliseksi tai enemmistö toimielimen jäsenistä tekee\npuheenjohtajalle esityksen kokouksen pitämisestä ilmoittamansa\nasian käsittelyä varten. Tällöin puheenjohtaja määrää kokousajan.\nPuheenjohtaja voi perustellusta syystä peruuttaa kokouksen.\nHallintosäännön 134 § mukaan kokouskutsun antaa puheenjohtaja\ntai hänen estyneenä ollessaan varapuheenjohtaja. Kokouskutsussa\non ilmoitettava kokouksen aika ja paikka sekä käsiteltävät asiat.\nKokouskutsussa on mainittava, mitä toimielimen päätöksentekotapaa\nnoudatetaan kunkin asian kohdalla. Jos asia käsitellään sähköisessä\npäätöksentekomenettelyssä, tulee kutsussa ilmaista, mihin\nmennessä asia on käsiteltävä sähköisesti. Esityslista, joka sisältää\nselostuksen käsiteltävistä asioista ja ehdotukset toimielimen\npäätöksiksi, lähetetään kokouskutsun yhteydessä, jolleivat erityiset\nsyyt ole esteenä. Jos esityslistalla, liitteissä tai oheismateriaalissa on\nsalassa pidettäviä tietoja, asiakirjaan tehdään merkintä\nsalassapidosta. Kokouskutsu lähetetään jäsenille ja muille, joilla on\nläsnäolo-oikeus tai -velvollisuus, toimielimen päättämällä tavalla.\nHallintosäännön 135 § ja 136 § mukaisesti kokouskutsu, esityslista\nliitteet ja oheismateriaali voidaan lähettää sähköisesti ja esityslista\njulkaistaan hyvinvointialueen verkkosivuilla. Ennen julkaisemista\nesityslistalta poistetaan salassa pidettävät tiedot sekä henkilötiedot\njoihin ei liity tiedottamisintressiä. Verkossa julkaistavalta esityslistalta\nvoidaan poistaa yksittäisiä kokousasioita, joihin ei liity erityistä\ntiedottamisintressiä tai mikäli erityisestä syystä asian valmistelua ei\njulkisteta ennen päätöksentekoa. Esityslistan liitteitä julkaistaan\nverkossa harkinnan mukaan ottaen huomioon hyvinvointialueen\nasukkaiden tiedonsaanti-intressit.\nHallintosäännön 138 § mukaan toimielimen jäsenen on kutsuttava\nvarajäsen sijaansa, mikäli hän ei pääse kokoukseen. Kun jäsen on\nesteellinen jossakin kokousasiassa tai esteen vuoksi ei voi osallistua\njonkin asian käsittelyyn, hän voi kutsua varajäsenen yksittäisen asian\nkäsittelyyn. Myös puheenjohtaja, esittelijä tai toimielimen sihteeri\nvoivat toimittaa kutsun.\nHallintosäännön 131 § mukaan toimielin voi pitää kokouksen\nsähköisesti.\nHallintosäännön 139 § mukaan toimielimen jäsenten ja esittelijän\nlisäksi toimielimen kokouksessa on läsnäolo- ja puheoikeus\n- aluehallituksen puheenjohtajalla ja hyvinvointialuejohtajalla\nmuiden toimielinten kokouksessa, ei kuitenkaan\ntarkastuslautakunnan eikä aluevaltuuston tilapäisen\nvaliokunnan kokouksessa eikä vaalilaissa säädettyjen\nvaalitoimielinten kokouksissa.\nToimielin päättää muiden henkilöiden läsnäolo- ja puheoikeudesta.\nToimielin voi päättää asiantuntijan kuulemisesta yksittäisessä\nasiassa. Asiantuntija voi olla läsnä kokouksessa asiasta käytävän\nkeskustelun päättymiseen asti.\nHallintosäännön 147 § mukaan asiat päätetään toimielimen\nkokouksessa viranhaltijan esittelystä. Vaalilaissa säädetyissä\nvaalitoimielimissä asiat päätetään kuitenkin puheenjohtajan\nselostuksen pohjalta.\nEsittelijä vastaa esittelemiensä kokousasioiden asianmukaisesta\nvalmistelusta ja on velvollinen tekemään toimielimelle\npäätösehdotuksen. Esittelijän ehdotus on käsittelyn pohjana\n(pohjaehdotus).\nJos esittelijä on keskustelun aikana muuttanut esityslistalla olevaa\nehdotustaan, muutettu ehdotus on pohjaehdotus.\nJos esittelijä ehdottaa asian poistamista esityslistalta, asia\npoistetaan, jollei toi-mielin toisin päätä.\nToimielin voi erityisestä syystä päättää, että asia käsitellään\npuheenjohtajan selostuksen pohjalta ilman viranhaltijan esittelyä.\nToimielin voi tällöin päättää, että puheenjohtajan ehdotus on\nkäsittelyn pohjana eikä vaadi kannatusta.\nHallintosäännön 154 § mukaan pöytäkirjan pitämisestä ja sisällöstä\nvastaa toimielimen puheenjohtaja. Jos puheenjohtaja ja\npöytäkirjanpitäjä ovat eri mieltä kokouksen kulusta, pöytäkirja\nlaaditaan puheenjohtajan näkemyksen mukaan. Pöytäkirjan\nallekirjoittaa puheenjohtaja ja varmentaa pöytäkirjanpitäjä. Pöytäkirja\ntarkastetaan toimielimen päättämällä tavalla. Pöytäkirja voidaan\nallekirjoittaa ja tarkastaa sähköisesti. Sähköisessä\npäätöksentekomenettelyssä tehtyjä päätöksiä koskeva pöytäkirja tai\nsen osa voidaan tarkastaa erikseen ennen kokousta.\nLiitteenä Liite 1, Toimielimen vuosikello 2025\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Lautakunta päättää\n 1. todeta, että lautakunnan kokouksissa on läsnäolo- ja\npuheoikeus hallintosäännön 139 §:ssä määrätyillä henkilöillä\nja lautakunnan pöytäkirjanpitäjällä, ja asiantuntijoita kutsutaan\ntarpeen mukaan;\n 2. että lautakunnan jäsenen tulee, mikäli jäsen on estynyt\ntulemaan kokoukseen, ilmoittaa asiasta pöytäkirjanpitäjälle ja omalle\nhenkilökohtaiselle varajäsenelleen;\n 3. järjestää lautakunnan kokoukset tarvittaessa myös\nhybridikokouksina;\n 4. lähettää kokouskutsun ja esityslistan lautakunnan jäsenille ja\nläsnäolo-oikeutetuille sähköisesti viimeistään viisi (5) päivää\nennen kokousta;\n 5. valita kokouksissaan lautakunnan jäsenten\naakkosjärjestyksen mukaisesti kaksi pöytäkirjan tarkastajaa\njotka tarvittaessa toimivat ääntenlaskijoina;\n 6. tarkastaa pöytäkirjan sähköisesti viimeistään kokousta\nseuraavana torstaina, tai mikäli se on pyhäpäivä, seuraavana\narkipäivänä;\n 7. pitää pöytäkirjan yleisesti nähtävänä viimeisen\ntarkastuspäivän jälkeisenä päivänä tai mikäli se on pyhäpäivä\n seuraavana arkipäivänä yleisessä tietoverkossa, Päijät-Hämeen\nhyvinvointialueen verkkosivuilla;\n 8. julkaista esityslistat ja tarkastetut pöytäkirjat Päijät-Hämeen\nhyvinvointialueen verkkosivuilla; ja\n9. kokoontua vuoden 2025 aikana seuraavasti:\n- 11.9.2025 klo 17.00 Mannerheiminkatu 24, koulutusluokka\nolanterässä 2 krs\n- 25.9.2025 klo 15.00 Mannerheiminkatu 24, koulutusluokka\nolanterässä 2 krs\n- 4.12.2025 klo 14.00 Mannerheiminkatu 24, koulutusluokka\nolanterässä 2 krs\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nLautakunta toi esille tarpeen perehdytykselle, jonka virkahenkilöstö\nvalmistelee kokonaisturvallisuuteen liittyen lautakunnan jäsenille ja\nvarajäsenille.\nMahdollisesti Helsingin pelastuskoululle suuntautuvalle\nseminaarimatkalle, joka käsittelee kokonaisturvallisuutta, etsitään\nyhteistä ajankohtaa tammikuun ja maaliskuun välille.\nToukokuulle vain yksi pidennetty kokous, ei palvelutasoseminaaria.\nToimivallan peruste Hallintosääntö IV osa päätöksenteko ja hallintamenettely luku 16\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Ismo Rautiainen\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1059617"
+    }
+   ],
+   "votes": [],
+   "redacted": true
+  },
+  {
+   "number": "5",
+   "title": "Kokonaisturvallisuuden lautakunnan ajankohtaisasiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059621",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059621",
+   "diary_number": "HA/3007/00.02.03.00/2025",
+   "preparer": "Toimialajohtaja Ismo Rautiainen; Pelastusjohtaja Mira Leinonen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen, Pelastusjohtaja Mira Leinonen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3007/00.02.03.00/2025\nPerusteluosa Esittelijöiden ajankohtaiset asiat, jotka esitellään suullisesti.\nLiitteenä\nEsittelijä Toimialajohtaja Ismo Rautiainen, Pelastusjohtaja Mira Leinonen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee ajankohtaisasiat"
+    },
+    {
+     "heading": "tiedoksi",
+     "text": "Päätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Ismo Rautiainen\nPelastusjohtaja Mira Leinonen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "6",
+   "title": "Kokonaisturvallisuuden lautakunnan muut asiat 11.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059623",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1059623",
+   "diary_number": "HA/3008/00.02.03.00/2025",
+   "preparer": "Pelastusjohtaja Mira Leinonen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Mira Leinonen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3008/00.02.03.00/2025\nPerusteluosa Keskustelua Signal tai WhatsApp ryhmän tarpeellisuudesta ja\nperustamisesta Kokonaisturvallisuuden lautakunnan jäsenille.\nLiitteenä\nEsittelijä Mira Leinonen\nPäätösehdotus Perustetaan Signal- ryhmä Kokonaisturvallisuuden lautakunnan\njäsenille, varajäsenille ja viranhaltijoille\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Pelastusjohtaja Mira Leinonen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Juha Halme",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Mika Järvinen",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Johanna Ekman",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Seppo Lehtinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Paula Ijäs Varajäsen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Jarkko Niemi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Lasse Pakkanen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Oskari Päätalo",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Antti Räsänen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Niina Saarinen Teams",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Maarit Tuomi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Niina Varjo",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Mira Vilkman",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Riitta Lonka",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Minna Lampinen Aluehallituksen",
+   "role": "puheenjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Pöytäkirjanpitäjä Anu-Riikka Kiuru",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Juha Halme",
+   "role": "puheenjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Pöytäkirjanpitäjä Anu-Riikka Kiuru",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Johanna Ekman",
+   "role": "Mika Järvinen",
+   "group": "other"
+  },
+  {
+   "name": "Pöytäkirjanpitäjä Anu-Riikka Kiuru",
+   "role": "",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6695",
+  "fetched_at": "2026-12-06T06:04:58+00:00",
+  "content_hash": "67f4c9394fa5ea6f",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:04:58+00:00"
+ }
 }

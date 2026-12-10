@@ -1,172 +1,398 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-09-25",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen kokonaisturvallisuuden lautakunta",
-  "date": "2025-09-25",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6757",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063412",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-09-25",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen kokonaisturvallisuuden lautakunta",
+ "date": "2025-09-25",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6757",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063412",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_Pöytäkirja_Kokonaisturvallisuuden lautakunta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062762",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062762",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_Pöytäkirja_Kokonaisturvallisuuden lautakunta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062762",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062762",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "7",
-      "title": "Pelastustoimen palvelut",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062764",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062764",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "8",
-      "title": "Riskienhallinnan kokonaisprosessi ja merkittävimmät riskit",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062766",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062766",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062766"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "9",
-      "title": "Omavalvontaohjelman päivitys",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062768",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062768",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062768"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "10",
-      "title": "Omavalvonnan osavuosikatsaus 1–4/2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062770",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062770",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062770"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "11",
-      "title": "Asiakas- ja potilasturvallisuusstrategian 2022–2026 toimeenpanon tilannekatsaus ja vuoden 2024 itsearvioinnin tulokset",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062772",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062772",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062772"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "12",
-      "title": "Kokonaisturvallisuuden lautakunnan ajankohtaisasiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062774",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062774",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "13",
-      "title": "Kokonaisturvallisuuden lautakunnan muut asiat 25.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062776",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062776",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet\nJarkko Niemi ja Lasse Pakkanen\nEsityslistan hyväksyminen\nKokous hyväksyi esityslistan seuraavalla muutoksella:\nPykälä §13 päätettiin käsitellä ensimmäisenä ennen muita\npykäliä. Muut pykälät käsiteltiin alkuperäisessä järjestyksessä.\n§13 käsittelyn aikana paikalla ei ollut jäsen Maarit Tuomi."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6757",
-    "fetched_at": "2026-12-04T21:59:37+00:00",
-    "content_hash": "1ba2ef5a98b7fb50",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:59:37+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "7",
+   "title": "Pelastustoimen palvelut",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062764",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062764",
+   "diary_number": "HA/3435/00.01.02.03/2025",
+   "preparer": "Pelastusjohtaja Mira Leinonen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Pelastusjohtaja Mira Leinonen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3435/00.01.02.03/2025\nPerusteluosa Pelastustoimen palveluiden esittely\nLiitteenä\nEsittelijä Pelastusjohtaja Mira Leinonen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee esittelyn tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Pelastusjohtaja Mira Leinonen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "8",
+   "title": "Riskienhallinnan kokonaisprosessi ja merkittävimmät riskit",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062766",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062766",
+   "diary_number": "HA/3434/00.01.04.00/2025",
+   "preparer": "Tulosaluejohtaja, Riskienhallinta ja turvallisuus, Maija Lagerstam-; Kittelä; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3434/00.01.04.00/2025\nPerusteluosa Riski on epävarmuuden vaikutus toiminnan tavoitteisiin. Päijät-\nHämeen hyvinvointialueella riskienhallinnan tavoitteena on\nvarmistaa, että asetetaan oikeanlaisia strategisia tavoitteita ja\nvarmistetaan tavoitteiden saavuttaminen huomioiden\ntoimintaympäristössä tapahtuvat kehityssuunnat.\nRiskienhallinnan kokonaisprosessin kehittäminen kuuluu\nriskienhallinta ja turvallisuus tulosalueen vastuulle. Tavoitteena on\njatkuvalla parantamisen periaatteella vähitellen edistää Päijät-\nHämeen hyvinvointialueen riskienhallinnan kypsyyttä. Riskienhallinta\non jatkuvasti kehittyvä kokonaisuus Päijät-Hämeen\nhyvinvointialueella ja vaatii toimintaympäristön kehityssuunnat\nhuomioiden aktiivista työskentelyä.\nKokonaisturvallisuuden lautakunnalle raportoidaan merkittävimmät\nturvallisuuteen liittyvät strategiset riskit. Turvallisuuteen liittyvien\nriskien arviointi on tehty monialaisessa yhteistyössä toisen\nvarmennuslinjan (organisaation tietoturva- ja\nturvallisuusasiantuntijat) sekä hyvinvointialueen johtoryhmän\ntyöskentelynä.\nLiitteenä Liite 1, Hyvinvointialueen merkittävimmät turvallisuuteen liittyvät riskit\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee tiedoksi\nhyvinvointialueen merkittävimmät turvallisuuteen liittyvät riskit.\nLisäksi lautakunta keskustelee riskienhallinnan kokonaisuudesta ja\nantaa tarvittaessa suuntaviivoja riskienhallinnan kypsyyden\nkehittämiseksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Tulosaluejohtaja, Riskienhallinta ja turvallisuus, Maija Lagerstam-\nKittelä\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062766"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "9",
+   "title": "Omavalvontaohjelman päivitys",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062768",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062768",
+   "diary_number": "HA/3433/00.01.02.03/2025",
+   "preparer": "Omavalvontajohtaja Sofia Suvanto; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3433/00.01.02.03/2025\nPerusteluosa Hyvinvointialueen tehtävänä on järjestää alueensa asukkaille\nlaadukkaat, turvalliset ja vaikuttavat sosiaali- ja terveydenhuollon\nsekä pelastustoimen palvelut. Palveluiden asianmukaisen\ntoteutumisen varmistamiseksi hyvinvointialueen on sosiaali- ja\nterveydenhuollon valvonnasta annetun lain (741/2023, § 26) ja\npelastustoimen järjestämisestä annetun lain (613/2021, § 16)\nmukaan laadittava vastuulleen kuuluvista tehtävistä ja palveluista\nomavalvontaohjelma.\nPäijät-Hämeen hyvinvointialueen omavalvontaohjelma on hyväksytty\naluehallituksessa 3.6.2024. Voimassa olevalle\nomavalvontaohjelmalle on todettu päivitystarve.\nOmavalvontaohjelma on tarkoitus päivittää keväällä 2026\nhyvinvointialueen uuden strategian hyväksymisen jälkeen.\nPäijät-Hämeen hyvinvointialueen hallintosäännön mukaan\nkokonaisturvallisuuden lautakunta antaa aluehallitukselle lausunnon\nhyvinvointialueen omavalvontaohjelmasta ja aluehallitus hyväksyy\nomavalvontaohjelman. Omavalvontaohjelman päivitysprosessi\naloitetaan kokonaisturvallisuuden lautakunnan keskustelulla\nomavalvontaohjelmasta.\nLiitteenä Liite 1 Omavalvontaohjelma\nLiite 2 Omavalvontaohjelman pääkohdat\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee tiedoksi\nomavalvontaohjelman päivityksen tilanteen.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Omavalvontajohtaja Sofia Suvanto\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062768"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "10",
+   "title": "Omavalvonnan osavuosikatsaus 1–4/2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062770",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062770",
+   "diary_number": "HA/3438/00.01.02.03/2025",
+   "preparer": "Omavalvontajohtaja Sofia Suvanto; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3438/00.01.02.03/2025\nPerusteluosa Omavalvonnan osavuosikatsaus perustuu lakiin sosiaali- ja\nterveyspalveluiden valvonnasta (741/2023, 26 §) ja lakiin\npelastustoimen järjestämisestä (613/2021,16 §). Osavuosikatsaus\nkuvaa sosiaali-, terveys- ja pelastuspalveluiden saatavuutta\nturvallisuutta, laatua, vaikuttavuutta, yhdenvertaisuutta\nasiakaskokemusta, osallisuutta ja henkilöstöä sekä palvelustrategian\ntoteutumista.\nOmavalvonnan osavuosikatsauksen 1–4/2025 keskeisiä havaintoja\novat:\n Palveluihin pääsyn lakisääteiset määräajat toteutuvat pääosin\nhyvin. Terveyspalveluissa avosairaanhoidon ja suun\nterveydenhuollon määräajat toteutuvat hyvin\nerikoissairaanhoidossa määräajat ylittyvät muutamalla\nerikoisalalla. Myös erikoissairaanhoidon palvelujen saatavuus\non kuitenkin keskimäärin parantunut viime vuodesta.\nSosiaalipalveluihin pääsyn lakisääteiset määräajat toteutuvat\nvaltaosin, lukuun ottamatta lapsiperheiden palvelutarpeen\narviointeja, joista vain 76 % valmistuu määräajassa. Tulos on\nkuitenkin parantunut merkittävästi viime vuodesta.\nPelastustoimen toimintavalmiusaikatavoitteet on saavutettu.\n Sosiaalipalveluihin tehdään aktiivisesti ohjaus – ja\nvalvontakäyntejä, mutta terveyspalveluissa valvontakäyntejä\non tehty ajanjaksolla vain yksi.\n Tapahtumailmoitusten kokonaismäärät ovat nousseet\nedellisvuoden vastaavaan ajanjaksoon verrattuna. Ilmoituksiin\nreagoidaan pääosin tavoiteaikojen sisällä.\nVaaratapahtumailmoituksissa läheltä piti -ilmoitusten osuus on\nlaskenut ja kehittämistoimia on kirjattu huomattavasti\nvähemmän kuin viime vuoden vastaavalla ajanjaksolla.\n Asiakastyytyväisyys on korkealla tasolla: NPS-\nsuositteluindeksi vuoden ensimmäisellä kolmanneksella oli\n80.\n Henkilöstön lähtövaihtuvuus on pienentynyt viime vuoden\nvastaavaan ajanjaksoon verrattuna. Työhakemuksia avoimiin\ntyöpaikkoihin saatiin keskimäärin hyvin erityisesti perhe- ja\nsosiaalipalveluissa, ikääntyneiden palveluissa ja\nkuntoutuksessa sekä pelastustoimessa. Terveysperusteisia\npoissaoloja oli paljon erityisesti ikääntyneiden palveluiden ja\nkuntoutuksen toimialalla.\n Palvelustrategian toteutus etenee aikataulussa\nLiitteenä Liite 1. Omavalvonnan osavuosikatsaus 1-4/2025\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee omavalvonnan\nosavuosikatsauksen 1-4/2025 tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Omavalvontajohtaja Sofia Suvanto\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062770"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "11",
+   "title": "Asiakas- ja potilasturvallisuusstrategian 2022–2026 toimeenpanon tilannekatsaus ja vuoden 2024 itsearvioinnin tulokset",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062772",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062772",
+   "diary_number": "HA/3439/00.01.02.03/2025",
+   "preparer": "Omavalvontajohtaja Sofia Suvanto; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "ja\nvuoden 2024 itsearvioinnin tulokset\nHA/3439/00.01.02.03/2025\nPerusteluosa Sosiaali- ja terveysministeriö julkaisi vuonna 2022 kansallisen\nasiakas- ja potilasturvallisuusstrategian sekä sen\ntoimeenpanosuunnitelman vuosille 2022–2026. Strategian\ntavoitteena on vahvistaa turvallisuutta parantavia toimia, edistää\nosallisuutta sekä kehittää turvallisuuskulttuurin johtamista sosiaali- ja\nterveydenhuollossa.\n\nAsiakas- ja potilasturvallisuusstrategian toimenpideohjelma julkaistiin\nvuonna 2023 se tarjoaa konkreetti-set suuntaviivat\npalvelunjärjestäjille ja -tuottajille strategian toteuttamiseksi.\nAsiakas- ja potilasturvallisuusstrategian toimeenpanon väliarviointi\n2024 osoittaa, että asiakas- ja potilas-turvallisuusstrategian\ntoimeenpano etenee Päijät-Hämeen hyvinvointialueella\nsuunnitellusti.\nLiitteenä Liite 1. Asiakas- ja potilasturvallisuusstrategian toimenpideohjelma\nPäijät-Hämeen hyvinvointialueella\nEsittelijä Toimialajohtaja Ismo Rautiainen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee tiedoksi Asiakas- ja\npotilasturvallisuusstrategian 2022–2026 toimeenpanon\ntilannekatsauksen ja vuoden 2024 itsearvioinnin tulokset.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Omavalvontajohtaja Sofia Suvanto\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1062772"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "12",
+   "title": "Kokonaisturvallisuuden lautakunnan ajankohtaisasiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062774",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062774",
+   "diary_number": "HA/3007/00.02.03.00/2025",
+   "preparer": "Toimialajohtaja Ismo Rautiainen; Pelastusjohtaja Mira Leinonen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Ismo Rautiainen, Pelastusjohtaja Mira Leinonen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3007/00.02.03.00/2025\nPerusteluosa Esittelijöiden ajankohtaiset asiat, jotka esitellään suullisesti\nLiitteenä\nEsittelijä Toimialajohtaja Ismo Rautiainen, Pelastusjohtaja Mira Leinonen\nPäätösehdotus Kokonaisturvallisuuden lautakunta merkitsee ajankohtaisasiat"
+    },
+    {
+     "heading": "tiedoksi",
+     "text": "Ylimääräinen kokous 13.11.2025 klo 16–18\nSeminaarimatka Helsinkiin 13.3.2026\nPäätös Päätösehdotus hyväksyttiin yksimielisesti"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Ismo Rautiainen\nPelastusjohtaja Mira Leinonen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "13",
+   "title": "Kokonaisturvallisuuden lautakunnan muut asiat 25.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062776",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1062776",
+   "diary_number": "HA/3008/00.02.03.00/2025",
+   "preparer": "Juha Halme; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Kokonaisturvallisuuden lautakunnan puheenjohtaja Juha Halme",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3008/00.02.03.00/2025\nPerusteluosa Tämä pykälä käsiteltiin ensimmäisenä kokouksessa esityslistan\nmuutoksen mukaisesti. Pykälän käsittelyssä ei ollut mukana jäsen\nMaarit Tuomi.\nKokouksessa kuullaan asiantuntijaesittelyt kaikista aiheista kohdissa\n§8–11, jonka jälkeen siirrytään päätöksentekoon.\nAsiantuntijat:\nMaija Lagerstam-Kittelä\nTulosaluejohtaja Riskienhallinta ja tilannekuva\nSofia Suvanto, Omavalvontajohtaja\nMinna Aho, Asiakas- ja potilasturvallisuuspäällikkö\nMerkitään asiantuntijaesittelyt jatkossa esityslistan perusteluosaan.\nLiitteenä\nEsittelijä Kokonaisturvallisuuden lautakunnan puheenjohtaja Juha Halme\nPäätösehdotus Kokonaisturvallisuuden lautakunta päättää kuulla asiantuntijaesittelyt\n§8–11, jonka jälkeen siirrytään päätöksentekoon. Jatkossa\nasiantuntijat merkitään kunkin pykälän perusteluosaan.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Juha Halme \nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Juha Halme",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Mika Järvinen",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Johanna Ekman",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Riitta Lonka Teams",
+   "role": "poistui klo 15.58 §8",
+   "group": "member"
+  },
+  {
+   "name": "Jarkko Niemi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Lasse Pakkanen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Antti Räsänen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Maarit Tuomi Saapui",
+   "role": "klo 16.51 §11",
+   "group": "member"
+  },
+  {
+   "name": "Niina Varjo Teams",
+   "role": "poistui klo 16.03 §8",
+   "group": "member"
+  },
+  {
+   "name": "Tiina Pankka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Seppo Lehtinen",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Oskari Päätalo",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Niina Saarinen",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Mira Vilkman",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Minna Lampinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Mira Leinonen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Ismo Rautiainen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Maija Lagerstam-Kittelä",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Sofia Suvanto",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Minna Aho",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Pöytäkirjanpitäjä Anu-Riikka Kiuru",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Juha Halme",
+   "role": "puheenjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Pöytäkirjanpitäjä Anu-Riikka Kiuru",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Jarkko Niemi",
+   "role": "Lasse Pakkanen",
+   "group": "other"
+  },
+  {
+   "name": "Pöytäkirjanpitäjä Anu-Riikka Kiuru",
+   "role": "",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6757",
+  "fetched_at": "2026-12-06T06:02:03+00:00",
+  "content_hash": "12caff5b6aded861",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:02:03+00:00"
+ }
 }

@@ -1,282 +1,551 @@
 {
-  "id": "paijat-hameen-aluehallitus/2025-09-01",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-aluehallitus",
-  "body_name": "Päijät-Hämeen aluehallitus",
-  "date": "2025-09-01",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6700",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1056501",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-aluehallitus/2025-09-01",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-aluehallitus",
+ "body_name": "Päijät-Hämeen aluehallitus",
+ "date": "2025-09-01",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6700",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1056501",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Hallitus",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055827",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055827",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Hallitus",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055827",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055827",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "182",
-      "title": "Hyvinvointialuejohtajan katsaus 1.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055829",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055829",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "183",
-      "title": "Päijät-Hämeen hyvinvointialueen suunnittelukehys 2026",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055831",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055831",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055831"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "184",
-      "title": "Myynti ja takaisinvuokraus talouden tasapainottamisen toimenpiteenä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055833",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055833",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055833"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "185",
-      "title": "Asiakirjojen luovuttamisesta perittävät maksut 1.9.2025 alkaen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055835",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055835",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055835"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "186",
-      "title": "Hyvinvointialueen toimintaohjeen tarkistaminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055837",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055837",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055837"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "187",
-      "title": "Hallintosäännön 171 §:n (ansionmenetyksen korvaaminen) soveltamisohje",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055839",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055839",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055839"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "188",
-      "title": "Alueellinen hyvinvointikertomus 2021–2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055841",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055841",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (6 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055841"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "189",
-      "title": "Lausunto Hämeenlinnan hallinto-oikeudelle valitukseen aluevaltuuston päätöksestä 9.6.2025 § 27",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055843",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055843",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (4 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055843"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "190",
-      "title": "Vastaus aluehallitukselle esitettyyn kysymykseen 19.5.2025 Nastolan terveysasemainvestoinnista",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055845",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055845",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055845"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "191",
-      "title": "Aluehallituksen otto-oikeuden käyttö 1.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055847",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055847",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055847"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "192",
-      "title": "Aluehallituksen ilmoitusasiat 1.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055849",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055849",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (4 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055849"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "193",
-      "title": "Aluehallituksen muut asiat 1.9.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055851",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055851",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Hanna Hasala ja Anneli\nViinikka.\nTyöjärjestyksen hyväksyminen\nHyväksyttiin työjärjestys"
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6700",
-    "fetched_at": "2026-12-04T22:04:42+00:00",
-    "content_hash": "cb7feaabefdffda0",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:04:42+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "182",
+   "title": "Hyvinvointialuejohtajan katsaus 1.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055829",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055829",
+   "diary_number": "HA/4467/00.02.10/2024",
+   "preparer": "Hyvinvointialuejohtaja Petri Virolainen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4467/00.02.10/2024\nPerusteluosa Hyvinvointialuejohtaja esittelee katsauksessaan\n- merkittäviä valmistelussa olevia asioita\n- ajankohtaisia asioita\n- merkittäviä sisäisen ja ulkoisen toimintaympäristön asioita\nLiitteenä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää merkitä tiedoksi hyvinvointialuejohtajan\najankohtaiskatsauksen.\nPäätös Aluehallitus merkitsi tiedoksi hyvinvointialuejohtajan katsauksessa\nseuraavat ajankohtaiset asiat:\n- KT työmarkkinaseminaari Lahdessa 20.-21.8.25\n- hyvinvointialueen aamukahvitilaisuus medialle 25.8.25\n- hyvinvointialuejohtajien 27.8.25 kokouksen keskeiset sisällöt\n- YTA ohjausryhmän kokous 28.8.25\n- rekrytointi-, sijaistus- ja vuokratyöjärjestelyt\nhyvinvointialueella\n- Niemen pelastusaseman ja phks parkkitalon neuvottelut\n- tulevia päätösasioita\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointialuejohtaja Petri Virolainen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "183",
+   "title": "Päijät-Hämeen hyvinvointialueen suunnittelukehys 2026",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055831",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055831",
+   "diary_number": "HA/1196/02.02.00.01/2025",
+   "preparer": null,
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1196/02.02.00.01/2025\nPerusteluosa Vuoden 2026 talousarvion valmistelua on jatkettu aluehallituksen\n16.6.2025 antaman aikataulun ja valmisteluohjeistuksen mukaan.\nTaloussuunnittelukauden tavoitteena on saavuttaa vuosittainen\ntalouden tasapaino. Talousarviovuosi 2026 päätyy esitettävän\nsuunnittelukehyksen myötä 7,2 miljoonaa euroa ylijäämäiseksi.\nTavoite on haasteellinen toimintaympäristössä, jossa saatava\nvaltionrahoitus, palvelutarpeen kasvu ja toimintaan liittyvät\nkustannuspaineet ovat kovat.\nSuunnittelukehyksen pohjana on kertaluonteisilla erillä oikaistu\ntulosennuste 6/2025. Valtionrahoituksen taso on\nvaltiovarainministeriön 26.6.2025 julkaisemien rahoituslaskelmien\nmukainen. Vuonna 2026 valtion rahoitus on 993,8 miljoonaa euroa.\nVuoden 2026 aluekohtaiset tarkennetut rahoituslaskelmat julkaistaan\n23.9.2025 valtion vuoden 2026 talousarvioesityksen julkaisun\nyhteydessä. Rahoituksen muutos huomioidaan automaattisesti\nlopullisen talousarvion laskelmissa tilikauden tuloksessa.\nSuunnittelukehyksessä on huomioitu laskennallisesti\nvaltiovarainministeriön kevään 2025 julkisen talouden suunnitelman\nmukaiset toimenpiteet vuodelle 2026 toimintatuottoihin ja –kuluihin.\nSuunnittelukehykseen on tehty HVA–indeksin mukaiset korotukset\ntoimintatuottoihin ja –kuluihin (pois lukien henkilöstökulut). HVA-\nindeksin korottavana vaikutuksena toimintakuluihin on voitu\nhuomioida vain puolet indeksistä. Henkilöstökuluihin on huomioitu\nkorotuksena TES-ratkaisun vaikutus ja viety\ntasapainottamistavoitteena henkilöstökuluihin 100 htv:n vähennys\n(laskennallisesti -6,7 miljoonaa euroa) sekä tavoite lomapalkkavelan\nlaskusta (-2,0 miljoonaa euroa). Asiakasmaksutuottojen määrän\narvioinnissa on noudatettu aluevaltuuston 9.6.2025 hyväksymiä\nperiaatteita. Yksityiskohtaiset laskentaperiaatteet on esitetty\nliitteessä.\nHyvinvointialueella on ilmiöpohjaisen ja osallistavan budjetoinnin\npilotin ilmiöksi valittu lasten ja nuorten mielen hyvinvoinnin\nedistäminen. Mielen hyvinvointi käsittää lasten ja nuorten\nkokonaisvaltaisen hyvinvoinnin. Toimialat jatkavat ilmiöbudjetoinnin\ntoteutusta. Ilmiöbudjetointi rahoitetaan talousarvion määrärahoja\nuudelleenkohdentamalla. Ilmiöbudjetoinnin vaikuttavuuden seuranta\nperustuu mittareihin.\nSuunnittelukehys ei sisällä hankerahoitusta. Hankerahoitus voidaan\nhuomioida kehyksen ylittävänä, mutta se ei saa heikentää tulosta.\nSuunnittelukehyksen perusteella laadittava talousarvio\nsuunnitelmavuosineen ei ole hyvinvointialuelain 115 § mukainen.\nTaseeseen kertynyt alijäämä ei tule katetuksi lain säätämässä\nmääräajassa. Suunnittelukehyksen ja sen perusteella laadittavan\ntalousarvion tavoitteena on talouden tasapainon saavuttaminen eli\ntulot + valtionrahoitus on suurempi tai yhtä suuri kuin toiminnan\nkulut.\nLiitteessä esitetään suunnittelukehyksen laskentaperiaatteet ja sen\nperusteella tehty laskelma hyvinvointialueen talouskehyksestä\ntoimialakohtaisesti.\nLiitteenä Liite 1, TA26 suunnittelukehys ja sen laskentaperiaatteet\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus hyväksyy hallintosäännön 67 § mukaisesti liitteessä\nesitetyt talousarvion laadintaperiaatteet ja suunnittelukehyksen.\nSuunnittelukehyksen lisäyksenä voidaan lopulliseen\ntalousarvioesitykseen huomioida hankkeista saatavat toimintatuotot\nja -kulut niin, että lisäysten nettovaikutus ei saa olla\nhyvinvointialueen tulosta heikentävä.\nAluehallitus valtuuttaa talousjohtajan tekemään\nsuunnittelukehykseen ja sen laskentaperiaatteisiin valtion päätösten\ntarkennusten mukaisia muutoksia, pieniä korjauksia sekä teknisiä\nkorjauksia sekä investointisuunnitelman muutoksista ja\ntäsmennyksistä johtuvat poistojen ja rahoituserien muutokset.\nLisäksi aluehallitus päättää saattaa aluevaltuustolle tiedoksi edellä\nmainitun suunnittelukehyksen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 67\nAsian valmistelija / Talousjohtaja Antti Niemi\nLisätietojen antaja Talouspäällikkö Paula Ryynänen\nToimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen\nMuutoksenhaku muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055831"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "184",
+   "title": "Myynti ja takaisinvuokraus talouden tasapainottamisen toimenpiteenä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055833",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055833",
+   "diary_number": "HA/1117/02.08.00.00.02/2023",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: talousjohtaja Antti Niemi, toimialajohtaja Ismo Rautiainen; hallintojohtaja Sari Lahti, talouspäällikkö Paula Ryynänen; laskentapäällikkö Irene Malmberg, controllerit, johdon assistentti; Maarit Viljakainen; Muutoksenhaku Oikaisuvaatimusohje",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1117/02.08.00.00.02/2023\nPerusteluosa Päijät-Hämeen hyvinvointialueella on käyttöomaisuuskirjanpidossa\nirtainta omaisuutta, jonka poistamaton hankintameno on pienempi\nkuin kyseisen omaisuuden markkinahinta tai joka on poistettu\ntaseelta kokonaisuudessaan ja jolla on vielä toiminnallista käyttöikää\nja markkina-arvoa jäljellä. Myymällä omaisuutta markkinahintaan ja\nvuokraamalla se takaisin, omaisuus siirtyy ostajan taseeseen\nhyvinvointialueelta poistuu omaisuuden poistot ja jatkossa\nhyvinvointialue maksaa omaisuudesta vuokraa ostajalle.\nHankkimalla irtainta omaisuutta leasingrahoituksella saadaan myös\nomaisuuden hallintaan parempia työkaluja ja voidaan seurata\nlaitteiden elinkaarta tasehankintoihin verrattuna tehokkaammin.\nLeasingrahoitus mahdollistaa myös käytettävän omaisuuden\nylläpitämisen modernina sen vaihtovälin ollessa hyvin\nennakoitavissa.\nTarjouksia irtaimen omaisuuden myynnistä pyydetiin OP-\nYrityspankki Oyj:ltä, 3StepIT Oy:ltä, CHG Meridian Finland Oy:ltä\nsekä Kuntarahoitus Oyj:lta. OP-Yrityspankki Oyj tekisi kaupan vain\nomaisuuden tasearvolla tai vaihtoehtoisesti hyvinvointialueen olisi\ntullut itse hankkia omaisuuden markkinahinnasta arvio, CHG\nMeridian Finland Oy ei vastannut tarjouspyyntöön ja Kuntarahoitus\nOyj tekee kaupan vain tasearvolla. Vastausten ja alkuneuvottelujen\nperusteella irtaimen omaisuuden myyntiä ja takaisinvuokrauksen\nkohteiden tarkempaa kartoitusta ja neuvotteluja päädyttiin jatkamaan\n3StepIT Oy:n kanssa. Laitekannasta myytäväksi kokonaisuudeksi\nmääriteltiin medical teknologia -laitteet, jotka on hankittu 2019 tai sen\njälkeen ja joiden hankintahinta on 10 000 € tai enemmän. Medical\nteknologia sisältää laitteet ja välineet, joita käytetään potilaiden\ntutkimiseen, sairauksien diagnosointiin, operatiiviseen toimintaan ja\nkuntoutukseen. Laitteiden kauppahinnaksi on määritelty paras arvio\nmarkkinahinnasta.\nMyytäviä ja takaisinvuokrattavaksi soveltuviksi kartoitettuja\nmääriteltyjä laitteita on alustavasti 334 kpl ja näiden markkinahinta\non alustavien laskelmien mukaan yhteensä noin 16,3 miljoonaa\neuroa ja laitteiden poistamaton hankintameno per 30.9.2025 on noin\n11,7 miljoonaa euroa per 30.9.2025. Markkinahinta ja poistamaton\nhankintameno tarkentuvat lopullisen kauppapäivän ja myytäviksi ja\ntakaisinvuokrattaviksi tulevien laitteiden mukaan. Kaupasta syntyy\nalustavan laitelistan ja 30.9.2025 arvoilla laskettuna kuluvalle\ntilikaudelle noin 4,6 miljoonaa euroa myyntivoittoa.\nTakaisinvuokrauksessa sopimuksen korko on 12 kk euribor + 0,75 %\nja lunastuksessa käytettävä jäännösarvo 1 % myyntihinnasta.\nVuokra-ajat laitteille ovat 72 kk ja 108 kk laitteen käyttöikäarvion\nmukaan. Vuokra-aika lasketaan laitteen hankinta-ajasta. Vuokrat\nkoko sopimuskaudelta ovat alustavien laskelmien mukaan noin 18,2\nmiljoonaa euroa. Myytävien laitteiden vuokrien ja pois jäävien\npoistojen ero on alustavien laskelmien mukaan noin 232 000 euroa\ntulosta heikentävä vuonna 2026. Myyntihinta parantaa\nhyvinvointialueen kassatilannetta ja mahdollistaa korkotuottojen\nsaamisen varoille sekä se lykkää RV8 hankkeen uuden nostettavan\nuuden vieraan pääoman nostohetkeä. Arvioidut korkotuotot ovat\nsopimuskaudella noin 0,5 miljoonaa euroa.\nMyyntivoitto ja leasingvuokrat kohdistetaan kirjanpidollisesti niille\ntoiminnoille, joiden käytössä omaisuus luovutushetkellä\nkäyttöomaisuuskirjanpidon mukaisesti on. Kaupan kohteena olevasta\nirtaimistosta suurin osa on terveys- ja sairaanhoitopalveluiden\ntoimialan. Lisäksi on muutamia laitteita perhe- ja sosiaalipalveluiden\ntoimialalta, ikääntyneiden palvelut ja kuntoutus -toimialalta ja\ntukipalveluiden toimialalta. Sales and lease back -kauppa vaatii\nvaltiovarainministeriön hyväksymän vuoden 2025\ninvestointisuunnitelman päivittämistä. Neuvottelut ministeriön kanssa\novat valmistelussa. Kaupan kirjanpidolliset vaikutukset\nkohdennetaan suoriteperiaatteen mukaisesti tilikaudelle 2025 ja\nkaupan talousarviovaikutukset huomioidaan vuoden 2025 toisen\nmuutostalousarvion valmistelussa.\n\nAlustava arvio järjestelyn vaikutuksesta ovat kootusti:\n2025 2026\nMyyntivoitto\nlaitteiden kaupasta\n4 570 000\nLeasingvuokrat 4 000 000\nKaupan vuoksi\npoistuvat poistot\n3 770 000\nLopulliset kauppahinnat määritellään yhdessä 3StepIT.n kanssa\nkäytävissä neuvotteluissa. Hallintosäännön 27 §:n mukaan\naluehallitus päättää irtaimen omaisuuden hankinnassa, myynnissä ja\nvuokrauksessa noudatettavista periaatteista. Aluehallitus on\n3.2.2025 hyväksynyt hyvinvointialueen hankintaohjeen.\nHankintaohjeen mukaan omaisuuden luovutukseen on saatava\naluehallituksen lupa, jos luovutettavan omaisuuden arvo on\nhuomattava tai luovutusta on muutoin pidettävä merkittävänä. Sales\nand lease back -kaupan kohteena on merkittävä erä irtaimesta\nomaisuudesta ja sopimuksen nettovaikutus sen vaikutusaikana on\ntämänhetkisen alustavan arvion mukaan noin 1,86 miljoonaa euroa.\nLiitteenä Liite 1, Kauppakirjan luonnos\nLiite 2, Alustava listaus sopimuksen kohteena olevista\nomaisuuseristä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää myöntää luvan omaisuuden luovutuksen\ntekemiseen sekä takaisinvuokraukseen.\nHyvinvointialuejohtaja voi allekirjoittaa asiaa koskevat asiakirjat.\nTarvittaessa kauppakirjojen sisältöön voidaan tehdä pieniä\ntäsmennyksiä ja korjauksia.\nSamalla aluehallitus päättää tarkastaa pöytäkirjan tämän pykälän\nosalta heti kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 31\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: talousjohtaja Antti Niemi, toimialajohtaja Ismo Rautiainen\nhallintojohtaja Sari Lahti, talouspäällikkö Paula Ryynänen\nlaskentapäällikkö Irene Malmberg, controllerit, johdon assistentti\nMaarit Viljakainen\nMuutoksenhaku Oikaisuvaatimusohje"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055833"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "185",
+   "title": "Asiakirjojen luovuttamisesta perittävät maksut 1.9.2025 alkaen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055835",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055835",
+   "diary_number": "HA/547/02.09.00.00/2023",
+   "preparer": "Tiedonhallintapäällikkö Tero Lönnström; Talousjohtaja Antti Niemi; Toimenpiteet Ote: asiakirjahallinnon suunnittelija Merja Kurimo; tiedonhallintapäällikkö Tero Lönnström, talousjohtaja Antti Niemi; hyvinvointialueen arkisto, kirjaamo ja monistamo; Muutoksenhaku Oikaisuvaatimusohje",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/547/02.09.00.00/2023\nPerusteluosa Päijät-Hämeen hyvinvointialue perii asiakkaan pyynnöstä\nkäsittelemistään ja luovuttamistaan asiakirjoista maksun.\nViranomaisten toiminnan julkisuudesta annetun lain (julkisuuslaki) 34\n§:n 1 momentin mukaan asiakirjan antamisesta 9 § ja 11 §:n nojalla\nei peritä maksua, kun:\n1. asiakirjasta annetaan tietoja suullisesti\n2. asiakirja annetaan viranomaisen luona luettavaksi tai\njäljennettäväksi\n3. julkinen sähköisesti talletettu asiakirja lähetetään tiedon\npyytäjälle sähköpostitse\n4. sähköisesti talletettu asiakirja lähetetään asianosaiselle\nsähköpostitse, tai pyydetyn asiakirjan antaminen kuuluu\nviranomaisen neuvonta-, kuulemis- tai tiedotusvelvoitteen\npiiriin.\n\nPyydettyjen asiakirjojen luovuttamiseksi tarvittavista\nerityistoimenpiteistä peritään tiedonhaun vaativuuteen ja\ntiedonhakuun käytettävään aikaan perustuva porrastettu\nperusmaksu. Tiedonhaun maksut on porrastettu kolmeen\nmaksuluokkaan.\nTiedonhaun perusmaksun lisäksi peritään asiakirjojen kopiomaksu\nmikäli materiaali luovutetaan paperilla. Mikäli asiakirjat tallennetaan\nsähköiselle tietovälineelle (esim. muistitikku tai vastaava) peritään\ntallennuksesta ja tietovälineestä maksu. Maksut on säilytetty\nennallaan vastaamaan yleistä kustannuskehitystä. Aikaisemmin\nhinnoissa mukana ollut arvonlisävero on poistettu, sillä hinnastossa\nkuvatut asiakirjojen luovuttamiseen ja tiedonhakuun liittyvät\ntoimenpiteet eivät ei ole arvonlisäverolain (1501/1993) 1 luvun 1 §:n\n1 momentin mukaista liiketoiminnan muodossa tapahtuvaa tavaran\nja palvelun myymistä.\nTietosuojavaltuutetun ohjeistuksen mukaisesti hinnastossa on lisäksi\nhuomioitu rekisterinpitäjän velvollisuus informoida rekisteröityjä\noikeuksistaan. Omia henkilötietoja Euroopan unionin yleisen\ntietosuoja-asetuksen (2016/679) nojalla tarkastaessaan ovat\njäljennökset lähtökohtaisesti maksuttomia, elleivät pyynnöt ole\ntoistuvia tai muuten ilmeisen kohtuuttomia.\nLiitteenä Liite 1, Asiakirjan luovuttamisesta perittävät maksut 1.12.2023\nalkaen\nLiite 2, Asiakirjan luovuttamisesta perittävät maksut 1.9.2025 alkaen\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää ottaa hinnaston mukaiset maksut käyttöön\n1.9.2025 alkaen ja valtuuttaa talousjohtajan tarvittaessa tekemään\nniihin teknisiä tarkistuksia sekä yksittäisiä hintojen muutoksia ja\nlisäyksiä.\nAluehallitus päättää tarkistaa pöytäkirjan välittömästi kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 27\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Tiedonhallintapäällikkö Tero Lönnström\nTalousjohtaja Antti Niemi\nToimenpiteet Ote: asiakirjahallinnon suunnittelija Merja Kurimo\ntiedonhallintapäällikkö Tero Lönnström, talousjohtaja Antti Niemi\nhyvinvointialueen arkisto, kirjaamo ja monistamo\nMuutoksenhaku Oikaisuvaatimusohje"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055835"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "186",
+   "title": "Hyvinvointialueen toimintaohjeen tarkistaminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055837",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055837",
+   "diary_number": "HA/355/00.01.01.01/2022",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: talousjohtaja Antti Niemi, hallintosihteeri Eevaliisa Orelma; hallinnon asiantuntija Saana Salli; Muutoksenhaku Oikaisuvaatimusohje",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/355/00.01.01.01/2022\nPerusteluosa Aluehallitus on hyväksynyt 12.12.2022 § 254 toimintaohjeen.\nToimintaohjetta on tarkistettu 6.2.2023 § 22, 30.10.2023 § 267\n3.6.2024 § 146, 3.9.2024 § 202 ja 12.5.2025 113 §.\nToimintaohjeesta määrätään hallintosäännön 27 §:n 23 kohdassa ja\nhallintosäännön 63 §:ssä. Edellisen päivityksen yhteydessä\ntoimintaohjetta päivitettiin vastaamaan käytäntöä, jossa\nyksilöasioiden oikaisuvaatimuksen käsittelee aina eri viranhaltija\nkuin ensimmäisen päätöksen laatinut viranhaltija. Käytännössä on\nnoussut esiin tilanteita, joissa talousjohtaja käsittelee omista\nviranhaltijapäätöksistään tehdyt oikaisuvaatimukset. Sen vuoksi\ntoimintaohjetta päivitetään talousjohtajan päätösvallan osalta\nvastamaan käytäntöä, jossa yksilöasioiden oikaisuvaatimuksen\nkäsittelee aina eri viranhaltija, kuin ensimmäisen päätöksen laatinut\nviranhaltija.\nLiitteenä Liite 1, Toimintaohjeen muutokset\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä liitteenä olevan muutoksen\ntoimintaohjeeseen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 27 § 23 kohta ja 63 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: talousjohtaja Antti Niemi, hallintosihteeri Eevaliisa Orelma\nhallinnon asiantuntija Saana Salli\nMuutoksenhaku Oikaisuvaatimusohje"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055837"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "187",
+   "title": "Hallintosäännön 171 §:n (ansionmenetyksen korvaaminen) soveltamisohje",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055839",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055839",
+   "diary_number": "HA/2639/00.01.02.03/2025",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Oikaisuvaatimusohje",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/2639/00.01.02.03/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n18.8.2025 § 176\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus 1.9.2025\nHallintosäännön 173 §:n mukaan aluehallitus voi antaa tarvittaessa\ntarkempia ohjeita luottamushenkilöiden taloudellisten etuuksien\nperusteita käsittelevän hallintosäännön luvun 18 soveltamisesta.\nKyseisen luvun 171 §:ssä määrätään luottamushenkilön\nansionmenetyksen ja muiden kustannusten korvaamisesta.\nLuottamushenkilöiden ansionmenetystä koskevan määräyksen\nsoveltamisen selkeyttämiseksi on valmisteltu ohje, jossa on\ntarkemmat soveltamisohjeet hallintosäännön 171 §:ää koskien.\nLiite 1, Hyvinvointialueen luottamushenkilön ansionmenetyksen\nkorvaaminen, soveltamisohje\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää hyväksyä liitteenä olevan soveltamisohjeen\nluottamushenkilön ansionmenetyksen korvaamisesta (hallintosääntö\n171 §).\nAluehallitus päätti yksimielisesti palauttaa asian uudelleen\nvalmisteluun.\nLuottamushenkilöiden ansionmenetystä koskevan määräyksen\nsoveltamisen selkeyttämiseksi on valmisteltu ohje, jossa on\ntarkemmat soveltamisohjeet hallintosäännön 171 §:ää koskien.\nLiitteenä Liite 1, Hyvinvointialueen luottamushenkilön ansionmenetyksen\nkorvaaminen, soveltamisohje\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä liitteenä olevan soveltamisohjeen\nluottamushenkilön ansionmenetyksen korvaamisesta (hallintosääntö\n171 §).\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 173\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Oikaisuvaatimusohje"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055839"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "188",
+   "title": "Alueellinen hyvinvointikertomus 2021–2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055841",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055841",
+   "diary_number": "HA/1723/00.01.03.03/2025",
+   "preparer": "Hyvinvointikoordinaattori Kirsi Mäkilä; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1723/00.01.03.03/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Hyte-lautakunta\n22.5.2025 § 15\nHyvinvointikertomus on lakisääteinen asiakirja, joka kuvaa väestön\nhyvinvoinnin ja terveyden tilaa alueella. Päijät-Hämeen alueelliseen\nhyvinvointikertomukseen on koottu alueen ja kuntien vahvuuksia ja\nhuolenaiheita sekä alueellisia väestöryhmittäisiä tietoa hyvinvointi- ja\nterveyseroista vuosilta 2023–2025. Hyvinvointikertomus sisältää\nneljän erillissuunnitelman raportit. Laajassa\nhyvinvointikertomuksessa kuvataan asukkaiden hyvinvoinnin ja\nterveyden tilaa, jota tietoa hyödynnetään valtuustokauden 2025–\n2029 hyvinvointisuunnitelmassa.\nAlueellisessa hyvinvointisuunnitelmassa asetetaan kohdennetut\ntavoitteet, toimenpiteet, vastuutahot sekä arviointimittarit ja seuranta.\nAlueelliseen hyvinvointisuunnitelmaan 2025–2029 tullaan\nyhdistämään Ikääntyneen väestön, lasten ja nuorten\nravitsemusterveyden sekä ehkäisevän työn\ntoteuttamisensuunnitelmat. Vaikuttava hyvinvoinnin, terveyden ja\nturvallisuuden edistäminen edellyttää alueellista yhteistyötä ja\nresursseja niin järjestöissä, kunnissa kuin hyvinvointialueella.\nHyvinvointikertomukseen kootun tiedon perusteella asukkaiden\nhyvinvoinnin tilassa on sekä ilon että huolen aiheita. Työttömyyden ja\ntoimeentulon haasteet näkyvät monella elämän osa-alueella.\nMielenterveyden haasteet ja tyytyväisyys elämään ja tulevaisuuden\nusko ovat matalalla tasolla. Päijät-Hämeen elinympäristön nähdään\ntarjoavan voimavaroja ja terveyttä lisääviä tekijöitä. Toisaalta alueen\nasukkaat kokevat myös turvallisuuteen ja luonnon tilaan liittyviä\nhuolia. Päihteiden käytössä on havaittavissa sekä myönteistä että\nkielteistä kehitystä. Asukkaiden kokemus osallisuudesta on\nheikentynyt.\nHyvinvoinnin ja terveyden edistäminen on pitkäjänteistä työtä ja\ntulokset väestötasolla näkyvät viiveellä. On tärkeää, että jo aloitettuja\nedistämistoimia jatketaan edelleen ja seurataan sekä arvioidaan\ntoimenpiteiden vaikuttavuutta.\nHyvinvointikoordinaattori Kirsi Mäkilä esittelee alueellisen\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus 1.9.2025\nhyvinvointikertomuksen 2021–2025.\nLiite 1, Päijät-Hämeen alueellinen hyvinvointikertomus 2021–2025\nLiite 2, Ehkäisevän työn toimintakertomus 2021–2025\nLiite 3, Ikääntyneiden palvelut ja kuntoutustoimiala\nLiite 4, Lasten ja nuorten hyvinvointikertomus 2022–2025\nLiite 5, Päijät-Hämeen ravitsemusterveyden edistämisen raportti\n2021–2025\nLiite 6, Hyvinvointikertomus 2021-2025 Esitys 22.5.2025\nJohtaja Raisa Valve\nHyvinvoinnin ja terveyden edistämisen lautakunta esittää\nvalmistelemansa alueellisen hyvinvointikertomuksen 2021–2025\nlähettämistä aluehallitukselle ja edelleen aluevaltuustolle\nhyväksyttäväksi.\nEhdotus hyväksyttiin yksimielisesti.\nHyvinvoinnin ja terveyden edistämisen lautakunta on valmistellut\nalueellisen hyvinvointikertomuksen 2021 – 2025.\nPäätösasian esittely edellä hyvinvoinnin ja terveyden edistämisen\nlautakunnan päätöksen perusteluosassa.\nLiitteenä Liite 1, Päijät-Hämeen alueellinen hyvinvointikertomus 2021–2025\nLiite 2, Ehkäisevän työn toimintakertomus 2021–2025\nLiite 3, Ikääntyneiden palvelut ja kuntoutustoimiala\nLiite 4, Lasten ja nuorten hyvinvointikertomus 2022–2025\nLiite 5, Päijät-Hämeen ravitsemusterveyden edistämisen raportti\n2021–2025\nLiite 6, Hyvinvointikertomus 2021-2025 Esitys 22.5.2025\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää osaltaan hyväksyä alueellisen\nhyvinvointikertomuksen 2021 – 2025 ja lähettää sen edelleen\naluevaltuustolle hyväksyttäväksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 26 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointikoordinaattori Kirsi Mäkilä\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (6 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055841"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "189",
+   "title": "Lausunto Hämeenlinnan hallinto-oikeudelle valitukseen aluevaltuuston päätöksestä 9.6.2025 § 27",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055843",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055843",
+   "diary_number": "HA/1922/00.00.01.00.10/2025",
+   "preparer": "Hallintojuristi Tomi Toivonen; Toimenpiteet Ote: Hämeenlinnan hallinto-oikeus; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "9.6.2025 § 27\nHA/1922/00.00.01.00.10/2025\nPerusteluosa Erkki Streng on valittanut Hämeenlinnan hallinto-oikeudelle Päijät-\nHämeen hyvinvointialueen aluevaltuuston päätöksestä 9.6.2025 §\n27. Hämeenlinnan hallinto-oikeus on 5.8.2025 päivätyillä\nlausuntopyynnöillään kehottanut Päijät-Hämeen hyvinvointialueen\naluehallitusta antamaan lausunnon Strengin valituksen takia\nviimeistään 9.9.2025.\nLiitteenä Liite 1, Lausunto Hämeenlinnan hallinto-oikeudelle\nLiite 2, Pöytäkirjanote Päijät-Hämeen hyvinvointialueen\naluevaltuuston päätöksestä 9.6.2025 § 27\nLiite 3, Erkki Strengin valitus\nLiite 4, Hämeenlinnan hallinto-oikeuden lausuntopyyntö\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää antaa asiassa liitteen 1 mukaisen lausunnon ja\ntarkastaa pöytäkirjan tämän pykälän osalta kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään lisäksi, että Harri Pikkarainen poistui\nesteellisenä (HL 28.1,1 §) kokouksesta asian käsittelyn ja\npäätöksenteon ajaksi.\nToimivallan peruste Hallintosääntö 27 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojuristi Tomi Toivonen\nToimenpiteet Ote: Hämeenlinnan hallinto-oikeus\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (4 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055843"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "190",
+   "title": "Vastaus aluehallitukselle esitettyyn kysymykseen 19.5.2025 Nastolan terveysasemainvestoinnista",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055845",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055845",
+   "diary_number": "HA/1970/00.01.02.03/2025",
+   "preparer": "Toimitilajohtaja Johanna Aitamurto; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Perusteluosa",
+   "proposal": null,
+   "decision": "Aluevaltuutettu Jetta Laakso ym. ovat tehneet aluehallitukselle\nosoitetun kysymyksen Nastolan terveysasemainvestointiin liittyen.\nKysymys on hallintosäännön 128 §:n tarkoittama aluehallitukselle\nosoitettava kysymys. Hallintosäännön mukaan vähintään neljäsosa\nvaltuutetuista voi tehdä aluehallitukselle kirjallisen kysymyksen\nhyvinvointialueen toiminnasta ja hallinnosta. Edelleen\nhallintosäännön mukaan aluehallituksen on vastattava kysymykseen\nviimeistään aluevaltuuston kokouksessa, joka ensiksi pidetään\nkolmen kuukauden kuluttua kysymyksen tekemisestä.\nKysymyksen on allekirjoittanut 23 aluevaltuutettua ja 4\nVaravaltuutettua.\n\nHyvinvointialueen organisaatiorakenteessa asia kuuluu terveys- ja\nsairaanhoitopalveluiden, tukipalveluiden, pelastustoimen, perhe- ja\nsosiaalitoimen toimialoille ja talouden tulosalueelle.\nAluehallitukselle annettavaa selvitystä valmisteltaessa saa\naluehallitus vielä tilannekatsauksen näiltä toimialoilta.\nAluehallitukselle annettavaa selvitystä valmisteltaessa saa\naluehallitus vielä tilannekatsauksen näiltä toimialoilta.\nLiite 1, Kysymys aluehallituksen Nastolan\nterveysasemainvestoinnista\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää merkitä tiedoksi Jetta Laakson ym.\naluehallitukselle osoitettavan kysymyksen 19.5.2025. Lisäksi\naluehallitus päättää pyytää esitettyjen kysymysten osalta\nhyvinvointialuejohtajan johdolla selvitystä niiltä toimialoilta, joille asia\nkuuluu.\nEhdotus hyväksyttiin yksimielisesti.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "terveysasemainvestoinnista\nHA/1970/00.01.02.03/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n16.6.2025 § 164\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluevaltuutettu Jetta Laakso ym. ovat tehneet aluehallitukselle\nosoitetun kysymyksen Nastolan terveysasemainvestointiin liittyen.\nKysymys on hallintosäännön 128 §:n tarkoittama aluehallitukselle\nosoitettava kysymys. Hallintosäännön mukaan vähintään neljäsosa\nvaltuutetuista voi tehdä aluehallitukselle kirjallisen kysymyksen\nhyvinvointialueen toiminnasta ja hallinnosta. Edelleen\nhallintosäännön mukaan aluehallituksen on vastattava kysymykseen\nviimeistään aluevaltuuston kokouksessa, joka ensiksi pidetään\nkolmen kuukauden kuluttua kysymyksen tekemisestä.\nKysymyksen on allekirjoittanut 23 aluevaltuutettua ja 4\nVaravaltuutettua.\n\nHyvinvointialueen organisaatiorakenteessa asia kuuluu terveys- ja\nsairaanhoitopalveluiden, tukipalveluiden, pelastustoimen, perhe- ja\nsosiaalitoimen toimialoille ja talouden tulosalueelle.\nAluehallitukselle annettavaa selvitystä valmisteltaessa saa\naluehallitus vielä tilannekatsauksen näiltä toimialoilta.\nAluehallitukselle annettavaa selvitystä valmisteltaessa saa\naluehallitus vielä tilannekatsauksen näiltä toimialoilta.\nLiite 1, Kysymys aluehallituksen Nastolan\nterveysasemainvestoinnista\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää merkitä tiedoksi Jetta Laakson ym.\naluehallitukselle osoitettavan kysymyksen 19.5.2025. Lisäksi\naluehallitus päättää pyytää esitettyjen kysymysten osalta\nhyvinvointialuejohtajan johdolla selvitystä niiltä toimialoilta, joille asia\nkuuluu.\nEhdotus hyväksyttiin yksimielisesti."
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus 1.9.2025\nAluehallituksen vastaukset esitettyihin kysymyksiin:\n\nKysymys\nMikä on tilanne Nastolan terveysasemainvestoinnin edistämisen\nsuhteen, mitä aluehallitus on tehnyt varmistaakseen hankkeen\ntoteutumisen aluevaltuustossa 9.12.2024 päätetyn talousarvion\naikataulun mukaisesti?\nVastaus\nPäijät-Hämeen hyvinvointialueen strategiaa tukemaan on laadittu\nvuosille 2025 – 2036 toimitilaohjelma, joka on hyväksytty\naluehallituksessa 16.12.2024 § 279. Toimitilaohjelma pohjautuu\nhyvinvointialueen strategiaan ja on yksi sen keskeisistä\ntoimeenpanoa tukevista ohjelmista. Päijät-Hämeen hyvinvointialueen\nhallintosääntö, palvelustrategia, pelastustoimen palvelutasopäätös ja\ntalousarvio sekä eri lait ja asetukset ohjaavat kiinteistö- ja\ntoimitilajohtamista. Toimitilaohjelma on pitkän aikavälin suunnitelma\npalvelutuotannon ja muun toiminnan tulevaisuuden toimitilatarpeiden\ntäyttämiseksi. Toimitilaohjelmassa määritellään, mitä tiloja on\ntarkoituksenmukaista omistaa, mitä vuokrata ja mistä on mahdollista\nluopua.\n\nToimitilaohjelman ja sen toimeenpanon tavoitteena on\nsystemaattisesti johdetut, kustannustehokkaat palvelutuotannon ja\nmuun toiminnan tarpeita vastaavat toimitilat. Hyvinvointialueen\nsosiaali- ja terveydenhuollon sekä pelastustoimen palvelutuotanto on\nmonitahoista ja eri palveluiden tuottaminen edellyttää uudenlaisia\ntoimitilaratkaisuja.\n\nToimitilaohjelman linjaus on, että hyvinvointialueen palvelutuotannon\nturvaamisen kannalta keskeiset toimitilat ovat hyvinvointialueen\nomistuksessa. Muutoin palveluverkossa tarvittavat toimitilat\nvuokrataan edellyttäen, että ne ovat kustannustehokkaita huomioon\nottaen tilojen kunto, sijainti ja toiminnallinen tarkoituksenmukaisuus.\n\nToimitilaohjelman tavoitteena on myös se, että hyvinvointialueella\nharjoitetaan aktiivista kiinteistöpolitiikkaa tehostamalla tilojen käyttöä\nsekä tiivistämällä että jalostamalla tilakantaa uusia toimintamalleja\nhyödyntäen. Ydintoimintojen osalta oleellista on tiivistää ja järjestellä\nuudelleen toimintoja, jonka kautta toimitilojen määrää ja niiden\nkustannuksia on mahdollista hillitä. \n\nToimitilaohjelman nykytila-analyysi ja kehittyvä toimitilaverkko 2025 -\n2036 -dokumentti toimivat toimitilaohjelman\ntoimeenpanosuunnitelmana. Sen yhtenä keskeisenä tavoitteena on\ntilakustannusten kasvun hillintä. Toimeenpanosuunnitelma on\nlaadittu aluevaltuustoryhmien valitseman skenaarion 2 mukaisesti.\n\nSkenaario 2:ssa on todettu pelastustoimen osalta muun muassa\nettä Lahden Nastolan sote-keskuksen toteutus selvitetään sote-pela-\nratkaisumahdollisuutena, jolloin samaan tilaan tulee usean\nhyvinvointialueen toimintojen tiloja.\nKysymys\nMiten hankkeen suunnittelussa on käytännössä huomioitu\npelastusaseman mahdollinen yhdistäminen terveysaseman kanssa?\nUuden terveysaseman tontti ja nykyinen pelastusasema ovat vain\nmuutaman sadan metrin päästä toisistaan. Mitä synergiaetuja\nkatsotaan syntyvän näiden kahden toiminnon yhdistämisestä\nsamalle tontille/ saman katon alle, mitkä eivät toteudu jo valmiiksi\nläheisissä sijainneissa?\nVastaus\nLahden Nastolaan sijoittuvan sote-pela-keskus -hankkeen\ntarkoituksena on saada toteutettua Päijät-Hämeen\nhyvinvointialueelle palveluiden tuottamiseen tarkoitetut\nyhteiskäytölliset tilat Nastolan alueen noin 15 000 asukkaan\nväestölle. Kyseessä on omaan omistukseen tuleva kiinteistö.\nHyvinvointialue vastaa suunnittelun, rakentamisen, rahoituksen\nylläpidon, käytettävyyden, terveellisyyden ja turvallisuuden\nylläpidosta koko kiinteistön elinkaaren ajan. Tulevaisuuden tiloissa\ntärkeintä on, että ne ovat oikeassa paikassa ja lähellä palveluiden\ntarvitsijoita.  \n\nRakennuksen tilat, toiminnot ja tilantarve on määritelty tilaohjelmassa\nsekä vahti-tilakorteissa. Rakennuksen suunnittelu ja toimitilojen\nosalta toimialojen asiantuntijoiden näkemykset on huomioitu\ntoiminnallisessa ja tiloja koskevassa suunnittelussa. Suunnitteluun\novat osallistuneet terveyspalveluiden, suun terveydenhuollon\nensihoidon, ikääntyneiden ja kuntoutuksen, perhe- ja\nsosiaalipalveluiden ja pelastustoimen asiantuntijat. Lisäksi\nsuunnitteluun ovat osallistuneet tietohallinnon, riskien ja\nturvallisuuden sekä tukipalveluiden eri asiantuntijat.\n\nToimintojen tuottamiseen tarvitaan toimialueille omia eriytettyjä tiloja\nkuten pelastustoimen tilat, jotka eivät ole yhteiskäytöllisiä. Nykyiseen\nhajautettuun ja osin vuokratiloihin perustuvaan malliin verrattuna\nsynergiaetua on katsottu saatavan siitä, että asiakkaiden odotus- ja\nvastaanottotilat ovat monialaisesti käytettävissä. Synergiaetua\nsaadaan sillä, että henkilöstön käytössä on yhteiset sosiaalitilat, eli\npukeutumis- ja suihkutilat, kokous- ja neuvottelutilat sekä osin\ntaukotilat. Lisäksi asiakaspysäköintiin liittyvät ratkaisut hyödyttävät\nyhteiskäytöllisinä kaikkia toimijoita sekä kiinteistön ja piha-alueiden\nhuolto voidaan keskittää. Hyvinvointialueen tavara- ja\ntarvikelogistiikalle sekä turvallisuuspalveluille syntyy toiminnallista ja\ntaloudellista etua. Myös varautumiseen ja poikkeustilainteisiin liittyen\nyhteistä tilaratkaisua pidetään hyvänä toimintojen ja yhteistyön\nkannalta.\n\nNastolan sote-pela-keskus mahdollistaa alueen terveydenhuollon ja\nsosiaalihuollon avopalvelujen sekä pelastustoimen palvelujen\nkokoamisen yhteen kiinteistökokonaisuuteen. Toimialojen yhteinen\nnäkemys on, että toimintojen sijoittaminen samaan kokonaisuuteen\non mahdollista ja tuo yhteistyöhyötyjä.\nKysymys\nMikä on Nastolan pelastusaseman kunto? Onko tehty kuntotarkastus\ntai onko tiloissa ilmennyt ongelmia? Onko peruskorjaus tai\nuudisrakennus pela-asemalle välttämätön tässä tilanteessa?\n\nVastaus\nLahden Nastolan pelastusaseman käytössä olevaan kiinteistöön on\ntehty useita kuntoarvioita vuosien varrella:\n \n 2016: Kuntotutkimusraportti 4.1.2016, Sisäilmakeskus\n 2020: LVI-tekninen kuntoarvio 20.11.202, Granlund Lahti Oy\n 2021: Ikkunoiden kuntoarvio 20.5.2021, Raksystems Oy\n Julkisivun elementti- ja liikuntasaumojen kuntoarvio\n20.5.2021, Raksystems Oy\n Vesikaton kuntoarvio 20.5.2021, Raksystems Oy\n Salaojajärjestelmän kuntotutkimus 20.5.2021 (raportti\n18.6.2021), Raksystems Oy\n 2023: Asbesti- ja haitta-ainekartoitus 15.12.2023, Oy Insinööri\nStudio\n 2024: Kosteus- ja sisäilmatekninen kuntotutkimus 13.2.2024\nOy Insinööri Studio\n \nEri tutkimuksissa on havaittu muun muassa rakenteellisia\nepätiiveyksiä, joista rakennuksen sisäilmaan pääsee sisäilman\nlaatua heikentäviä epäpuhtauksia. Rakennuksen\nilmavaihtojärjestelmän on todettu olevan käyttöikänsä päässä ja se\ntulisi uusia kokonaisuudessaan peruskorjauksen yhteydessä\n(Raksystems Oy, 13.2.2025). Muita tutkimuksissa peruskorjaukseen\nesitettyjä tarpeellisia toimenpiteitä ovat mm. salaojien ja perusmuurin\nvedeneristyksen uusiminen, väestönsuojan yläpuolisissa tiloissa\nväliseinien ja lattiapinnan liitoskohdan tiivistäminen, märkätilojen\nkunnostaminen ja julkisivututkimuksen edellyttämät toimenpiteet eli\njulkisivuelementtien saumauksien uusiminen.\n \nAsemalla työskentelevän henkilöstön keskuudessa on havaittu\nsisäilmaoireilua jo pitkään. Tyypillisiä oireita ovat nuhan kaltaiset\noireet, tukkoisuus, äänen käheytyminen ja ihon punoitus. On\nhuomioitava, että asemalla työskentelevä pelastushenkilöstö\ntyöskentelee asemalla yhden vuorokauden mittaisissa työvuoroissa\njolloin pitkäaikainen oleskelu tilassa lisää oireita. Tyypillisesti oireet\npahenevat työvuoron loppua kohden. Osaa henkilöstöstä ei voida\nsijoittaa asemalle heille siellä tulevien oireiden takia. Sisäilmaoireilu\nlisääntyy erityisesti talviaikana, jolloin tiloja ei voida tuulettaa\npitämällä ikkunoita auki, vaan ilmanvaihto on koneellisen\nilmanvaihdon varassa. Vuonna 2024 tehdyssä kosteus- ja\nsisäilmateknisessä kuntotutkimuksessa todettiin, että\nilmanvaihtojärjestelmä toimii alitehoisesti ilmanvaihdon\nsuunnitteluarvoihin nähden kovemmilla pakkasilla.\n \nUuden pelastusaseman rakentaminen Nastolaan on perusteltua\nhuomioiden nykyisen paloaseman kunto ja rakennuksen mittava\nperuskorjaustarve. Asemalla työskentelevälle henkilöstölle tulee\nvoida tarjota terve ja turvallinen työympäristö.\n\nNykyinen asemarakennus ei muutoinkaan vastaa enää\npelastustoimen nykyvaatimuksia. Esimerkiksi henkilöstön altistusta\nvähentävän ”puhdas paloasema” -mallin toteuttaminen ei onnistu\nnykyisissä tiloissa mallin tavoitteiden mukaisesti. Nykyinen\npelastusasemarakennus ei myöskään vastaa pelastustoimen\nnykyaikaisia tilaturvallisuusvaatimuksia.\n\nKysymys\nUuden terveysaseman tontilla on rakennusoikeutta 4 000\nkerrosalam2: mahtuuko yhdistetyt sote- ja pela-asemat tontille? Jos\nei mahdu, onko Lahden kaupungin kanssa keskusteltu\nkaavoituksesta, onko kaavamuutosprosessi käynnistetty? Prosessi\nvienee vähintään vuoden.\n\nVastaus\nNastolan sote-pela-keskuksen valmistelussa on tehty hyvää\nyhteistyötä Lahden kaupungin kanssa. Lahden kaupungin\nsuunnittelujohtajan kanssa on pidetty tonttiin liittyvä katselmus\n6.6.2025. Katselmuksen jälkeen on toimitilat tulosalueella tehty\ntilaohjelman ja Lahden kaupungin varaaman tontin osalta alustava\nluonnos siitä, miten sote-pela-keskus voisi tontille sijoittua. Asiasta\non sovittu yhteinen jatkoneuvottelu tontista, sijainnista ja\ntonttivaihtoehdoista Lahden kaupungin suunnittelujohtajan kanssa\n2.9.2025.\nKysymys\nOnko Rakokiven liikekeskuksessa sijaitsevan tontin sijainti\nkatujärjestelyineen ylipäätänsä soveltuva pelastus- ja\nambulanssiliikenteelle, kun tontin välittömässä läheisyydessä on\nmyös paljon koululais- ym. asiointiliikennettä?\n\nVastaus\nEsitetty sijainti ei ole optimaalisin kummallekaan toiminnalle\nrakennetun ympäristön vuoksi. Optimaalisempi paikka olisi\nKouvolantien ja Karhusillantien risteysalueen Lahden puoleisella\npuolella noin kilometrin päässä pelastusaseman nykyisestä\nsijainnista. Hyvinvointialue ja Lahden kaupunki selvittävät\nyhteistyössä kiinteistölle parhaan mahdollisen sijainnin.\n\nKysymys\nMiten vältytään enää enemmiltä viivästyksiltä hankkeen kanssa ja\npannan valtuuston tahto viimein täytäntöön?\n\nVastaus\nNastolan sote-pela-keskukselle on haettu lainanottovaltuutta. Hanke\non sisältynyt vuoden 2023 hyväksyttyyn investointisuunnitelmaan\nmutta hankkeen kustannusarvio on noussut. Toteutuksen käynnistys\non mahdollista, kun lainanottovaltuus myönnetään ja paras sijainti\nsaadaan määritettyä. Sote-pela-keskuksen ratkaisulla on myös\nvaikutusta Lahden itäisen alueen tulevaisuuden näkymiin\nlaajemminkin ja ennen sen ratkeamista ja vanhan terveysaseman\nrakennuksen purkamista eivät muutkaan kaavoitusasiat pääse\nalueella etenemään.\n\nKysymys\nMillaisella yhteistyöllä hyvinvointialue ja Lahden kaupunki edistivät\nalueen kehitystä ja sitä kautta hyvinvointia?\n\nVastaus\nLahden kaupunki ja hyvinvointialue tekevät tiivistä yhteistyötä, kun\nsuunnitellaan sote-pela-keskuksen sijaintia. Yhteistyössä arvioidaan\nparas mahdollinen sijainti ottaen huomioon kiinteistön käyttötarkoitus\nsekä Lahden itäisen alueen kehittäminen. Molemmilla osapuolilla on\nintressi edistää asiaa yhteistyössä.\nLiitteenä Liite 1, Jetta Laakson ym. aluehallitukselle osoittama kysymys\n19.5.2025\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää antaa esitettyihin kysymyksiin perusteluosassa\nannetut vastaukset aluevaltuuston kokouksessa 13.10.2025.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 128 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimitilajohtaja Johanna Aitamurto\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055845"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "191",
+   "title": "Aluehallituksen otto-oikeuden käyttö 1.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055847",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055847",
+   "diary_number": "HA/4464/00.01.02.03/2024",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4464/00.01.02.03/2024\nPerusteluosa Hyvinvointialuelain 97 §:n mukaan aluehallitus, aluehallituksen\npuheenjohtaja, hyvinvointialuejohtaja ja hallintosäännössä määrätty\nhyvinvointialueen viranhaltija voivat ottaa aluehallituksen\nkäsiteltäväksi asian, joka on tämän lain nojalla siirretty\naluehallituksen alaisen viranomaisen tai aluehallituksen jaoston\ntoimivaltaan ja jossa asianomainen viranomainen on tehnyt\npäätöksen.\nHyvinvointialueen hallintosäännön 38 §:n mukaan aluehallituksen\nalaisen viranomaisen on ilmoitettava aluehallitukselle tekemistään\nottokelpoisista päätöksistä lukuun ottamatta sellaisia asioita tai\nasiaryhmiä, joista aluehallitus on päättänyt, ettei se käytä otto-\noikeuttaan.\nIlmoitus on tehtävä neljän päivän kuluessa pöytäkirjan\ntarkastamisesta. Jos pöytäkirjaa ei tarkasteta, määräaika lasketaan\npöytäkirjan allekirjoittamisesta. Ilmoitus tehdään sähköisesti\naluehallituksen puheenjohtajalle ja esittelijälle.\nPäätökset niissä asioissa, joista ei tarvitse ilmoittaa, voidaan otto-\noikeuden estämättä panna täytäntöön, jollei yksittäistapauksessa ole\nilmoitettu asian ottamisesta aluehallituksen tai lautakunnan\nkäsiteltäväksi.\nViranhaltijapäätökset ja lautakuntien kokouspöytäkirjat ovat\nnähtävissä hyvinvointialueen verkkosivuilla (paijatha.fi).\nLiitteenä Liite 1, Viranhaltijapäätökset 11.8. – 24.8.2025\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää, että se ei käytä otto-oikeutta liitteenä oleviin\najalla 11.8. – 24.8.2025 tehtyihin viranhaltijapäätöksiin.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste HvaL 97 §, hallintosääntö 38 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055847"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "192",
+   "title": "Aluehallituksen ilmoitusasiat 1.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055849",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055849",
+   "diary_number": "HA/4463/00.02.10/2024",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4463/00.02.10/2024\nPerusteluosa Päijät-Hämeen hyvinvointialueelle saapuneet tai hyvinvointialueelta\nlähetetyt toiminnan kannalta merkittävät asiakirjat annetaan tiedoksi\naluehallitukselle.\nLiitteenä Liite 1, Lausunto Istanbulin sopimuksen toimeenpanosuunnitelman\nluonnoksesta vuosille 2026-2033. Sosiaali- ja\nterveysministeriön lausuntopyyntö. Luonnos Istanbulin\nsopimuksen toimeenpanosuunnitelma 2026 – 2033 (pdf).\nLiite 2, Lausunto hyvinvointialueiden rahoituksesta annetun\nvaltioneuvoston asetuksen muuttamisesta.\nValtiovarainministeriön lausuntopyyntö hyvinvointialueiden\nrahoituksesta annetun valtioneuvoston asetuksen\nmuuttamisesta. VN asetus rahoitusasetuksen muuttamisesta\n12.6.2025 (pdf).\nLiite 3, Padasjoen kunnanhallituksen pöytäkirjanote 18.08.2025 §\n153, Päijät-Hämeen hyvinvointialueen tilavuokrasopimuksen\nmuutos\nLiite 4, Päijät-Hämeen Laitoshuoltopalvelut Oy, kutsu ylimääräinen\nyhtiökokous 2.9.2025\nLisäksi aluehallitukselle tiedoksi seuraavat vaikuttamistoimielinten\npöytäkirjat:\n- nuorisovaltuusto 4/2025, pöytäkirja 14.8.2025\n- järjestöneuvottelukunta 3/2025, pöytäkirja 19.8.2025\n- vanhusneuvosto 4/2025, pöytäkirja 20.8.2025\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus merkitsee tiedoksi liitteenä olevat asiakirjat.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (4 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1055849"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "193",
+   "title": "Aluehallituksen muut asiat 1.9.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055851",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055851",
+   "diary_number": "HA/4465/00.02.10/2024",
+   "preparer": "Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Päätösehdotus Aluehallitus merkitsee tiedoksi kokouksessa esitetyt muut asiat.",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4465/00.02.10/2024\nPerusteluosa Aluehallituksen muut asiat kokouksessa esitetyn mukaisesti.\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Päätösehdotus Aluehallitus merkitsee tiedoksi kokouksessa esitetyt muut asiat.\nPäätös Ei muita asioita.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Minna Lampinen",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Hannu Rahkonen",
+   "role": "I varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Hanna Nohynek",
+   "role": "II varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Hanna Hasala",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Pentti Lampi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kari Lempinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Harri Pikkarainen",
+   "role": "poissa § 189 käsittelyn ajan",
+   "group": "member"
+  },
+  {
+   "name": "Mari Raininko",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Anneli Viinikka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Jukka Pietiläinen",
+   "role": "varajäsen Elomaa",
+   "group": "member"
+  },
+  {
+   "name": "Sari Niinistö",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Kirsi Lehtimäki",
+   "role": "I varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Kaarina Suhonen",
+   "role": "II varapuheenjohtaja saapui klo 9.10",
+   "group": "member"
+  },
+  {
+   "name": "Johanna Ekman",
+   "role": "III varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "hyvinvointialuejohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Katja Patronen",
+   "role": "viestintäjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Antti Niemi",
+   "role": "talousjohtaja § 183 ja § 184",
+   "group": "other"
+  },
+  {
+   "name": "Ville-Veikko Elomaa",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Sonja Falk",
+   "role": "",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6700",
+  "fetched_at": "2026-12-06T06:07:03+00:00",
+  "content_hash": "88f81094a785c725",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:07:03+00:00"
+ }
 }

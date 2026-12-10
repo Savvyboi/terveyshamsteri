@@ -1,198 +1,321 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2025-11-19",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto",
-  "body_name": "Päijät-Hämeen hyvinvointialueen vammaisneuvosto",
-  "date": "2025-11-19",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6815",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1077072",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2025-11-19",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto",
+ "body_name": "Päijät-Hämeen hyvinvointialueen vammaisneuvosto",
+ "date": "2025-11-19",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6815",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1077072",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_vammaisneuvosto",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075793",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075793",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_vammaisneuvosto",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075793",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075793",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "29",
-      "title": "Digitaalisten postilaatikoiden käyttöönoton esittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075795",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075795",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075795"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "30",
-      "title": "Vammaispalvelujen tilannekatsauksen esittely 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075797",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075797",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "31",
-      "title": "Päijät-Hämeen hyvinvointialueen vammaisneuvoston kannanotto koskien vammaispalveluiden kuljetuspalvelujen välitysjärjestelmää sekä vaatimus korjaavista toimenpiteistä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075799",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075799",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075799"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "32",
-      "title": "Päijät-Hämeen hyvinvointialueen laskutuskäytäntöjen esittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075801",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075801",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075801"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "33",
-      "title": "Tiedoksi Lahden kaupungin vammaisneuvoston huolikirje vammaisten lasten iltapäivähoidon nykytilanteesta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075803",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075803",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075803"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "34",
-      "title": "Vammaisneuvoston ajankohtaiset asiat 19.11.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075805",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075805",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075805"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "35",
-      "title": "Päijät-Hämeen hyvinvointialueen vammaisneuvoston toimintasuunnitelman 2026 käsittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075807",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075807",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075807"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "36",
-      "title": "Vammaisneuvoston muut asiat 19.11.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075809",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075809",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Jarmo Asp ja Seija Upola."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6815",
-    "fetched_at": "2026-12-04T21:47:12+00:00",
-    "content_hash": "5002c055c76506bc",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:47:12+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "29",
+   "title": "Digitaalisten postilaatikoiden käyttöönoton esittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075795",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075795",
+   "diary_number": "HA/4236/00.01.02.03/2025",
+   "preparer": "ICT-partner Jarkko Kuisma; Toimenpiteet ote: Jarkko Kuisma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4236/00.01.02.03/2025\nPerusteluosa ICT-partner Jarkko Kuisma esittelee Päijät-Hämeen\nhyvinvointialueen vammaisneuvostolle digitaalisten postilaatikoiden\nkäyttöönottoa.\nLiitteenä Liite 1, Digitaalisten postilaatikoiden käyttöönoton esittely\nvammaisneuvostolle\nPäätösehdotus Vammaisneuvosto merkitsee esittelyn tiedoksi.\nPäätös Esittelyn aikana paikalla ICT-partner Jarkko Kuisma ja\npalveluesihenkilö Maarit Alander. Vammaisneuvosto merkitsi\nesittelyn tiedoksi ja keskusteli aiheesta.\nVammaisneuvosto pitää tärkeänä, että aiheesta tiedotetaan\nkattavasti ja että tiedottamisessa hyödynnetään selkokielisiä ohjeita.\nSe kannustaa Päijät-Hämeen hyvinvointialuetta tekemään\nviestinnässä yhteistyötä eri toimijoiden kanssa sekä hyödyntämään\njo olemassa olevia tiedotuskanavia, kuten digikinkereitä.\nLisäksi vammaisneuvosto kiinnitti huomiota Suomi.fi-viestien\nkäytettävyyteen. Nykyisellään Suomi.fi-viestien kautta saadut\najanvaraukset eivät ole suoraan liitettävissä käyttäjän omaan\nsähköiseen kalenteriin, mikä heikentää palvelun käytön sujuvuutta.\nICT-partner Kuisma lupasi viedä kehitysehdotuksen tiedoksi digi- ja\nväestötietovirastolle.\n\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "ICT-partner Jarkko Kuisma\nToimenpiteet ote: Jarkko Kuisma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075795"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "30",
+   "title": "Vammaispalvelujen tilannekatsauksen esittely 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075797",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075797",
+   "diary_number": "HA/1349/00.01.02.02/2024",
+   "preparer": "Tulosaluejohtaja Pirkko Valtanen; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1349/00.01.02.02/2024\nPerusteluosa Tulosaluejohtaja Pirkko Valtanen esittelee\nvammaispalvelujen tilannekatsauksen Päijät-Hämeen\nhyvinvointialueen vammaisneuvostolle.\nLiitteenä -\nPäätösehdotus Vammaisneuvosto merkitsee tilannekatsauksen tiedoksi.\nPäätös Vammaisneuvosto merkitsi tilannekatsauksen tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Tulosaluejohtaja Pirkko Valtanen\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "31",
+   "title": "Päijät-Hämeen hyvinvointialueen vammaisneuvoston kannanotto koskien vammaispalveluiden kuljetuspalvelujen välitysjärjestelmää sekä vaatimus korjaavista toimenpiteistä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075799",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075799",
+   "diary_number": "HA/4066/00.01.02.03/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet ote: Pirkko Valtanen, Tony Töyrylä; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "kuljetuspalvelujen välitysjärjestelmää sekä vaatimus\nkorjaavista toimenpiteistä\nHA/4066/00.01.02.03/2025\nPerusteluosa Päijät-Hämeen hyvinvointialueen vammaisneuvosto on valmistellut\nkannanoton koskien vammaispalveluiden kuljetuspalvelujen\nvälitysjärjestelmää. Vammaisneuvosto vaatii korjaavia toimenpiteitä\nasian ratkaisemiseksi. Kannanotto on toimitettu vammaispalveluiden\ntulosaluejohtaja Pirkko Valtaselle 30.10.2025 ja\nkuljetuskoordinaattori Tony Töyrylälle 31.10.2025.\nLiitteenä Liite 1, Päijät-Hämeen hyvinvointialueen vammaisneuvoston\nkannanotto koskien vammaispalveluiden kuljetuspalvelujen\nvälitysjärjestelmää\nPäätösehdotus Vammaisneuvosto merkitsee kannanoton tiedoksi ja keskustelee\naiheesta. Kuljetuskoordinaattori Tony Töyrylä vastaa aiheeseen\nliittyviin kysymyksiin kokouksen yhteydessä.\nPäätös Kuljetuskoordinaattori Tony Töyrylä esitteli vammaisneuvostolle\nkatsauksen kuljetuspalvelujen välitysjärjestelmään liittyvistä\nhaasteista sekä niihin tehdyistä toimenpiteistä. Osa kannanotossa\nvaadituista korjaavista toimenpiteistä on jo toteutettu, mutta\njärjestelmässä esiintyy edelleen laatupuutteita.\nVammaisneuvosto totesi haasteeksi sen, että taksi tulee tilata\nvälityskeskuksen kautta. Tämä menettely estää mahdollisuuden\nsuosia hyväksi todettuja, paikallisia asiakaspalvelijoita.\nLisäksi vammaisneuvosto toivoo tarkempaa tietoa\nluokseajokorvausten kustannuksista koko Päijät-Hämeen alueelta.\nKuljetuskoordinaattori toimittaa näistä tiedon jäsenille\npöytäkirjanpitäjän välityksellä.\nVammaisneuvoston toiveen mukaisesti raportointia on mahdollista\ntoteuttaa neuvostolle neljännesvuosittain. Lisäksi\nvammaisneuvostolle järjestetään katsaus tilanteen etenemisestä\nvuoden 2026 aikana.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\n\nToimenpiteet ote: Pirkko Valtanen, Tony Töyrylä\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075799"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "32",
+   "title": "Päijät-Hämeen hyvinvointialueen laskutuskäytäntöjen esittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075801",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075801",
+   "diary_number": "HA/347/00.01.01.01/2022",
+   "preparer": "Laskutuspäällikkö Jannike Nordlund; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/347/00.01.01.01/2022\nPerusteluosa Laskutuspäällikkö Jannike Nordlund esittelee Päijät-Hämeen\nhyvinvointialueen vammaisneuvostolle Päijät-Hämeen\nhyvinvointialueen laskutuskäytäntöjä erityisesti maksuvaikeuksien\nnäkökulmasta.\nLiitteenä Liite 1, Hyvinvointialueen laskutuksen esittely vammaisneuvostolle\nPäätösehdotus Vammaisneuvosto merkitsee esittelyn tiedoksi ja antaa palautetta\nlaskutuksen saavutettavuuden kehittämisen tueksi.\nPäätös Vammaisneuvosto merkitsi esittelyn tiedoksi. Vammaisneuvosto\npitää erittäin tärkeänä, että erilaisista etuuksista ja\nmaksuvapautuksista tiedotetaan laajasti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Laskutuspäällikkö Jannike Nordlund\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075801"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "33",
+   "title": "Tiedoksi Lahden kaupungin vammaisneuvoston huolikirje vammaisten lasten iltapäivähoidon nykytilanteesta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075803",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075803",
+   "diary_number": "HA/3892/00.01.02.03/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet ote: tulosaluejohtaja Pirkko Valtanen; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "lasten\niltapäivähoidon nykytilanteesta\nHA/3892/00.01.02.03/2025\nPerusteluosa Lahden kaupungin vammaisneuvosto on laatinut huolikirjeen\nvammaisten lasten iltapäivähoidon tämänhetkisestä tilanteesta\n20.10.2025. Tilanteen taustalla on Lahden kaupungin\nsivistyslautakunnan tekemä rajaus iltapäivätoiminnan\njärjestämisessä kustannussyistä. Lahden kaupungin\nvammaisneuvosto kannustaa Lahden kaupunkia ja Päijät-Hämeen\nhyvinvointialuetta vuoropuheluun asian ratkaisemiseksi.\nPäijät-Hämeen hyvinvointialueen vammaisneuvosto teki aiheeseen\nliittyvän kannanoton 14.5.2025, johon Päijät-Hämeen\nhyvinvointialueen vammaispalvelut antoivat vastauksen 19.8.2025.\nVastaus käsiteltiin vammaisneuvoston kokouksessa 27.8.2025.\nLiitteenä Liite 1, Lahden kaupungin vammaisneuvoston huolikirje vammaisten\nlasten iltapäivähoidon nykytilanteesta\nPäätösehdotus Vammaisneuvosto merkitsee huolikirjeen tiedoksi.\nVammaisneuvosto keskustelee aiheesta ja päättää, pyytääkö se\nasiasta lisäselvitystä hyvinvointialueen vammaispalveluilta.\nPäätös Vammaisneuvosto merkitsi huolikirjeen tiedoksi ja keskusteli asiasta.\nVammaisneuvosto totesi, että vammaispalvelut ovat edenneet asian\njärjestelyissä. Vammaisneuvosto ei siis pyydä lisäselvitystä asiaan\nliittyen.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet ote: tulosaluejohtaja Pirkko Valtanen\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075803"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "34",
+   "title": "Vammaisneuvoston ajankohtaiset asiat 19.11.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075805",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075805",
+   "diary_number": "HA/4412/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4412/00.02.03.00/2024\nPerusteluosa Päijät-Hämeen hyvinvointialueen kuntien vammaisneuvostojen\nkuulumiset\nVammaisneuvosto tukee toimintasäännön mukaisesti yhteistyötä\nPäijät-Hämeen kuntien ja niiden vammaisneuvostojen välillä.\nVammaisneuvosto on päättänyt vaihtaa säännöllisesti kuntien\nvammaisneuvostojen kuulumiset alueellisen vammaisneuvoston\nkokousten yhteydessä.\nHeinola: Vammaisneuvoston kokous pidettiin 15.10. Jarmo Asp\nvalittiin neuvoston puheenjohtajaksi sekä hyvinvointialueen\nvammaisneuvostoon kaupungin edustajaksi. Varalla\nmolemmissa tehtävissä on Pirjo Riikonen. Kokonaisuudessaan\njäsenten lukumäärä neuvostossa on kuusi (6).\nHollola: Hollolan elinvoimajohtaja Heli Randell esitteli Hollola-talon\nsuunnitelmia. Inva-pysäköinti oli otettu hyvin huomioon. Huomiota\nkiinnitti se, että jalankulku- ja pyörätieyhteys kirjastoaukiolta Hollola-\ntalolle oli vielä toteutukseltaan epävarma.\nIitti: Kunnanhallitus nimeää Iitin vanhus- ja vammaisneuvoston\nseuraavassa kokouksessaan.\nKärkölä: Vanhus- ja vammaisneuvosto suunnitteli joulukuun\nensimmäiselle viikolle valtakunnallisella vammaistenviikolla\ntoteutettavia tapahtumia omassa kunnassa. Neuvosto sopi\npidettäväksi vanhus- ja vammaisneuvoston, Lappilan\neläkkeensaajien ja senioriohjauksen ryhmien yhteisen, pienen\njoulupuurotapahtuman. Lisäksi neuvosto vastasi Kärkölän\nkunnanhallitukselle saamaansa lausuntopyyntöön koskien Kärkölän\nkunnan alueelle myönnettävän mikroliikenneluvan lupaehdon\nluonnosta.\nVammaisneuvoston puheenjohtajan puheenvuoro\nvaltuustoseminaarissa\nVammaisneuvosto jakoi valtuustoseminaariin 15.10.2025\nosallistuneille Suomen YK-liiton kirjasen YK:n yleissopimus\nvammaisten henkilöiden oikeuksista ja sopimuksen valinnainen\npöytäkirja. Tämän jälkeen puheenjohtaja Mikko Virtanen piti lyhyen\npuheenvuoron aiheesta.\nVammaisneuvoston kommentit strategialuonnokseen\nVaikuttamistoimielimille järjestettiin Päijät-Hämeen hyvinvointialueen\nstrategialuonnoksen esittelytilaisuus 23.10.2025. Vammaisneuvosto\nantoi luonnokseen kommentit 30.10.2025.\nLiitteenä Liite 1, Vammaisneuvoston kommentit strategialuonnokseen\nPäätösehdotus Päijät-Hämeen hyvinvointialueen vammaisneuvosto merkitsee\nkuntien kuulumiset sekä muut ajankohtaiset asiat tiedoksi.\nPäätös Vammaisneuvosto merkitsi kuntien kuulumiset sekä ajankohtaiset\nasiat tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\n\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075805"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "35",
+   "title": "Päijät-Hämeen hyvinvointialueen vammaisneuvoston toimintasuunnitelman 2026 käsittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075807",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075807",
+   "diary_number": "HA/4246/00.01.02.02/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet ote: Osmo Pieski; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4246/00.01.02.02/2025\nPerusteluosa Toimintasäännön mukaisesti vammaisneuvosto tekee vuosittain\ntoimintasuunnitelman ja sen mukaisen talousarvion.\nToimintasuunnitelmaan sisällytetään kuvaus viestinnän\nkanavista, tavoitteista ja toimenpiteistä. Vammaisneuvosto käsittelee\ntoimintasuunnitelman luonnoksen kokouksessaan. Valmis\nsuunnitelma toimitetaan aluehallitukselle hyväksyttäväksi.\nLiitteenä Liite 1, Vammaisneuvoston toimintasuunnitelma vuodelle 2026\nluonnos\nPäätösehdotus Vammaisneuvosto käsittelee toimintasuunnitelman vuodelle 2026.\nPäätös Vammaisneuvosto käsitteli toimintasuunnitelman vuodelle 2026 ja\nhyväksyi sen sellaisenaan toimitettavaksi tulevaisuuslautakunnalle.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet ote: Osmo Pieski\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1075807"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "36",
+   "title": "Vammaisneuvoston muut asiat 19.11.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075809",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1075809",
+   "diary_number": "HA/4409/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4409/00.02.03.00/2024\nPäätösehdotus Päätetään kevään 2026 kokousaikataulut\nKeväälle 2026 kokousajankohdiksi ehdotetaan\nkeskiviikkoa klo 16–18:\n28.1.20206\n11.3.2026\n13.5.2026\nPäijät-Hämeen kuntien vammaisneuvostojen yhteistapaaminen\nVammaisneuvosto keskustelee vammaisneuvostojen\nyhteistapaamisesta ja sen suunnittelun etenemisestä\nPäätös Päätetään kevään 2026 kokousaikataulut\nVammaisneuvosto päätti kevään 2026 kokousajankohdat\nehdotuksen mukaisesti.\nPäijät-Hämeen kuntien vammaisneuvostojen yhteistapaaminen\nVammaisneuvosto keskusteli vammaisneuvostojen\nyhteistapaamisesta ja sen suunnittelun etenemisestä.\nVammaisneuvoston kauden päätöstapaaminen\nVammaisneuvosto päätti käynnistää sähköpostitse keskustelun\nkauden päätöstapaamisen järjestämisestä. Tapaaminen on tarkoitus\ntoteuttaa yhteisen ruokailun merkeissä.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Minna Lampinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Sinikka Ruuska",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Jarkko Kuisma",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Maarit Alander",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Pirkko Valtanen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Tony Töyrylä",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Jannike Nordlund",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "hyvinvointialuejohtaja",
+   "group": "absent"
+  },
+  {
+   "name": "Osmo Pieski",
+   "role": "hallintopäällikkö",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6815",
+  "fetched_at": "2026-12-06T05:49:38+00:00",
+  "content_hash": "e2ab976e7b027a44",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:49:38+00:00"
+ }
 }

@@ -1,251 +1,470 @@
 {
-  "id": "paijat-hameen-aluehallitus/2025-10-06",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-aluehallitus",
-  "body_name": "Päijät-Hämeen aluehallitus",
-  "date": "2025-10-06",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6766",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1064327",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-aluehallitus/2025-10-06",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-aluehallitus",
+ "body_name": "Päijät-Hämeen aluehallitus",
+ "date": "2025-10-06",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6766",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1064327",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Hallitus",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063722",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063722",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Hallitus",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063722",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063722",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "203",
-      "title": "Hyvinvointialuejohtajan katsaus 6.10.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063724",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063724",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "204",
-      "title": "Päijät-Hämeen hyvinvointialueen hallintosäännön tarkistaminen 6.10.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063726",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063726",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063726"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "205",
-      "title": "Vastineen antaminen vuoden 2024 arviointikertomukseen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063728",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063728",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063728"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "206",
-      "title": "Paikallisten sopimusten hyväksyminen koskien luottamusedustajien määrää ja ajankäyttöä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063730",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063730",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063730"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "207",
-      "title": "Päijät-Hämeen kuntien, Päijät-Hämeen hyvinvointialueen ja Päijät-Hämeen liiton välinen yhteistyöpöytäkirja",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063732",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063732",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063732"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "208",
-      "title": "Vastaus aluevaltuustoaloitteeseen 3.3.2025, alkoholin ostamisen ja tarjoamisen lopettaminen Päijät-Hämeen hyvinvointialueen kustantamana",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063734",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063734",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063734"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "209",
-      "title": "Yhtiökatsaus",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063736",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063736",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "210",
-      "title": "Hyvinvointialueen ajankohtaiskatsaus aluevaltuustolle",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063738",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063738",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "211",
-      "title": "Aluehallituksen otto-oikeuden käyttö 6.10.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063740",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063740",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063740"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "212",
-      "title": "Aluehallituksen ilmoitusasiat 6.10.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063742",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063742",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (4 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063742"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "213",
-      "title": "Aluehallituksen muut asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063744",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063744",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Ville-Veikko Elomaa ja\nPentti Lampi.\nTyöjärjestyksen hyväksyminen\nHyväksyttiin työjärjestys"
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6766",
-    "fetched_at": "2026-12-04T21:57:22+00:00",
-    "content_hash": "84edd834c050191a",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:57:22+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "203",
+   "title": "Hyvinvointialuejohtajan katsaus 6.10.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063724",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063724",
+   "diary_number": "HA/4467/00.02.10/2024",
+   "preparer": "Hyvinvointialuejohtaja Petri Virolainen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4467/00.02.10/2024\nPerusteluosa Hyvinvointialuejohtaja esittelee katsauksessaan\n- merkittäviä valmistelussa olevia asioita\n- ajankohtaisia asioita\n- merkittäviä sisäisen ja ulkoisen toimintaympäristön asioita\nLiitteenä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää merkitä tiedoksi hyvinvointialuejohtajan\najankohtaiskatsauksen.\nPäätös Aluehallitus merkitsi tiedoksi hyvinvointialuejohtajan katsauksessa\nseuraavat ajankohtaiset asiat:\n- hyvinvoinnin ja terveyden edistämisen vuosineuvottelu\n- strategisen tason pj-foorumi\n- hyvinvointialueen lisärahoitusneuvottelut\n- neuvottelut palvelun kotouttamisesta yksityiseltä tuottajalta\n- Päijät-Hämeen hyvinvointikuntayhtymän palkkaharmonisointi\n- hyvinvointialueen henkilöstömäärän kehitys\n- tulevia päätösasioita\nPöytäkirjaan merkitään, että Kirsi Lehtimäki ja Johanna Ekman\npoistuivat kokouksesta esteellisinä (HL 28.1,1 §)\nhyvinvointialuejohtajan esitellessä kuntayhtymän\npalkkaharmonisointia koskevaa asiaa.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointialuejohtaja Petri Virolainen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "204",
+   "title": "Päijät-Hämeen hyvinvointialueen hallintosäännön tarkistaminen 6.10.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063726",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063726",
+   "diary_number": "HA/1/00.01.02.03/2022",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1/00.01.02.03/2022\nPerusteluosa Hyvinvointialueen hallintosääntö on hyväksytty hyvinvointialueen\naluevaltuustossa 7.3.2022 § 3.\nHallintosääntöä on päivitetty aluevaltuustossa 28.3.2022 § 15 ja §\n16, 10.10.2022 § 57, 8.5.2023 § 12, 6.11.2023 § 43 ja 9.12.2024 §\n56. Aluevaltuusto on päättänyt 10.10.2022 lisäksi, että\nhallintosääntöä tarkistetaan valtuustokausittain.\nHallintosäännön toimivuutta on kuitenkin syytä tarkastella jatkuvasti.\nViranhaltijavalmistelusta on esitetty hallintosääntöön toiminnan\nnäkökulmasta havaittuja tarkentamistarpeita. Hallintosäännössä on\ntunnistettu olevan muutos- ja tarkentamistarpeita seuraavissa\nsisällöissä: päätösvalta henkilöstöasioissa, pelastustoimen\nviranomaistehtävät ja aluevaltuuston pöytäkirjanpitäjä. Lisäksi\nviittaus järjestämisen tuen johtajaan muutetaan\norganisaatiorakenteen mukaisesti tukipalveluiden toimialajohtajaksi.\nAlkuvuodesta voimaan tullut kyberturvallisuuslaki (2025/124)\nedellyttää lisäksi johdon tieto- ja kyberturvavastuiden päättämisestä\nhallintosäännön tasolla.\nHyväksyttyyn hallintosääntöön esitetään em. sisältöihin liitteen\nmukaisia muutoksia.\nLiitteenä Liite 1, Hallintosäännön muutosehdotukset\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää esittää aluevaltuustolle, että aluevaltuusto\nhyväksyy hallintosääntöön liitteessä esitetyt muutokset.\nAluehallitus päättää tarkistaa pöytäkirjan heti kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hyvinvointialuelaki 43 §, hallintosääntö 27 § 2 kohta\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063726"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "205",
+   "title": "Vastineen antaminen vuoden 2024 arviointikertomukseen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063728",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063728",
+   "diary_number": "HA/1281/00.03.00.00.01/2025",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta päätti\nkokouksessaan 12.5.2025 hyvinvointialueen arviointikertomuksesta\nvuoden 2024 toiminnasta. Hyvinvointialueen tarkastuslautakunta\nesitti aluevaltuustolle, että se merkitsee tiedoksi Päijät-Hämeen\nhyvinvointialueen vuoden 2024 arviointikertomuksen ja lähettää sen\nhyvinvointialueen aluehallitukselle toimenpiteitä varten.\nHyvinvointialueen aluevaltuusto merkitsi kokouksessaan 19.5.2025\narviointikertomuksen tiedoksi ja lähetti sen aluehallitukselle\ntoimenpiteitä varten. Arviointikertomuksessa tarkastuslautakunta\npyysi, että aluevaltuusto pyytää aluehallitukselta vastineet\narviointikertomuksessa esitettyihin suosituksiin ja kysymyksiin.\nAluehallitus on laatinut arviointikertomuksen suosituksiin ja\nkysymyksiin vastineen, joka on koottu taulukon muotoon siten, että\ntaulukon toiseen sarakkeeseen on merkitty tavoite, johon havainto\nliittyy ja toiseen sarakkeeseen siihen annettu vastine.\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää antaa Päijät-Hämeen hyvinvointialueen vuoden\n2024 arviointikertomuksen johdosta tarkastuslautakunnalle liitteenä\nolevan vastineen sekä saattaa sen aluevaltuustolle tiedoksi.\nAluehallitus päätti palauttaa asian uudelleen valmisteluun.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1281/00.03.00.00.01/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n22.9.2025 § 195"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta päätti\nkokouksessaan 12.5.2025 hyvinvointialueen arviointikertomuksesta\nvuoden 2024 toiminnasta. Hyvinvointialueen tarkastuslautakunta\nesitti aluevaltuustolle, että se merkitsee tiedoksi Päijät-Hämeen\nhyvinvointialueen vuoden 2024 arviointikertomuksen ja lähettää sen\nhyvinvointialueen aluehallitukselle toimenpiteitä varten.\nHyvinvointialueen aluevaltuusto merkitsi kokouksessaan 19.5.2025\narviointikertomuksen tiedoksi ja lähetti sen aluehallitukselle\ntoimenpiteitä varten. Arviointikertomuksessa tarkastuslautakunta\npyysi, että aluevaltuusto pyytää aluehallitukselta vastineet\narviointikertomuksessa esitettyihin suosituksiin ja kysymyksiin.\nAluehallitus on laatinut arviointikertomuksen suosituksiin ja\nkysymyksiin vastineen, joka on koottu taulukon muotoon siten, että\ntaulukon toiseen sarakkeeseen on merkitty tavoite, johon havainto\nliittyy ja toiseen sarakkeeseen siihen annettu vastine.\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää antaa Päijät-Hämeen hyvinvointialueen vuoden\n2024 arviointikertomuksen johdosta tarkastuslautakunnalle liitteenä\nolevan vastineen sekä saattaa sen aluevaltuustolle tiedoksi.\nAluehallitus päätti palauttaa asian uudelleen valmisteluun."
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n6.10.2025\nLiitteenä Liite 1, Hyvinvointialueen tarkastuslautakunnan arviointikertomus\nvuodelta 2024\nLiite 2, Vastine vuoden 2024 arviointikertomukseen\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää antaa Päijät-Hämeen hyvinvointialueen vuoden\n2024 arviointikertomuksen johdosta tarkastuslautakunnalle liitteenä\nolevan vastineen sekä saattaa sen aluevaltuustolle tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 27 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063728"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "206",
+   "title": "Paikallisten sopimusten hyväksyminen koskien luottamusedustajien määrää ja ajankäyttöä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063730",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063730",
+   "diary_number": "HA/2008/01.00.01.01/2023",
+   "preparer": "henkilöstöjohtaja Erja Saari; Toimenpiteet Ote: henkilöstöjohtaja Erja Saari, henkilöstöpäällikkö Marika; Hämäläinen, palvelussuhdepäällikkö Seija Termonen; pääluottamusedustaja JUKO ry, pääluottamusedustaja JHL ry; Muutoksenhaku Oikaisuvaatimus",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "ja\najankäyttöä\nHA/2008/01.00.01.01/2023\nPerusteluosa Hyvinvointialan yleisen virka- ja työehtosopimuksen (HYVTES 2025-\n2028) VII luvun säännösten mukaan luottamusedustajien\nlukumäärää ja ajankäyttöä koskevat sopimukset tehdään\nhyvinvointialueen ja hyvinvointialan pääsopijajärjestöjen tai\npääsopijajärjestöjen rekisteröityjen alayhdistysten välillä.\nPäijät-Hämeen hyvinvointialueen toimintaohjeen (Aluehallitus\n1.9.2025 § 186) 2.2 kohdan mukaan hyvinvointialuejohtaja\nallekirjoittaa aluehallituksen hyväksymät paikalliset sopimukset.\nLuottamusmies ja luottamusedustaja: nimikkeen tausta\nHyvinvointialueella sovellettavissa työ- ja virkaehtosopimuksissa\ntehtiin muutos luottamusmies-nimikkeeseen kevään 2025\nsopimuskierroksella. Luottamusmies-termit korvattiin\nsukupuolineutraalilla nimikkeellä luottamusedustaja esimerkiksi\npääluottamusedustaja, luottamusedustaja ja\nluottamusedustajakorvaus.\nPaikallinen sopimus Päijät-Hämeen hyvinvointialueella\nPäijät-Hämeen hyvinvointialueen henkilöstön ja työnantajien\nedustajien kesken neuvoteltiin vuonna 2024 luottamusmiesten\nmäärästä ja ajankäytöstä. Neuvottelujen perusteella sovittiin kaikille\npääsopijajärjestöille tai niiden rekisteröidyille alayhdistyksille\nyhteisestä sopimuspohjasta.\nPäijät-Hämeen hyvinvointialue kävi pääsopijajärjestön (Juko ry) ja\npääsopijajärjestöjen rekisteröityjen alayhdistysten (Tehy ry, Super ry\nJHL ry, Jyty ry) kanssa yhteisen sopimuspohjan perusteella\njärjestökohtaiset keskustelut luottamusmiesten määrästä ja\najankäytöstä ja Päijät-Hämeen hyvinvointialueen aluehallitus\nhyväksyi päätöksellään 11.11.2024 § 246 paikalliset sopimukset\nkoskien luottamusmiesten määrää ja ajankäyttöä. Sopimuskaudet\nmääräytyvät järjestökohtaisten toimintakausien mukaisesti.\nPääsopijajärjestö Juko ry:n ja Jau ry:n rekisteröidyn alayhdistyksen\nJHL ry:n kanssa solmitut paikalliset sopimukset ovat voimassa\n31.12.2025 saakka. Työnantajan ja mainittujen yhdistysten kesken\non neuvoteltu liitteenä olevat sopimukset, jotka ovat voimassa\njärjestökohtaisten toimintakausien ajan.\nLiitteenä Liite 1, paikallinen sopimus luottamusedustajien määrästä ja\najankäytöstä, JUKO ry\nLiite 2, paikallinen sopimus luottamusedustajien määrästä ja\najankäytöstä, JHL ry\nEsittelijä hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä liitteenä olevat paikalliset sopimukset\nja valtuuttaa työnantajan tekemään mahdolliset teknisluontoiset\nvirheiden korjaukset sopimusteksteihin.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 27 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "henkilöstöjohtaja Erja Saari\nToimenpiteet Ote: henkilöstöjohtaja Erja Saari, henkilöstöpäällikkö Marika\nHämäläinen, palvelussuhdepäällikkö Seija Termonen\npääluottamusedustaja JUKO ry, pääluottamusedustaja JHL ry\nMuutoksenhaku Oikaisuvaatimus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063730"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "207",
+   "title": "Päijät-Hämeen kuntien, Päijät-Hämeen hyvinvointialueen ja Päijät-Hämeen liiton välinen yhteistyöpöytäkirja",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063732",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063732",
+   "diary_number": "HA/1481/00.01.02.03/2023",
+   "preparer": "Hyvinvointialuejohtaja Petri Virolainen; Toimenpiteet Ote: Päijät-Hämeen liitto, Päijät-Hämeen kuntien kirjaamot; Muutoksenhaku Oikaisuvaatimus",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "liiton\nvälinen yhteistyöpöytäkirja\nHA/1481/00.01.02.03/2023\nPerusteluosa Lainsäädäntö edellyttää kuntia ja hyvinvointialueita toimimaan\nyhteistyössä. Yhteistyöstä on säädetty muun muassa\nhyvinvointialueesta annetussa laissa (611/2021, 14 §) sekä sosiaali-\nja terveydenhuollon järjestämisestä annetussa laissa (612/2021, 6 §\n7 §, 10 §, 32 § ja 50 §).\nOsapuolet ovat laatineet Päijät-Hämeen hyvinvointialueen, alueen\nkuntien ja Päijät-Hämeen liiton välisen yhteistyöpöytäkirjan.\nYhteistyöpöytäkirjalla sovitaan osapuolten välisen yhteistyön\ntekemisen tavoitteista ja pelisäännöistä sekä yleisten\nyhteistyörakenteiden ja toimintamallien periaatteista.\nYhteistyöpöytäkirjan tarkoituksena on strateginen kumppanuus\njossa yhteistyön tavoitteena on:\n- varmistaa sujuva yhteistyö, jolla turvataan hyvä arki\nmaakunnan asukkaille\n- edistää asukkaiden hyvinvointia, terveyttä ja turvallisuutta\n- varmistaa valmiuden ja varautumisen yhteensopivuus ja\ntoimivuus\n- sopia yhteistyöstä lakisääteisten suunnitelmien valmistelussa\nja toteutuksessa\n- selkeyttää yhteistyötä koskevaa vastuunjakoa osapuolten\nvälillä ja\n- yhteensovittaa elinvoiman kehittymistä koskevia toimenpiteitä.\nLiitteenä Liite 1, Päijät-Hämeen kuntien, Päijät-Hämeen hyvinvointialueen ja\nPäijät-Hämeen liiton välinen yhteistyöpöytäkirja\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä Päijät-Hämeen kuntien, Päijät-\nHämeen hyvinvointialueen ja Päijät-Hämeen liiton välisen\nyhteistyöpöytäkirjan liitteen mukaisesti.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 27 § 5 kohta\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointialuejohtaja Petri Virolainen\nToimenpiteet Ote: Päijät-Hämeen liitto, Päijät-Hämeen kuntien kirjaamot\nMuutoksenhaku Oikaisuvaatimus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063732"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "208",
+   "title": "Vastaus aluevaltuustoaloitteeseen 3.3.2025, alkoholin ostamisen ja tarjoamisen lopettaminen Päijät-Hämeen hyvinvointialueen kustantamana",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063734",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063734",
+   "diary_number": "HA/504/00.02.00.01/2025",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "tarjoamisen\nlopettaminen Päijät-Hämeen hyvinvointialueen kustantamana\nHA/504/00.02.00.01/2025\nPerusteluosa Aluevaltuustoaloite 3.3.2025, alkoholin ostamisen ja tarjoamisen\nlopettaminen Päijät-Hämeen hyvinvointialueen kustantamana\n(aluevaltuutettu Virrankorpi ja muut allekirjoittajat)\nAluevaltuustoaloitteeseen on antanut lausuntonsa Hyvinvoinnin ja\nterveyden edistämisen lautakunta, joka tuki aluevaltuustoaloitteen\nesitystä. Lautakunta näki, että päätös lopettaa alkoholin tarjoaminen\ntoimii esimerkkinä muille organisaatioille ja yhteisöille, kannustaen\nterveellisempiin elämäntapoihin.\nVastaus aluevaltuustoaloitteeseen:\nKuten aluevaltuustoaloitteessa todetaan, Päijät-Hämeen\nhyvinvointialueella alkoholin ostamiseen tai tarjoamiseen liittyvät\nkustannukset olivat vuonna 2024 arviolta 14 000 euroa. Alkoholia\ntarjoillaan hyvinvointialueen tapahtumissa hyvin harkitusti\nesimerkiksi juhlatilaisuuksissa, sidosryhmätilaisuuksissa ja\naluevaltuuston tai muiden toimielinten iltatapahtumissa pääosin\nruokailujen yhteydessä.\nVuonna 2024 alkoholiostot aiheuttivat 0,0013 % hyvinvointialueen\ntoimintakuluista (toimintakulut yhteensä 1,06 miljardia euroa).\nHyvinvointialueen talouden näkökulmasta alkoholiostojen\nkustannuksilla on kokonaisuudessa olematon vaikutus.\nAlkoholin liikakäyttö aiheuttaa kiistatta yhteiskunnassa ongelmia ja\nkustannuksia. Hyvinvointialueen toiminnassa alkoholia on tarjoiltu\nhyvin harkitusti pääosin vieraanvaraisuuteen ja edustamiseen\nliittyvissä tilaisuuksissa. Alkoholin käyttö on ollut kohtuullista ja\npainottunut mietoihin alkoholijuomiin. Hyvinvointialueen kustantamat\nalkoholijuomat eivät ole aiheuttaneet terveysperusteisia poissaoloja.\nHyvinvointialueen tilaisuuksissa, joissa alkoholijuomia on ollut\ntarjolla, on aina ollut tarjolla myös korvaava alkoholiton juoma.\nKohtuullinen alkoholinkäyttö kuuluu yleiseen vieraanvaraisuuteen\nsekä useimpien suomalaisten sosiaaliseen kanssakäymiseen.\nRuokakulttuuriin sisältyy viinin ja ruuan yhdistäminen. Tapaetiketti\nohjaa tietyissä tilanteissa esimerkiksi alku- tai onnittelumaljaan\njoiden tarjoilussa on haluttu kunnioittaa käyttäjän valinnanvapautta\nalkoholillisen ja alkoholittoman tarjoilun osalta.\nPääosa hyvinvointialueen alkoholiostoista on tapahtunut maakunnan\nravintoloissa. Näin on myös tuettu paikallista yritystoimintaa.\nHyvinvointialueen rooliin maakunnan suurimpana työantajana kuuluu\npaikallisten palveluiden käyttö laajasti niiden toimialasta riippumatta.\nRavintolatoiminnan elinvoima on osa maakunnan matkailun\nvetovoimaa. Taloudellisesti hyvinvoiva maakunta on\nhyvinvointialueen etu.\nHyvinvointialueen toiminta seuraa muutoksia yhteiskunnassa, mutta\ntoiminnan tulee myös vastata yleistä tapakulttuuria ja\nkäyttäytymisnormeja ihmisten keskuudessa. THL:n tilastoraportin\n59/2023 Suomalaisten alkoholinkäyttötavat vuonna 2023 mukaan\ntäysin raittiiden osuus vuonna 2023 oli 12 prosenttia väestöstä\nmiehistä 10 ja naisista 14 prosenttia. Raittiiden osuus on pysynyt\nsamalla tasolla verrattuna vuoteen 2016. Kohtuullinen\nalkoholinkäyttö elämässä kuuluu tämän perusteella 88 %:lle\nsuomalaisista. Hyvinvointialueen toiminnassa huomioidaan tältä osin\nenemmistön käyttäytymisnormit, eikä sen tule pakottaa kaikkia\nhyväksymään omasta arvomaailmastaan poikkeavia\nelintapavalintoja. Hyvinvointialueella on tarjolla tilaisuuksissaan aina\nalkoholiton vaihtoehto, jolloin jokainen yksilö voi itse tehdä valinnan\nomien arvojensa mukaisesti. Tarjoilun yhteydessä voidaan myös\nkannustaa alkoholittoman vaihtoehdon valintaan.\nAluevaltuustoaloitteessa esitetyssä muodossa alkoholijuomien osto-\nja tarjoamiskiellon laajentaminen koskemaan muiden järjestämiä\ntilaisuuksia on valvonnan kannalta mahdotonta ja rajoittaa\nyhteistilaisuuksien järjestämistä muiden organisaatioiden kanssa\n(esim. THL, järjestöt, kunnat ja kaupungit, yritykset).\nEdellä esitetyin perusteluin esitämme, ettei aluevaltuustoaloite\naiheuta toimenpiteitä hyvinvointialueen alkoholin ostamisen ja\ntarjoamisen vallitsevaan toimintatapaan.\nLiitteenä Liite 1, Aluevaltuustoaloite alkoholin ostamisen ja tarjoamisen\nlopettamiseksi Päijät-Hämeen hyvinvointialueen kustantamana\nLiite 2, Ote: Päijät-Hämeen hyvinvointialueen hyvinvoinnin ja\nterveyden edistämisen lautakunta 21.08.2025 § 26\nAluevaltuustoaloite, alkoholin ostamisen ja tarjoamisen lopettaminen\nPäijät-Hämeen hyvinvointialueen kustantamana, hyte-lautakunta\n21.8.2025\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä edellä kuvatun vastauksen\nvaltuustoaloitteeseen alkoholin ostamisen ja tarjoamisen\nlopettamiseksi Päijät-Hämeen hyvinvointialueen kustantamana ja\nsaattaa sen edelleen aluevaltuuston päätettäväksi.\nSamalla aluehallitus esittää aluevaltuustolle, että aloitteessa\ntarkoitettu asia on tullut tässä yhteydessä riittävästi käsitellyksi.\nAluehallitus päättää tarkastaa pöytäkirjan heti kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 27 § 2 kohta\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063734"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "209",
+   "title": "Yhtiökatsaus",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063736",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063736",
+   "diary_number": "HA/1286/00.00.01.01.03/2023",
+   "preparer": "Konsernipäällikkö Timo Louna; Toimenpiteet Ote: konsernipäällikkö Timo Louna, johdon assistentti Maarit; Viljakainen; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1286/00.00.01.01.03/2023\nPerusteluosa Päijät-Hämeen hyvinvointialue (alue) on osakkaana yhdessä\ntytäryhtiössä ja neljässä osakkuusyhtiössä. Omistuksia on lisäksi\n33:ssa muussa yhtiössä, joiden joukossa on myös asunto-\nosakeyhtiöitä ja kiinteistöosakeyhtiöitä. Alue on useimmissa yhtiöissä\nsekä omistaja että asiakas. Yhtiöillä on kokonaisuutena merkittävä\nrooli hyvinvointialueen järjestämisvastuun toteuttamisessa sekä\nasiakaspalveluina että tukipalveluina omaan tuotantoon. Yhtiöiden\nliikevaihto on yhteensä yli 1 miljardi euroa ja alueen ostot ovat noin\n110 miljoonaa euroa vuodessa, joka on yli kymmenen prosenttia\nalueen taloudesta. Laskennallisesti yhtiöissä työskentelee Päijät-\nHämeelle noin 1 100 työntekijää. Yhtiöiden osakkeiden arvo alueen\ntaseessa ei ole suuri, mutta niillä on suuri vaikutus alueen\nkäyttötalouden kulujen hallinnassa. Yhtiöiden taloudellinen tilanne on\nuseimmiten hyvä ja niillä on kyky kehittää tuottamiaan\nasiakaspalveluja.\nYleensä ensisijainen syy omistukselle on palvelujen hankinta\nyhtiöstä. Osa yhtiöistä on strategisia kumppaneita, joiden tuottamat\npalvelut ovat kriittisiä ja laajasti vaikuttavia. Palvelujen on oltava\nlaadultaan ja hinnoittelultaan kilpailukykyisiä. Muita hyötyjä\nomistuksesta voivat olla yhteistoiminta hyvinvointialueen toiminnan\njatkuvuuden turvaamisessa normaaliolojen häiriötilanteissa ja\npoikkeusoloissa sekä taloudellinen tuotto, joka tulee ensisijaisesti\nmarkkinoita edullisemman hinnoittelun kautta. Yhtiöiden palveluja\nkäytetään, jos ne ovat kokonaisarvioinnin perusteella paras\nvaihtoehto Päijät-Hämeen hyvinvointialueelle.\nOsa omistetuista yhtiöistä toimii sidosyksikköasemassa suhteessa\nomistajiin, jotka ovat julkisia hankintayksiköitä. Hankintayksiköt\nvoivat olla hyvinvointialueita, kuntia, kuntayhtymiä, julkisomisteisia\nyhtiöitä tai valtion organisaatioita. Hankintayksiköt voivat tehdä\nsuorahankintoja sidosyksikköyhtiöistä, jos lakisääteiset vaatimukset\nsidosyksikköasemalle täyttyvät. Sidosyksikköyhtiöt ovat\ntosiasiallisesti julkisyhteisöjen yhtiömuodossa olevaa omaa\ntoimintaa, jota voi käytännössä ohjata lähes samoin kuin\nhankintayksikön omassa budjettitaloudessa olevaa toimintaa\nkuitenkin huomioiden osakeyhtiölain määräykset ja yhtiöiden rooli\nomina juridisina henkilöinään.\nHankintalain mukaan sidosyksiköissä ei saa olla yksityistä pääomaa\nyhtiöt eivät saa osallistua markkinaehtoiseen toimintaan enempää\nkuin laissa on määrätty ylärajaksi ja hankintayksiköillä pitää olla\nhankintalain tarkoittamaa määräysvaltaa yhtiöön. Hankintayksiköiden\nkatsotaan yhdessä käyttävän määräysvaltaa sidosyksikköön, jos\nsidosyksikön toimielimet koostuvat kaikkien hankintayksiköiden\nedustajista ja hankintayksiköt voivat yhdessä käyttää ratkaisevaa\npäätösvaltaa sidosyksikön strategisiin tavoitteisiin ja tärkeisiin\npäätöksiin. Käytännössä omistajat nimeävät yksin tai yhdessä\nmuiden omistajien kanssa jäseniä yhtiön hallitukseen, joka johtaa\nyhtiötä.\nPetteri Orpon hallituksen hallitusohjelmaan sisältyy hankintalain\nmuuttaminen. Hallituksen esitykseen (HE) eduskunnalle sisältynee\nsidosyksikköyhtiöille asetettava kymmenen (10) prosentin\nminimiomistusvaatimus. Tavoitteena on ollut käsitellä hankintalain\nmuutos loppuvuodesta 2025, jotta laki voisi tulla voimaan 1.1.2026.\nLaissa määrättäneen siirtymäaika, jonka kuluessa\npalvelusopimuksiin, sidosyksikköyhtiöihin ja niiden omistuksiin on\ntehtävä tarvittavat muutokset. Viimeisimmän tiedon mukaan\nhallituksen esitys uudeksi hankintalaiksi viedään eduskunnan\nkäsittelyyn viikolla 48.\nOmistajaohjaus on jatkuvaa ja aktiivista. Käytännön\nomistajaohjauksesta vastaavat konsernijohtoon kuuluvat viranhaltijat\neli hyvinvointialuejohtaja ja konsernipäällikkö. Perusperiaate\nyhtiöiden ohjaamisessa on tilaajaroolin ja omistajaohjauksen\npitäminen omina erillisinä linjoinaan. Tilaaja määrittää asiakkaan\ntahdon ja omistajaohjaus omistajan tahdon. Kanta suhteessa\nkuhunkin yhtiöön muodostetaan omistajaohjauksessa\nkokonaisarviona näiden kahden linjan näkemyksen pohjalta. Päijät-\nHämeen hyvinvointialueen omistajaohjaus on toiminut aktiivisesti\njotta jokaisen omistetun yhtiön toiminta ja hallinto on asianmukaista.\nLisäksi valmisteilla olevan uuden hankintalain edellyttämiä muutoksia\ntehdään jo monissa sidosyksikköyhtiössä ja niiden\nomistusosuuksissa, jotta haitalliset vaikutukset asiakkaille voidaan\nminimoida. Omistajaohjaus harjoittaa myös tiivistä yhteistoimintaa\nkeskeisten yhtiöiden muiden merkittävien omistajien edustajien\nkanssa.\nKunkin yhtiön osalta on määritetty tilaajan edustaja, joka usein toimii\nmyös mahdollisen asiakasneuvottelukunnan tai vastaavan jäsenenä.\nJoidenkin yhtiöiden asiakasneuvottelukunnissa voi olla useita alueen\nedustajia. Tilaaja vastaa käytännössä palvelujen hankinnasta\nyhtiöstä ja asettaa asiakkaan vaatimukset yhtiön toiminnan\nkehittämiselle.\nKullekin yhtiölle määritetään yhtiökokousedustaja ja\nvarayhtiökokousedustaja, jotka toimivat tehtävässä toistaiseksi.\nYhtiökokousedustaja on alueen edustaja myös osakaskokouksissa\nomistajien neuvottelukunnissa ja mahdollisissa nimitystoimikunnissa\nellei toisin ole päätetty. Yhtiökokousedustaja toteuttaa käytännössä\nlinjaukset ja päätökset omistajan tahdon ilmaisemisessa yhtiön ja\nmuiden osakkeenomistajien suuntaan yhtiökokouksissa\nosakaskokouksissa ja mahdollisten nimitystoimikuntien kokouksissa.\nOsakeyhtiön johtoon kuuluvat hallitus ja yleensä myös\ntoimitusjohtaja. Johdon on huolellisesti toimien edistettävä yhtiön\netua ja toimittava yhdenvertaisesti kaikkien osakkeenomistajien\nhyväksi. Osakeyhtiön hallituksen jäsenille on lainsäädännössä\nmääritelty kelpoisuusehdot, jota täydentävät kansallisesti yleisesti\nhyväksytyt suositukset osaamisesta.\nYhtiöistä ja konsernivalvonnasta raportoidaan vuosittain\naluevaltuustolle, aluehallitukselle ja tarkastuslautakunnalle osana\nhyvinvointialueen tilinpäätöstä ja toimintakertomusta sekä\nosavuosikatsauksissa. Lisäksi vuosittain pidetään katsauksia sekä\npoliittiselle johdolle että viranhaltijajohdolle.\nLiitteenä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää merkitä tiedoksi kokouksessa annetun lyhyen\nkatsauksen yhtiöasioista.\nPäätös Esittelijä korjasi perustelutekstiä ennen asiasta päättämistä\nkorjaamalla virheellisen yhtiöiden liikevaihdon määrän.\n(virheellinen: Yhtiöiden liikevaihto on yhteensä yli 600 miljoonaa >\nmuutettu: yhtiöiden liikevaihto on yhteensä yli 1 miljardi euroa.)\nPerustelutekstin korjaus ja päätösehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Konsernipäällikkö Timo Louna\nToimenpiteet Ote: konsernipäällikkö Timo Louna, johdon assistentti Maarit\nViljakainen\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "210",
+   "title": "Hyvinvointialueen ajankohtaiskatsaus aluevaltuustolle",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063738",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063738",
+   "diary_number": "HA/4467/00.02.10/2024",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4467/00.02.10/2024\nPerusteluosa Hyvinvointialueen ajankohtaiskatsaus aluevaltuustolle.\nLiitteenä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus ehdottaa aluevaltuustolle, että se päättää merkitä\ntiedoksi hyvinvointialueen ajankohtaiskatsauksen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "211",
+   "title": "Aluehallituksen otto-oikeuden käyttö 6.10.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063740",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063740",
+   "diary_number": "HA/4464/00.01.02.03/2024",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4464/00.01.02.03/2024\nPerusteluosa Hyvinvointialuelain 97 §:n mukaan aluehallitus, aluehallituksen\npuheenjohtaja, hyvinvointialuejohtaja ja hallintosäännössä määrätty\nhyvinvointialueen viranhaltija voivat ottaa aluehallituksen\nkäsiteltäväksi asian, joka on tämän lain nojalla siirretty\naluehallituksen alaisen viranomaisen tai aluehallituksen jaoston\ntoimivaltaan ja jossa asianomainen viranomainen on tehnyt\npäätöksen.\nHyvinvointialueen hallintosäännön 38 §:n mukaan aluehallituksen\nalaisen viranomaisen on ilmoitettava aluehallitukselle tekemistään\nottokelpoisista päätöksistä lukuun ottamatta sellaisia asioita tai\nasiaryhmiä, joista aluehallitus on päättänyt, ettei se käytä otto-\noikeuttaan.\nIlmoitus on tehtävä neljän päivän kuluessa pöytäkirjan\ntarkastamisesta. Jos pöytäkirjaa ei tarkasteta, määräaika lasketaan\npöytäkirjan allekirjoittamisesta. Ilmoitus tehdään sähköisesti\naluehallituksen puheenjohtajalle ja esittelijälle.\nPäätökset niissä asioissa, joista ei tarvitse ilmoittaa, voidaan otto-\noikeuden estämättä panna täytäntöön, jollei yksittäistapauksessa ole\nilmoitettu asian ottamisesta aluehallituksen tai lautakunnan\nkäsiteltäväksi.\nViranhaltijapäätökset ja lautakuntien kokouspöytäkirjat ovat\nnähtävissä hyvinvointialueen verkkosivuilla (paijatha.fi).\nLiitteenä Liite 1, Viranhaltijapäätökset 15.9. – 28.9.2025\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää, että se ei käytä otto-oikeutta liitteenä oleviin\najalla 15.9. – 28.9.2025 tehtyihin viranhaltijapäätöksiin.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste HvaL 97 §, hallintosääntö 38 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063740"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "212",
+   "title": "Aluehallituksen ilmoitusasiat 6.10.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063742",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063742",
+   "diary_number": "HA/4463/00.02.10/2024",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4463/00.02.10/2024\nPerusteluosa Päijät-Hämeen hyvinvointialueelle saapuneet tai hyvinvointialueelta\nlähetetyt toiminnan kannalta merkittävät asiakirjat annetaan tiedoksi\naluehallitukselle.\nLiitteenä Liite 1, Lausunto Eduskunnan sosiaali- ja terveysvaliokunnan\n kirjalliseen lausuntopyyntöön, HE 86/2025 vp Hallituksen\nesitys eduskunnalle laiksi sosiaali- ja terveydenhuollon\njärjestämisestä annetun lain muuttamisesta\nLiite 2, Lahden kaupungin kaupunkiympäristölautakunnan 9.9.2025\nkokouksen pöytäkirjan ote § 99, Kaupunginsairaalantontin\nmaanvuokrasopimuksen ja pysäköintiin liittyvien sopimusten\nmuuttaminen Oikokatu 2, osalta\nLiite 3, Valtiovarainministeriön asettamispäätös, valmisteluryhmän\nasettaminen Päijät-Hämeen hyvinvointialueen lisärahoitusta\nkoskevan päätöksen valmistelua varten\nLiite 4, Valtiovarainministeriön asettamispäätös, Päijät-Hämeen\nhyvinvointialueen lainanottovaltuuden muuttamista\nkoskevan päätöksen valmisteluryhmä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus merkitsee tiedoksi liitteenä olevat asiakirjat.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (4 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1063742"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "213",
+   "title": "Aluehallituksen muut asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063744",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1063744",
+   "diary_number": "HA/4465/00.02.10/2024",
+   "preparer": "Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Päätösehdotus Aluehallitus merkitsee tiedoksi kokouksessa esitetyt muut asiat.",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4465/00.02.10/2024\nPerusteluosa Aluehallituksen muut asiat kokouksessa esitetyn mukaisesti.\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Päätösehdotus Aluehallitus merkitsee tiedoksi kokouksessa esitetyt muut asiat.\nPäätös Ei muita asioita\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Minna Lampinen",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Hannu Rahkonen",
+   "role": "I varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Hanna Nohynek",
+   "role": "II varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Ville-Veikko Elomaa",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Sonja Falk",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Hanna Hasala",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Pentti Lampi",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kari Lempinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Harri Pikkarainen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Mari Raininko",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Anneli Viinikka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kirsi Lehtimäki",
+   "role": "I varapuheenjohtaja, poissa § 203 käsittelyn aikana",
+   "group": "member"
+  },
+  {
+   "name": "Kaarina Suhonen",
+   "role": "II varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Johanna Ekman",
+   "role": "III varapuheenjohtaja, poissa § 203 käsittelyn aikana",
+   "group": "member"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "hyvinvointialuejohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Katja Patronen",
+   "role": "viestintäjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Timo Louna",
+   "role": "konsernipäällikkö, § 209",
+   "group": "other"
+  },
+  {
+   "name": "Sari Niinistö",
+   "role": "aluevaltuuston puheenjohtaja",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6766",
+  "fetched_at": "2026-12-06T05:59:48+00:00",
+  "content_hash": "88a5248e6760829f",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:59:48+00:00"
+ }
 }

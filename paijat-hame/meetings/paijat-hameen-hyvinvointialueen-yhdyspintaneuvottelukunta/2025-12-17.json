@@ -1,172 +1,275 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2025-12-17",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen yhdyspintaneuvottelukunta",
-  "date": "2025-12-17",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6834",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084642",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2025-12-17",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen yhdyspintaneuvottelukunta",
+ "date": "2025-12-17",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6834",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084642",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Yhdyspintaneuvottelukunta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084550",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084550",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Yhdyspintaneuvottelukunta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084550",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084550",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "18",
-      "title": "Alueellisen opiskeluhuoltosuunnitelman tilannekatsaus ja kouluterveyskyselyn tulokset 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084552",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084552",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084552"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "19",
-      "title": "SOTEPALA-tutkimushankkeen tuloksien esittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084554",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084554",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "20",
-      "title": "Päivitetty asumisen kehittämisen suunnitelma",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084556",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084556",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084556"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "21",
-      "title": "Yhteenveto Hyte-kerroin työskentelystä vuonna 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084558",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084558",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084558"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "22",
-      "title": "Vastauksia esitettyihin hyvinvointialueen palvelutuotantoon liittyviin kysymyksiin 17.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084560",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084560",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "23",
-      "title": "Yhdyspintaneuvottelukunnan kokousaikataulu vuodelle 2026",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084562",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084562",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084562"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "24",
-      "title": "Muut asiat 17.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084564",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084564",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen avaus ja läsnäolijoiden toteaminen\nHallintosäännön 142 §:n mukaisesti puheenjohtaja avasi\nkokouksen klo 13.02.\nKokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nEsityslistan hyväksyminen\nEsityslistaksi hyväksyttiin neuvottelukunnan jäsenille 10.12.2025\nlähetetty esityslista.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Tuija Pessa ja Tuomo\nNieminen."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6834",
-    "fetched_at": "2026-12-04T21:37:57+00:00",
-    "content_hash": "b8b0141ba90969b5",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:37:57+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "18",
+   "title": "Alueellisen opiskeluhuoltosuunnitelman tilannekatsaus ja kouluterveyskyselyn tulokset 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084552",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084552",
+   "diary_number": "HA/3658/00.01.02.03/2023",
+   "preparer": "Toimialajohtaja Mika Forsberg; Toimenpiteet Ote: tulosaluejohtaja Eija Kallio; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "2025\nHA/3658/00.01.02.03/2023\nPerusteluosa Alueellinen opiskeluhuoltosuunnitelma on hyväksytty\naluevaltuustossa 18.12.2023, § 64. Suunnitelman tilannekatsausta\non käsitelty hyvinvoinnin ja terveyden edistämisen lautakunnassa\n15.8.2024, § 23.\nTerveydenhuoltolain 15 a §:n mukaisesti hyvinvointialueella tulee olla\nalueellinen opiskeluhuoltosuunnitelma. Oppilas- ja opiskeluhuoltolain\n13 a §:n mukaan hyvinvointialueella tulee olla valtuustokausittainen\nalueellinen opiskeluhuoltosuunnitelma hyvinvointialueen vastuulla\nolevien opiskeluhuoltopalvelujen järjestämiseksi. Suunnitelma\nhyväksytään hyvinvointialueen aluevaltuustossa ja se on\ntarkistettava tarvittaessa.\nAlueellinen opiskeluhuoltosuunnitelma perustuu hyvinvointialueen\nalueella sijaitsevien koulutuksen järjestäjien\nopiskeluhuoltosuunnitelmiin ja sen tulee sisältää\nopiskeluhuoltopalvelujen alueellisen toteuttamisen tavoitteet ja\nkeskeiset periaatteet, suunnitelma hyvinvointialueen ja koulutuksen\njärjestäjien välisestä yhteistyöstä opiskeluhuollon kokonaisuuden\ntoteuttamiseksi, hyvinvointialueen alueella sijaitsevien koulutuksen\njärjestäjien opiskeluhuoltosuunnitelmista ilmenneet arviot\nopiskeluhuoltopalvelujen kokonaistarpeesta ja muut mahdollisesti\ntarvittavat toimenpiteet, suunnitelma opiskeluhuoltopalvelujen\nvoimavarojen kohdentamisesta, sekä toimenpiteet alueellisen\nopiskeluhuoltosuunnitelman toteuttamiseksi ja seuraamiseksi.\nAlueellisessa opiskeluhuoltosuunnitelmassa on huomioitava\nopiskelijoiden kielellisten oikeuksien toteutuminen\nopiskeluhuoltopalveluissa. Opiskeluhuoltopalvelujen kehittämisen\npainopisteinä vuosina 2025–2026 on mm. ammatillisten ja\nmoniammatillisten tiimien toiminta, sekä opiskeluhuoltopalvelut\nosana oppilaitosyhteisöä.\nAlueellinen opiskeluhuoltosuunnitelma päivitetään kevään 2026\naikana siten, että se on aluevaltuuston hyväksyttävänä kesäkuussa\n2026. Kouluterveyskyselyn 2025 tulokset ovat keskeinen tietopohja\nkun opiskeluhuoltosuunnitelmaa päivitetään. Valtakunnallinen\nkouluterveyskysely toteutetaan joka toinen vuosi. Liitteenä\nkouluterveyskyselyn tulokset\nLisäksi huomioidaan Hyte kärkien tavoitteet ja painopisteet, sekä\nlaajan hyvinvointisuunnitelman, että alueellisen lasten ja nuorten\nhyvinvointisuunnitelman tavoitteet ja toimenpiteet.\nOpiskeluhuoltosuunnitelma linkittyy lastensuojelulain 12 §:ssä\ntarkoitettuun alueelliseen lasten ja nuorten hyvinvointisuunnitelmaan.\nOppilas- ja opiskelijahuoltolain 14 a §:n mukaan Hyvinvointialueen\non yhdessä alueensa kuntien kanssa muodostettava alueellinen\nopiskeluhuollon yhteistyöryhmä (yhteistyöryhmä). Jos\nhyvinvointialueen alueella on kunnan lisäksi muita koulutuksen\njärjestäjiä, heidän tulee olla edustettuina yhteistyöryhmässä.\nYhteistyöryhmässä tulee lisäksi olla alaikäisten vanhempien tai\nhuoltajien sekä opiskelijoiden edustajia, opiskeluhuollon\ntyöntekijöiden edustajia sekä tarvittaessa muita yhteistyötahoja.\nYhteistyöryhmä toimii hyvinvointialueen ja sen alueella toimivien\nkoulutuksen järjestäjien yhteistyöelimenä. Alueellinen yhteistyöryhmä\nkäsittelee hyvinvointialueen ja sen alueella toimivien koulutuksen\njärjestäjien välisiä opiskeluhuollon yhteistyökysymyksiä ja\nvalmistelee alueellisen opiskeluhuoltosuunnitelman hyvinvointialueen\naluevaltuustolle. Se myös seuraa suunnitelman toteutumista.\nToimialajohtaja Mika Forsberg esittelee opiskeluhuoltosuunnitelman\ntilannekatsauksen ja kouluterveyskyselyn tulokset.\nLiitteenä Liite 1, Alueellisen opiskeluhuoltosuunnitelman tilannekatsaus\nLiite 2, Nostoja kouluterveyskyselyn 2025 tuloksista 12.2025\nEsittelijä Toimialajohtaja Mika Forsberg\nPäätösehdotus Yhdyspintaneuvottelukunta merkitsee alueellisen\nopiskeluhuoltosuunnitelman tilannekatsauksen ja\nkouluterveyskyselyn tulokset tiedoksi ja antaa evästystä\nsuunnitelman päivittämiseen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 14 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Mika Forsberg\nToimenpiteet Ote: tulosaluejohtaja Eija Kallio\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084552"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "19",
+   "title": "SOTEPALA-tutkimushankkeen tuloksien esittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084554",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084554",
+   "diary_number": "HA/4601/00.01.02.02/2025",
+   "preparer": "Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote:; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Johtaja Raisa Valve",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4601/00.01.02.02/2025\nPerusteluosa Tutkija Heidi Kankkonen esittelee alustavia tuloksia SOTEPALA-\nhankkeen Soccan, Päijät-Hämeen hyvinvointialueen ja Länsi-\nUudenmaan hyvinvointialueen yhteistyössä tekemästä\nosatutkimuksesta, jossa on tarkasteltu moniammatillisen yhteistyön\ntarvetta ja tarkoituksenmukaisuutta alakouluikäisten lasten\nhyvinvoinnin tukemisessa. Moniammatillista yhteistyötä on\ntutkimuksessa tarkasteltu opettajien, koulun oppilashuollon\nammattilaisten sekä lapsiperhepalveluiden ja lastensuojelun\nsosiaalityöntekijöiden näkökulmasta. Näkökulma on erityisesti\nammattilaisten tuomissa kehitysehdotuksissa moniammatillista\nyhteistyötä koskien.\nMoniammatillisen yhteistyön tarve ja tarkoituksenmukaisuus\nalakouluikäisten lasten hyvinvoinnin tukemisessa – opettajien\noppilashuollon ja sosiaalityöntekijöiden näkemyksiä (SOTEPALA-\nhankkeen osatutkimus). Tutkimusrahoitus on osa Suomen kestävän\nkasvun ohjelmaa (RRP).\nLiitteenä\nEsittelijä Johtaja Raisa Valve\nPäätösehdotus Yhdyspintaneuvottelukunta keskustelee SOTEPALA-\ntutkimushankkeesta ja merkitsee esittelyn tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 14 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Yhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote:\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "20",
+   "title": "Päivitetty asumisen kehittämisen suunnitelma",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084556",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084556",
+   "diary_number": "HA/4401/00.01.02.03/2023",
+   "preparer": "Toimialajohtaja Anu Olkkonen-Nikula; Toimenpiteet Ote: toimialajohtaja Anu Olkkonen-Nikula ja asumispalvelupäällikkö; Marko Hiekkanen; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4401/00.01.02.03/2023\nPerusteluosa Asumisen kehittämisen suunnitelmaa on ollut tarpeen päivittää\nkoska väestöennuste päivitettiin lokakuussa 2024 ja vanhan ja\nuuden ennusteen välillä on merkittävä ero. Uuden väestöennusteen\nmukaan iäkkäiden määrä ei kasva aivan niin voimakkaasti, kuin\naiempi väestöennuste osoitti. Suunnitelman runko on päivityksessä\npysynyt ennallaan. Suunnitelmassa on päivitetty tilannekuva, eli\nikääntyvien määrän ennusteet, työvoiman saatavuustilanne ja\nsosiaalisen asumisen paikkatilanne ja sijoittuminen. Lisäksi on\ntarkasteltu yhteisöllisen asumisen tarpeen ennuste, vaikuttavuuden\nvarmistaminen ja ympärivuorokautisen palveluasumisen näkymä.\nToimialajohtaja Anu Olkkonen-Nikula esittelee päivitetyn asumisen\nkehittämisen suunnitelman.\nLiitteenä Liite 1, Asumisen kehittämisen päivitetty suunnitelma\nEsittelijä Toimialajohtaja Mika Forsberg\nPäätösehdotus Yhdyspintaneuvottelukunta keskustelee asumisen päivitetystä\nsuunnitelmasta ja merkitsee suunnitelman tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 14 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Anu Olkkonen-Nikula\nToimenpiteet Ote: toimialajohtaja Anu Olkkonen-Nikula ja asumispalvelupäällikkö\nMarko Hiekkanen\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084556"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "21",
+   "title": "Yhteenveto Hyte-kerroin työskentelystä vuonna 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084558",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084558",
+   "diary_number": "HA/4600/00.01.02.02/2025",
+   "preparer": "Asiantuntija Anne-Marie Haavisto; Toimenpiteet Ote:; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Johtaja Raisa Valve",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4600/00.01.02.02/2025\nPerusteluosa Hyte-kerroin eli hyvinvoinnin ja terveyden edistämisen kerroin on\nvaltionrahoitukseen sisältyvä kannustin, jonka suuruus on 1,5 %\nkokonaisrahoituksesta. Vuoden 2025 kerroin perustuu pääasiassa\nvuoden 2024 lukuihin ja määrittää vuoden 2026 rahoituksen. Vuonna\n2026 kertoimen perusteella hyvinvointialueille jaetaan 396 M€.\nHyvinvointialueita vertaillaan keskenään ja laskelmaan vaikuttaa eri\nkokoisten hyvinvointialueiden keskinäinen sijoittuminen. Hyte-kerroin\nkannustaa hyvinvointialueita tekemään yhteistyötä kuntien kanssa ja\nsuuntaamaan toimenpiteitään erityisesti kansansairauksien\ntapaturmien ja syrjäytymisen ehkäisyyn, sekä sosiaalisen\nhyvinvoinnin ja työllistymisen ja ikääntyvän väestön toimintakyvyn\nedistämiseen. Tulosindikaattoreiden (5) osalta mitataan muutosta\nhyvinvoinnissa, prosessi-indikaattoreilla (6) tehtyä työtä. Monilla\nindikaattoreista on tavoitetaso.\nVuoden 2025 Hyte-kerroin vaikuttaa vuoden 2026 rahoitukseen.\nVuoden 2026 rahoituslaskelmassa (https://vm.fi/rahoituslaskelmat)\non huomioitu 1.1.2026 voimaan tulevat Laki hyvinvointialueiden\nrahoituksesta 617/2021 ja Valtioneuvoston asetus\nhyvinvointialueiden rahoituksesta 1392/2022 muutokset, kuten\nhyvinvoinnin ja terveyden edistämisen määräytymistekijän (Hyte\nkerroin) osuuden nosto noin 1,5 prosenttiin, tarvekertoimien\nhuomioiminen kahden vuoden tarvekertoimien keskiarvona\nsiirtymätasauksia koskevat kertaluontoiset säästötoimenpiteet sekä\npelastustoimen riskikerrointa ja hyte-kertoimen laskentaa koskevat\ntarkennukset.\nPäijät-Hämeen hyvinvointialueen vuoden 2025 skaalattu hyte-kerroin\neli prosessi- ja tulosindikaattoreiden keskiarvo on 52, ja koko maan\nskaalattu kerroin 42. Käytännössä laskennassa käytettävä kerroin\nlasketaan jakamalla alueen prosessi- ja tulosindikaattorien keskiarvo\n(51,99) koko maan prosessi- ja tulosindikaattoreiden painotetulla\nkeskiarvolla (40,84). Näin ollen Päijät-Hämeen kerroin on 1,27.\nHyvinvoinnin ja terveyden edistämisen kriteerin perushinta vuonna\n2026 on 70,95 € / asukas, mikä on 1,497 % rahoituksesta. Päijät\nHämeen vuoden 2024 asukasmääräksi ilmoitettiin 204 635 asukasta.\nHyte-kertoimen perusteella Päijät-Hämeelle vuodelle 2026 saatava\nrahoitus rahoituslaskelman tietojen ja laskukaavan (perushinta x\nasukasmäärä x kerroin) mukaan on 18 438 944 €. Vertailun vuoksi\nkoko maan keskiarvoa vastaavassa tilanteessa kerroin olisi ollut 1 ja\nrahoituksen määrä 14 518 853 €.\nYhdyspintaneuvottelukunnan 26.4.2023 10 § asettama Hyte\nkertoimen seurantaryhmä ja mm. indikaattorien vastuuhenkilöistä\nkoostuvat teemaryhmät jatkavat työtään yhdyspinnoilla tehtävän\nsuunnitelmallisen hyte-yhteistyön, prosessien ja toimintamallien\nkehittämisen ja levittämisen sekä kirjaamisen varmistamisen parissa.\nHyte-kertoimen sekä sen eteen tehtävien toimenpiteiden seurantaa\njatketaan vuonna 2026 myös Hyte-työpöydällä.\nJohtaja Raisa Valve esittelee hyvinvointialueen Hyte-kertoimen\nprosessi- ja tulosindikaattorien tilannekuvan ja niiden keskeiset\nsidokset/riippuvuudet strategiaan, alueellisiin suunnitelmiin ja\nkehittämiseen.\nLiitteenä Liite 1, Hyte-kerroin 12.2025\nEsittelijä Johtaja Raisa Valve\nPäätösehdotus Yhdyspintaneuvottelukunta keskustelee hyte kertoimen\ntilannekuvasta ja merkitsee esittelyn tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 14 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Asiantuntija Anne-Marie Haavisto\nToimenpiteet Ote:\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084558"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "22",
+   "title": "Vastauksia esitettyihin hyvinvointialueen palvelutuotantoon liittyviin kysymyksiin 17.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084560",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084560",
+   "diary_number": "HA/496/00.02.06.00/2025",
+   "preparer": "Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote:; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "17.12.2025\nHA/496/00.02.06.00/2025\nPerusteluosa Asiakohtaan liittyen on saapunut seuraavat kysymykset.\nToimialajohtaja Mika Forsberg:\n1. Tulevatko nuorille suunnatut palvelut säilymään Kärkölässä\njossa on tarvetta lisäresursseille\n2. Toimeentulotukeen on tulossa muutoksia 1.2.2026.\nUudistuksessa kokoaikatyön hakemisen velvoittavuutta\nlisätään. Lisäksi toimeentulotuen perusosaa voidaan alentaa\njos asiakas ei ole hakenut ensisijaisia etuuksia, joihin hänellä\non oikeus. Jatkossa myös työttömän saama karenssi tai\ntyössäoloehto voi johtaa toimeentulotuen perusosan\nalentamiseen. Eduskunnan odotetaan hyväksyvän lain\njoulukuussa 2025.\n Mitä vaikutuksia lakiuudistuksella on arvioitu olevan\nHyvinvointialueen palvelujen osalta?\n Miten HVA on varautunut siihen, että toimeentulotuen\nsaajia ohjataan nykyistä enemmän työvoimapalveluista\nsote-palveluihin?\n Miten HVA on varautunut työkyvyn arvioinnin ja\nkuntoutuspalvelujen kasvuun sekä tiiviimpään\nyhteistoimintaan työllisyysalueiden kanssa?\nHaasteet työllisyys- ja kotoutumispalveluiden yhdyspinnassa\n1. Vastuiden määrittely: Kuka vastaa mistäkin asiakasryhmästä\nja miten. Tiedon siirtyminen sujuvasti organisaatioiden välillä?\nKunnan työllisyys- ja kotoutumispalveluiden ja Päijät-Hämeen\ntyövoimapalveluiden näkökulmasta uhkaa muodostua\nasiakasryhmä, jolle ei ole palvelua.\n2. Palvelupolkujen moninaisuus: Asiakkaan saumaton kulku eri\npalvelujen välillä (työllisyysalue → valmennus →\nkotoutuminen → terveys → työkyky). Tavoitellaan tilaa, että\nasiakkaan palvelupolku ei keskeydy. Työkyvyn selvityksen\nlausunnot eivät aina palvele työllisyyspalveluja eikä\ntyövoimapalveluja nykyisellään. Haluaisimme laajempia\narviointeja olemassa olevasta työkyvystä.\n3. Yhteisten toimintamallien rakentaminen: Kunnan työllisyys- ja\nkotoutumispalveluiden valmennusten kehittäminen asiakkaan\nkannalta mahdollisimman vaikuttaviksi yhteistyössä\nhyvinvointialueen kanssa. Päijät-Hämeen\ntyövoimapalveluiden ja hyvinvointialueen TYM työn\ntoimintamalli on rakentunut ja yhteistyö on hyvää.\nLiitteenä\nEsittelijä Toimialajohtaja Mika Forsberg\nPäätösehdotus Yhdyspintaneuvottelukunta keskustelee palvelutuotannon tilanteesta\nja merkitsee vastaukset tiedoksi.\nPäätös Yhdyspintaneuvottelukunta keskusteli tilanteesta ja merkitsi\nvastaukset tiedoksi.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Yhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote:\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "23",
+   "title": "Yhdyspintaneuvottelukunnan kokousaikataulu vuodelle 2026",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084562",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084562",
+   "diary_number": "HA/4088/00.02.13.00/2025",
+   "preparer": "Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote: hallintosihteeri Eevaliisa Orelma; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Johtaja Raisa Valve",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4088/00.02.13.00/2025\nPerusteluosa Päijät-Hämeen hyvinvointialueen yhdyspintaneuvottelukunnalle\non laadittu liitteenä oleva vuosikello vuodelle 2026.\nLakisääteinen hyvinvoinnin ja terveyden edistämisen vuosineuvottelu\njärjestetään syyskuun alussa.\nLiitteenä Liite 1, Yhdyspintaneuvottelukunnan kokousaikataulu 2026\nEsittelijä Johtaja Raisa Valve\nPäätösehdotus Yhdyspintaneuvottelukunta keskustelee vuoden 2026\nkokousaikataulusta ja merkitsee aikataulun tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö 14 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Yhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote: hallintosihteeri Eevaliisa Orelma\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1084562"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "24",
+   "title": "Muut asiat 17.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084564",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084564",
+   "diary_number": "HA/495/07.01.03.00.02/2025",
+   "preparer": "Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote:; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Perhe- ja sosiaalipalveluiden toimialajohtaja Mika Forsberg",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/495/07.01.03.00.02/2025\nPerusteluosa Ei ilmoitettu etukäteen muita asioita.\nLiitteenä\nEsittelijä Perhe- ja sosiaalipalveluiden toimialajohtaja Mika Forsberg\nPäätösehdotus Yhdyspintaneuvottelukunta merkitsee asiat tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti ja todettiin, että muita asioita ei\nollut."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Yhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote:\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Milla Bruneau",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Heidi Kankkonen",
+   "role": "§ 18–19",
+   "group": "other"
+  },
+  {
+   "name": "Raisa Valve",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Rinna Ikola-Norrbacka",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Niko Kyynäräinen",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Janne Virrankorpi",
+   "role": "",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6834",
+  "fetched_at": "2026-12-06T05:40:23+00:00",
+  "content_hash": "5c916f90601630af",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:40:23+00:00"
+ }
 }

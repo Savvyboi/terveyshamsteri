@@ -1,72 +1,139 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-12-17",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen järjestöneuvottelukunta",
-  "date": "2025-12-17",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6893",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084658",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-12-17",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen järjestöneuvottelukunta",
+ "date": "2025-12-17",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6893",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084658",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Järjestöneuvottelukuntaa_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084385",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084385",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Järjestöneuvottelukuntaa_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084385",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084385",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "39",
-      "title": "Päijät-Hämeen hyvinvointialueen ajankohtaiset asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084387",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084387",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "40",
-      "title": "Päijät-Hämeen järjestöneuvottelukunnan muut asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084389",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084389",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen avaus ja läsnäolijoiden toteaminen\nHallintosäännön 145§ mukaan puheenjohtaja avasi kokouksen ja\ntotesi läsnäolijat.\nKokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nEsityslistan hyväksyminen\nEsityslista hyväksyttiin asioiden käsittelyjärjestykseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Kirsi Mäkilä ja Jenni\nParkkonen."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6893",
-    "fetched_at": "2026-12-04T21:36:37+00:00",
-    "content_hash": "844018b0a26533da",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:36:37+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "39",
+   "title": "Päijät-Hämeen hyvinvointialueen ajankohtaiset asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084387",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084387",
+   "diary_number": "HA/519/07.01.03.00.02/2023",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/519/07.01.03.00.02/2023\nPerusteluosa Hyvinvointialueella on päivitetty valtuustokauden vaihtuessa\nstrategiaa ja palvelustrategiaa. Järjestöjä on kuultu\nKumppanuusfoorumissa 15.4.2025 ja avointen asukaskuulemisten\nyhteydessä.\nStrategian luonnos\nTalousarvion ja suunnitelman työstämisessä taloustilannetta on\nesitelty järjestöneuvottelukunnassa 14.10.2025.\nTalousarvio 2026 ja taloussuunnitelma 2027–2028\nHyvinvointialueen strategia ja talousarvio on käsittelyssä ja\npäätettävänä hyvinvointialueen aluevaltuustossa 8.12.2025.\nPäijät-Hämeen hyvinvointialueen ajankohtaisia asioita esittelevät\nhyvinvointialuejohtaja Petri Virolainen, toimialajohtaja Mika Forsberg\nja hyvinvoinnin ja terveyden ja yhdyspintatyön asiantuntijayksikön\njohtaja Raisa Valve.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta merkitsee asiat tiedoksi.\nPäätös Päijät-Hämeen hyvinvointialueen strategia ja palvelustrategia sekä\ntalousarvio on hyväksytty 8.12.2025 hyvinvointialueen\naluevaltuustossa. Mika Forsberg esitteli strategiat ja Petri Virolainen\nkertoi talousarviosta.\nJärjestöneuvottelukunta merkitsi asiat tiedoksi.\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "40",
+   "title": "Päijät-Hämeen järjestöneuvottelukunnan muut asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084389",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1084389",
+   "diary_number": "HA/285/00.02.06.00/2022",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/285/00.02.06.00/2022\nPerusteluosa Järjestöneuvottelukunnan arviointi vuodelta 2025 toteutetaan\nsähköisellä kyselyllä. Kyselyn linkki ohjeineen on toimitettu\njärjestöneuvottelukunnan jäsenille ja varajäsenille sähköpostilla\n17.12.2025.\nRaisa Valve kehotti tutustumaan Päijät-Sote-sovellukseen lisättyyn\nelämäntapamuutoksen digipolkuun, jota järjestötkin voivat\nhyödyntää. Sovelluksesta löytyy useita digipolkuja omaehtoiseen\nhyvinvoinnin ja terveyden edistämiseen.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta merkitsee asiat tiedoksi.\nPäätös Järjestöneuvottelukunta merkitsi asiat tiedoksi.\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Minna Lampinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Mika Forsberg",
+   "role": "perhe- ja sosiaalipalveluiden toimialajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Ville Majala",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Pirjo Nieminen",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Heta Vihervirta-Vuontilo",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Mikko Virtanen",
+   "role": "",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6893",
+  "fetched_at": "2026-12-06T05:39:03+00:00",
+  "content_hash": "abf894d6fe628550",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:39:03+00:00"
+ }
 }

@@ -1,82 +1,136 @@
 {
-  "id": "aluevaalilautakunta/2026-09-10",
-  "region": "paijat-hame",
-  "body_id": "aluevaalilautakunta",
-  "body_name": "Aluevaalilautakunta",
-  "date": "2026-09-10",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315",
-  "pdf_url": null,
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "aluevaalilautakunta/2026-09-10",
+ "region": "paijat-hame",
+ "body_id": "aluevaalilautakunta",
+ "body_name": "Aluevaalilautakunta",
+ "date": "2026-09-10",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315",
+ "pdf_url": null,
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155128",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155128",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155128",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155128",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "1",
-      "title": "Varavaltuutetun nimeäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155130",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155130",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1155130"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "2",
-      "title": "Aluevaalilautakunnan muut asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155132",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155132",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1155132"
-        }
-      ],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nValmistelu- ja tiedonhallinta-asiantuntija Jenna Hongistolle\nmyönnettiin puhe- ja läsnäolo-oikeus.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Kari Hyytiä ja Pirkka\nAhola."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315",
-    "fetched_at": "2026-12-04T20:50:12+00:00",
-    "content_hash": "7af7429dad2d0dba",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T20:50:12+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "1",
+   "title": "Varavaltuutetun nimeäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155130",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155130",
+   "diary_number": "HA/3713/00.00.01.00.09/2026",
+   "preparer": "Tiedonhallintapäällikkö Tero Lönnström; Toimenpiteet Ote aluevaltuusto, Matias Granlund; Muutoksenhaku Oikaisuvaatimus",
+   "presenter": "Marketta Iso-Kuortti",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3713/00.00.01.00.09/2026\nPerusteluosa Aluevaltuusto on päätöksellään 27.4.2026 § 12 myöntänyt\nvaravaltuutettu Kati Granille eron aluevaltuuston varajäsenyydestä.\nSamalla aluevaltuuston puheenjohtaja on pyytänyt\naluevaalilautakuntaa määräämään Perussuomalaiset r.p.:n\naluevaltuustoryhmään uuden varavaltuutetun varavaltuutettujen\nmäärän jäätyä vajaaksi. Vaalilain 143 m §:n mukaan, jos\naluevaltuuston toimikauden aikana varavaltuutettujen määrä jää\nvajaaksi, aluevaalilautakunnan on aluevaltuuston puheenjohtajan\npyynnöstä määrättävä uusia varavaltuutettuja.\nLiitteenä Liite 1, RT25 ehdokkaiden menestys ryhmittäin\nEsittelijä Marketta Iso-Kuortti\nPäätösehdotus Aluevaalilautakunta päättää määrätä vaalilain 143 m §:n nojalla\nPerussuomalaiset r.p.:n uudeksi varavaltuutetuksi Matias\nGranlundin.\nPäätös Päätösehdotus hyväksyttiin.\nToimivallan peruste Vaalilaki 143 m §, hyvinvointialuelaki 25 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Tiedonhallintapäällikkö Tero Lönnström\nToimenpiteet Ote aluevaltuusto, Matias Granlund\nMuutoksenhaku Oikaisuvaatimus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1155130"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "2",
+   "title": "Aluevaalilautakunnan muut asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155132",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1155132",
+   "diary_number": "HA/3737/00.02.03.00/2026",
+   "preparer": "Aluevaalilautakunnan sihteeri Tero Lönnström; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Aluevaalilautakunnan sihteeri",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3737/00.02.03.00/2026\nPerusteluosa Käytiin läpi hyvinvointialueen hallinnon toimintaa, lautakunnan\ntehtäviä vaalikauden aikana sekä muita ajankohtaisia aiheita.\nLiitteenä Liite 1, Hyvinvointialue -tietoa aluevaalilautakunnalle\nEsittelijä Aluevaalilautakunnan sihteeri\nPäätösehdotus Merkitään tiedoksi.\nPäätös Merkittiin tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Aluevaalilautakunnan sihteeri Tero Lönnström\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1155132"
+    }
+   ],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Marketta Iso-Kuortti",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Kari Hyytiä",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pirkka Ahola",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kaija Järvinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Juha Ulmanen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Jenna Hongisto",
+   "role": "valmistelu-",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315",
+  "fetched_at": "2026-12-06T05:38:38+00:00",
+  "content_hash": "33efd64548d523fc",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:38:38+00:00"
+ }
 }

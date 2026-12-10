@@ -1,157 +1,301 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-08-25",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
-  "date": "2025-08-25",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6706",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055035",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-08-25",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen tarkastuslautakunta",
+ "date": "2025-08-25",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6706",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1055035",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054976",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054976",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Tarkastuslautakunta_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054976",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054976",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "40",
-      "title": "Päijät-Hämeen hyvinvointialueen tilintarkastuskertomus 2024, tilinpäätöksen hyväksyminen ja vastuuvapauden myöntäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054978",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054978",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (3 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1054978"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "41",
-      "title": "Luottamushenkilöiden ja johtavien viranhaltijoiden sidonnaisuudet 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054980",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054980",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "42",
-      "title": "Tarkastuslautakunnan kokousajat syksy 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054982",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054982",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "43",
-      "title": "Tarkastuslautakunnan arviointisuunnitelma kaudelle 2025-2028 ja arvioinnin työohjelma vuodelle 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054984",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054984",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "44",
-      "title": "Tarkastuslautakunnan jäsenten koulutus 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054986",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054986",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "45",
-      "title": "Tilintarkastajan tarkastussuunnitelma 2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054988",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054988",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "46",
-      "title": "Tarkastuslautakunnan muut asiat 25.8.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054990",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054990",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Pasi Karjalainen ja Saija\nGranlund.\nTodettiin, että tarkastuslautakunnan sihteerinä toimii KPMG Oy\nAB:n Kirsi Sova § 41, § 42, § 43, § 44 ja § 46.\nTodettiin, että Fuat Wafin toimii pöytäkirjanpitäjänä § 40 ja § 45."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6706",
-    "fetched_at": "2026-12-04T22:06:37+00:00",
-    "content_hash": "ce59dde33ee4c897",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:06:37+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "40",
+   "title": "Päijät-Hämeen hyvinvointialueen tilintarkastuskertomus 2024, tilinpäätöksen hyväksyminen ja vastuuvapauden myöntäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054978",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054978",
+   "diary_number": "HA/2828/00.01.02.03/2024",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Heimo Riutta; Tarkastuslautakunta 12.5.2025 § 33; Perusteluosa Hyvinvointialuelain 125 § mukaan tarkastuslautakunnan tehtävänä; on valmistella aluevaltuuston päätettävät hallinnon ja talouden; tarkastusta koskevat asiat.; Hyvinvointialuelain 117 § mukaan aluehallit",
+   "presenter": "Liitteenä",
+   "proposal": "Päijät-Hämeen hyvinvointialueen aluevaltuusto on kokouksessaan\n19.5.2025 § 16 päättänyt Päijät-Hämeen hyvinvointialueen\ntarkastuslautakunnan esityksestä 12.5.2025 § 33 muun muassa\nhyväksyä Päijät-Hämeen hyvinvointialueen aluehallituksen\n24.3.2025 § 72 hyväksymän tilinpäätöksen vuodelta 2024 ja\nmyöntänyt vastuuvapauden Päijät-Hämeen hyvinvointialueen\ntilivelvollisille tilikaudelta 1.1. - 31.12.2024.\n\nAluevaltuuston kokouksen 19.5.2025 esityslistassa kyseisen\npäätöspykälän liitteet-kohdassa on mainittu muun muassa\ntilintarkastuskertomus 2024, mutta tosiasiassa tuo mainittu\ntilintarkastuskertomus 2024 on puuttunut tarkastuslautakunnan\ntoimittaman päätösesityksen ja aluevaltuuston kokousmateriaalin\njoukosta.\n\nHyvinvointialueesta annetun lain 130 §:n 1 momentin mukaan\ntilintarkastajan on annettava aluevaltuustolle kultakin tilikaudelta\nkertomus, jossa esitetään tarkastuksen tulokset. Koska\ntilintarkastuskertomus 2024 ei ole ollut aluevaltuuston käytettävissä\naluevaltuuston kokouksessa 19.5.2025 tai sitä ennen, rasittaa\naluevaltuuston päätöstä 19.5.2025 § 16 menettelyvirhe ja tästä\nsyystä asia on käsiteltävä aluevaltuustossa uudestaan.\n\nKoska tarkastuslautakunta on käsitellyt ja päättänyt asiasta\nkokouksessaan 12.5.2025 § 33, ei asiaa ole tarpeen käsitellä\ntarkastuslautakunnassa uudestaan. Päijät-Hämeen hyvinvointialueen\ntilintarkastuskertomus 2024, tilinpäätöksen hyväksyminen ja\nvastuuvapauden myöntäminen asia on kuitenkin käsiteltävä\naluevaltuustossa uudestaan. Tästä syystä tarkastuslautakunta tekee\nseuraavan päätösesityksen aluevaltuustolle ja liittää\npäätösesitykseen tilitarkastuskertomus 2024 -liitteen.\n\nTarkastuslautakunta\n1. esittää aluevaltuustolle, että aluevaltuusto kumoaa\npäätöksensä 19.5.2025 § 16 ja käsittelee asian uudestaan;\n2. esittää aluevaltuustolle, että aluevaltuusto merkitsee Päijät-\nHämeen hyvinvointialueen tilintarkastuskertomuksen vuodelta\n2024 tiedokseen;",
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "ja vastuuvapauden myöntäminen\nHA/2828/00.01.02.03/2024\nTarkastuslautakunta 7.5.2025 § 30\nPerusteluosa Hyvinvointialuelain 125 § mukaan tarkastuslautakunnan tehtävänä\non valmistella aluevaltuuston päätettävät hallinnon ja talouden\ntarkastusta koskevat asiat.\nHyvinvointialuelain 117 § mukaan aluehallituksen on laadittava\ntilikaudelta tilinpäätös tilikautta seuraavan vuoden maaliskuun\nloppuun mennessä ja annettava se tilintarkastajan tarkastettavaksi.\nTilintarkastajan on tarkastettava tilinpäätös toukokuun loppuun\nmennessä. Aluehallituksen on saatettava tilinpäätös tilintarkastuksen\njälkeen aluevaltuuston käsiteltäväksi. Aluevaltuuston on käsiteltävä\ntilinpäätös kesäkuun loppuun mennessä.\nHyvinvointialuelain 127 §:n mukaan tilintarkastajan on toukokuun\nloppuun mennessä tarkastettava julkishallinnon hyvän\ntilintarkastustavan mukaisesti kunkin tilikauden hallinto, kirjanpito ja\ntilinpäätös. Tilintarkastajan on tarkastettava:\n1) onko hyvinvointialueen hallintoa hoidettu lain ja aluevaltuuston\npäätösten mukaisesti;\n2) antavatko hyvinvointialueen tilinpäätös ja siihen kuuluva\nkonsernitilinpäätös sekä toimintakertomus tilinpäätöksen ja\ntoimintakertomuksen laatimista koskevien säännösten ja määräysten\nmukaisesti oikean ja riittävän kuvan hyvinvointialueen tuloksesta\ntaloudellisesta asemasta, rahoituksesta ja toiminnasta;\n3) ovatko hyvinvointialueen rahoituksen perusteista annetut tiedot\noikeita;\n4) onko hyvinvointialueen sisäinen valvonta, sisäinen tarkastus ja\nriskienhallinta sekä konsernivalvonta järjestetty asianmukaisesti.\nHyvinvointialuelain 130 § mukaan tilintarkastajan on annettava\naluevaltuustolle kultakin tilikaudelta kertomus, jossa esitetään\ntarkastuksen tulokset. Kertomuksessa on myös esitettävä, voidaanko\ntilinpäätös hyväksyä ja voidaanko toimielimen jäsenelle ja\nasianomaisen toimielimen tehtäväalueen tilivelvollisille myöntää\nvastuuvapaus.\nJos tilintarkastaja havaitsee, että hyvinvointialueen hallintoa ja\ntaloutta on hoidettu vastoin lakia tai aluevaltuuston päätöksiä, eikä\nvirhe tai aiheutunut vahinko ole vähäinen\ntilintarkastuskertomuksessa on tehtävä asiasta tilivelvolliseen\nkohdistuva muistutus. Muistutusta ei voida kohdistaa\naluevaltuustoon.\nTarkastuslautakunnan on hankittava tilintarkastuskertomuksessa\ntehdystä muistutuksesta asianomaisen selitys sekä aluehallituksen\nlausunto. Aluevaltuusto päättää toimenpiteistä, joihin\ntarkastuslautakunnan valmistelu, tilintarkastuskertomus ja siinä tehty\nmuistutus antavat aihetta. Hyväksyessään tilinpäätöksen\naluevaltuusto päättää vastuuvapauden myöntämisestä tilivelvollisille.\nTilintarkastaja JHT, HT Kirsi Sova esittelee\nvuoden 2024 tiIintarkastuskertomuksen.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Heimo Riutta\nPäätösehdotus Tarkastuslautakunta\n1. merkitsee Päijät-Hämeen hyvinvointialueen\ntilintarkastuskertomuksen vuodelta 2024 tiedoksi\n2. pyytää tilintarkastuskertomuksessa 2024 tehdystä muistutuksesta\nasianomaisen selitystä sekä aluehallituksen lausuntoa 12.5.2025\nmennessä.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään, että Sari Kolsi toimi tämän pykälän osalta\ntarkastuslautakunnan sihteerinä.\nTilintarkastaja Kirsi Sova poistui tilintarkastuskertomuksen esittelyn\njälkeen asian käsittelyn ja päätöksenteon ajaksi.\nPöytäkirja tarkastettiin tämän pykälän osalta kokouksessa.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Heimo Riutta\n\nTarkastuslautakunta 12.5.2025 § 33\nPerusteluosa Hyvinvointialuelain 125 § mukaan tarkastuslautakunnan tehtävänä\non valmistella aluevaltuuston päätettävät hallinnon ja talouden\ntarkastusta koskevat asiat.\nHyvinvointialuelain 117 § mukaan aluehallituksen on laadittava\ntilikaudelta tilinpäätös tilikautta seuraavan vuoden maaliskuun\nloppuun mennessä ja annettava se tilintarkastajan tarkastettavaksi.\nTilintarkastajan on tarkastettava tilinpäätös toukokuun loppuun\nmennessä. Aluehallituksen on saatettava tilinpäätös tilintarkastuksen\njälkeen aluevaltuuston käsiteltäväksi. Aluevaltuuston on käsiteltävä\ntilinpäätös kesäkuun loppuun mennessä.\nHyvinvointialuelain 127 §:n mukaan tilintarkastajan on toukokuun\nloppuun mennessä tarkastettava julkishallinnon hyvän\ntilintarkastustavan mukaisesti kunkin tilikauden hallinto, kirjanpito ja\ntilinpäätös. Tilintarkastajan on tarkastettava:\n1) onko hyvinvointialueen hallintoa hoidettu lain ja aluevaltuuston\npäätösten mukaisesti;\n2) antavatko hyvinvointialueen tilinpäätös ja siihen kuuluva\nkonsernitilinpäätös sekä toimintakertomus tilinpäätöksen ja\ntoimintakertomuksen laatimista koskevien säännösten ja määräysten\nmukaisesti oikean ja riittävän kuvan hyvinvointialueen tuloksesta\ntaloudellisesta asemasta, rahoituksesta ja toiminnasta;\n3) ovatko hyvinvointialueen rahoituksen perusteista annetut tiedot\noikeita;\n4) onko hyvinvointialueen sisäinen valvonta, sisäinen tarkastus ja\nriskienhallinta sekä konsernivalvonta järjestetty asianmukaisesti.\nHyvinvointialuelain 130 § mukaan tilintarkastajan on annettava\naluevaltuustolle kultakin tilikaudelta kertomus, jossa esitetään\ntarkastuksen tulokset. Kertomuksessa on myös esitettävä, voidaanko\ntilinpäätös hyväksyä ja voidaanko toimielimen jäsenelle ja\nasianomaisen toimielimen tehtäväalueen tilivelvollisille myöntää\nvastuuvapaus.\nJos tilintarkastaja havaitsee, että hyvinvointialueen hallintoa ja\ntaloutta on hoidettu vastoin lakia tai aluevaltuuston päätöksiä, eikä\nvirhe tai aiheutunut vahinko ole vähäinen\ntilintarkastuskertomuksessa on tehtävä asiasta tilivelvolliseen\nkohdistuva muistutus. Muistutusta ei voida kohdistaa\naluevaltuustoon.\nTarkastuslautakunnan on hankittava tilintarkastuskertomuksessa\ntehdystä muistutuksesta asianomaisen selitys sekä aluehallituksen\nlausunto. Aluevaltuusto päättää toimenpiteistä, joihin\ntarkastuslautakunnan valmistelu, tilintarkastuskertomus ja siinä tehty\nmuistutus antavat aihetta. Hyväksyessään tilinpäätöksen\naluevaltuusto päättää vastuuvapauden myöntämisestä tilivelvollisille.\nTarkastuslautakunta on pyytänyt 7.5.2025 § 30\ntilintarkastuskertomuksessa 2024 tehdystä muistutuksesta\nasianomaisen selityksen sekä aluehallituksen lausunnon 12.5.2025\nmennessä, koska tilintarkastajan 7.5.2025 allekirjoittamassa\ntilintarkastuskertomuksessa on hyvinvointialuejohtajaan ja\naluehallitukseen kohdistuva muistutus, koska tilivuoden 2025\ntalousarvio ei ole hyvinvointialuelain 115 §:n mukaisesti\ntasapainossa, kun otetaan huomioon tilivuosien 2022, 2023 ja 2024\nkertynyt alijäämä. Vuodesta 2022 kertynyt alijäämä tulee kattaa\nvuoden 2025 loppuun mennessä.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Heimo Riutta\nPäätösehdotus Tarkastuslautakunta:\n1. esittää aluevaltuustolle, että aluevaltuusto merkitsee Päijät-\nHämeen hyvinvointialueen tilintarkastuskertomuksen vuodelta\n2024 tiedokseen;\n2. esittää aluevaltuustolle, että aluevaltuusto merkitsee\nhyvinvointialuejohtaja Petri Virolaisen selityksen ja\naluehallituksen lausunnon (aluehallitus 12.5.2025 § 112)\ntiedokseen;\n3. esittää aluevaltuustolle, että aluevaltuusto päättää hyväksyä\nPäijät-Hämeen hyvinvointialueen aluehallituksen 24.3.2025 §\n72 hyväksymän tilinpäätöksen vuodelta 2024;\n4. esittää aluevaltuustolle, että aluevaltuusto myöntää\nvastuuvapauden Päijät-Hämeen hyvinvointialueen\ntilivelvollisille tilikaudelta 1.1. - 31.12.2024.\n5. tarkastaa pöytäkirjan tämän pykälän osalta tässä\nkokouksessa.\nPäätös Pöytäkirjaan merkitään, että Kirsi Sova poistui kokouksesta asian\nkäsittelyn ajaksi klo 13.08–13.21.\nPöytäkirjaan merkitään, että tämän pykälän pöytäkirjanpitäjänä toimi\nSari Kolsi.\nPuheenjohtaja avasi keskustelun.\nKeskustelun aikana jäsen Korhonen esitti muutosesityksen kohtaan\n4, että tarkastuslautakunta esittää aluevaltuustolle, ettei se myönnä\nvastuuvapautta Päijät-Hämeen hyvinvointialueen tilivelvollisille\ntilikaudelta 1.1.-31.12.2024 ennen kuin esiin tulleet ja\nValtiontalouden tarkastusvirastolle tehdyssä kantelussa tietoon\nsaatetut mahdolliset asiakirjojen väärentämiset tulevat selvitetyksi.\nPuheenjohtaja päätti keskustelun ja totesi, että Korhosen esitys\nraukesi kannattamattomana.\nPuheenjohtaja totesi, että tarkastuslautakunnan päätösehdotus\nhyväksyttiin.\nJäsen Korhonen jätti päätöksestä eriävän mielipiteen.\nPöytäkirja tarkastettiin tämän pykälän osalta tässä kokouksessa.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Heimo Riutta\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto\nLiitteenä\nTarkastuslautakunta\n25.8.2025 § 40"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Päijät-Hämeen hyvinvointialueen aluevaltuusto on kokouksessaan\n19.5.2025 § 16 päättänyt Päijät-Hämeen hyvinvointialueen\ntarkastuslautakunnan esityksestä 12.5.2025 § 33 muun muassa\nhyväksyä Päijät-Hämeen hyvinvointialueen aluehallituksen\n24.3.2025 § 72 hyväksymän tilinpäätöksen vuodelta 2024 ja\nmyöntänyt vastuuvapauden Päijät-Hämeen hyvinvointialueen\ntilivelvollisille tilikaudelta 1.1. - 31.12.2024.\n\nAluevaltuuston kokouksen 19.5.2025 esityslistassa kyseisen\npäätöspykälän liitteet-kohdassa on mainittu muun muassa\ntilintarkastuskertomus 2024, mutta tosiasiassa tuo mainittu\ntilintarkastuskertomus 2024 on puuttunut tarkastuslautakunnan\ntoimittaman päätösesityksen ja aluevaltuuston kokousmateriaalin\njoukosta.\n\nHyvinvointialueesta annetun lain 130 §:n 1 momentin mukaan\ntilintarkastajan on annettava aluevaltuustolle kultakin tilikaudelta\nkertomus, jossa esitetään tarkastuksen tulokset. Koska\ntilintarkastuskertomus 2024 ei ole ollut aluevaltuuston käytettävissä\naluevaltuuston kokouksessa 19.5.2025 tai sitä ennen, rasittaa\naluevaltuuston päätöstä 19.5.2025 § 16 menettelyvirhe ja tästä\nsyystä asia on käsiteltävä aluevaltuustossa uudestaan.\n\nKoska tarkastuslautakunta on käsitellyt ja päättänyt asiasta\nkokouksessaan 12.5.2025 § 33, ei asiaa ole tarpeen käsitellä\ntarkastuslautakunnassa uudestaan. Päijät-Hämeen hyvinvointialueen\ntilintarkastuskertomus 2024, tilinpäätöksen hyväksyminen ja\nvastuuvapauden myöntäminen asia on kuitenkin käsiteltävä\naluevaltuustossa uudestaan. Tästä syystä tarkastuslautakunta tekee\nseuraavan päätösesityksen aluevaltuustolle ja liittää\npäätösesitykseen tilitarkastuskertomus 2024 -liitteen.\n\nTarkastuslautakunta\n1. esittää aluevaltuustolle, että aluevaltuusto kumoaa\npäätöksensä 19.5.2025 § 16 ja käsittelee asian uudestaan;\n2. esittää aluevaltuustolle, että aluevaltuusto merkitsee Päijät-\nHämeen hyvinvointialueen tilintarkastuskertomuksen vuodelta\n2024 tiedokseen;"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "Liitteenä\n3. esittää aluevaltuustolle, että aluevaltuusto merkitsee\nhyvinvointialuejohtaja Petri Virolaisen selityksen ja\naluehallituksen lausunnon (aluehallitus 12.5.2025 § 112)\ntiedokseen;\n4. esittää aluevaltuustolle, että aluevaltuusto päättää hyväksyä\nPäijät-Hämeen hyvinvointialueen aluehallituksen 24.3.2025 §\n72 hyväksymän tilinpäätöksen vuodelta 2024;\n5. esittää aluevaltuustolle, että aluevaltuusto myöntää\nvastuuvapauden Päijät-Hämeen hyvinvointialueen\ntilivelvollisille tilikaudelta 1.1. - 31.12.2024.\n6. tarkastaa pöytäkirjan tämän pykälän osalta tässä\nkokouksessa.\ntarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nLiite 1, Tilintarkastuskertomus 2024\nLiite 2, Ote: Päijät-Hämeen aluehallitus 12.05.2025 § 112\nTilintarkastuskertomus 2024 ja vastine\ntilintarkastuskertomuksesta annettuun muistutukseen\nLiite 3, Päijät-Hämeen hyvinvointialueen tilinpäätös ja\ntoimintakertomus 2024\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään, että Kirsi Sova poistui kokouksesta asian\nkäsittelyn ajaksi klo 9.03–9.15.\nPöytäkirjaan merkitään, että tämän pykälän pöytäkirjanpitäjänä toimi\nFuat Wafin.\nPöytäkirja tarkastettiin tämän pykälän osalta tässä kokouksessa.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1054978"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "41",
+   "title": "Luottamushenkilöiden ja johtavien viranhaltijoiden sidonnaisuudet 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054980",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054980",
+   "diary_number": "HA/3032/00.00.01.03.00/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3032/00.00.01.03.00/2025\nPerusteluosa Hyvinvointialueesta annetun lain 89 §:n 2 momentissa tarkoitetun\nhyvinvointialueen luottamushenkilön ja viranhaltijan on tehtävä\nsidonnaisuusilmoitus johtotehtävistään ja luottamustoimistaan\nelinkeinotoimintaa harjoittavissa yrityksissä ja muissa yhteisöissä\nmerkittävästä varallisuudestaan sekä muistakin sidonnaisuuksista\njoilla voi olla merkitystä luottamus- ja virkatehtävien hoitamisessa.\nSidonnaisuustiedot perustuvat luottamushenkilön tai viranhaltijan\nomaan ilmoitukseen. Ilmoitus on tehtävä kahden kuukauden\nkuluessa siitä, kun henkilö on tehtäväänsä valittu. Henkilön on myös\nviivytyksettä ilmoitettava sidonnaisuuksissa tapahtuneet muutokset.\nSidonnaisuusilmoitus tehdään tarkastuslautakunnalle, joka valvoo\nilmoitusvelvollisuuden noudattamista ja saattaa ilmoitukset\naluevaltuuston tiedoksi. Tarkastuslautakunta voi tarvittaessa\nkehottaa ilmoitusvelvollista tekemään uuden ilmoituksen tai\ntäydentämään jo tehtyä ilmoitusta.\nHyvinvointialueella tietojen kerääminen tapahtuu Silmu-ohjelman\nkautta. Hallintosäännön 80 §:n mukaan tarkastuslautakunta valvoo\nhyvinvointialuelain 89 §:ssä tarkoitetun sidonnaisuuksien\nilmoittamisvelvollisuuden noudattamista ja huolehtii\nsidonnaisuusrekisterin julkisten tietojen julkaisemisesta\nhyvinvointialueen verkkosivuilla. Tarkastuslautakunta on\nsidonnaisuusrekisterin rekisterinpitäjä.\nTarkastuslautakunnan on saatettava sidonnaisuusilmoitukset\naluevaltuustolle tiedoksi kerran vuodessa.\nSidonnaisuusilmoituksen on antanut seuraavat henkilöt:\n- Petri Virolainen\n- Minna Lampinen\n- Hanna Hasala\n- Pentti Lampi\n- Mari Raininko\n- Saara Penttinen\n- Niina Varjo\n- Heidi Hakanen\n- Sari Niinistö\n- Kirsi Lehtimäki\n- Pasi Karjalainen\n- Sami Rive\n- Sinikka Ruuska\n- Mika Forsberg\n- Raisa Valve\n- Tuomo Nieminen\n- Anu Olkkonen-Nikula\n- Hannu Rahkonen\n- Marjo Loponen\n- Mira Leinonen\n- Marketta Kitkiöjoki\n- Eevakaisa Lehtosalo-Lönnberg\n- Anneli Viinikka\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää merkitä saapuneet\nsidonnaisuusilmoitukset tiedoksi ja lähettää sidonnaisuusilmoitukset\naluevaltuustolle tiedoksi.\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "42",
+   "title": "Tarkastuslautakunnan kokousajat syksy 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054982",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054982",
+   "diary_number": "HA/219/00.02.11/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/219/00.02.11/2025\nPerusteluosa Hyvinvointialueen hallintosäännön § 133 mukaan toimielin päättää\nkokoustensa ajan ja paikan.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää syksyn 2025 kokousajoista.\nPäätös Tarkastuslautakunta päätti kokoontua syksyn 2025 aikana\nseuraavasti:\n17.9.2025 klo 9.00\n22.10.2025 klo 9.00\n26.11.2025 klo 9.00\n17.12.2025 klo 9.00\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "43",
+   "title": "Tarkastuslautakunnan arviointisuunnitelma kaudelle 2025-2028 ja arvioinnin työohjelma vuodelle 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054984",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054984",
+   "diary_number": "HA/3034/00.03.00.00.00/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "työohjelma vuodelle 2025\nHA/3034/00.03.00.00.00/2025\nPerusteluosa Tarkastuslautakunnan tehtävänä on mm. arvioida, ovatko\naluevaltuuston asettamat toiminnan ja talouden tavoitteet\nhyvinvointialueella ja hyvinvointialuekonsernissa toteutuneet ja onko\ntoiminta järjestetty tuloksellisella ja tarkoituksenmukaisella tavalla\nsekä arvioida talouden tasapainotuksen toteutumista tilikaudella\nsekä taloussuunnitelmassa asetettujen tavoitteiden ja toimenpiteiden\nriittävyyttä talouden tasapainotuksen kannalta.\nTarkastuslautakunta laatii arviointisuunnitelman kaudelle 2025-2028\nja arvioinnin työohjelma vuodelle 2025.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää hyväksyä arviointisuunnitelman\nkaudelle 2025–2028 ja arvioinnin työohjelman vuodelle 2025.\n\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "44",
+   "title": "Tarkastuslautakunnan jäsenten koulutus 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054986",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054986",
+   "diary_number": "HA/3033/00.01.02.03/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3033/00.01.02.03/2025\nPerusteluosa Tarkastuslautakunta käy keskustelun sen jäsenten koulutustarpeista\ntehtävän hoitoon liittyen.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta päättää koulutukseen osallistumisesta.\nPäätös Tarkastuslautakunta päätti osallistua KPMG:n järjestämään vuoden\n2025 arviointiseminaariin 19.11.2025-20.11.2025.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "45",
+   "title": "Tilintarkastajan tarkastussuunnitelma 2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054988",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054988",
+   "diary_number": "HA/3036/00.03.01.00/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3036/00.03.01.00/2025\nPerusteluosa KPMG Oy Ab:n vastuunalainen tilintarkastaja JHT, HT Kirsi Sova\nesittelee tilintarkastajan vuoden 2025\ntarkastussuunnitelman.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tilintarkastussuunnitelma vuodelle 2025 merkitään tiedoksi.\nTilintarkastussuunnitelma ei ole julkinen (JulkL 24.1 § 15k).\nPäätös Päätösehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään, että Kirsi Sova poistui kokouksesta asian\nkäsittelyn ajaksi klo 11.43–11.45.\nPöytäkirjaan merkitään, että tämän pykälän pöytäkirjanpitäjänä toimi\nFuat Wafin.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "46",
+   "title": "Tarkastuslautakunnan muut asiat 25.8.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054990",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1054990",
+   "diary_number": "HA/219/00.02.11/2025",
+   "preparer": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/219/00.02.11/2025\nPerusteluosa Tarkastuslautakunnan muut asiat kokouksessa esitetyn mukaisesti.\nLiitteenä\nEsittelijä tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\nPäätösehdotus Tarkastuslautakunta merkitsee tiedoksi kokouksessa esitetyt muut\nasiat.\nPäätös Ei muita asioita.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "tarkastuslautakunnan puheenjohtaja Marketta Kitkiöjoki\n\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Marketta Kitkiöjoki",
+   "role": "puheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pasi Karjalainen",
+   "role": "varapuheenjohtaja",
+   "group": "member"
+  },
+  {
+   "name": "Pertti Arvaja",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Saija Granlund",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Venla Avelin",
+   "role": "varajäsen Kastehelmi",
+   "group": "member"
+  },
+  {
+   "name": "Tuisku Laukka",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Juha Rehula",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Tuomas Sorsa",
+   "role": "poistui klo 10.44 §:n 43 jälkeen",
+   "group": "member"
+  },
+  {
+   "name": "Fuat Wafin",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Minerva Kastehelmi",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Juha Rehula",
+   "role": "",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6706",
+  "fetched_at": "2026-12-06T06:08:58+00:00",
+  "content_hash": "d40f34dea24b5730",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:08:58+00:00"
+ }
 }

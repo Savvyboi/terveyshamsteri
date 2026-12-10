@@ -1,210 +1,370 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-08-19",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen järjestöneuvottelukunta",
-  "date": "2025-08-19",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6666",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053936",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-08-19",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen järjestöneuvottelukunta",
+ "date": "2025-08-19",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6666",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053936",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Järjestöneuvottelukuntaa_HA",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053756",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053756",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Järjestöneuvottelukuntaa_HA",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053756",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053756",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "20",
-      "title": "Järjestöneuvottelukunnan esittelijän ja pöytäkirjanpitäjän valinta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053758",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053758",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "21",
-      "title": "Järjestöneuvottelukunnan puheenjohtajan ja varapuheenjohtajan valinta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053760",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053760",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "22",
-      "title": "Päijät-Hämeen järjestöneuvottelukunnan kokousten menettelytapojen ja kokousaikataulun hyväksyminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053762",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053762",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "23",
-      "title": "Hyvinvointialueen järjestöyhteistyön ajankohtaiset asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053764",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053764",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053764"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "24",
-      "title": "Järjestöneuvottelukunnan taustaverkostojen ja sidosryhmien ajankohtaiset asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053766",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053766",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "25",
-      "title": "Yhdyspintaneuvottelukunnan jäsenten nimeäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053768",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053768",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "26",
-      "title": "Hyvinvoinnin ja terveyden edistämisen neuvotteluihin edustajien nimeäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053770",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053770",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "27",
-      "title": "Osallisuuden voima -hankkeen ohjausryhmän jäsenen nimeäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053772",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053772",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "28",
-      "title": "Päijät-Hämeen hyvinvointialueen HYTE-työpöydän tilannekuva",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053774",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053774",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053774"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "29",
-      "title": "Muut asiat",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053776",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053776",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen avaus ja läsnäolijoiden toteaminen\nHallintosäännön 143 § mukaan, jos sekä puheenjohtaja, että\nvarapuheenjohtaja ovat poissa tai esteellisiä jossakin asiassa\nvalitaan kokousta tai asian käsittelyä varten tilapäinen\npuheenjohtaja. Tilapäisenä puheenjohtajana toimi Terveyden ja\nhyvinvoinnin ja yhdyspintatyön asiantuntijayksikön\nhyvinvointikoordinaattori Kirsi Mäkilä. Hän avasi\njärjestöneuvottelukunnan kokouksen, johti vakiopykälät, ennen\njärjestöneuvottelukunnan puheenjohtajan valintaa.\nKokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nEsityslistan hyväksyminen\nEsityslista hyväksyttiin asioiden käsittelyjärjestykseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Hanna Heikkinen ja Saila\nJuntunen."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6666",
-    "fetched_at": "2026-12-04T22:09:27+00:00",
-    "content_hash": "9be376461189e2e9",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T22:09:27+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "20",
+   "title": "Järjestöneuvottelukunnan esittelijän ja pöytäkirjanpitäjän valinta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053758",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053758",
+   "diary_number": "HA/277/00.02.06.00/2022",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/277/00.02.06.00/2022\nPerusteluosa Aluehallituksen 22.8.2022, 123 § päätöksellä\njärjestöneuvottelukunnan esittelijänä toimii hyvinvointialueen\nedustaja. Järjestöneuvottelukunnan toimintasäännön 5 § mukaan\npöytäkirjanpitäjänä toimii hyvinvointialueen edustaja. Hyvinvointialue\non osoittanut esittelijäksi järjestökoordinaattori Helena Haajan ja\npöytäkirjan pitäjäksi sihteeri Mervi Hietarannan.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta nimeää esittelijäksi Helena Haajan ja\npöytäkirjan pitäjäksi Mervi Hietarannan.\nPäätös Järjestöneuvottelukunta nimesi esittelijäksi Helena Haajan ja\npöytäkirjan pitäjäksi Mervi Hietarannan.\nToimivallan peruste Hallintosääntö 146 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "21",
+   "title": "Järjestöneuvottelukunnan puheenjohtajan ja varapuheenjohtajan valinta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053760",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053760",
+   "diary_number": "HA/278/00.02.06.00/2022",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/278/00.02.06.00/2022\nPerusteluosa Hyvinvointialueen aluehallitus on perustanut kokouksessaan\n28.8.2022 hyvinvointialueelle järjestöneuvottelukunnan.\nAluehallituksen päätöksen 123 § mukaan järjestöneuvottelukunta\nvalitsee keskuudestaan puheenjohtajan ja varapuheenjohtajan\nseuraavalle toimikaudelle. Aluehallitus on nimennyt 16.6.2025\njärjestöneuvottelukunnan toiselle toimintakaudelle\njärjestöneuvottelukunnan jäsenet.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta käy keskustelua puheenjohtajasta ja\nvarapuheenjohtajasta. Päätös toteutuu neuvottelukunnan jäsenten\nenemmistön esityksen mukaisesti.\nPäätös Järjestöneuvottelukunta kävi keskustelua puheenjohtajasta ja\nvarapuheenjohtajasta. Puheenjohtajaksi valittiin Maria Korhonen ja\nvarapuheenjohtajaksi Jenni Parkkonen.\nToimivallan peruste Hallintosääntö 134 §, 144 §, 154 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "22",
+   "title": "Päijät-Hämeen järjestöneuvottelukunnan kokousten menettelytapojen ja kokousaikataulun hyväksyminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053762",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053762",
+   "diary_number": "HA/279/00.02.06.00/2022",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "hyväksyminen\nHA/279/00.02.06.00/2022\nPerusteluosa Aluehallitus on nimennyt 16.6.2025 järjestöneuvottelukunnan toiselle\ntoimintakaudelle jäsenet.\nHallintosäännön 133 §:n mukaan toimielin päättää kokoustensa ajan\nja paikan. Kokous pidetään myös, milloin puheenjohtaja katsoo\nkokouksen tarpeelliseksi tai enemmistö toimielimen jäsenistä tekee\npuheenjohtajalle esityksen kokouksen pitämisestä ilmoittamansa\nasian käsittelyä varten. Tällöin puheenjohtaja määrää kokousajan.\nPuheenjohtaja voi perustellusta syystä peruuttaa kokouksen.\n\nHallintosäännön 134 §:n mukaan toimielimen kokouskutsun antaa\npuheenjohtaja tai hänen estyneenä ollessaan varapuheenjohtaja.\nKokouskutsussa ilmoitetaan kokouksen aika, paikka ja käsiteltävät\nasiat.\nKokouskutsussa on mainittava, mitä toimielimen päätöksentekotapaa\nnoudatetaan kunkin asian kohdalla. Jos asia käsitellään sähköisessä\npäätöksentekomenettelyssä, tulee kutsussa ilmaista, mihin\nmennessä asia on käsiteltävä sähköisesti. Esityslista, joka sisältää\nselostuksen käsiteltävistä asioista ja ehdotukset toimielimen\npäätöksiksi, lähetetään kokouskutsun yhteydessä, jolleivat erityiset\nsyyt ole esteenä. Jos esityslistalla, liitteissä tai oheismateriaaleissa\non salassa pidettäviä tietoja, asiakirjaan tehdään merkintä\nsalassapidosta. Kokouskutsu lähetetään jäsenille ja muille, joilla on\nläsnäolo-oikeus tai velvollisuus, toimielimen päättämällä tavalla.\n\nHallintosäännön 135 §:n ja 136 §:n mukaisesti kokouskutsu\nesityslista, liitteet ja oheismateriaali voidaan lähettää sähköisesti ja\nesityslista julkaistaan hyvinvointialueen verkkosivuilla. Ennen\njulkaisemista esityslistalta poistetaan salassa pidettävät tiedot sekä\nhenkilötiedot, joihin ei liity tiedottamisintressiä. Verkossa\njulkaistavalta esityslistalta voidaan poistaa yksittäisiä kokousasioita\njoihin ei liity erityistä tiedottamisintressiä tai mikäli erityisestä syystä\nasian valmistelua ei julkisteta ennen päätöksentekoa. Esityslistan\nliitteitä julkaistaan verkossa harkinnan mukaan ottaen huomioon\nhyvinvointialueen asukkaiden tiedonsaanti-intressi.\n\nHallintosäännön 138 §:n mukaan toimielimen jäsenen on kutsuttava\nvarajäsen sijaansa, mikäli hän ei pääse kokoukseen. Kun jäsen on\nesteellinen jossakin kokousasiassa tai esteen vuoksi ei voi osallistua\njonkin asian käsittelyyn, hän voi kutsua varajäsenen yksittäisen asian\nkäsittelyyn. Myös puheenjohtaja, esittelijä tai toimielimen sihteeri\nvoivat toimittaa kutsun.\n\nHallintosäännön 139 §:n mukaan toimielimen jäsenten ja esittelijän\nlisäksi toimielimen kokouksessa on läsnäolo- ja puheoikeus\naluehallituksen puheenjohtajalla ja hyvinvointialueen johtajalla.\n\nToimielin voi päättää asiantuntijan kuulemisesta yksittäisessä\nasiassa. Asiantuntija voi olla läsnä kokouksessa asiasta käytävän\nkeskustelun päättymiseen asti.\n\nHallintosäännön 147 §:n mukaan asiat päätetään toimielimen\nkokouksessa viranhaltijan esittelystä. Esittelijä vastaa esittelemiensä\nkokousasioiden asianmukaisesta valmistelusta ja on velvollinen\ntekemään toimielimelle päätösehdotuksen.\n\nHallintosäännön 154 §:n mukaan pöytäkirjan pitämisestä ja sisällöstä\nvastaa toimielimen puheenjohtaja. Jos puheenjohtaja ja\npöytäkirjanpitäjä ovat eri mieltä kokouksen kulusta, pöytäkirja\nlaaditaan puheenjohtajan näkemyksen mukaan. Pöytäkirjan\nvarmentaa puheenjohtaja ja varmentaa pöytäkirjantarkastaja.\nPöytäkirja tarkastetaan toimielimen päättämällä tavalla.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta hyväksyy\n 1. että toimielimen kokouksissa on läsnäolo- ja puheoikeus\nhallintosäännön 139 §:ssä määrätyillä henkilöillä ja toimielimen\nsihteerillä/pöytäkirjanpitäjällä sekä pyydetyillä asiantuntijoilla.\n\n 2. että toimielimen jäsenen tulee kutsua varajäsen, mikäli hän ei\npääse kokoukseen sekä ilmoittaa asiasta toimielimen\nsihteerille/pöytäkirjanpitäjälle. Hallintosääntö 138 §.\n\n3. että toimielimen kokoukset voidaan tarvittaessa järjestää myös\nhybridikokouksina.\n\n 4. että kokouskutsu ja esityslista on toimielimen jäsenille ja läsnäolo-\noikeutetuille nähtävissä sähköisesti hyvinvointialueen verkkosivuilla\nviimeistään viisi (5) päivää ennen kokousta.\n\n 5. että kokouksissaan valitaan toimielimen kaksi jäsentä\naakkosjärjestyksen mukaisesti pöytäkirjan tarkastajaksi, jotka\ntarvittaessa toimivat myös ääntenlaskijoina.\n\n 6. että pöytäkirja tarkastetaan sähköisesti viikon kuluessa.\n\n 7. että pöytäkirja on yleisesti nähtävänä hyvinvointialueen\nverkkosivuilla tarkastuspäivän päättymisestä kolmen päivän\nkuluessa\n\n 8. että esityslistat ja tarkastetut pöytäkirjat julkaistaan Päijät-\nHämeen hyvinvointialueen verkkosivuilla\n\n9. että toimielin kokoontuu vuoden 2025 aikana seuraavasti:\n14.10.2025 klo 14–16\n17.12.2025 klo 12–13\nPäätös Järjestöneuvottelukunta hyväksyi kokousten menettelytavat ja\nkokousaikataulut sillä muutoksella, että kohta 4: kokouksen\nesityslista on nähtävissä seitsemän (7) päivää ennen kokousta sekä\nkohta 3: kokoukseen voi osallistua Teams -kanavan kautta.\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": true
+  },
+  {
+   "number": "23",
+   "title": "Hyvinvointialueen järjestöyhteistyön ajankohtaiset asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053764",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053764",
+   "diary_number": "HA/519/07.01.03.00.02/2023",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/519/07.01.03.00.02/2023\nPerusteluosa Järjestöneuvottelukunnan kokouksissa esitellään hyvinvointialueen\njärjestöyhteistyön ajankohtaiset asiat. Järjestökoordinaattori kokoaa\nhyvinvointialueen järjestöyhteistyön kuulumiset pöytäkirjan liitteeksi.\nLiitteenä 1. Järjestöyhteistyön ajankohtaiset asiat\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta merkitsee asiat tiedoksi.\nPäätös Järjestöneuvottelukunta merkitsi asiat tiedoksi ja valitsi\nKumppanuusfoorumin työryhmään Mikko Virtasen, Anna\nLappalaisen, Helena Haajan ja Kirsi Mäkilän. Lisäksi\nJärjestöneuvottelukunta kävi keskustelua järjestöavustusten\ntarvelähtöisestä arviointimallista, joka pohjautuu Päijät-Hämeen\nhyvinvoinnin ja terveyden edistämisen yhteisiin painopisteisiin.\nNeuvottelukunta toivoi avustustenkäsittelyyn avoimuutta\nläpinäkyvyyttä ja selkeyttä.\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053764"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "24",
+   "title": "Järjestöneuvottelukunnan taustaverkostojen ja sidosryhmien ajankohtaiset asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053766",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053766",
+   "diary_number": "HA/519/07.01.03.00.02/2023",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/519/07.01.03.00.02/2023\nPerusteluosa Järjestöneuvottelukunnan toimintasäännön 7§ mukaan\njärjestöneuvottelukunta käsittelee säännöllisesti kokouksissaan\njäsenten taustaverkostojen ja sidosryhmien kuulumiset.\nJärjestöneuvottelukunta on kokouksessaan 7.2.2023, 2§ päättänyt\nlinjauksista. Järjestöneuvottelukunta käsittelee toimintasäännön\nmukaiset asiat, joilla on merkitystä tai vaikutuksia useampien\njärjestöjen toimintaan. Tiedoksi tulevat asiat tulee toimittaa\njärjestökoordinaattorille kolme viikkoa ennen kokousta.\nPuheenjohtaja, varapuheenjohtaja ja esittelijä työstävät asiat\nesittelylistalle. \n\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta merkitsee asian tiedoksi.\nPäätös Järjestöneuvottelukunta merkitsi asiat tiedoksi.\nYhdyspintaneuvottelukunnan puheenjohtaja Sanna Kaukonen on\npyytänyt järjestöneuvottelukunnan jäseniä ilmaisemaan huolensa ja\nreagoimaan järjestöavustusten leikkauksiin. Anna Lappalainen jakoi\nkokouksessa QR-koodin allekirjoituksia varten. Hyvinvointialueen\njohtajat ovat tehneet ja aluehallituksen puheenjohtajat ovat\ntyöstämässä kannanottoa järjestöavustusten leikkauksista.\nKulttuuritreffit 13.9.2025 klo 10–16 Kumppanuustalo Fellmannia.\nIlmoittautuminen 29.8.2025 mennessä linkin kautta:\nhttps://forms.gle/HFwRu2VhvgbBQfbZ7\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "25",
+   "title": "Yhdyspintaneuvottelukunnan jäsenten nimeäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053768",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053768",
+   "diary_number": "HA/284/00.02.06.00/2022",
+   "preparer": "järjestökoordinaattori Helena Haaja; Toimenpiteet Ote: Eevaliisa Orelma, Ville Majala; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/284/00.02.06.00/2022\nPerusteluosa Hallintosäännön 15 § mukaan hyvinvointialueen aluehallitus asettaa\nyhdyspintaneuvottelukunnan, jonka tehtävänä on edistää\nturvallisuuteen, hyvinvoinnin ja terveyden edistämiseen ja\nyhdyspintatyöhön liittyvää yhteistyötä alueella. Neuvottelukunnan\njäsenet nimetään kuntien, hyvinvointialueen ja maakuntaliiton\nviranhaltijoista sekä yhteisöjen ja järjestöjen edustajista.\n\nAluehallitus on 22.8.2022, 123 § määrittänyt\nyhdyspintaneuvottelukunnan asettamisessa yhteydessä\njärjestöneuvottelukunnan valitsemaan järjestöjen jäsenet.\nHyvinvointialueen järjestöneuvottelukunnasta tulee kolme jäsentä +\nhenkilökohtaiset varajäsenet.\n\nAluehallitus on 13.3.2025 toimeksiannossaan pyytänyt nimeämään\njäsenet yhdyspintaneuvottelukuntaan. Järjestöneuvottelukunta on\nsiirtänyt asian päättämisen järjestöneuvottelukunnan\njärjestäytymiskokoukseen.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta keskustelee yhdyspintaneuvottelukuntaan\nvalittavista järjestöjäsenistä ja valitsee jäsenet sekä sopii\nvarajäsenistä.\nPäätös Järjestöneuvottelukunta keskusteli yhdyspintaneuvottelukuntaan\nvalittavista järjestöjäsenistä ja valitsi jäseniksi (varajäsen) Mikko\nVirtasen (Eeva Väänänen), Maria Korhosen (Tuija Åstedt) ja Jenni\nParkkosen (Jorma Mäkelä).\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja\nToimenpiteet Ote: Eevaliisa Orelma, Ville Majala\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "26",
+   "title": "Hyvinvoinnin ja terveyden edistämisen neuvotteluihin edustajien nimeäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053770",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053770",
+   "diary_number": "HA/522/00.02.06.00/2023",
+   "preparer": "",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "nimeäminen\nHA/522/00.02.06.00/2023\nPerusteluosa Hyvinvoinnin ja terveyden edistämisen lautakunta vastaa Päijät-\nHämeessä lakisääteisten hyvinvoinnin ja terveyden vuosittaisten\nneuvottelujen toteuttamisesta.\n\nSosiaali- ja terveydenhuollon lain 612/2021 mukaan\nhyvinvointialueen on neuvoteltava vähintään kerran vuodessa\nyhdessä alueensa kuntien sekä muiden hyvinvointialueen alueella\nhyvinvoinnin ja terveyden edistämistyötä tekevien toimijoiden kanssa\nhyvinvoinnin ja terveyden edistämistä koskevista tavoitteista\ntoimenpiteistä, yhteistyöstä ja seurannasta.\n\nPäijät-Hämeen HYTE-neuvottelut toteutetaan 11.9.2025 klo 12–\n15.30 ja 24.9.2025 klo 8.30–12.00. Neuvotteluissa keskustellaan ja\nsovitaan vuoden 2026 hyvinvoinnin ja terveyden painopisteistä.\nNeuvotteluissa eri toimijatahot esittelevät alueen tilannekuvaa\nasukkaiden HYTE-ilmiöiden kautta. Järjestöt kokoavat yhdelle dialle\njärjestötoiminnassa havaittua asukkaiden hyvinvoinnin ja terveyden\ntilannekuvaa. Järjestöneuvottelukunnalla on mahdollisuus nimetä\nkolme edustajaa HYTE-neuvotteluihin.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta valitsee HYTE-neuvotteluihin\nyhdyspintaneuvottelukuntaan nimetyt kolme järjestöjäsentä ja\nvarajäsenet.\nPäätös Ehdotettua Mikko Virtasta ei voitu valita koska hän edustaa jo Hyte-\nneuvotteluissa vammaisneuvostoa. Järjestöneuvottelukunta valitsi\nHYTE-neuvotteluihin osallistuviksi jäsenet (varajäsen) Maria\nKorhosen (Tuija Åstedt), Jenni Parkkosen (Jorma Mäkelä) sekä\nRoosa Reposen (Ulla Silventoinen).\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija / järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": ""
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "27",
+   "title": "Osallisuuden voima -hankkeen ohjausryhmän jäsenen nimeäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053772",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053772",
+   "diary_number": "HA/522/00.02.06.00/2023",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/522/00.02.06.00/2023\nPerusteluosa Hyvinvointialueen aluevaltuusto on hyväksynyt 3.10.2022, 139 §\nhallintosäännön, jonka mukaan aluehallitus päättää\njärjestöneuvottelukunnan toimintaedellytyksistä sekä hyväksyy\njärjestöneuvottelukunnan toimintasäännön.\nHyvinvointialueen aluehallitus on hyväksynyt\njärjestöneuvottelukunnan toimintasäännön 23.1.2023, 7 §.\nToimintasäännön mukaan valitsee työryhmiin järjestöedustajat.\n\nPäijät-Hämeen hyvinvointialueen hallinnoima Osallisuuden Voima –\nOsallisuudenjohtaminen on osana alueellista hyvinvointijohtamista.\nHankkeen rahoitus on Terveyden edistämisen määrärahasta vuosille\n2025–2027.\n\nHankkeessa Päijät-Hämeen kunnat, hyvinvointialue ja järjestöt\nlaativat alueellisen hyvinvointijohtamisen osaksi systeemisen\nosallisuusjohtamisen mallia.\nHankkeessa kehitetään alueellinen tietotuote täydentämään tietoa\nhaavoittuvassa asemassa olevien ja stigmatisoituneiden\nväestönryhmien osallisuudesta ja hyvinvoinnista, vahvistetaan\nhaavoittuvassa asemassa olevien osallisuutta tuottamalla heidän\nkanssaan osallisuus- ja hyvinvointitietoa sekä syvennetään\nymmärrystä eriarvoisuudesta, stigmasta ja osallisuudesta ja niihin\nliittyvää osaamista tukemaan hyvinvointijohtamista.\nLiitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta käy keskustelua ja valitsee Osallisuuden\nVoimaa –hankkeen ohjausryhmään varsinaisen- ja varajäsenen.\nPäätös Järjestöneuvottelukunta kävi keskustelua ja valitsi Osallisuuden\nVoimaa -hankkeen ohjausryhmään varsinaiseksi jäseneksi Pirjo\nNiemisen ja hänen varajäsenekseen Jonna Piipponen-Karkulowskin.\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "28",
+   "title": "Päijät-Hämeen hyvinvointialueen HYTE-työpöydän tilannekuva",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053774",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053774",
+   "diary_number": "HA/520/00.01.02.02/2023",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/520/00.01.02.02/2023\nPerusteluosa Hyvinvointialueelle kehitetään sähköistä HYTE-työpöytää, jonka\navulla voidaan koota alueen hyvinvoinnin ja terveyden tilannekuvaa\nja saattaa toimijoita yhteisen tiedon äärelle.\nAnne Haavisto esittelee hyvinvointialueen HYTE-työpöydän\nkehittämistä.\nLiitteenä 1. HYTE-työpöydän esittely\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta merkitsee asian tiedoksi.\nPäätös Järjestöneuvottelukunta merkitsi asian tiedoksi.\nToimivallan peruste Hallintosääntö 15 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1053774"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "29",
+   "title": "Muut asiat",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053776",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1053776",
+   "diary_number": "HA/285/00.02.06.00/2022",
+   "preparer": "järjestökoordinaattori Helena Haaja",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/285/00.02.06.00/2022"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Liitteenä\nEsittelijä järjestökoordinaattori Helena Haaja\nPäätösehdotus Järjestöneuvottelukunta merkitsee asian tiedoksi.\nPäätös Muita asioita ei tullut tiedoksi."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "järjestökoordinaattori Helena Haaja"
+    },
+    {
+     "heading": "Toimenpiteet",
+     "text": "Muutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Minna Lampinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Minna Lignell",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Mai-Brit Salo",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6666",
+  "fetched_at": "2026-12-06T06:11:48+00:00",
+  "content_hash": "5159228a3d810fbc",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T06:11:48+00:00"
+ }
 }

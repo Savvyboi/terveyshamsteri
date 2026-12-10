@@ -1,93 +1,207 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2025-12-11",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta",
-  "body_name": "Päijät-Hämeen hyvinvointialueen tulevaisuuslautakunta",
-  "date": "2025-12-11",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083069",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2025-12-11",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta",
+ "body_name": "Päijät-Hämeen hyvinvointialueen tulevaisuuslautakunta",
+ "date": "2025-12-11",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083069",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Tulevaisuuslautakunta",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083028",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083028",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Tulevaisuuslautakunta",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083028",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083028",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "12",
-      "title": "Asiakaspalautteen kerääminen ja sen kehittäminen",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083030",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083030",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1083030"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "13",
-      "title": "Tulevaisuuslautakunnan ilmoitusasiat 11.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083032",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083032",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "14",
-      "title": "Tulevaisuuslautakunnan muut asiat 11.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083034",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083034",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Markku Karjula ja Elisa\nLientola."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883",
-    "fetched_at": "2026-12-04T21:39:42+00:00",
-    "content_hash": "3768c278bc051180",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:39:42+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "12",
+   "title": "Asiakaspalautteen kerääminen ja sen kehittäminen",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083030",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083030",
+   "diary_number": "HA/132/00.01.02.03/2022",
+   "preparer": "kehittämispäällikkö Maiju Päivä; Toimenpiteet Ote: Maiju Päivä; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Tuomo Nieminen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/132/00.01.02.03/2022\nPerusteluosa Uusi asiakaspalautejärjestelmä (Roidu) on ollut nyt käytössä\nyhdeksän kuukauden ajan. Käydään tilannekatsauksessa läpi\nasiakaspalautteen keräämistä tähän asti saatujen palautetulosten\nkautta. Lisäksi käydään läpi asiakaspalautteen keräämisen\nkehittämiseen sekä saadun palautteen perusteella tehtävään\nkehittämiseen liittyviä suunnitelmia.\nLiitteenä Liite 1, Asiakaspalautteen kerääminen ja sen kehittäminen\nEsittelijä Toimialajohtaja Tuomo Nieminen\nPäätösehdotus Tulevaisuuslautakunta saa tilannekatsauksen asiakaspalautteen\nkeräämisestä ja tuloksista sekä asiakaspalautteen kehittämiseen\nliittyvistä suunnitelmista.\nPäätös Tulevaisuuslautakunta sai tilannekatsauksen asiakaspalautteen\nkeräämisestä ja tuloksista sekä asiakaspalautteen kehittämiseen\nliittyvistä suunnitelmista.\nKäydyn keskustelun jälkeen tulevaisuuslautakunta päätti lisäksi, että\nsille tuodaan vähintään vuosittain seurantatiedot asiakaspalautteen\ntuloksista trendin seuraamiseksi."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "kehittämispäällikkö Maiju Päivä\nToimenpiteet Ote: Maiju Päivä\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1083030"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "13",
+   "title": "Tulevaisuuslautakunnan ilmoitusasiat 11.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083032",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083032",
+   "diary_number": "HA/3040/07.01.03.00.02/2025",
+   "preparer": "Hallintopäällikkö Osmo Pieski; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Toimialajohtaja Anu Olkkonen-Nikula",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3040/07.01.03.00.02/2025\nPerusteluosa Vaikuttamistoimielinten pöytäkirjat tuodaan tiedoksi\ntulevaisuuslautakuntaan. Tiedoksi seuraavat kokoukset:\n- vammaisneuvosto 1.10.2025\n- nuorisovaltuusto 9.10.2025\n- vanhusneuvosto 15.10.2025\nLiitteenä -\nEsittelijä Toimialajohtaja Anu Olkkonen-Nikula\nPäätösehdotus Tulevaisuuslautakunta merkitsee ilmoitusasiat tiedoksi.\nPäätös Tulevaisuuslautakunta merkitsi ilmoitusasiat tiedoksi.\nLisäksi tulevaisuuslautakunta päätti keskustelun jälkeen, että sille\nesitellään vaikuttamistoimielinten toimintaa tulevissa kokouksissa."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintopäällikkö Osmo Pieski\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "14",
+   "title": "Tulevaisuuslautakunnan muut asiat 11.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083034",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083034",
+   "diary_number": "HA/2933/00.02.17/2025",
+   "preparer": "Hallintopäällikkö Osmo Pieski, p. .; Toimenpiteet Ote: Eevaliisa Orelma",
+   "presenter": "Toimialajohtaja Anu Olkkonen-Nikula",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/2933/00.02.17/2025\nPerusteluosa Syksyn 2026 kokousajat\nTulevaisuuslautakunta päätti 16.10.2025 kokousajat kevään 2026\nosalta seuraavasti:\n- 19.2.2026\n- 23.4.2026\n- 4.6.2026\nTulevaisuuslautakunnalle ehdotetaan syksyn 2026 kokousaikoja\nseuraavasti:\n- 27.8.2026\n- 15.10.2026\n- 10.12.2026\nLiitteenä -\nEsittelijä Toimialajohtaja Anu Olkkonen-Nikula\nPäätösehdotus Tulevaisuuslautakunta hyväksyy kokousajat selostusosassa\nmainitulla tavalla.\nPäätös Tulevaisuuslautakunta päätti syksyn 2026 kokousajat seuraavasti:\n- 27.8.2026\n- 14.10.2026\n- 10.12.2026"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintopäällikkö Osmo Pieski, p. .\nToimenpiteet Ote: Eevaliisa Orelma"
+    },
+    {
+     "heading": "Muutoksenhaku",
+     "text": ""
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Sami Rive",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Sinikka Ruuska",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Abdulhafedh Al-Hajj",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Minna Heikkinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kristiina Joensuu",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Leena Kaartinen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Markku Karjula",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Elisa Lientola",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Yrjö Mattila",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Francis McCarron",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Petri Palo",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Kati Pölönen",
+   "role": "",
+   "group": "member"
+  },
+  {
+   "name": "Sanna Säteri",
+   "role": "",
+   "group": "member"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883",
+  "fetched_at": "2026-12-06T05:42:08+00:00",
+  "content_hash": "4907521f2865cc08",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:42:08+00:00"
+ }
 }

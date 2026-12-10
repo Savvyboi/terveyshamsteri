@@ -1,324 +1,638 @@
 {
-  "id": "paijat-hameen-aluevaltuusto/2025-12-08",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-aluevaltuusto",
-  "body_name": "Päijät-Hämeen aluevaltuusto",
-  "date": "2025-12-08",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6804",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1082047",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-aluevaltuusto/2025-12-08",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-aluevaltuusto",
+ "body_name": "Päijät-Hämeen aluevaltuusto",
+ "date": "2025-12-08",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6804",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1082047",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_Aluevaltuusto",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081257",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081257",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_Aluevaltuusto",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081257",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081257",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "50",
-      "title": "Hyvinvointialueen katsaus aluevaltuustolle",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081259",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081259",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "51",
-      "title": "Päijät-Hämeen hyvinvointialueen muutostalousarvio II/2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081261",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081261",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (5 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081261"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "52",
-      "title": "Päijät-Hämeen hyvinvointialueen vuoden 2025 investointisuunnitelman päivitys",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081263",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081263",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (4 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081263"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "53",
-      "title": "Päijät-Hämeen hyvinvointialueen investointisuunnitelman päivitys 2026 - 2029",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081265",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081265",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081265"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "54",
-      "title": "Päijät-Hämeen hyvinvointialueen asiakasmaksut 1.1.2026",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081267",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081267",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081267"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "55",
-      "title": "Päijät-Hämeen hyvinvointialueen talousarvio 2026 ja taloussuunnitelma 2027 – 2028",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081269",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081269",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081269"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "56",
-      "title": "Päijät-Hämeen hyvinvointialueen investointisuunnitelma 2027 – 2030",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081271",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081271",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081271"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "57",
-      "title": "Päijät-Hämeen hyvinvointialueen strategia",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081273",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081273",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (3 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081273"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "58",
-      "title": "Alueellinen hyvinvointisuunnitelma 2025-2029",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081275",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081275",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081275"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "59",
-      "title": "Alueellinen neuvolasuunnitelma",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081277",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081277",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081277"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "60",
-      "title": "Päijät-Hämeen hyvinvointialueen arviointikertomukseen 2024 annettu vastine",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081279",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081279",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081279"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "61",
-      "title": "Vastaus aluevaltuustoaloitteeseen: Äitiysfysioterapia osaksi neuvolapalveluita Päijät-Hämeessä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081281",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081281",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081281"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "62",
-      "title": "Vastaus aluevaltuustoaloitteeseen huumekuolemien ehkäisystä",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081283",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081283",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (3 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081283"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "63",
-      "title": "Aluevaltuustoaloitteet 8.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081285",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081285",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen avaus\nAluevaltuuston puheenjohtaja avasi kokouksen.\nNimenhuudon suorittaminen ja ääniluettelon toteaminen\nAluevaltuusto suoritti nimenhuudon ja totesi sen perusteella\nääniluettelon.\nKokouksen laillisuus ja päätösvaltaisuus\nKokouskutsu on julkaistu yleisessä hyvinvointialueen\ntietoverkossa 26.11.2025. Kokouskutsut on mainittuna päivänä\ntoimitettu aluevaltuutetuille sähköpostitse. Kun nimenhuudossa\ntodettiin saapuvilla olevan 68 aluevaltuutettua, todettiin kokous\nlaillisesti kokoon kutsutuksi ja päätösvaltaiseksi.\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nAluevaltuuston pöytäkirjan tarkastaa kaksi kullakin kerralla tähän\ntehtävään valittua valtuutettua, jollei aluevaltuusto jonkin asian\nkohdalla toisin päätä.\nAluevaltuusto valitsi valtuutetut Maarit Tuomi ja Mira Vilkman\ntarkastamaan tämän kokouksen pöytäkirjan."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6804",
-    "fetched_at": "2026-12-04T21:42:37+00:00",
-    "content_hash": "c3e11dabc8cc107b",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:42:37+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "50",
+   "title": "Hyvinvointialueen katsaus aluevaltuustolle",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081259",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081259",
+   "diary_number": "HA/4467/00.02.10/2024",
+   "preparer": "Hyvinvointialuejohtaja Petri Virolainen; Toimenpiteet Ote: -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4467/00.02.10/2024"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n10.11.2025 § 238\nHyvinvointialueen ajankohtaiskatsaus aluevaltuustolle.\nLiitteenä\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus ehdottaa aluevaltuustolle, että se päättää merkitä\ntiedoksi hyvinvointialueen ajankohtaiskatsauksen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto merkitsee tiedoksi hyvinvointialueen\najankohtaiskatsauksen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään, että varavaltuutettu Aki Markkola saapui\nkokoukseen klo 9.51.\nToimivallan peruste -\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointialuejohtaja Petri Virolainen\nToimenpiteet Ote: -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "51",
+   "title": "Päijät-Hämeen hyvinvointialueen muutostalousarvio II/2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081261",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081261",
+   "diary_number": "HA/1705/02.02.00.03/2025",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen; Muutoksenhaku Aluevalitus",
+   "presenter": "Vs. hyvinvointialuejohtaja Tuomo Nieminen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1705/02.02.00.03/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 242\nHyvinvointialueella on valmisteltu toinen muutostalousarvio vuodelle\n2025. Muutostalousarvio on valmisteltu pääosin syyskuun\ntulosennusteen pohjalta. Muutoksia esitetään tuloslaskelmaosaan\n(Liite 1), käyttötalousosaan (Liite 2) ja investointiosaan (Liite 3).\nRahoitusosa muuttuu vuosikatteen ja investointien muutoksen vuoksi\n(Liite 4). Käyttötalouden muutokset toimialoittain on eritelty liitteessä.\nTalousarviomuutoksina esitetään:\n1. Toimintatuottojen vähennystä 231 tuhatta euroa\n2. Toimintakulujen lisäystä 19,039 miljoonaa euroa\n3. Valtion rahoituksen vähennystä 93 tuhatta euroa VM:n\n24.6.25 rahoituslaskelman mukaisesti\n4. Rahoitustuottojen lisäystä nettona 1,679 miljoonaa euroa.\n5. Poistojen vähennystä 394 tuhatta euroa.\n6. Investointiosaan esitetään lisäyksenä Niemen\npelastusaseman hankintaa. Lisäksi esitetään muutoksia, jotka\njohtuvat pääosin investointien toteutuksen jaksottumisesta\nvuosien välille. Investointiosan nettomuutos yhteensä 1,5\nmiljoonaa euroa.\nEdellä mainittujen muutosten tulosvaikutus on yhteensä -17,29\nmiljoonaa euroa. Tilikauden alijäämäksi muodostuu\nmuutostalousarviossa -11,524 miljoonaa euroa.\nKäyttötalouden keskeiset muutokset toimialoittain on koottu liitteessä\n5.\nLiitteenä Liite 1, Tuloslaskelmaosa\nLiite 2, Käyttötalousosa\nLiite 3, Investointiosa\nLiite 4, Rahoitusosa\nLiite 5, Keskeiset muutokset toimialoittain\nEsittelijä Vs. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus esittää aluevaltuustolle, että aluevaltuusto hyväksyy\ntuloslaskelmaosaan (liite 1), käyttötalousosaan (liite 2)\ninvestointiosaan (liite 3) ja rahoitusosaan (liite 4) esitetyt muutokset\nhyvinvointialueen talousarvioon perusteluosassa ja liitteissä esitetyllä\ntavalla.\nSamalla aluehallitus päättää tarkistaa pöytäkirjan tämän pykälän\nosalta kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä tuloslaskelmaosaan (liite 1)\nkäyttötalousosaan (liite 2), investointiosaan (liite 3) ja rahoitusosaan\n(liite 4) esitetyt muutokset hyvinvointialueen talousarvioon\nperusteluosassa ja liitteissä esitetyllä tavalla.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (5 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081261"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "52",
+   "title": "Päijät-Hämeen hyvinvointialueen vuoden 2025 investointisuunnitelman päivitys",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081263",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081263",
+   "diary_number": "HA/4289/00.01.02.02/2023",
+   "preparer": "Talousjohtaja Antti Niemi; Talouspäällikkö Paula Ryynänen; Toimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen; johdon assistentti Maarit Viljakainen; Muutoksenhaku Aluevalitus",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4289/00.01.02.02/2023"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n10.11.2025 § 231\nSosiaali- ja terveysministeriö on 10.1.2025 hyväksynyt Päijät-\nHämeen hyvinvointialueen vuoden 2025 sosiaali- ja\nterveydenhuollon osasuunnitelman (VN/820/2024) ja sisäministeriö\non 7.2.2025 pelastustoimen investointien osasuunnitelman\n(VN/30867/2023, VN/30867/2023_SM-101). Vuoden 2025\nosasuunnitelmat eivät sisältäneet uusien investointien aloittamista\nvuoden 2025 aikana.\nNyt investointisuunnitelmiin esitetään muutoksena Niemen\npelastusaseman hankintaa omaksi. Pelastusaseman vuokrasopimus\npäättyy 31.12.2025. Vuokranantaja on esittänyt uutta 10 vuotista\nvuokrasopimusta, jossa vuokrataso on merkittävästi aiempaa\nkorkeampi. Vuokratason merkittävä muutos ei ole ollut\nhyvinvointialueen tiedossa vuoden 2025-2028\ninvestointisuunnitelman valmistelun yhteydessä ja tästä syystä\nkohde ei ole sisältynyt aiemmin käsiteltyyn investointisuunnitelmaan.\nValtiovarainministeriö on myöntynyt hankinnalle 3 090 000 euron\nlainanottovaltuuden 16.10.2025.\nHankinnan eteneminen edellyttää Päijät-Hämeen hyvinvointialueen\n2025 talousarvion investointiosan ja rahoitusosan muutosta.\nInvestoinnin toteutus ei edellytä uutta pitkäaikaista lainaa, vaan se\nrahoitetaan kassavaroin.\nLiitteenä Liite 1, Investointisuunnitelman päivitys 2025, yhteenveto\nLiite 2, Investointisuunnitelman päivitys 2025, tekstiosa\nLiite 3, Sote osasuunnitelman 2025 päivitys\nLiite 4, Pela osasuunnitelman 2025 päivitys\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää esittää aluevaltuustolle, että se hyväksyy\noheisen päivitetyn vuoden 2025 investointisuunnitelmaesityksen\ntoimitettavaksi ministeriöille.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä oheisen päivitetyn vuoden 2025\ninvestointisuunnitelmaesityksen toimitettavaksi ministeriöille.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nTalouspäällikkö Paula Ryynänen\nToimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen\njohdon assistentti Maarit Viljakainen\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (4 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081263"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "53",
+   "title": "Päijät-Hämeen hyvinvointialueen investointisuunnitelman päivitys 2026 - 2029",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081265",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081265",
+   "diary_number": "HA/3950/00.01.02.02/2024",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen; johdon assistentti Maarit Viljakainen; Muutoksenhaku Aluevalitus",
+   "presenter": "Vs. hyvinvointialuejohtaja Tuomo Nieminen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "2029\nHA/3950/00.01.02.02/2024"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 243\nValtioneuvosto teki 8.5.2025 päätöksen hyvinvointialueiden ja HUS-\nyhtymän lainanottovaltuuksista vuodelle 2026. Päätöksen mukaan\nPäijät-Hämeen hyvinvointialue ei saanut lainanottovaltuutta. Päijät-\nHämeen hyvinvointialue jätti valtiovarainministeriölle hakemuksen\nlainanottovaltuuden muuttamisesta 17.6.2025, koska muutoin se ei\nolisi voinut käynnistää uusia, välttämättömäksi arvioimiaan\ninvestointeja vuonna 2026. Hakemuksen liitteenä oli esitys vuoden\n2026 aikana käynnistettävistä välttämättömistä investoinneista.\nValtiovarainministeriö asetti 29.8.2025 Päijät-Hämeen\nhyvinvointialueen lainanottovaltuuden muuttamista koskevan\npäätöksen valmisteluryhmän. Valmisteluryhmän loppuraportin\nmukaisesti valtioneuvosto on päättänyt 16.10.2025 Päijät-Hämeen\nhyvinvointialueen lainanottovaltuudeksi 66 155 000 euroa vuonna\n2026.\nLainanottovaltuuden muuttamiselle asetettiin seuraavat ehdot:\n- Lainanottovaltuutta on mahdollista käyttää ainoastaan\nvalmisteluryhmän käsittelemiin investointeihin ja investointeja\nvastaaviin sopimuksiin, jotka ovat hyvinvointialueesta\nannetussa laissa tarkoitetulla tavalla välttämättömiä Päijät-\nHämeen hyvinvointialueen järjestämisvastuulle kuuluvien\npalvelujen tuottamisen jatkuvuuden kannalta tai\nlainsäädännössä edellytettyjen palvelujen turvaamiseksi.\nPäijät-Hämeen hyvinvointialueen tulee varmistaa ennen ao.\ninvestointien ja investointeja vastaavien sopimusten\ntoteuttamista niiden laissa edellytetty välttämättömyys sekä\nse, että investointitarvetta ei voida kattaa muulla tavoin kuten\npitkäaikaisen lainan sijaan rahavaroilla, avustuksilla\nhankerahoituksella tai muulla rahoituksella.\n- Hyvinvointialue laatii ja toimittaa valtiovarainministeriölle\n26.11.2025 mennessä hyvinvointialueen hallintosäännön\nmukaisen toimielimen hyväksymän suunnitelman tuottavuus-\nja taloudellisuustoimenpiteistä, jotka varmistavat\nhyvinvointialueen lainanhoitokyvyn pitkälläkin aikavälillä ja\nturvaavat lakisääteiset palvelut. Suunnitelman tulee sisältää\nvuosittaiset rahamääräiset lainanhoitokykyä kuvaavat\ntavoitteet, joiden toteutumista on mahdollista seurata.\n- Valtiovarainministeriö voi hylätä suunnitelman tai edellyttää\nsen täydentämistä, jos on todennäköistä, että se ei ole riittävä\nlainanhoitokyvyn varmistamiseksi. Ilmoitus suunnitelman\nhylkäämisestä tai tarpeesta täydentää suunnitelmaa tulee\nantaa hyvinvointialueelle 10.12.2025 mennessä.\nHyvinvointialue voi täydentää suunnitelmaa\nvaltiovarainministeriön käsittelyn perusteella 20.1.2026\nmennessä. Valtiovarainministeriö voi pyytää hyvinvointialuetta\nraportoimaan suunnitelman toteutumisesta puolivuosittain.\nLisäksi hyvinvointialueen tulee toimittaa päivitetty\ninvestointisuunnitelma sosiaali- ja terveysministeriölle\nsisäministeriölle ja valtiovarainministeriölle hyvinvointialueista\nannetun lain 16 § mukaisesti.\nLiitteessä 1 on edellä kuvatuissa neuvotteluissa käsitelty ja päivitetty\nesitys Päijät-Hämeen hyvinvointialueen investointisuunnitelmasta\nvuosille 2026 - 2029. Investointisuunnitelman ensimmäinen vuosi on\nsitova.\nLiitteenä Liite 1, Päijät-Hämeen hyvinvointialueen vuosien 2026 - 2029\ninvestointisuunnitelman päivitys\nEsittelijä Vs. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus päättää esittää aluevaltuustolle, että se hyväksyy\noheisen päivitetyn vuosien 2026 - 2029\ninvestointisuunnitelmaesityksen toimitettavaksi ministeriöille.\nSamalla aluehallitus päättää tarkistaa pöytäkirjan tämän pykälän\nosalta kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä oheisen (Liite 1) päivitetyn vuosien\n2026 - 2029 investointisuunnitelmaesityksen toimitettavaksi\nministeriöille.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen\njohdon assistentti Maarit Viljakainen\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081265"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "54",
+   "title": "Päijät-Hämeen hyvinvointialueen asiakasmaksut 1.1.2026",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081267",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081267",
+   "diary_number": "HA/4304/02.05.00.02/2025",
+   "preparer": null,
+   "presenter": "Vs. hyvinvointialuejohtaja Tuomo Nieminen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4304/02.05.00.02/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 247\nPäijät-Hämeen hyvinvointialueen aluevaltuusto on kokouksessaan\n9.6.2025 § 35 päättänyt periaatteista, joita noudatetaan\nasiakasmaksuissa Päijät-Hämeen hyvinvointialueella.\nValtioneuvosto hyväksyi 13.11.2025 muutokset sosiaali- ja\nterveydenhuollon asiakasmaksuista annettuun asetukseen\n(912/1992). Asetukseen on tehty lakisääteiset indeksitarkistukset\nminkä seurauksena maksujen enimmäismäärät nousevat vuoden\n2026 alusta. Asetuksessa säädettyjä euromääriä tarkistetaan\nkansaneläkeindeksin muutoksen mukaisesti. Kansaneläkeindeksillä\ntarkistettaviin maksujen euromääriin tehdään noin 6,93 prosentin\nkorotus.\nKäyttämättä jätetyn palvelun enimmäismaksun korotus on\neduskunnan käsittelyssä. Lain on tarkoitus tulla voimaan 1.1.2026.\nJos lakimuutos tulee voimaan, käyttämättä jätetyn palvelun\nasiakasmaksun enimmäismäärä on 73,70 €. Mikäli käyttämättä\njätetyn palvelun asiakasmaksu ei astu voimaan, korotus\nasiakasmaksulle indeksikorotuksen mukaisesti on 60,60 €.\nOheisena on Päijät-Hämeen hyvinvointialueen edellä mainittujen\nperiaatteiden pohjalta laaditut asiakasmaksuhinnastot vuodelle 2026.\nLiitteenä Liite 1, Päijät-Hämeen hyvinvointialueen asiakasmaksuhinnasto\n2026\nEsittelijä Vs. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus päättää esittää aluevaltuustolle, että se\n1. hyväksyy oheisen liitteen mukaiset asiakasmaksuhinnastot\n2. valtuuttaa talousjohtajan tekemään niihin teknisiä tarkistuksia\nja virheiden korjauksia\n3. valtuuttaa talousjohtajan täydentämään hinnastoon\nperuuttamattoman käynnin asiakasmaksun eduskunnan\nhyväksymän päätöksen mukaiseen maksimiin.\nSamalla aluehallitus päättää tarkistaa pöytäkirjan tämän pykälän\nosalta kokouksessa.\nPäätös Puheenjohtaja avasi keskustelun.\nKeskustelun kuluessa Harri Pikkarainen teki seuraavan\nmuutosesityksen kohtaan 1: ”SOTE asiakasmaksujen tasamaksuihin\nei tehdä korotuksia, vaan ne pidetään ennallaan. Perusteluna on\nettä oli jo nähtävissä asiakaskäyntien väheneminen yleisesti\nasiakaskäynneissä, erityisesti hammashuollossa ja päivystyksessä.\nKorotetut asiakasmaksut johtaisivat palveluiden saavutettavuuden\nheikkenemiseen edelleen. Samanaikaisesti\nasiakasmaksuvapautuksia ei ole annettu yhtään enempää, ja\nasiakasmaksuperintämäärät eivät ole vähentyneet.\nKirjataan asiakasmaksutuotto-odotuksen väheneminen talousarvioon\nilman lisäsopeutustoimia toimialoille.” Keskustelun kuluessa Ville-\nVeikko Elomaa kannatti Pikkaraisen muutosesitystä.\nPuheenjohtaja päätti keskustelun.\nPuheenjohtaja totesi keskustelun kuluessa tehdyn kannatetun\nmuutosehdotuksen päätösehdotuksen kohtaan 1, josta on\näänestettävä.\nPuheenjohtaja teki ehdotuksen äänestysjärjestyksestä, jossa asian\npohjaesitys on JAA ja valtuutettu Pikkaraisen tekemä muutosesitys\npäätösehdotuksen kohtaan 1 on EI. Hyväksyttiin äänestysjärjestys.\nSuoritetussa äänestyksessä annettiin JAA ääniä 9, EI ääniä 3.\nÄänestysluettelo on liitteenä (Liite 3).\nPuheenjohtaja totesi aluehallituksen hylänneen Pikkaraisen tekemän\nmuutosesityksen päätösehdotuksen kohtaan 1 ja päättäneen asiasta\npäätösehdotuksen mukaisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää\n1. hyväksyä oheisen liitteen mukaiset asiakasmaksuhinnastot\n2. valtuuttaa talousjohtajan tekemään niihin teknisiä tarkistuksia\nja virheiden korjauksia\n3. valtuuttaa talousjohtajan täydentämään hinnastoon\nperuuttamattoman käynnin asiakasmaksun eduskunnan\nhyväksymän päätöksen mukaiseen maksimiin.\nPäätös Puheenjohtaja avasi keskustelun.\nPuheenjohtaja päätti keskustelun ja totesi keskustelun kuluessa\naluevaltuutettu Kaarina Suhosen tehneen Keskustan\naluevaltuustoryhmän toimenpidealoitteen (ponsiehdotus) § 54, jota\nvaltuutettu Hanna Hasala kannatti.\nToimenpidealoite: ”Tutkitaan ja selvitetään kannusteita sähköisten\npalveluiden käyttöön liittyen maksuja porrastamalla.” (Liite 2)\nPuheenjohtaja tiedusteli aluevaltuustolta, voidaanko toimenpidealoite\nhyväksyä yksimielisesti. Aluevaltuusto hyväksyi yksimielisesti\ntoimenpidealoitteen.\nAluevaltuusto päätti päätösehdotuksen mukaisesti ja samalla\nhyväksyi yksimielisesti Keskustan aluevaltuustoryhmän\ntoimenpidealoitteen.\nPöytäkirjaan merkitään lisäksi, että aluevaltuutettu Tuomas Sorsa\npoistui kokouksesta klo 10.08.\nToimivallan peruste Hallintosääntö § 26\nToimenpiteet Ote: talousjohtaja Antti Niemi, laskutuspäällikkö Jannike Nordlund\nriskienhallintapäällikkö Marjo Oksanen\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081267"
+    }
+   ],
+   "votes": [
+    {
+     "counts": {
+      "jaa": 9,
+      "ei": 3
+     },
+     "context": "Suoritetussa äänestyksessä annettiin JAA ääniä 9, EI ääniä 3.",
+     "provisional": true,
+     "names": {},
+     "question": {},
+     "motion": null
+    }
+   ],
+   "redacted": false
+  },
+  {
+   "number": "55",
+   "title": "Päijät-Hämeen hyvinvointialueen talousarvio 2026 ja taloussuunnitelma 2027 – 2028",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081269",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081269",
+   "diary_number": "HA/4287/02.02.00.02/2025",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen; Muutoksenhaku Aluevalitus",
+   "presenter": "Vs. hyvinvointialuejohtaja Tuomo Nieminen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "2027 – 2028\nHA/4287/02.02.00.02/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 244\nHyvinvointialueen talousarvio 2026 ja taloussuunnitelma 2027-2028\non laadittu. Valmisteltu talousarvio osoittaa tilikauden ylijäämäksi 8,1\nmiljoonaa euroa (MTA2 25: -11,5). Talousarvion laadinnan pohjana\non aluehallituksen 2.9.2025 hyväksymä suunnittelukehys, johon on\ntehty muutamia tarkennuksia. Lopullisen suunnittelukehyksen\nhyväksynnän jälkeen 22.9.2025 tullut valtion tarkennettu\nhyvinvointialuekohtainen rahoituslaskelma nosti alueen saamaa\nvaltionrahoitusta 0,3 miljoonaa euroa. Uusi valtionrahoituksen määrä\non 994,2 miljoonaa euroa. Lisäksi rahoituserät ja poistot ovat\ntäsmentyneet budjetointiprosessin kuluessa. Ulkopuolisen\nrahoituksen hankkeet on lisätty toimintatuottoihin ja –kuluihin (+/-\n912 te). Hankkeilla ei siis ole vaikutusta tilikauden tulokseen.\nToimintatuottojen osalta talousarvion valmistelun edetessä selvisi\nettä osa koulutuskorvauksista on jäämässä pois ensi vuonna, josta\nsyystä aluehallituksen toimialan toimintatuotot jäivät hieman kehystä\npienemmiksi.\nTalousarvio ja -suunnitelma sisältävät riskiä. Talousarvio ei sisällä\npotilasvakuutuksen arvion ylittävää osuutta eikä mahdollisia muita\nshokkeja käyttötalouteen (hybridivaikuttaminen, aseellinen konflikti\nUkrainan sodan eskaloituminen). Voidaan kuitenkin todeta, että\ntaloudellinen riskitaso on alempi kuin vuonna 2025.\nKustannuskehityksen tasaantuminen, talousarvioon sisältyvät\ntalouden tasapainottamistoimet ja vuodesta 2025 nouseva rahoitus\n39,2 miljoonaa euroa laskevat riskitasoa. Mikäli talousarvion riskit\nosoittavat toteutumisen merkkejä ensimmäisten kuukausien aikana\ntulee olla valmis nopeisiin päätöksiin talouden suunnan\nkorjaamiseksi.\nPalvelutarpeen kasvua varten ei ole pystytty osoittamaan\ntaloudellista lisäresurssia. Hyvinvointialueindeksi ei huomioi oikealla\ntavalla toimialan palveluiden ja tuotteiden yleistä hintakehitystä ja\ntalousarvioon on voitu huomioida kustannuslisäyksenä vain 50 %\nindeksistä. Lisäksi kehys sisältää 100 henkilötyövuoden (6,7\nmiljoonan euron) vähennyksen ja lomapalkkavelan 2,0 miljoonan\neuron vähennystavoitteen lomasuunnittelun kautta. Huomioiden\nkustannusten nousupaineet ja käytettävissä oleva rahoitus\ntalousarvioraami on erittäin haasteellinen ja edellyttää erittäin tiukkaa\ntoimintakulujen hallintaa sekä talouden tasapainotustoimien\nonnistumista. Kasvavat toimintatuotot ja vuodesta 2025 nouseva\nvaltionrahoitus +39,2 miljoonaa euroa laskevat riskitasoa.\nValtioneuvosto päättää hyvinvointialueen tilikausittaisen valtuuden\nottaa pitkäaikaista lainaa investointien rahoittamiseksi.\nValtioneuvosto teki 8.5.2025 päätöksen hyvinvointialueiden ja HUS-\nyhtymän lainanottovaltuuksista vuodelle 2026. Päätöksen mukaan\nPäijät-Hämeen hyvinvointialue ei saanut lainanottovaltuutta. Päijät-\nHämeen hyvinvointialue jätti valtiovarainministeriölle hakemuksen\nlainanottovaltuuden muuttamisesta 17.6.2025, koska muutoin\nalueella ei olisi voinut käynnistää uusia, välttämättömäksi arvioituja\ninvestointeja vuonna 2026. Valtiovarainministeriö asetti Päijät-\nHämeen hyvinvointialueen lainanottovaltuuden muuttamista\nkoskevan päätöksen valmisteluryhmän 29.8.2025. Valmisteluryhmän\nloppuraportin mukaisesti valtiovarainministeriö on päättänyt\n16.10.2025 Päijät-Hämeen hyvinvointialueen lainanottovaltuudeksi\n66,155 miljoonaa euroa vuonna 2026. Lainanottovaltuuspäätös on\nehdollinen.\nUutta pitkäaikaista lainaa on suunniteltu nostettavan 20 miljoonaa\neuroa vuonna 2026. Pitkäaikaiset lainat hyvinvointialueella kasvavat\nnettona 8,157 miljoonaa euroa. Hyvinvointialueen on vuosittain\nlaadittava investointisuunnitelma seuraavaa tilikautta seuraavien\nneljän tilikauden aikana aloitettavista investoinneista ja niiden\nrahoituksesta. Talousarvion investointiosa sisältää aikaisempien\nvuosien hyväksyttyihin investointisuunnitelmiin sisältyneitä\ninvestointeja ja vuoden 2026 investointisuunnitelmaesitykseen ja\nlainanottovaltuuteen sisältyviä uusia investointeja. Investointien\nkäynnistäminen edellyttää talousarvion hyväksynnän lisäksi\nlainanottovaltuuspäätöksen ehtojen toteuttamista sekä\ninvestointisuunnitelmien osasuunnitelmien hyväksyntää\nsisäministeriössä ja sosiaali- ja terveysministeriössä.\nTalousarvio ja -suunnitelma eivät täytä hyvinvointialuelain (611/2021)\n115 § vaadetta alijäämän kattamisesta määräajassa. Laki\nhyvinvointialueesta 115 § edellyttää, että taseeseen kertynyt\nalijäämä tulee kattaa enintään kahden vuoden kuluessa\ntilinpäätöksen vahvistamista seuraavan vuoden alusta lukien. Tässä\nmääräajassa tulee kattaa myös talousarvion laadintavuonna tai sen\njälkeen kertynyt alijäämä. Hyvinvointialue ei ole pystynyt kattamaan\ntaseeseen kertynyttä alijäämää lain mukaisessa ajassa eli vuoden\n2025 loppuun mennessä vaan alijäämää on viimeisimmän\ntulosennusteen mukaisesti kertynyt noin 100 miljoonaa euroa\nvuodesta 2025 valmistuvan tilinpäätöksen taseeseen. Vuoden 2026\ntavoitteena on saavuttaa talouden tasapaino ja lievästi ylijäämäinen\ntulos.\nLiitteenä Liite 1, Talousarvio 2026 ja taloussuunnitelma 2027 - 2028\nEsittelijä Vs. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus esittää aluevaltuustolle, että aluevaltuusto hyväksyy\nliitteen 1 mukaisena Päijät-Hämeen hyvinvointialueen vuoden 2026\ntalousarvion ja taloussuunnitelman vuosille 2027 - 2028 ja vahvistaa\ntalousarvion sitovuustasot talousarviossa esitetyllä tavalla.\nTalousarvion osana hyväksytään sekä talouden että toiminnan\ntavoitteet talousarviovuodelle 2026.\nAluehallitus oikeuttaa talousjohtajan tekemään asiakirjoihin vähäisiä\nteknisluonteisia tarkistuksia.\nSamalla aluehallitus päättää tarkistaa pöytäkirjan tämän pykälän\nosalta kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä liitteen 1 mukaisen Päijät-Hämeen\nhyvinvointialueen vuoden 2026 talousarvion ja taloussuunnitelman\nvuosille 2027 - 2028 ja vahvistaa talousarvion sitovuustasot\ntalousarviossa esitetyllä tavalla.\nTalousarvion osana hyväksytään sekä talouden että toiminnan\ntavoitteet talousarviovuodelle 2026.\nAluevaltuusto oikeuttaa talousjohtajan tekemään asiakirjoihin\nvähäisiä teknisluonteisia tarkistuksia.\nPäätös Puheenjohtaja avasi keskustelun.\nPuheenjohtaja päätti keskustelun ja totesi, että keskustelun kuluessa\naluevaltuutettu Harri Pikkarainen on tehnyt muutosesityksen, jota\nkannattivat aluevaltuutetut Tuisku Laukka, Ville-Veikko Elomaa ja\nAija-Riitta Saastamoinen.\nAluevaltuutettu Pikkaraisen muutosesitys:\n”Lisäysesitys s. 47\nVähennetään asiakasmaksutuloista taloussuunnitelmakaudella\nvuodesta 2027 alkaen 1,2 M.\n\nMuutosesitys (lisäykseen liittyen)\ntekstiosioon \"sitovat toiminnalliset tavoitteet kohta\n\"terveyspalveluiden hoitoon pääsy on sujuvaa\" 2.5.2.\nAlennukset kohdennetaan ensisijaisesti sellaisten palveluiden\nasiakasmaksuihin, joiden käyttäjät ovat erityisen haavoittuvassa\nasemassa. Vuodesta 2027 alkaen ei automaattisesti käytetä\nkorkeimpia mahdollisia asiakasmaksuja.\nasiakasmaksujen huojennuksen hakemisesta tehdään helppoa ja\nmahdollisuudesta tiedotetaan asiakkaita tehokkaasti etukäteen.”\nPuheenjohtaja totesi tulkitsevansa, että Pikkaraisen\nmuutosesityksestä (Liite 2) on äänestettävä. Puheenjohtaja teki\nehdotuksen äänestysjärjestyksestä, jossa asian pohjaesitys on JAA\nja aluevaltuutettu Pikkaraisen tekemä muutosesitys on EI.\nHyväksyttiin äänestysjärjestys.\nSuoritetussa äänestyksessä annettiin JAA ääniä 55, EI ääniä 12\nTYHJÄ ääniä 1 ja POISSA ääniä 1. Äänestysluettelo on liitteenä\n(Liite 3).\nPuheenjohtaja totesi aluevaltuuston hylänneen aluevaltuutettu\nPikkaraisen tekemän muutosesityksen ja päättäneen aluehallituksen\npohjaehdotuksen mukaan.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081269"
+    }
+   ],
+   "votes": [
+    {
+     "counts": {
+      "jaa": 55,
+      "ei": 12
+     },
+     "context": "Suoritetussa äänestyksessä annettiin JAA ääniä 55, EI ääniä 12",
+     "provisional": true,
+     "names": {},
+     "question": {},
+     "motion": null
+    }
+   ],
+   "redacted": false
+  },
+  {
+   "number": "56",
+   "title": "Päijät-Hämeen hyvinvointialueen investointisuunnitelma 2027 – 2030",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081271",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081271",
+   "diary_number": "HA/4262/00.01.02.02/2025",
+   "preparer": "Talousjohtaja Antti Niemi; Toimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen; johdon assistentti Maarit Viljakainen",
+   "presenter": "Vs. hyvinvointialuejohtaja Tuomo Nieminen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4262/00.01.02.02/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 245\nHyvinvointialueen velvollisuudesta toimittaa investointisuunnitelmaa\nkoskeva esitys kalenterivuosittain sosiaali- ja terveysministeriölle\nsisäministeriölle ja valtiovarainministeriölle säädetään\nhyvinvointialueesta annetun lain 16 §:ssä. Lain mukaan\nhyvinvointialueen on vuosittain laadittava investointisuunnitelma\nseuraavaa tilikautta seuraavien neljän tilikauden aikana aloitettavista\nhyvinvointialuekonsernin investoinneista ja niiden rahoituksesta.\nInvestointisuunnitelman tulee sisältää tiedot investoinneista ja\ninvestointia vastaavista sopimuksista. Lisäksi sen tulee sisältää\ntiedot hyvinvointialueen toimitilojen ja kiinteistöjen sekä muiden\npitkävaikutteisten hyödykkeiden suunnitelluista luovutuksista.\nInvestointisuunnitelma koostuu sosiaali- ja terveydenhuollon\nosasuunnitelmasta ja pelastustoimen osasuunnitelmasta.\nInvestointisuunnitelma ei saa olla ristiriidassa hyvinvointialueesta\nannetun lain 15 §:ssä tarkoi-etun hyvinvointialueen\nlainanottovaltuuden kanssa.\nInvestointisuunnitelma käsitellään kokonaisuutena eli yksittäisiä\nhankkeita ei käsitellä, hyväksytä tai hylätä. Saatuaan\nhyvinvointialueen investointisuunnitelman, sosiaali- ja\nterveysministeriö ja vastaavasti sisäministeriö hyväksyy tai hylkää\nsuunnitelman. Investointisuunnitelman ensimmäinen vuosi 2027 on\nsitova, loput vuodet ovat indikatiivisia.\nLainanottovaltuus vuodelle 2027 vahvistetaan keväällä 2026, jonka\njälkeen investointisuunnitelmaa on mahdollista korjata tai täsmentää.\nSisäministeriö ja sosiaali- ja terveysministeriö hyväksyy/hylkää\ninvestointisuunnitelman toukokuussa 2026. Jos suunnitelma\nhylätään, uusi esitys on toimitettava viivytyksettä, koska hyväksyttyä\ninvestointisuunnitelmaa tarvitaan vuoden 2027 talousarvion\nlaadinnassa.\nPäijät-Hämeen hyvinvointialueen investointisuunnitelman 2027 -\n2030 perusteluosa on liitteenä. Perusteluosan kappaleessa 1.4 on\nvaltiovarainministeriön ohjeiden mukainen erittely suunnitelmaan\nsisältyvistä hankkeista.\nInvestointisuunnitelma on toimitettava ministeriöille (STM, SM, VM)\nviimeistään 31.12.2025.\nLiitteenä Liite 1, Päijät-Hämeen hyvinvointialueen investointisuunnitelma 2027\n- 2030\nEsittelijä Vs. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus päättää esittää aluevaltuustolle, että se\n1. hyväksyy oheisen investointisuunnitelmaesityksen\nperusteluosan toimitettavaksi ministeriöille\n2. valtuuttaa talousjohtajan tekemään teknisiä tarkistuksia\nvähäisiä muutoksia ja lisäyksiä\ninvestointisuunnitelmaesitykseen.\nSamalla aluehallitus päättää tarkistaa pöytäkirjan tämän pykälän\nosalta kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää\n1. hyväksyä oheisen investointisuunnitelmaesityksen\nperusteluosan toimitettavaksi ministeriöille (Liite 1)\n2. valtuuttaa talousjohtajan tekemään teknisiä tarkistuksia\nvähäisiä muutoksia ja lisäyksiä\ninvestointisuunnitelmaesitykseen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Talousjohtaja Antti Niemi\nToimenpiteet Ote: talousjohtaja Antti Niemi, talouspäällikkö Paula Ryynänen\njohdon assistentti Maarit Viljakainen"
+    },
+    {
+     "heading": "Muutoksenhaku",
+     "text": "Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081271"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "57",
+   "title": "Päijät-Hämeen hyvinvointialueen strategia",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081273",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081273",
+   "diary_number": "HA/4112/00.01.02.01/2025",
+   "preparer": "Toimialajohtaja Ismo Rautiainen; Toimenpiteet Ote: toimialajohtaja Ismo Rautiainen; Muutoksenhaku Aluevalitus",
+   "presenter": "Päätösehdotus",
+   "proposal": "käsittelyyn tulevaisuuslautakunnan käsittelyn yhteydessä.\nStrategian valmistelussa alueen väestön hyvinvoinnin keskeiset\nhaasteet johdettiin alueen pitkänaikavälin HYTE-kärjistä. Ne ovat\nnuorten syrjäytyminen ja itsemurhakuolleisuus, nopeasti ikääntyvän\nväestön toimintakyky ja työikäisten runsas alkoholin käyttö. Näistä\njohdettiin pitkän aikavälin strategiset seurantamittarit, joita seurataan\nyli strategiakausien niin kauan kun alueen HYTE-kärjet ovat\nvoimassa muuttumattominta. Toimintaympäristöstä nousevat\nstrategiaa läpileikkaavat teemat ovat digitalisaatio ja tekoälyn\nmahdollisuudet, hyvinvointialueiden tiukka talous sekä maamme\nturvallisuuspoliittinen tilanne.\nOsana strategian päivittämistä uudistettiin hyvinvointialueen arvot.\nUusiksi arvoiksi esitetään rohkeutta, välittämistä ja vastuullisuutta.\nHyvinvointialueen strategisena päämääränä on olla vaikuttavin\nhyvinvointialue. Strategian päätavoitteet ovat:\n1. Lisäämme asiakaslähtöisyyttä ja toiminnan sujuvuutta\n2. Vahvistamme hyvinvointia ja turvallisuutta\n3. Tähtäämme alan parhaaksi työpaikaksi\nHyvinvointialueen palvelustrategia on johdettu strategian\npäätavoitteista. Kullekin päätavoitteelle on määritelty neljä\nkonkreettisempaa palvelustrategian tavoitetta, joille on myös\nmääritelty strategian seurantaa tukevat KPI-mittarit (Key\nPerformance Indicator).\nKoska toimintaympäristö muuttuu nopeasti, esitetään, että\npalvelustrategiaa tarkistettaisiin vuosittain talousarvion\nvalmisteluprosessin yhteydessä. Tällöin on mahdollista täsmentää tai\nmuuttaa palvelustrategian tavoitteita ja seurantamittareita, mikäli\ntavoite on saavutettu tai sen muuttaminen on muutoin perusteltua.\nLiite 1, Strategialuonnos\nLiite 2, Vanhusneuvoston kommentit strategiaan\nLiite 3, Vammaisneuvoston kommentit strategiaan\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää esittää aluevaltuustolle\n1. että aluevaltuusto hyväksyy liitteenä olevan Päijät-Hämeen\nhyvinvointialuestrategian",
+   "decision": "1. että aluevaltuusto hyväksyy liitteenä olevan Päijät-Hämeen\nhyvinvointialuestrategian\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian\ntavoitteita ja seurantamittareita, mikäli tavoite on saavutettu tai\nsen muuttaminen on muutoin perusteltua.\nPuheenjohtaja avasi keskustelun.\nPuheenjohtaja päätti keskustelun ja totesi keskustelun kuluessa\nMarjo Loposen, Hanna Hasalan ja Harri Pikkaraisen tehneen\nmuutosesityksiä liitteeseen 1 eli strategialuonnokseen.\nPuheenjohtaja totesi seuraavat muutosesitykset liitteeseen 1:\nHarri Pikkaraisen muutosesitys 1: ”Seitsemäs dia poistetaan:\n\"Strategiaa läpileikkaavat ilmiöt - Toimintaamme liittyviä haasteita ja\nmahdollisuuksia\". Ko. diassa on hyvin suppea osa\nasiakokonaisuudesta ja se on pohja-aineistoa strategiaan eikä siksi\nmitenkään välttämätön esityksessä. Diassa siinä on 2 isoa\nhaastekokonaisuutta ja vain yksi hyvin suppea \"mahdollisuus\". (Liite\n6)\nPuheenjohtaja totesi, ettei valtuutettu Pikkaraisen muutosesitystä 1\nole kannatettu ja se on siten rauennut.\nHarri Pikkaraisen muutosesitys 2: ”Palvelustrategiassa on kahteen\nkertaan sama sisältöinen dia (n. 20 ja 21?): Strategian toimeenpano\n- Strategian toimeenpano tavoitejohtamisen mallilla –\nmuutoskykyinen johtamiskulttuuri eri kuvalla. Toisen voinee poistaa.”\nPuheenjohtaja totesi Pikkaraisen muutosesityksen 2 osalta, että\nkeskustelussa todettiin tämän olevan strategiadokumentin tekninen\nvirhe ja toinen samansisältöisistä dioista päätettiin yksimielisesti\npoistaa.\nMarjo Loposen muutosesitys: ”Sivu 8, TAVOITTEEMME\nMuutosehdotus: Lisäämme asiakaslähtöisyyttä, toiminnan sujuvuutta\nja saavutettavuutta” (koskee dia 8, ensimmäinen alakohta). (Liite 7)\nPuheenjohtaja totesi aluehallituksen hyväksyneen Loposen\nmuutosesityksen yksimielisesti.\nHanna Hasalan muutosesitys 1: ”Oik. Yläkulma: Poistetaan sana\n”riittävän” (koskee strategian diaa numero 6)\nPuheenjohtaja totesi aluehallituksen hyväksyneen Hasalan\nmuutosesityksen 1 yksimielisesti.\nHanna Hasalan muutosesitys 2: ”Alakulma: Asumispalveluiden\nsijoittelussa huomioidaan alueen väestökehitys (ja henkilöstön\nsaatavuus). Poistetaan suluissa oleva ja lisätään \"sekä henkilöstön\nsaatavuuden varmistaminen niillä alueilla, jossa palveluiden tarve on\nsuuri.\" (koskee strategian diaa numero 6) (Liite 4).\nLoponen kannatti Hasalan muutosesitystä 2. Puheenjohtaja totesi\ntulkitsevansa, että asiasta tulee äänestää. Puheenjohtaja teki\nehdotuksen äänestysjärjestyksestä, jossa asian pohjaesitys on JAA\nja Hasalan tekemä toinen (2.) muutosesitys on EI. Hyväksyttiin\näänestysjärjestys. Suoritetussa äänestyksessä annettiin JAA ääniä 8\nja EI ääniä 3. Äänestysluettelo liitteenä (Liite 5).\nPuheenjohtaja totesi aluehallituksen hylänneen Hasalan tekemän\ntoisen (2.) muutosesityksen ja päättäneen pohjaehdotuksen mukaan.\nPuheenjohtaja totesi aluehallituksen lisäksi päättäneen yksimielisesti\npoistaa strategia-asiakirjasta ”kvartaali”-käsitteet. (diat 20 ja 21) sekä\nlisätä strategia-asiakirjaan valmistelumateriaalista strategian ja\npalvelustrategian suhdetta kuvaava dia. (dia numero 13)\nPuheenjohtaja totesi aluehallituksen päättäneen esittää\naluevaltuustolle\n1. että aluevaltuusto hyväksyy liitteenä 1 olevan Päijät-Hämeen\nhyvinvointialuestrategian edellä mainituin muutoksin\n(muutokset huomioitu liitteessä 1)\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian\ntavoitteita ja seurantamittareita, mikäli tavoite on saavutettu tai\nsen muuttaminen on muutoin perusteltua.\nSamalla aluehallitus päätti tarkastaa pöytäkirjan tämän asiakohdan\nosalta heti kokouksessa.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää\n1. hyväksyä liitteenä olevan Päijät-Hämeen\nhyvinvointialuestrategian edellä mainituin muutoksin\n(muutokset huomioitu liitteessä 1)\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian tavoitteita ja\nseurantamittareita, mikäli tavoite on saavutettu tai sen\nmuuttaminen on muutoin perusteltua.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nLisäksi pöytäkirjaan merkitään seuraavat muutokset aluevaltuuston\nkokoonpanossa asian käsittelyn aikana:\n- aluevaltuutettu Marju Markkanen poistui klo 10.42\nvaravaltuutettu Tarja Aatonen saapui tilalle\n- aluevaltuutettu Sallamaari Simpanen oli poissa kokouksesta klo\n10.44 - 10.51\n- aluevaltuutettu Kimi Uosukainen poistui klo 10.57, varavaltuutettu\nKari Lempinen saapui tilalle\n- aluevaltuutettu Jetta Laakso poistui klo 10.57, varavaltuutettu\nToini Louekoski-Huttunen saapui tilalle\n- aluevaltuutettu Pekka Komu poistui klo 10.57, varavaltuutettu\nMilla Ruuska saapui tilalle\n- aluevaltuutettu Elisa Lientola poistui klo 10.59, varavaltuutettu\nKrista Heinilä saapui tilalle\n- aluevaltuutettu Minerva Kastehelmi poistui klo 11.15\n- aluevaltuutettu Francis McCarron poistui klo 11.22\n- aluevaltuutettu Milla Bruneau poistui klo 11.22, varavaltuutettu\nMiina Harmaala saapui tilalle\n- varavaltuutettu Paula Ijäs poistui klo 11.26\n- aluevaltuutettu Ville-Veikko Elomaa poistui klo 11.28\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4112/00.01.02.01/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n10.11.2025 § 232\nPäijät-Hämeen hyvinvointialue päivittää strategiansa ja\npalvelustrategiansa.\nHyvinvointialueen on laadittava strategia, jonka aluevaltuusto\nhyväksyy. Strategia ohjaa hyvinvointialueen toimintaa ja talouden\nsuunnittelua pitkällä aikavälillä. Hyvinvointialueesta annetun lain\n(611/2021) 41 §:n mukaan strategia tarkistetaan vähintään kerran\naluevaltuustokaudessa. Hyvinvointialueen on laadittava myös\nsosiaali- ja terveydenhuollon palvelustrategia osana\nhyvinvointialuestrategiaa. Palvelustrategia määrittää pitkän aikavälin\ntavoitteet, palvelujen järjestämisen periaatteet ja tukee talouden ja\ntoiminnan johtamista (Laki sosiaali- ja terveydenhuollon\njärjestämisestä, 612/2021). Näiden lisäksi hyvinvointialueen on\nlaadittava pelastustoimen palvelutasopäätös, jonka tulee vastata\nkansallisia, alueellisia ja paikallisia tarpeita ja uhkia (Laki\npelastustoimen järjestämisestä, 613/2021). Hyvinvointialueen\nstrategian ja palvelustrategian päivitys on valmisteltu yhtenä\nkokonaisuutena. Pelastustoimen palvelutasopäätös valmistellaan\nkevään 2026 aikana.\nStrategian päivittämisen taustamateriaali löytyy hyvinvointialueen\njulkisesta tietoverkosta: https://paijatha.fi/tietoa-meista/strategiatyo/\nStrategian päivitystyö käynnistettiin hyvinvointialueen johtoryhmän\ntoimesta maaliskuussa 2024. Strategian päivittämisprosessin\nkeskeinen kulku on ollut seuraava:\n Maaliskuu 2024 - tammikuu 2025: hyvinvointialueen\njohtoryhmä toteutti toimintaympäristön analyysin sekä tarkasti\ntoiminnan kannalta olennaisia tulevaisuusskenaarioita\n Tammikuussa 2025 selvitettiin nykyisen strategian osalta\npäättäjien, johdon ja työntekijöiden strategista muistijälkeä.\nMyös aikaisempi aluevaltuusto arvioi strategian toteutumista.\nVaikka strategia onkin toteutunut hyvin käytännössä, sekä\nselvityksen että aluevaltuustokäsittelyn perusteella\nkeskeisenä suosituksena todettiin, että strategian tulee olla\nyksinkertaisempi, siinä tulisi olla vähemmän tavoitteita ja sen\nviestinnällisyyteen ja seurannan selkeyteen tulisi kiinnittää\nhuomioita.\n Helmikuusta 2025 lähtien osallistettiin väestöä, työntekijöitä\nsekä päättäjiä Polis-kyselyllä (6. - 19.5.2025 ja 15. –\n28.9.2025) sekä haastateltiin sidosryhmiä (18.3. – 4.4.2025).\nJärjestöille pidettiin strategiatyöpaja kumppanuusfoorumilla\n15.4.2025. Vaikuttamistoimielimille toteutettiin oma kysely 14.\n– 28.4.2025.\n Hyvinvointialueen henkilöstölle avattiin 23.5.2025\nstrategiakilpailu, jossa työyhteisöt pääsivät ehdottamaan\nstrategisia toimenpiteitä sekä suunnittelemaan strategian\ntoimeenpanoa tukevia toimintatapoja. Voittajat valittiin\n26.8.2025.\n Henkilöstöä on osallistettu valmisteluun koko\nvalmisteluprosessin ajan hyvinvointialueen sisäisessä\nsomessa Viva Engagessa.\n Strategiavalmistelusta on järjestetty väestölle ja henkilöstölle\npop up -tilaisuuksia 9.6. ja 7.8.2025\n Aluevaltuusto on työstänyt strategiaa kahdessa seminaarissa\n2.6. ja 28. - 29.8.2025 ja strategialuonnos on esitelty\naluevaltuustoseminaarissa 15.10.2025.\n Hyvinvointialueen johtoa on osallistettu valmisteluun koko\nprosessin ajan osana johtoryhmätyöskentelyä sekä\nriskiriihityöpajoissa 4.3. ja 29.4.2025. Laajennetulle\njohtoryhmälle on pidetty työpaja strategian seurantamittareista\n9.9.2025 ja työpaja strategisesta johtamisesta 2.10.2025\nyhteistyössä HR:n kanssa.\n Henkilöstön edustajille pidettiin työpaja 16.10.2025\nyhteistyössä Henkilöstöpalvelujen kanssa.\nStrategian valmisteluun nimetty valmistelutyöryhmä on pitänyt\nvalmisteluprosessin aikana teemakeskusteluja 24.2., 10.3., 8.4.\n21.5., 16.6. 13.8. ja 9.10.2025. Keskusteluihin on osallistunut\nhyvinvointialeen asiantuntijoita kulloinkin käsiteltävistä teemoista.\nStrategiaa käsiteltiin tulevaisuuslautakunnassa 16.10.2025 § 9.\nTulevaisuuslautakunta painotti tärkeinä kokonaisuuksina nuorten\nsyrjäytymiseen ja itsemurhakuolleisuuteen liittyviä tavoitteita ja niiden\nseuraamista. Lautakunta päätti, että se osallistuu palvelustrategian\n2027 tavoitteiden tarkistamisen valmisteluun keväällä 2026.\nVaikuttamistoimielimille järjestettiin strategialuonnoksesta erillinen\nkuulemistilaisuus 23.10.2025. Antamissaan kommenteissa\nvanhusneuvosto korostaa, että ikääntyneet ovat merkittävä\nväestöryhmä, mutta ikääntyneet näkyvät vähän strategiassa sekä\nkysyy, miten ikävaikutusten arviointi on huomioitu strategissa.\nVanhusneuvosto kiinnittää huomioita myös siihen, miten\nmoninaisuus ja yhdenvertaisuus on huomioitu strategian\nvalmistelussa. Vanhusneuvosto on antanut myös palvelustrategiaan\nja sen seurantaan kommentteja. Vanhusneuvoston lausuntoon\nliittyen on huomioitava, että merkittävä osa strategian ja\npalvelustrategian tavoitteista ovat sellaisia, jotka ohjaavat myös\nikääntyneiden palvelujen kehittämistä. Väestön ikääntymisen\nvaikutukset on tunnistettu strategiavalmistelussa. Yhdenvertaisuuden\nja moninaisuuden edistäminen kytkeytyvät hyvinvointialueen arvojen\nuudistamiseen ja ovat keskeinen vastuullisuuden osa-alue. Näitä\ntoimeenpannaan osana hyvinvointialueen tasa-arvo- ja\nyhdenvertaisuussuunnitelmaa. Vanhusneuvosto ottaa kantaa myös\nHYTE-kärjistä johdettuihin pitkän aikavälin seurantamittareihin\nkysyen, toimivatko nämä käytännössä, koska mittarit kuvaavat\nääriesimerkkejä. Mittarit on kuitenkin valittu niin, että ne kuvaavat\nalueen merkittävimpiä hyvinvoinnin ja terveyden haasteita.\nVammaisneuvosto pitää kommenteissaan strategialuonnosta\nselkeänä ja arvojensa puolesta kannatettavana. Neuvosto esittää\nettä raportointikäytäntöihin kirjataan vuosittainen\nvaikuttamistoimielinten katsaus, jossa seurataan strategian\netenemistä yhdenvertaisuuden, saavutettavuuden ja osallisuuden\nnäkökulmista. Vammaisneuvosto on halukas osallistumaan\nstrategiamittareiden tulkintaan ja arviointiin erityisesti niissä, jotka\nkoskevat palvelujen sujuvuutta, digipalvelujen käyttöä ja\nturvallisuutta. Neuvoston mukaan hyvinvointialueen julkinen\nraportointi tulee avata saavutettavasti ja selkokielisesti kaikille\nasukasryhmille. Vammaisneuvosto esittää, että strategiaan lisätään\nsaavutettavuus- ja esteettömyysindikaattori, joka voidaan rakentaa\nasiakaspalautteiden ja auditointien pohjalta.\nOsallisuuden toteutuminen tulisi raportoida eri väestöryhmissä\nmukaan lukien vammaiset asukkaat ja omaiset. Vammaisneuvoston\nesittämiä mittareita ei ole valmiina, mutta neuvoston näkemykset\nvoidaan ottaa huomioon raportoinnin kehittämisessä.\nSekä vanhus- että vammaisneuvoston esitys siitä, että strategian\ntoteutumista raportoidaan vaikuttamistoimielimille ja niitä\nosallistetaan seurantaan on mahdollista toteuttaa ja se edistää\nosallisuutta strategiatyössä. Nuorisovaltuusto ei antanut erillistä\nlausuntoa, mutta nuorisovaltuuston edustaja osallistui strategian\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "käsittelyyn tulevaisuuslautakunnan käsittelyn yhteydessä.\nStrategian valmistelussa alueen väestön hyvinvoinnin keskeiset\nhaasteet johdettiin alueen pitkänaikavälin HYTE-kärjistä. Ne ovat\nnuorten syrjäytyminen ja itsemurhakuolleisuus, nopeasti ikääntyvän\nväestön toimintakyky ja työikäisten runsas alkoholin käyttö. Näistä\njohdettiin pitkän aikavälin strategiset seurantamittarit, joita seurataan\nyli strategiakausien niin kauan kun alueen HYTE-kärjet ovat\nvoimassa muuttumattominta. Toimintaympäristöstä nousevat\nstrategiaa läpileikkaavat teemat ovat digitalisaatio ja tekoälyn\nmahdollisuudet, hyvinvointialueiden tiukka talous sekä maamme\nturvallisuuspoliittinen tilanne.\nOsana strategian päivittämistä uudistettiin hyvinvointialueen arvot.\nUusiksi arvoiksi esitetään rohkeutta, välittämistä ja vastuullisuutta.\nHyvinvointialueen strategisena päämääränä on olla vaikuttavin\nhyvinvointialue. Strategian päätavoitteet ovat:\n1. Lisäämme asiakaslähtöisyyttä ja toiminnan sujuvuutta\n2. Vahvistamme hyvinvointia ja turvallisuutta\n3. Tähtäämme alan parhaaksi työpaikaksi\nHyvinvointialueen palvelustrategia on johdettu strategian\npäätavoitteista. Kullekin päätavoitteelle on määritelty neljä\nkonkreettisempaa palvelustrategian tavoitetta, joille on myös\nmääritelty strategian seurantaa tukevat KPI-mittarit (Key\nPerformance Indicator).\nKoska toimintaympäristö muuttuu nopeasti, esitetään, että\npalvelustrategiaa tarkistettaisiin vuosittain talousarvion\nvalmisteluprosessin yhteydessä. Tällöin on mahdollista täsmentää tai\nmuuttaa palvelustrategian tavoitteita ja seurantamittareita, mikäli\ntavoite on saavutettu tai sen muuttaminen on muutoin perusteltua.\nLiite 1, Strategialuonnos\nLiite 2, Vanhusneuvoston kommentit strategiaan\nLiite 3, Vammaisneuvoston kommentit strategiaan\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää esittää aluevaltuustolle\n1. että aluevaltuusto hyväksyy liitteenä olevan Päijät-Hämeen\nhyvinvointialuestrategian"
+    },
+    {
+     "heading": "Päätös",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 259\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian\ntavoitteita ja seurantamittareita, mikäli tavoite on saavutettu tai\nsen muuttaminen on muutoin perusteltua.\nAluehallitus päätti yksimielisesti jättää asian pöydälle.\nPäijät-Hämeen hyvinvointialue päivittää strategiansa ja\npalvelustrategiansa.\nHyvinvointialueen on laadittava strategia, jonka aluevaltuusto\nhyväksyy. Strategia ohjaa hyvinvointialueen toimintaa ja talouden\nsuunnittelua pitkällä aikavälillä. Hyvinvointialueesta annetun lain\n(611/2021) 41 §:n mukaan strategia tarkistetaan vähintään kerran\naluevaltuustokaudessa. Hyvinvointialueen on laadittava myös\nsosiaali- ja terveydenhuollon palvelustrategia osana\nhyvinvointialuestrategiaa. Palvelustrategia määrittää pitkän aikavälin\ntavoitteet, palvelujen järjestämisen periaatteet ja tukee talouden ja\ntoiminnan johtamista (Laki sosiaali- ja terveydenhuollon\njärjestämisestä, 612/2021). Näiden lisäksi hyvinvointialueen on\nlaadittava pelastustoimen palvelutasopäätös, jonka tulee vastata\nkansallisia, alueellisia ja paikallisia tarpeita ja uhkia (Laki\npelastustoimen järjestämisestä, 613/2021). Hyvinvointialueen\nstrategian ja palvelustrategian päivitys on valmisteltu yhtenä\nkokonaisuutena. Pelastustoimen palvelutasopäätös valmistellaan\nkevään 2026 aikana.\nStrategian päivittämisen taustamateriaali löytyy hyvinvointialueen\njulkisesta tietoverkosta: https://paijatha.fi/tietoa-meista/strategiatyo/\nStrategian päivitystyö käynnistettiin hyvinvointialueen johtoryhmän\ntoimesta maaliskuussa 2024. Strategian päivittämisprosessin\nkeskeinen kulku on ollut seuraava:\n Maaliskuu 2024 - tammikuu 2025: hyvinvointialueen\njohtoryhmä toteutti toimintaympäristön analyysin sekä tarkasti\ntoiminnan kannalta olennaisia tulevaisuusskenaarioita\n Tammikuussa 2025 selvitettiin nykyisen strategian osalta\npäättäjien, johdon ja työntekijöiden strategista muistijälkeä.\nMyös aikaisempi aluevaltuusto arvioi strategian toteutumista.\nVaikka strategia onkin toteutunut hyvin käytännössä, sekä\nselvityksen että aluevaltuustokäsittelyn perusteella\nkeskeisenä suosituksena todettiin, että strategian tulee olla\nyksinkertaisempi, siinä tulisi olla vähemmän tavoitteita ja sen\nviestinnällisyyteen ja seurannan selkeyteen tulisi kiinnittää\nhuomioita.\n Helmikuusta 2025 lähtien osallistettiin väestöä, työntekijöitä\nsekä päättäjiä Polis-kyselyllä (6. - 19.5.2025 ja 15. –\n28.9.2025) sekä haastateltiin sidosryhmiä (18.3. – 4.4.2025).\nJärjestöille pidettiin strategiatyöpaja kumppanuusfoorumilla\n15.4.2025. Vaikuttamistoimielimille toteutettiin oma kysely 14.\n– 28.4.2025.\n Hyvinvointialueen henkilöstölle avattiin 23.5.2025\nstrategiakilpailu, jossa työyhteisöt pääsivät ehdottamaan\nstrategisia toimenpiteitä sekä suunnittelemaan strategian\ntoimeenpanoa tukevia toimintatapoja. Voittajat valittiin\n26.8.2025.\n Henkilöstöä on osallistettu valmisteluun koko\nvalmisteluprosessin ajan hyvinvointialueen sisäisessä\nsomessa Viva Engagessa.\n Strategiavalmistelusta on järjestetty väestölle ja henkilöstölle\npop up -tilaisuuksia 9.6. ja 7.8.2025\n Aluevaltuusto on työstänyt strategiaa kahdessa seminaarissa\n2.6. ja 28. - 29.8.2025 ja strategialuonnos on esitelty\naluevaltuustoseminaarissa 15.10.2025.\n Hyvinvointialueen johtoa on osallistettu valmisteluun koko\nprosessin ajan osana johtoryhmätyöskentelyä sekä\nriskiriihityöpajoissa 4.3. ja 29.4.2025. Laajennetulle\njohtoryhmälle on pidetty työpaja strategian seurantamittareista\n9.9.2025 ja työpaja strategisesta johtamisesta 2.10.2025\nyhteistyössä HR:n kanssa.\n Henkilöstön edustajille pidettiin työpaja 16.10.2025\nyhteistyössä Henkilöstöpalvelujen kanssa.\nStrategian valmisteluun nimetty valmistelutyöryhmä on pitänyt\nvalmisteluprosessin aikana teemakeskusteluja 24.2., 10.3., 8.4.\n21.5., 16.6. 13.8. ja 9.10.2025. Keskusteluihin on osallistunut\nhyvinvointialeen asiantuntijoita kulloinkin käsiteltävistä teemoista.\nStrategiaa käsiteltiin tulevaisuuslautakunnassa 16.10.2025 § 9.\nTulevaisuuslautakunta painotti tärkeinä kokonaisuuksina nuorten\nsyrjäytymiseen ja itsemurhakuolleisuuteen liittyviä tavoitteita ja niiden\nseuraamista. Lautakunta päätti, että se osallistuu palvelustrategian\n2027 tavoitteiden tarkistamisen valmisteluun keväällä 2026.\nVaikuttamistoimielimille järjestettiin strategialuonnoksesta erillinen\nkuulemistilaisuus 23.10.2025. Antamissaan kommenteissa\nvanhusneuvosto korostaa, että ikääntyneet ovat merkittävä\nväestöryhmä, mutta ikääntyneet näkyvät vähän strategiassa sekä\nkysyy, miten ikävaikutusten arviointi on huomioitu strategissa.\nVanhusneuvosto kiinnittää huomioita myös siihen, miten\nmoninaisuus ja yhdenvertaisuus on huomioitu strategian\nvalmistelussa. Vanhusneuvosto on antanut myös palvelustrategiaan\nja sen seurantaan kommentteja. Vanhusneuvoston lausuntoon\nliittyen on huomioitava, että merkittävä osa strategian ja\npalvelustrategian tavoitteista ovat sellaisia, jotka ohjaavat myös\nikääntyneiden palvelujen kehittämistä. Väestön ikääntymisen\nvaikutukset on tunnistettu strategiavalmistelussa. Yhdenvertaisuuden\nja moninaisuuden edistäminen kytkeytyvät hyvinvointialueen arvojen\nuudistamiseen ja ovat keskeinen vastuullisuuden osa-alue. Näitä\ntoimeenpannaan osana hyvinvointialueen tasa-arvo- ja\nyhdenvertaisuussuunnitelmaa. Vanhusneuvosto ottaa kantaa myös\nHYTE-kärjistä johdettuihin pitkän aikavälin seurantamittareihin\nkysyen, toimivatko nämä käytännössä, koska mittarit kuvaavat\nääriesimerkkejä. Mittarit on kuitenkin valittu niin, että ne kuvaavat\nalueen merkittävimpiä hyvinvoinnin ja terveyden haasteita.\nVammaisneuvosto pitää kommenteissaan strategialuonnosta\nselkeänä ja arvojensa puolesta kannatettavana. Neuvosto esittää\nettä raportointikäytäntöihin kirjataan vuosittainen\nvaikuttamistoimielinten katsaus, jossa seurataan strategian\netenemistä yhdenvertaisuuden, saavutettavuuden ja osallisuuden\nnäkökulmista. Vammaisneuvosto on halukas osallistumaan\nstrategiamittareiden tulkintaan ja arviointiin erityisesti niissä, jotka\nkoskevat palvelujen sujuvuutta, digipalvelujen käyttöä ja\nturvallisuutta. Neuvoston mukaan hyvinvointialueen julkinen\nraportointi tulee avata saavutettavasti ja selkokielisesti kaikille\nasukasryhmille. Vammaisneuvosto esittää, että strategiaan lisätään\nsaavutettavuus- ja esteettömyysindikaattori, joka voidaan rakentaa\nasiakaspalautteiden ja auditointien pohjalta.\nOsallisuuden toteutuminen tulisi raportoida eri väestöryhmissä\nmukaan lukien vammaiset asukkaat ja omaiset. Vammaisneuvoston\nesittämiä mittareita ei ole valmiina, mutta neuvoston näkemykset\nvoidaan ottaa huomioon raportoinnin kehittämisessä.\nSekä vanhus- että vammaisneuvoston esitys siitä, että strategian\ntoteutumista raportoidaan vaikuttamistoimielimille ja niitä\nLiitteenä\nosallistetaan seurantaan on mahdollista toteuttaa ja se edistää\nosallisuutta strategiatyössä. Nuorisovaltuusto ei antanut erillistä\nlausuntoa, mutta nuorisovaltuuston edustaja osallistui strategian\nkäsittelyyn tulevaisuuslautakunnan käsittelyn yhteydessä.\nStrategian valmistelussa alueen väestön hyvinvoinnin keskeiset\nhaasteet johdettiin alueen pitkänaikavälin HYTE-kärjistä. Ne ovat\nnuorten syrjäytyminen ja itsemurhakuolleisuus, nopeasti ikääntyvän\nväestön toimintakyky ja työikäisten runsas alkoholin käyttö. Näistä\njohdettiin pitkän aikavälin strategiset seurantamittarit, joita seurataan\nyli strategiakausien niin kauan kun alueen HYTE-kärjet ovat\nvoimassa muuttumattominta. Toimintaympäristöstä nousevat\nstrategiaa läpileikkaavat teemat ovat digitalisaatio ja tekoälyn\nmahdollisuudet, hyvinvointialueiden tiukka talous sekä maamme\nturvallisuuspoliittinen tilanne.\nOsana strategian päivittämistä uudistettiin hyvinvointialueen arvot.\nUusiksi arvoiksi esitetään rohkeutta, välittämistä ja vastuullisuutta.\nHyvinvointialueen strategisena päämääränä on olla vaikuttavin\nhyvinvointialue. Strategian päätavoitteet ovat:\n1. Lisäämme asiakaslähtöisyyttä ja toiminnan sujuvuutta\n2. Vahvistamme hyvinvointia ja turvallisuutta\n3. Tähtäämme alan parhaaksi työpaikaksi\nHyvinvointialueen palvelustrategia on johdettu strategian\npäätavoitteista. Kullekin päätavoitteelle on määritelty neljä\nkonkreettisempaa palvelustrategian tavoitetta, joille on myös\nmääritelty strategian seurantaa tukevat KPI-mittarit (Key\nPerformance Indicator).\nKoska toimintaympäristö muuttuu nopeasti, esitetään, että\npalvelustrategiaa tarkistettaisiin vuosittain talousarvion\nvalmisteluprosessin yhteydessä. Tällöin on mahdollista täsmentää tai\nmuuttaa palvelustrategian tavoitteita ja seurantamittareita, mikäli\ntavoite on saavutettu tai sen muuttaminen on muutoin perusteltua.\nLiite 1, Strategialuonnos\nLiite 2, Vanhusneuvoston kommentit strategiaan\nLiite 3, Vammaisneuvoston kommentit strategiaan.\nVs. hyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää esittää aluevaltuustolle"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": "1. että aluevaltuusto hyväksyy liitteenä olevan Päijät-Hämeen\nhyvinvointialuestrategian\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian\ntavoitteita ja seurantamittareita, mikäli tavoite on saavutettu tai\nsen muuttaminen on muutoin perusteltua.\nPuheenjohtaja avasi keskustelun.\nPuheenjohtaja päätti keskustelun ja totesi keskustelun kuluessa\nMarjo Loposen, Hanna Hasalan ja Harri Pikkaraisen tehneen\nmuutosesityksiä liitteeseen 1 eli strategialuonnokseen.\nPuheenjohtaja totesi seuraavat muutosesitykset liitteeseen 1:\nHarri Pikkaraisen muutosesitys 1: ”Seitsemäs dia poistetaan:\n\"Strategiaa läpileikkaavat ilmiöt - Toimintaamme liittyviä haasteita ja\nmahdollisuuksia\". Ko. diassa on hyvin suppea osa\nasiakokonaisuudesta ja se on pohja-aineistoa strategiaan eikä siksi\nmitenkään välttämätön esityksessä. Diassa siinä on 2 isoa\nhaastekokonaisuutta ja vain yksi hyvin suppea \"mahdollisuus\". (Liite\n6)\nPuheenjohtaja totesi, ettei valtuutettu Pikkaraisen muutosesitystä 1\nole kannatettu ja se on siten rauennut.\nHarri Pikkaraisen muutosesitys 2: ”Palvelustrategiassa on kahteen\nkertaan sama sisältöinen dia (n. 20 ja 21?): Strategian toimeenpano\n- Strategian toimeenpano tavoitejohtamisen mallilla –\nmuutoskykyinen johtamiskulttuuri eri kuvalla. Toisen voinee poistaa.”\nPuheenjohtaja totesi Pikkaraisen muutosesityksen 2 osalta, että\nkeskustelussa todettiin tämän olevan strategiadokumentin tekninen\nvirhe ja toinen samansisältöisistä dioista päätettiin yksimielisesti\npoistaa.\nMarjo Loposen muutosesitys: ”Sivu 8, TAVOITTEEMME\nMuutosehdotus: Lisäämme asiakaslähtöisyyttä, toiminnan sujuvuutta\nja saavutettavuutta” (koskee dia 8, ensimmäinen alakohta). (Liite 7)\nPuheenjohtaja totesi aluehallituksen hyväksyneen Loposen\nmuutosesityksen yksimielisesti.\nHanna Hasalan muutosesitys 1: ”Oik. Yläkulma: Poistetaan sana\n”riittävän” (koskee strategian diaa numero 6)\nPuheenjohtaja totesi aluehallituksen hyväksyneen Hasalan\nmuutosesityksen 1 yksimielisesti.\nHanna Hasalan muutosesitys 2: ”Alakulma: Asumispalveluiden\nsijoittelussa huomioidaan alueen väestökehitys (ja henkilöstön\nsaatavuus). Poistetaan suluissa oleva ja lisätään \"sekä henkilöstön\nsaatavuuden varmistaminen niillä alueilla, jossa palveluiden tarve on\nsuuri.\" (koskee strategian diaa numero 6) (Liite 4).\nLoponen kannatti Hasalan muutosesitystä 2. Puheenjohtaja totesi\ntulkitsevansa, että asiasta tulee äänestää. Puheenjohtaja teki\nehdotuksen äänestysjärjestyksestä, jossa asian pohjaesitys on JAA\nja Hasalan tekemä toinen (2.) muutosesitys on EI. Hyväksyttiin\näänestysjärjestys. Suoritetussa äänestyksessä annettiin JAA ääniä 8\nja EI ääniä 3. Äänestysluettelo liitteenä (Liite 5).\nPuheenjohtaja totesi aluehallituksen hylänneen Hasalan tekemän\ntoisen (2.) muutosesityksen ja päättäneen pohjaehdotuksen mukaan.\nPuheenjohtaja totesi aluehallituksen lisäksi päättäneen yksimielisesti\npoistaa strategia-asiakirjasta ”kvartaali”-käsitteet. (diat 20 ja 21) sekä\nlisätä strategia-asiakirjaan valmistelumateriaalista strategian ja\npalvelustrategian suhdetta kuvaava dia. (dia numero 13)\nPuheenjohtaja totesi aluehallituksen päättäneen esittää\naluevaltuustolle\n1. että aluevaltuusto hyväksyy liitteenä 1 olevan Päijät-Hämeen\nhyvinvointialuestrategian edellä mainituin muutoksin\n(muutokset huomioitu liitteessä 1)\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian\ntavoitteita ja seurantamittareita, mikäli tavoite on saavutettu tai\nsen muuttaminen on muutoin perusteltua.\nSamalla aluehallitus päätti tarkastaa pöytäkirjan tämän asiakohdan\nosalta heti kokouksessa.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää\n1. hyväksyä liitteenä olevan Päijät-Hämeen\nhyvinvointialuestrategian edellä mainituin muutoksin\n(muutokset huomioitu liitteessä 1)\n2. että palvelustrategiaa on mahdollista tarkistaa vuosittain\ntalousarvion valmisteluprosessin yhteydessä. Tällöin on\nmahdollista täsmentää tai muuttaa palvelustrategian tavoitteita ja\nseurantamittareita, mikäli tavoite on saavutettu tai sen\nmuuttaminen on muutoin perusteltua.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nLisäksi pöytäkirjaan merkitään seuraavat muutokset aluevaltuuston\nkokoonpanossa asian käsittelyn aikana:\n- aluevaltuutettu Marju Markkanen poistui klo 10.42\nvaravaltuutettu Tarja Aatonen saapui tilalle\n- aluevaltuutettu Sallamaari Simpanen oli poissa kokouksesta klo\n10.44 - 10.51\n- aluevaltuutettu Kimi Uosukainen poistui klo 10.57, varavaltuutettu\nKari Lempinen saapui tilalle\n- aluevaltuutettu Jetta Laakso poistui klo 10.57, varavaltuutettu\nToini Louekoski-Huttunen saapui tilalle\n- aluevaltuutettu Pekka Komu poistui klo 10.57, varavaltuutettu\nMilla Ruuska saapui tilalle\n- aluevaltuutettu Elisa Lientola poistui klo 10.59, varavaltuutettu\nKrista Heinilä saapui tilalle\n- aluevaltuutettu Minerva Kastehelmi poistui klo 11.15\n- aluevaltuutettu Francis McCarron poistui klo 11.22\n- aluevaltuutettu Milla Bruneau poistui klo 11.22, varavaltuutettu\nMiina Harmaala saapui tilalle\n- varavaltuutettu Paula Ijäs poistui klo 11.26\n- aluevaltuutettu Ville-Veikko Elomaa poistui klo 11.28\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Ismo Rautiainen\nToimenpiteet Ote: toimialajohtaja Ismo Rautiainen\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081273"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "58",
+   "title": "Alueellinen hyvinvointisuunnitelma 2025-2029",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081275",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081275",
+   "diary_number": "HA/498/00.01.03.03/2025",
+   "preparer": "Hyvinvointikoordinaattori Kirsi Mäkilä; Yhdyspintakoordinaattori Ville Majala; Toimenpiteet Ote: Ote: toimialajohtaja Mika Forsberg, johtaja Raisa Valve; hyvinvointikoordinaattori Kirsi Mäkilä; Muutoksenhaku Aluevalitus",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/498/00.01.03.03/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Hyte-lautakunta\n13.11.2025 § 38\nHyvinvointisuunnitelma on osa hyvinvointialueen strategista\njohtamista ja lakisääteistä hyvinvoinnin ja terveyden edistämistyötä.\nSuunnitelma laaditaan valtuustokausittain ja se toimii työvälineenä\ntoimialojen, kuntien, järjestöjen ja asukkaiden yhteisessä\nhyvinvointityössä. Suunnitelma pohjautuu laajaan\nhyvinvointikertomukseen 2021–2025, joka sisältää ajankohtaisen\ntilannekuvan väestön hyvinvoinnista ja terveydestä.\nHyvinvointisuunnitelmassa on kuvattu alueellisen hyte-työn\ntoimintaympäristöä ja rakenteita. Suunnitelman tavoitteet\nmuodostuvat sekä hyvinvoinnin ja terveyden edistämisen kärkien alle\nvalituista, asukkaiden hyvinvoinnin tilaan panostavista, että\ntyöskentelyyn liittyvistä tavoitteista. Tavoitteiden toteutumista\nseurataan valtakunnallisista lähteistä kootuilla tavoitekohtaisilla\nseurantaindikaattoreilla sekä itsearviointina.\nHyvinvointisuunnitelmaa toteutetaan neljän toteutussuunnitelman\navulla. Toteutussuunnitelmia ovat\n alueellinen lasten ja nuorten hyvinvointisuunnitelma 2026–\n2029\n alueellinen suunnitelma ikääntyneen väestön tukemiseksi\n2026–2029\n\n alueellinen ehkäisevän työn toteutussuunnitelma 2025–2029\n Päijät-Hämeen ravitsemusterveyden edistämisen suunnitelma\n2025–2029\nLisäksi suunnitelma sisältää viisi erillisteemaa: liikkuminen, kulttuuri\ntyöllisyys, kotoutuminen ja kestävä kehitys hyvinvoinnin edistäjänä.\nTeemat linkittyvät alueella jo olemassa oleviin suunnitelmiin tai\nohjelmiin.\nHyvinvointisuunnitelma toimii alueellisen hyvinvoinnin ja terveyden\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 254\nedistämistyön ohjaavana asiakirjana ja sen toteutumista\nraportoidaan aluevaltuustolle vuosittain suppeana\nhyvinvointiraporttina ja valtuustokauden päättyessä laajana\nhyvinvointikertomuksena.\nHyvinvointisuunnitelmasta on tehty päätösten vaikutusten\nennakkoarviointi, jossa on painotettu suunnitelman hyötyä asukkaille\nsekä sitä, miten suunnitelma palvelee organisaation strategian\ntoteuttamista.\nHyvinvointikoordinaattori Kirsi Mäkilä esittelee alueellisen\nhyvinvointisuunnitelman 2025–2029.\nLiite 1, Alueellinen hyvinvointisuunnitelma 2025 – 2029\nJohtaja Raisa Valve\nHyvinvoinnin ja terveyden edistämisen lautakunta esittää alueellisen\nhyvinvointisuunnitelman 2025–2029 ja siihen liittyvien\ntoteutussuunnitelmien lähettämistä edelleen aluehallitukselle ja\naluevaltuustolle hyväksyttäväksi.\nEhdotus hyväksyttiin yksimielisesti.\nHyvinvointisuunnitelma on osa hyvinvointialueen strategista\njohtamista ja lakisääteistä hyvinvoinnin ja terveyden edistämistyötä.\nSuunnitelma laaditaan valtuustokausittain ja se toimii työvälineenä\ntoimialojen, kuntien, järjestöjen ja asukkaiden yhteisessä\nhyvinvointityössä. Suunnitelma pohjautuu laajaan\nhyvinvointikertomukseen 2021–2025, joka sisältää ajankohtaisen\ntilannekuvan väestön hyvinvoinnista ja terveydestä.\nHyvinvointisuunnitelmassa on kuvattu alueellisen hyte-työn\ntoimintaympäristöä ja rakenteita. Suunnitelman tavoitteet\nmuodostuvat sekä hyvinvoinnin ja terveyden edistämisen kärkien alle\nvalituista, asukkaiden hyvinvoinnin tilaan panostavista, että\ntyöskentelyyn liittyvistä tavoitteista. Tavoitteiden toteutumista\nseurataan valtakunnallisista lähteistä kootuilla tavoitekohtaisilla\nseurantaindikaattoreilla sekä itsearviointina.\nHyvinvointisuunnitelmaa toteutetaan neljän toteutussuunnitelman\navulla. Toteutussuunnitelmia ovat\n alueellinen lasten ja nuorten hyvinvointisuunnitelma 2026–\n2029\n alueellinen suunnitelma ikääntyneen väestön tukemiseksi\n2026–2029\n\n alueellinen ehkäisevän työn toteutussuunnitelma 2025–2029\n Päijät-Hämeen ravitsemusterveyden edistämisen suunnitelma\n2025–2029\nLisäksi suunnitelma sisältää viisi erillisteemaa: liikkuminen, kulttuuri\ntyöllisyys, kotoutuminen ja kestävä kehitys hyvinvoinnin edistäjänä.\nTeemat linkittyvät alueella jo olemassa oleviin suunnitelmiin tai\nohjelmiin.\nHyvinvointisuunnitelma toimii alueellisen hyvinvoinnin ja terveyden\nedistämistyön ohjaavana asiakirjana ja sen toteutumista\nraportoidaan aluevaltuustolle vuosittain suppeana\nhyvinvointiraporttina ja valtuustokauden päättyessä laajana\nhyvinvointikertomuksena.\nHyvinvointisuunnitelmasta on tehty päätösten vaikutusten\nennakkoarviointi, jossa on painotettu suunnitelman hyötyä asukkaille\nsekä sitä, miten suunnitelma palvelee organisaation strategian\ntoteuttamista.\nHyvinvointikoordinaattori Kirsi Mäkilä on esitellyt alueellisen\nhyvinvointisuunnitelman 2025–2029 lautakunnan kokouksessa\n13.11.2025.\nLiitteenä Liite 1, Alueellinen hyvinvointisuunnitelma 2025 - 2029\nEsittelijä Vs. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus päättää osaltaan hyväksyä liitteenä olevan alueellisen\nhyvinvointisuunnitelman 2025 – 2029 ja liitteineen, ja lähettää\nsuunnitelman aluevaltuustolle hyväksyttäväksi.\nSamalla aluehallitus päättää tarkistaa pöytäkirjan tämän pykälän\nosalta kokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä liitteenä olevan alueellisen\nhyvinvointisuunnitelman 2025 – 2029 liitteineen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään lisäksi, että asian käsittelyn jälkeen\nkokouksesta poistuivat aluevaltuutetut Satu Jaatinen klo 11.40 ja\nHanna Hasala klo 11.40.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hyvinvointikoordinaattori Kirsi Mäkilä\nYhdyspintakoordinaattori Ville Majala\nToimenpiteet Ote: Ote: toimialajohtaja Mika Forsberg, johtaja Raisa Valve\nhyvinvointikoordinaattori Kirsi Mäkilä\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081275"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "59",
+   "title": "Alueellinen neuvolasuunnitelma",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081277",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081277",
+   "diary_number": "HA/3636/00.01.02.03/2023",
+   "preparer": "toimialajohtaja Mika Forsberg, tulosaluejohtaja; Eija Kallio; Toimenpiteet Ote: toimialajohtaja Mika Forsberg, tulosaluejohtaja Eija Kallio; Muutoksenhaku Aluevalitus",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/3636/00.01.02.03/2023"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Hyteltk 13.11.2025\n§ 39\nAlueellista neuvolasuunnitelmaa on valmisteltu monialaisessa\ntyöryhmässä. Aluevaltuusto on hyväksynyt alueellisen\nneuvolasuunnitelman 18.12.2023, § 63. Hyvinvoinnin ja terveyden\nedistämisen lautakunta on käsitellyt neuvolasuunnitelman\ntilannekatsausta 15.8.2024, § 22. Neuvolatoimintaa ohjaa\nvaltioneuvoston asetus (338/2011) neuvolatoiminnasta, koulu- ja\nopiskeluterveydenhuollosta sekä lasten ja nuorten ehkäisevästä\nsuun terveydenhuollosta. Neuvolatyö on keskeinen osa\nperusterveydenhuollon ehkäisevää ja terveyttä edistävää toimintaa.\nTavoitteena on tunnistaa mahdollisimman varhain tuen tarpeet ja\nkohdentaa tukea sitä tarvitseville ja ehkäistä syrjäytymistä.\nTerveydenhuoltolain 15 § mukaan hyvinvointialueen tulee laatia\nalueellinen neuvolasuunnitelma valtuustokausittain hyvinvointialueen\nvastuulla olevien neuvolapalvelujen toteuttamiseksi. Alueellinen\nneuvolasuunnitelma on hyvinvointialueen neuvolapalvelujen\ntoimintaa kuvaava ja ohjaava asiakirja, joka hyväksytään\nhyvinvointialueen aluevaltuustossa valtuustokausittain ja tarkistetaan\ntarvittaessa. Lasten ja nuorten ehkäisevän suun terveydenhuollon\nkokonaisuus sisältyy alueelliseen neuvolasuunnitelmaan.\nNeuvolasuunnitelma linkittyy tiiviisti vuosille 2026–2029 laadittuun\nalueelliseen lasten ja nuorten hyvinvointisuunnitelmaan. Voimassa\nolevan alueellisen neuvolasuunnitelman tavoitteena oli neuvolatyön\narviointi ja uudelleen organisointi. Arvioinnissa on tarkasteltu\nnykytilannetta, neuvolapalveluiden kokonaistarvetta, käytettävissä\nolevia ja tulevaisuudessa tarvittavia resursseja, resurssien\nkohdentamisesta, erityisen tuen järjestämisestä ja henkilöstön\nosaamisen varmistamisesta. Lisäksi on tarkasteltu organisoinnin eri\nvaihtoehtoja. Neuvolapalvelujen henkilöstö on osallistunut tähän\nkehittämistyöhön. Neuvolatoiminnan tasalaatuisuuden ja palvelujen\nyhdenvertaisen saatavuuden ja suunnitelmallisen kehittämisen ja\nvalvonnan varmistamiseksi on tärkeää, että neuvolapalvelujen\nsuunnittelu, arviointi ja seuranta on johdonmukaista\nsuunnitelmallista ja pohjautuu alueelliseen väestön tarpeisiin ja\nriittävään ajantasaiseen tietopohjaan. Neuvolatoiminnan 1.1.2026\nvoimaantulevan organisointimallin avulla varmistetaan henkilöstön\nosaamista ja tasalaatuisten palvelujen tuottamista alueella.\nLiitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n25.11.2025 § 255\nTavoitteena on myös työn kuormituksen vähentäminen, sekä\nresurssien oikea ja vaikuttava kohdentaminen. Neuvolasuunnitelman\ntoteutumista seurataan mm. erilaisten mittarien avulla, kuten\nasiakas-, käynti- ja kotikäyntimäärät, terveystarkastusten\ntoteutuminen, monialaisen asiantuntijaryhmän tapaaminen /\nalueellinen neuvolasuunnitelman työryhmä, erityisen tuen tarpeen\nkäynnit ja tarkastuksista poisjäävien osuus. Neuvolatoiminnan\nlaatuun ja vaikuttavuuteen liittyviä säännöllisesti seurattavia\nmittareita kehitetään edelleen. Hyvinvointikertomukseen liittyvien\nhyvinvointi-indikaattoreiden tulosten perusteella kehitetään myös\ntoimintaa ja paneudutaan ongelmakohtiin yhteistyötahojen kanssa.\nSuunnitelman toimenpiteiden toteutumisesta raportoidaan kerran\nvuodessa tilinpäätöksen yhteydessä aluehallituksen ja\naluevaltuuston lisäksi hyvinvoinnin ja terveyden edistämisen\nlautakunnalle. Suunnitelma tarkistetaan tarvittaessa.\nNeuvolasuunnitelman seurannassa ja raportoinnissa hyödynnetään\nsuunnitelmassa olevaa vaikutus – tavoite - toimenpidetaulukkoa.\nLasten ja nuorten hyvinvoinnin tulosyksikköpäällikkö Niina Viholainen\nesittelee kokouksessa ehdotusta alueelliseksi neuvolasuunnitelmaksi\n2026–2029.\nLiite 1, Alueellinen neuvolasuunnitelma 2026–2029, luonnos\nLiite 2, Lautakunnan lausuntoluonnos alueellisesta\nneuvolasuunnitelmasta 13.11.2025\nToimialajohtaja Mika Forsberg\nHyvinvoinnin ja terveyden edistämisen lautakunta antaa lausunnon\nalueellisesta neuvolasuunnitelmasta ja lähettää suunnitelman\naluehallitukselle ja edelleen aluevaltuustolle hyväksyttäväksi.\nEhdotus hyväksyttiin yksimielisesti.\nNeuvolatoimintaa ohjaa valtioneuvoston asetus (338/2011)\nneuvolatoiminnasta, koulu- ja opiskeluterveydenhuollosta sekä\nlasten ja nuorten ehkäisevästä suun terveydenhuollosta. Neuvolatyö\non keskeinen osa perusterveydenhuollon ehkäisevää ja terveyttä\nedistävää toimintaa. Tavoitteena on tunnistaa mahdollisimman\nvarhain tuen tarpeet ja kohdentaa tukea sitä tarvitseville ja ehkäistä\nsyrjäytymistä.\nTerveydenhuoltolain 15 § mukaan hyvinvointialueen tulee laatia\nalueellinen neuvolasuunnitelma valtuustokausittain hyvinvointialueen\nvastuulla olevien neuvolapalvelujen toteuttamiseksi. Alueellinen\nneuvolasuunnitelma on hyvinvointialueen neuvolapalvelujen\ntoimintaa kuvaava ja ohjaava asiakirja, joka hyväksytään\nhyvinvointialueen aluevaltuustossa valtuustokausittain ja tarkistetaan\ntarvittaessa. Lasten ja nuorten ehkäisevän suun terveydenhuollon\nkokonaisuus sisältyy alueelliseen neuvolasuunnitelmaan.\nNeuvolasuunnitelma linkittyy tiiviisti vuosille 2026–2029 laadittuun\nalueelliseen lasten ja nuorten hyvinvointisuunnitelmaan. Alueellista\nneuvolasuunnitelmaa on valmisteltu monialaisessa työryhmässä.\nVoimassa olevan ja aluevaltuustossa 18.12.2023 § 63 hyväksytyn\nalueellisen suunnitelman tavoitteena oli neuvolatyön arviointi ja\nuudelleen organisointi. Arvioinnissa on tarkasteltu nykytilannetta\nneuvolapalveluiden kokonaistarvetta, käytettävissä olevia ja\ntulevaisuudessa tarvittavia resursseja, resurssien kohdentamisesta\nerityisen tuen järjestämisestä ja henkilöstön osaamisen\nvarmistamisesta. Lisäksi on tarkasteltu organisoinnin eri\nvaihtoehtoja. Neuvolapalvelujen henkilöstö on osallistunut tähän\nkehittämistyöhön.\nNeuvolatoiminnan tasalaatuisuuden ja palvelujen yhdenvertaisen\nsaatavuuden ja suunnitelmallisen kehittämisen ja valvonnan\nvarmistamiseksi on tärkeää, että neuvolapalvelujen suunnittelu\narviointi ja seuranta on johdonmukaista, suunnitelmallista ja\npohjautuu alueelliseen väestön tarpeisiin ja riittävään ajantasaiseen\ntietopohjaan.\nNeuvolatoiminnan 1.1.2026 voimaan tulevan organisointimallin\navulla varmistetaan henkilöstön osaamista ja tasalaatuisten\npalvelujen tuottamista alueella. Tavoitteena on myös työn\nkuormituksen vähentäminen, sekä resurssien oikea ja vaikuttava\nkohdentaminen.\nNeuvolasuunnitelman toteutumista seurataan mm. erilaisten\nmittarien avulla, kuten asiakas-, käynti- ja kotikäyntimäärät\nterveystarkastusten toteutuminen, monialaisen asiantuntijaryhmän\ntapaaminen / alueellinen neuvolasuunnitelman työryhmä, erityisen\ntuen tarpeen käynnit ja tarkastuksista poisjäävien osuus.\nNeuvolatoiminnan laatuun ja vaikuttavuuteen liittyviä säännöllisesti\nseurattavia mittareita kehitetään edelleen. Hyvinvointikertomukseen\nliittyvien hyvinvointi-indikaattoreiden tulosten perusteella kehitetään\nmyös toimintaa ja paneudutaan ongelmakohtiin yhteistyötahojen\nkanssa.\nHyvinvoinnin ja terveyden edistämisen lautakunta on käsitellyt\nalueellista neuvolasuunnitelmaa kokouksessaan 13.11.2025 § 39.\nLiitteenä lautakunnan lausunto.\nSuunnitelman toimenpiteiden toteutumisesta raportoidaan kerran\nvuodessa tilinpäätöksen yhteydessä aluehallituksen ja\naluevaltuuston lisäksi hyvinvoinnin ja terveyden edistämisen\nlautakunnalle. Suunnitelma tarkistetaan tarvittaessa.\nNeuvolasuunnitelman seurannassa ja raportoinnissa hyödynnetään\nsuunnitelmassa olevaa vaikutus – tavoite -toimenpidetaulukkoa.\nLiitteenä Liite 1, Hyvinvoinnin ja terveyden edistämisen lautakunnan lausunto\nLiite 2, Neuvolasuunnitelma\nEsittelijä Va. hyvinvointialuejohtaja Tuomo Nieminen\nPäätösehdotus Aluehallitus päättää esittää aluevaltuustolle liitteenä olevan\nalueellisen neuvolasuunnitelman hyväksymistä.\nSamalla aluehallitus hyväksyy pöytäkirjan tämän pykälän osalta heti\nkokouksessa.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä liitteenä olevan alueellisen\nneuvolasuunnitelman.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nPöytäkirjaan merkitään lisäksi, että varavaltuutettu Pasi Jalonen\npoistui kokouksesta asian käsittelyn jälkeen klo 11.42.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "toimialajohtaja Mika Forsberg, tulosaluejohtaja\nEija Kallio\nToimenpiteet Ote: toimialajohtaja Mika Forsberg, tulosaluejohtaja Eija Kallio\nMuutoksenhaku Aluevalitus"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081277"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "60",
+   "title": "Päijät-Hämeen hyvinvointialueen arviointikertomukseen 2024 annettu vastine",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081279",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081279",
+   "diary_number": "HA/1281/00.03.00.00.01/2025",
+   "preparer": "Hallintojohtaja Sari Lahti; Toimenpiteet Ote: tarkastuslautakunnan sihteeri Kirsi Sova; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/1281/00.03.00.00.01/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n22.9.2025 § 195"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": ""
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n6.10.2025 § 205\nPäijät-Hämeen hyvinvointialueen tarkastuslautakunta päätti\nkokouksessaan 12.5.2025 hyvinvointialueen arviointikertomuksesta\nvuoden 2024 toiminnasta. Hyvinvointialueen tarkastuslautakunta\nesitti aluevaltuustolle, että se merkitsee tiedoksi Päijät-Hämeen\nhyvinvointialueen vuoden 2024 arviointikertomuksen ja lähettää sen\nhyvinvointialueen aluehallitukselle toimenpiteitä varten.\nHyvinvointialueen aluevaltuusto merkitsi kokouksessaan 19.5.2025\narviointikertomuksen tiedoksi ja lähetti sen aluehallitukselle\ntoimenpiteitä varten. Arviointikertomuksessa tarkastuslautakunta\npyysi, että aluevaltuusto pyytää aluehallitukselta vastineet\narviointikertomuksessa esitettyihin suosituksiin ja kysymyksiin.\nAluehallitus on laatinut arviointikertomuksen suosituksiin ja\nkysymyksiin vastineen, joka on koottu taulukon muotoon siten, että\ntaulukon toiseen sarakkeeseen on merkitty tavoite, johon havainto\nliittyy ja toiseen sarakkeeseen siihen annettu vastine.\nHyvinvointialuejohtaja Petri Virolainen\nAluehallitus päättää antaa Päijät-Hämeen hyvinvointialueen vuoden\n2024 arviointikertomuksen johdosta tarkastuslautakunnalle liitteenä\nolevan vastineen sekä saattaa sen aluevaltuustolle tiedoksi.\nAluehallitus päätti palauttaa asian uudelleen valmisteluun.\nLiitteenä Liite 1, Hyvinvointialueen tarkastuslautakunnan arviointikertomus\nvuodelta 2024\nLiite 2, Vastine vuoden 2024 arviointikertomukseen\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää antaa Päijät-Hämeen hyvinvointialueen vuoden\n2024 arviointikertomuksen johdosta tarkastuslautakunnalle liitteenä\nolevan vastineen sekä saattaa sen aluevaltuustolle tiedoksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää merkitä tiedoksi hyvinvointialueen 2024\narviointikertomuksen ja siihen annetun vastineen.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste Hallintosääntö § 26\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Hallintojohtaja Sari Lahti\nToimenpiteet Ote: tarkastuslautakunnan sihteeri Kirsi Sova\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081279"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "61",
+   "title": "Vastaus aluevaltuustoaloitteeseen: Äitiysfysioterapia osaksi neuvolapalveluita Päijät-Hämeessä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081281",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081281",
+   "diary_number": "HA/504/00.02.00.01/2025",
+   "preparer": "Toimialajohtaja Mika Forsberg, tulosaluejohtaja; Veli-Pekka Hakanen, puh. ja tulosyksikköpäällikkö; Niina Viholainen; Toimenpiteet Ote: Anna Kaisa Kupiainen, aluevaltuutettu Aija-Riitta Saastamoinen; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/504/00.02.00.01/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n27.10.2025 § 222\nAluevaltuuston kokouksessa 19.5.2025 § 163 on jätetty\naluevaltuutettu Anna Kaisa Kupiaisen toimesta\nuseamman valtuutetun allekirjoittama aloite\n”Äitiysfysioterapia osaksi neuvolapalveluita\nPäijät-Hämeessä” (Liite 1).\nAluehallitus on kokouksessa 16.6.2025 § 163 päättänyt\nlähettää aluevaltuutettu Kupiaisen jättämän aloitteen\nviranhaltijavalmisteluun tukipalvelut toimialalle ja pyytää\nlausunnon hyvinvoinnin ja terveyden edistämisen\nlautakunnalta.\nHyvinvoinnin ja terveyden edistämisen lautakunta on\nantanut kokouksessaan 2.10.2025 § 36 liitteenä 2 olevan\nlausunnon valtuustoaloitteen johdosta.\nValtuustoaloitteen johdosta todetaan seuraavaa:\nAloitteessa nostetaan esille synnyttäjien ja heidän\nkokonaishyvinvointinsa kannalta tärkeä asia. Lantiopohjan ongelmat\nja suorien vatsalihasten erkaumien palautumattomuus vaikeuttavat\nraskauden ja synnytyksen jälkeen lantiopohjan lihasten ja\nkeskivartalon tukilihasten toimintaa. Päijät-Hämeen\nhyvinvointialueen neuvolatoiminnassa kiinnitetään huomiota\nodottavien ja synnyttäneiden lantiopohjan toimintaan. Jo\nraskausaikana puhutaan lantionpohjan lihaksista ja asiakkaita\nohjataan toteuttamaan omatoimisia harjoituksia. Asiakkaita ohjataan\nhyödyntämään kuntien liikuntaneuvontaan ja mm. 3. sektorin\ntoimintaan. Jälkitarkastuksessa tarkastetaan lantionpohjalihasten\nkunto ja mahdollinen erkauma. Terveydenhoitaja ja\nfysioterapiaopiskelijat ovat valmistelleet lopputyönä ohjeistuksen\nneuvolan asiakkaille.\nRaskauden aikana voi saada fysioterapiaa lantio- ja selkävaivoihin.\nKaikki ensisynnyttäjät ohjataan kertaluonteiseen\nfysioterapiaryhmään, jota toteuttaa hyvinvointialueen kuntoutuksen\npalvelut. Kertaluonteinen fysioterapiaryhmä toteutetaan aikuisten\nkuntoutuksessa täydennyskoulutuksen(lantionpohja) saaneiden\nfysioterapeuttien toimesta. Mikäli tarve vaatii, asiakas voidaan ohjata\nryhmämuotoisesta toiminnasta edelleen yksilölliseen fysioterapiaan.\nNäitä fysioterapian käyntimääriä ei ole tällä hetkellä mahdollisuutta\nsaada potilastietojärjestelmästä.\nLiitteenä Liite 1, Aluevaltuustoaloite\nLiite 2, Hyvinvoinnin ja terveyden edistämisen lautakunnan lausunto\n2.10.2025 § 36\nEsittelijä hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä edellä kuvatun vastauksen\näitiysfysioterapiaa koskevaan valtuustoaloitteeseen ja saattaa sen\nedelleen aluevaltuuston päätettäväksi.\nSamalla aluehallitus esittää aluevaltuustolle, että aloitteessa\ntarkoitettu asia on tullut tässä yhteydessä riittävästi käsitellyksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä vastauksen äitiysfysioterapiaa\nkoskevaan valtuustoaloitteeseen ja toteaa, että aloitteessa tarkoitettu\nasia on tullut tässä yhteydessä riittävästi käsitellyksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste HvaL 98 §, valtuustoasioiden valmistelu\nHallintosääntö 127 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Mika Forsberg, tulosaluejohtaja\nVeli-Pekka Hakanen, puh. ja tulosyksikköpäällikkö\nNiina Viholainen\nToimenpiteet Ote: Anna Kaisa Kupiainen, aluevaltuutettu Aija-Riitta Saastamoinen\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081281"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "62",
+   "title": "Vastaus aluevaltuustoaloitteeseen huumekuolemien ehkäisystä",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081283",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081283",
+   "diary_number": "HA/504/00.02.00.01/2025",
+   "preparer": "Toimialajohtaja Mika Forsberg; Toimenpiteet Ote: aluevaltuutettu Minerva Kastehelmi; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Hyvinvointialuejohtaja Petri Virolainen",
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/504/00.02.00.01/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Aluehallitus\n10.11.2023 § 273\nAluevaltuuston kokouksessa 3.3.2025 § 15 aluevaltuutettu Minerva\nKastehelmi on jättänyt huumekuolemien ehkäisemiseen liittyvän\naluevaltuustoaloitteen (Liite 1). THL on luonut toimenpideohjelman\nhuumekuolemien ehkäisyn Suomen mallista, jossa esitetään\nkaksitoista teemaa ja menetelmää huumekuolemien vähentämiseksi.\nAloitteessa esitetään, että Päijät-Hämeen hyvinvointialue tekee\nselvityksen siitä, miten toimenpiteet huumekuolemien\nehkäisemiseksi toteutuvat tällä hetkellä hyvinvointialueella ja tekee\nselvityksen pohjalta tarvittavat muutokset niiden kohtien\nedistämiseksi, jotka eivät tällä hetkellä toteudu.\nAluehallitus on päättänyt lähettää aluevaltuutettu Kastehelmen\njättämän aloitteen viranhaltijavalmisteluun perhe- ja\nsosiaalipalvelujen sekä terveys- ja sairaanhoitopalveluiden\ntoimialoille. Lisäksi aluehallitus päättää pyytää aloitteen takia\nlausunnon hyvinvoinnin ja terveyden edistämisen lautakunnalta.\nHyvinvoinnin ja terveyden edistämisen lautakunta on antanut\nkokouksessaan 2.10.2025 § 35 liitteenä 2 olevan lausunnon\nvaltuustoaloitteen johdosta.\nValtuustoaloitteen johdosta on valmisteltu erillinen selvitys (Liite 3)\ntoimenpideohjelman toteutumisesta Päijät-Hämeen\nhyvinvointialueella. Selvityksessä on kuvattu toimenpiteitä ja niiden\ntoteutumista hyvinvointialueella. Selvityksessä on todettu myös\nkehittämistarpeet ja niitä koskevat suunnitelmat.\nPäihde- ja mielenterveyspalvelujen kokonaisuuden kehittämistyötä\ntehdään toimialojen välisenä yhteistyönä, millä varmistetaan mm.\nkehittämistyön kokonaiskoordinaatio ja yhteensovittaminen sekä\nsote-integraation edistäminen. Kehittämistyötä tehdään toimialojen\nedustajista koostuvassa työryhmässä. Päihde- ja\nmielenterveyspalvelujen päivitetty tilannekuva tuodaan\naluevaltuustolle tiedoksi kaksi kertaa aluevaltuustokauden aikana (1.\nja 3. vuonna). Tilannekuvaan sisällytetään THL:n\ntoimenpideohjelman toimenpiteiden toteutuminen huumekuolemien\nehkäisemiseksi.\nLiitteenä Liite 1, Aluevaltuustoaloite 3.3.2025\nLiite 2, Hyvinvoinnin ja terveyden edistämisen lautakunnan lausunto\n2.10.2025 § 35\nLiite 3, Aluevaltuustoaloitteen johdosta valmisteltu selvitys\nEsittelijä Hyvinvointialuejohtaja Petri Virolainen\nPäätösehdotus Aluehallitus päättää hyväksyä liitteenä 3 olevan selvityksen\nvastauksena huumekuolemien ehkäisyä koskevaan\naluevaltuustoaloitteeseen ja saattaa sen edelleen aluevaltuuston\npäätettäväksi.\nSamalla aluehallitus esittää aluevaltuustolle, että aloitteessa\ntarkoitettu asia on tullut tässä yhteydessä riittävästi käsitellyksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nAluevaltuusto\nPäätösehdotus Aluevaltuusto päättää hyväksyä liitteenä 3 olevan selvityksen\nvastauksena valtuustoaloitteeseen huumekuolemien ehkäisystä ja\ntoteaa, että aloitteessa tarkoitettu asia on tullut tässä yhteydessä\nriittävästi käsitellyksi.\nPäätös Ehdotus hyväksyttiin yksimielisesti.\nToimivallan peruste HvaL 98 §, valtuustoasioiden valmistelu\nHallintosääntö 127 §\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimialajohtaja Mika Forsberg\nToimenpiteet Ote: aluevaltuutettu Minerva Kastehelmi\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (3 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081283"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "63",
+   "title": "Aluevaltuustoaloitteet 8.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081285",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081285",
+   "diary_number": "HA/504/00.02.00.01/2025",
+   "preparer": "Toimenpiteet Ote: hallintopäällikkö Osmo Pieski; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": "Päätösehdotus",
+   "proposal": null,
+   "decision": "Aluevaltuusto\nPäätösehdotus Aluevaltuusto päättää merkitä 8.12.2025 tehdyt aluevaltuustoaloitteet\ntiedoksi ja lähettää ne edelleen aluehallituksen valmisteltavaksi.\nPäätös Tässä aluevaltuuston kokouksessa ei jätetty aloitteita.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/504/00.02.00.01/2025"
+    },
+    {
+     "heading": "Perusteluosa",
+     "text": "Liitteenä"
+    },
+    {
+     "heading": "Esittelijä",
+     "text": ""
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluevaltuusto\nPäätösehdotus Aluevaltuusto päättää merkitä 8.12.2025 tehdyt aluevaltuustoaloitteet\ntiedoksi ja lähettää ne edelleen aluehallituksen valmisteltavaksi.\nPäätös Tässä aluevaltuuston kokouksessa ei jätetty aloitteita."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Asian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Toimenpiteet Ote: hallintopäällikkö Osmo Pieski\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Virolainen Petri",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Dahlström Alisa",
+   "role": "",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6804",
+  "fetched_at": "2026-12-06T05:45:03+00:00",
+  "content_hash": "fc894427fec5997c",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:45:03+00:00"
+ }
 }

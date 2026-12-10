@@ -1,156 +1,256 @@
 {
-  "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-12-09",
-  "region": "paijat-hame",
-  "body_id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto",
-  "body_name": "Päijät-Hämeen hyvinvointialueen vanhusneuvosto",
-  "date": "2025-12-09",
-  "stage": "minutes",
-  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6888",
-  "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083009",
-  "time": null,
-  "place": null,
-  "language": "fi",
-  "items": [
+ "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-12-09",
+ "region": "paijat-hame",
+ "body_id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto",
+ "body_name": "Päijät-Hämeen hyvinvointialueen vanhusneuvosto",
+ "date": "2025-12-09",
+ "stage": "minutes",
+ "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6888",
+ "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1083009",
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Vakiopykälät_pöytäkirja_vanhusneuvosto",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081877",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081877",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
     {
-      "number": "",
-      "title": "Vakiopykälät_pöytäkirja_vanhusneuvosto",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081877",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081877",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "31",
-      "title": "Vanhusneuvoston ajankohtaiset asiat 9.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081881",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081881",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (2 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081881"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "32",
-      "title": "Päijät-Hämeen hyvinvointialueen vanhusneuvoston toimintasuunnitelman 2026 käsittely",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081883",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081883",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081883"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "33",
-      "title": "Tiedoksi Lahden vanhusneuvoston kannanotto valmistautumiseen sähköisen asioinnin eli suomi.fi-verkkopalvelun käyttöönottoon 1.1.2026",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081885",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081885",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081885"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "34",
-      "title": "Tiedoksi Liikkuvan senioripisteen kylähaku",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081887",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081887",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [
-        {
-          "title": "Liitteet (1 kpl)",
-          "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081887"
-        }
-      ],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "35",
-      "title": "Vanhusneuvoston toimintakauden 2026–2029 uusien jäsenten perehdytys",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081879",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081879",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
-    },
-    {
-      "number": "36",
-      "title": "Vanhusneuvoston muut asiat 9.12.2025",
-      "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081889",
-      "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081889",
-      "diary_number": null,
-      "preparer": null,
-      "presenter": null,
-      "proposal": null,
-      "decision": null,
-      "discussion": null,
-      "sections": [],
-      "attachments": [],
-      "votes": [],
-      "redacted": false
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus\nPuheenjohtaja totesi kokouksen lailliseksi ja päätösvaltaiseksi.\nPöytäkirjan tarkastajien valinta\nPöytäkirjan tarkastajiksi valittiin jäsenet Sirpa Kinnari ja Pirjo\nPaloranta.\nKäsittelyjärjestyksen muutos\nAsioiden käsittelyjärjestystä muutettiin siten, että\nVanhusneuvoston toimintakauden 2026–2029 uusien jäsenten\nperehdytys käsiteltiin ennen § 36 Vanhusneuvoston muut asiat\n9.12.2025."
     }
-  ],
-  "participants": [],
-  "provenance": {
-    "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6888",
-    "fetched_at": "2026-12-04T21:41:12+00:00",
-    "content_hash": "a8a2396639d5343e",
-    "parser_version": "0.1.0",
-    "platform": "tweb",
-    "first_seen": "2026-12-04T21:41:12+00:00"
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "31",
+   "title": "Vanhusneuvoston ajankohtaiset asiat 9.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081881",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081881",
+   "diary_number": "HA/4411/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4411/00.02.03.00/2024\nPerusteluosa Vanhusneuvostojen kuntakohtaiset kuulumiset\nHyvinvointialueen vanhusneuvosto tukee toimintasäännön\nmukaisesti yhteistyötä Päijät-Hämeen kuntien ja niiden\nvanhusneuvostojen välillä. Vanhusneuvosto vaihtaa säännöllisesti\nkuntien vanhusneuvostojen kuulumiset alueellisen vanhusneuvoston\nkokousten yhteydessä.\nHartola: Vanhus- ja vammaisneuvosto osallistui aktiivisesti sekä\nlaajan hyvinvointisuunnitelman että ikääntyvien\nhyvinvointisuunnitelman 2025–2029 valmisteluun. Suunnitelmat\nhyväksytään vielä valtuustossa.\nHeinola: Vanhusneuvoston kokouksessa keskusteltiin korkeaan\nikään liittyvästä syrjinnästä. Sote-keskuksen toiminnan on koettu\nhuonontuneen, kun palvelu siirtyi hyvinvointialueelle. Sote-\nkeskuksen palvelut ovat moniportaisia (soitto hoitaja - lääkäri) ja\nhoitoon pääsyssä on myös ikäsyrjintää.\nHollola: Vanhus- ja vammaisneuvosto teki kannanoton Hollolan\nkunnan kirjaston äänestyspaikan esteettömyydestä: äänestyskoppiin\ntulee saada kävelykepin pitoa varten esimerkiksi koukku. Lisäksi\nneuvosto teki kannanoton Hollolan Prisman pankkiautomaatin\nesteettömyysongelmasta. Kokouksessa käsiteltiin kuntastrategian\npäivitystä ja tehtiin siihen liittyvä kannanotto. Lisäksi neuvosto\nkeskusteli vanhus- ja vammaisneuvoston asioiden valmistelusta\nkokouksiin. 26.11.2025 vietettiin hyvinvointitapahtumaa kirjastolla\njossa jaettiin liukuesteitä. Hyvinvointialue esitteli ikäihmisten\npalvelutorin toimintaa.\nIitti: Iittiin on nimetty uusi vanhus- ja vammaisneuvosto. Neuvoston\nnimeä on ehdotettu muutettavaksi muotoon Ikäihmisten ja\nvammaisten neuvosto Eetu ry:n ehdotuksen mukaisesti.\nKärkölä: Vanhus- ja vammaisneuvosto laati toimintasuunnitelman\nensi vuodelle ja antoi vastineen lausuntopyyntöön\nmikroliikennelupaehdoista. Marraskuun kokouksessa vieraili FinFami\nry:n (Päijät-Hämeen mielenterveysomaiset) toiminnanjohtaja Päivi\nKirjavainen, joka esitteli yhdistyksen toimintaa. Joulukuun\nkokouksessa vieraili projektikoordinaattori Salla Soininen, joka kertoi\nsähköisestä seniorineuvolasta. Neuvosto järjestää 10.12.2025\npikkujoulujuhlan Kärkölän senioritupa Raidassa yhteistyössä\nLappilan Eläkkeensaajat ry:n ja senioriohjaajan kanssa.\nKärkölässä vietettiin Vammaistenviikkoa 1.-7.12.2025 teemalla\n\"Ihminen voi hyvin, kun hän saa elää omaa elämää\". Viikko alkoi\nelokuvaesityksellä \"Kyllä isä osaa Lapissa”, johon kutsuttiin\nvammaisia ja heidän omaisiaan ja ystäviään. Lisäksi viikko sisälsi\npowerikerhon, yöretken ja kynttiläkulkueen. Selkokielimessu kirkossa\npäätti viikon.\nLahti: Palvelupäällikkö Kirsi Virtanen kertoi ja keskusteli\nvanhusneuvoston kanssa ikäihmisten asumiseen, kotihoitoon sekä\npalvelutarpeen kartoitukseen liittyvistä asioista.\nVanhusneuvoston kirjelmä koskien jalankulkijoiden ja pyöräilijöiden\nristeämistä keskustassa on lähetetty kaupunkiympäristön\npalvelualueen johdolle. Vanhusneuvosto teki kannanoton koskien\nvalmistautumista sähköiseen asiointiin eli Suomi.fi-verkkopalvelun\nkäyttöönottoon sekä lausunnot Lahden Seudun liikenteen tasataksa-\nja kustannustenjakoselvitykseen, mikroliikenneluvan ehdoista ja\naluerajoista sekä luonnosvaiheen asemakaavan muutokseen A-2715\n(Kirkkokatu 8 ja 10 Keski-Lahti).\nVanhus- ja vammaisneuvoston sekä nuorisovaltuuston yhteiskokous\njärjestettiin 11.11.2025. Ohjelmassa oli koulutus siitä, miten\nlausunnot, kommentit ja kannanotot tehdään sekä keskustelua\ntulevaisuuden yhteistyöstä.\nVanhusneuvosto osallistui bussipysäkkien esteettömyyskartoituksen\nesittelyyn. 3.12. vanhusneuvosto ja vammaisneuvosto esittelivät\ntoimintaansa markkinoilla.\nVanhusneuvosto järjestää Digikinkereiden kanssa koulutuksen\nSuomi.fi -verkkopalvelun käyttöönotosta.\nOrimattila: Vanhus- ja vammaisneuvoston joulukuun kokouksessa\nmerkitään tiedoksi, että Liikkuva senioripiste aloittaa Orimattilassa\n4/2026.\nSysmä: Hartolalaiset vierailivat Sysmässä vammaisten viikolla.\nSysmässä on liikkunut huhuja vuodeosastojen lakkauttamisesta ja\ntämä on aiheuttanut huolta.\nVanhusneuvoston kommentit strategialuonnokseen\nVaikuttamistoimielimille järjestettiin Päijät-Hämeen hyvinvointialueen\nstrategialuonnoksen esittelytilaisuus 23.10.2025. Vanhusneuvosto\nantoi luonnokseen kommentit 30.10.2025.\nVanhusneuvoston kommentit osallisuus-, yhdenvertaisuus- ja\ntasa-arvosuunnitelmaan 2026–2029\nVanhusneuvosto kommentoi osallisuus-, yhdenvertaisuus- ja tasa-\narvosuunnitelman 2026–2029 luonnosta 12.11.2025 mennessä.\nLiitteenä Liite 1, Vanhusneuvoston kommentit\nLiite 2, Vanhusneuvoston kommentit osallisuus-, yhdenvertaisuus- ja\ntasa-arvosuunnitelmaan 2026–2029\nPäätösehdotus Vanhusneuvosto käy läpi kuntien kuulumiset ja ajankohtaiset asiat\nsekä merkitsee tiedoksi muut tiedotettavat asiat.\nPäätös Vanhusneuvosto kävi läpi kuntien kuulumiset sekä muut\najankohtaiset asiat, sekä merkitsi ne tiedoksi.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\n\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (2 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081881"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "32",
+   "title": "Päijät-Hämeen hyvinvointialueen vanhusneuvoston toimintasuunnitelman 2026 käsittely",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081883",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081883",
+   "diary_number": "HA/4246/00.01.02.02/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet ote: Osmo Pieski; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4246/00.01.02.02/2025\nPerusteluosa Toimintasäännön mukaisesti vanhusneuvosto tekee vuosittain\ntoimintasuunnitelman ja sen mukaisen talousarvion.\nToimintasuunnitelmaan sisällytetään kuvaus viestinnän\nkanavista, tavoitteista ja toimenpiteistä. Vanhusneuvosto käsittelee\ntoimintasuunnitelman luonnoksen kokouksessaan. Valmis\nsuunnitelma toimitetaan aluehallitukselle hyväksyttäväksi.\nLiitteenä Liite 1, Päijät-Hämeen hyvinvointialueen vanhusneuvoston\ntoimintasuunnitelma vuodelle 2026, luonnos\nPäätösehdotus Vanhusneuvosto käsittelee toimintasuunnitelman vuodelle 2026 ja\ntekee siihen tarvittavat lisäykset.\nPäätös Vanhusneuvosto käsitteli toimintasuunnitelman vuodelle 2026 ja teki\nsiihen tarvittavat lisäykset. Tämän jälkeen toimintasuunnitelma\nhyväksyttiin toimitettavaksi tulevaisuuslautakunnalle.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet ote: Osmo Pieski\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081883"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "33",
+   "title": "Tiedoksi Lahden vanhusneuvoston kannanotto valmistautumiseen sähköisen asioinnin eli suomi.fi-verkkopalvelun käyttöönottoon 1.1.2026",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081885",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081885",
+   "diary_number": "HA/4176/00.01.02.03/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet ote: Anu Olkkonen-Nikula, Katja Raita; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "asioinnin eli suomi.fi-verkkopalvelun käyttöönottoon 1.1.2026\nHA/4176/00.01.02.03/2025\nPerusteluosa Lahden kaupungin vanhusneuvosto on tehnyt kannanoton liittyen\nsähköiseen asiointiin ja Suomi.fi-verkkopalvelun käyttöönottoon.\nNeuvosto on huolissaan käyttöönoton nopeasta aikataulusta sekä\nvähäisestä tiedottamisesta käytännön järjestelyistä.\nVanhusneuvoston näkemyksen mukaan ikäihmisillä ei ole ollut\nriittäviä mahdollisuuksia valmistautua uudistukseen.\nLiitteenä Liite 1, Lahden vanhusneuvoston kannanotto valmistautumiseen\nsähköisen asioinnin eli suomi.fi-verkkopalvelun käyttöönottoon\n1.1.2026\nPäätösehdotus Vanhusneuvosto merkitsee kannanoton tiedoksi ja käy keskustelun\nsiitä, antaako se aiheeseen liittyvän tukilausunnon.\nPäätös Vanhusneuvosto merkitsi kannanoton tiedoksi ja kävi keskustelua\naiheesta. Lahden kaupungin vanhusneuvosto järjestää aiheesta\nkaikille avoimen koulutuksen ensi vuoden puolella. Myös Hartolassa\non kolme aiheeseen liittyvää tilaisuutta. Vanhusneuvosto päätti, ettei\nse tee aiheeseen liittyvää tukilausuntoa mutta kannustaa kuntia\ntiedottamaan aiheesta Lahden ja Hartolan esimerkin mukaisesti.\nVanhusneuvosto piti positiivisena asiana, että hyvinvointialue on\ntehnyt julkisen tiedotteen, jossa se on jakanut aiheesta informaatiota\nsuoraan koteihin. Valitettavasti Suomi.fi-viestien käyttöönottoa\nohjaavat kuvat ovat niin pieniä, että niiden tekstit ovat vaikeasti\nluettavissa. Vanhusneuvosto toivoo, että hyvinvointialue huomioi\njatkossa tiedotteiden saavutettavuuden myös ikääntyneiden\nhenkilöiden näkökulmasta.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet ote: Anu Olkkonen-Nikula, Katja Raita\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081885"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "34",
+   "title": "Tiedoksi Liikkuvan senioripisteen kylähaku",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081887",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081887",
+   "diary_number": "HA/4531/00.01.02.03/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4531/00.01.02.03/2025\nPerusteluosa Liikkuva senioripiste etsii kyläkohteita kylähaun avulla, jotta toiminta\ntavoittaisi tehokkaasti myös maaseudun asukkaat.\nLiikkuvan senioripisteen tavoitteena kohdata ikääntyneitä heidän\nomassa asuinympäristössään. Senioripisteeltä saa tietoa\nhyvinvointialueen, kuntien ja järjestöjen palveluista sekä eri tahojen\ntarjoamista vinkeistä ja vapaaehtoistoiminnan mahdollisuuksista.\nTarjolla on monipuolista ohjausta sekä neuvontaa mielekkään ja\nmerkityksellisen elämän tueksi.\nLiitteenä Liite 1, Tiedote Liikkuvan senioripisteen kylähausta\nPäätösehdotus Vanhusneuvosto merkitsee tiedotteen tiedoksi ja keskustelee siitä\nmiten neuvosto voi edistää kyläkohteiden löytymistä etsivän\nvanhustyön tukemiseksi.\nPäätös Vanhusneuvosto merkitsi tiedotteen tiedoksi ja keskusteli aiheesta.\nNeuvosto päätti, että jäsenet vievät kylähausta tietoa eteenpäin\nomissa verkostoissaan.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_attn_tweb.htm?id=1081887"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "35",
+   "title": "Vanhusneuvoston toimintakauden 2026–2029 uusien jäsenten perehdytys",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081879",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081879",
+   "diary_number": "HA/4530/00.01.02.03/2025",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4530/00.01.02.03/2025\nPerusteluosa Päijät-Hämeen hyvinvointialueen vanhusneuvoston toimikaudelle\n1.1.2026 - 31.5.2029 on nimetty uudet jäsenet, joista viisi aloittaa\ntehtävässään uutena varsinaisena jäsenenä. Vanhusneuvosto\nkutsuu heidät vuoden 2025 viimeiseen kokoukseen, jotta siirtyminen\nuuteen tehtävään olisi mahdollisimman sujuvaa. Kokouksessa\nperehdytetään uudet varsinaiset jäsenet ja jaetaan kokemuksia\npäättyvältä toimintakaudelta.\nLiitteenä -\nPäätösehdotus Vanhusneuvosto merkitsee perehdytyksen tiedoksi ja arvioi, mitä\nperehdytyksen tarpeita jää vuoden 2026 alkuun.\nPäätös Vanhusneuvosto merkitsi perehdytyksen tiedoksi. Uusilta jäseniltä ei\nnoussut esiin lisätarpeita perehdytyksen suhteen. Vanhusneuvosto\ntotesi, että lisäkoulutusta on mahdollista järjestää tarvittaessa\nvuoden 2026 aikana.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "36",
+   "title": "Vanhusneuvoston muut asiat 9.12.2025",
+   "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081889",
+   "pdf_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/fileshow?doctype=3&docid=1081889",
+   "diary_number": "HA/4408/00.02.03.00/2024",
+   "preparer": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi; Toimenpiteet -; Muutoksenhaku Muutoksenhakukielto",
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "HA/4408/00.02.03.00/2024\nPäätösehdotus Päätetään kevään 2026 kokousaikataulut\nKeväälle 2026 kokousajankohdiksi ehdotetaan\nkeskiviikkoa klo 14–16:\n21.1.2026\n18.3.2026\n20.5.2026\nPäätös Vanhusneuvosto päätti kevään 2026 kokousaikataulut ehdotuksen\nmukaisesti.\nAsian valmistelija /"
+    },
+    {
+     "heading": "Lisätietojen antaja",
+     "text": "Valmistelu- ja tiedonhallinta-asiantuntija Johanna Ruuhijärvi\nToimenpiteet -\nMuutoksenhaku Muutoksenhakukielto"
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
   }
+ ],
+ "participants": [
+  {
+   "name": "Minna Lampinen",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Osmo Pieski",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Hilkka Saarimäki",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Päivi Salojärvi",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Mirkku Tammisto",
+   "role": "",
+   "group": "other"
+  },
+  {
+   "name": "Sami Rive",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Petri Virolainen",
+   "role": "",
+   "group": "absent"
+  },
+  {
+   "name": "Kari Kempas Lahden",
+   "role": "edustaja kaudella 2026–2029",
+   "group": "absent"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6888",
+  "fetched_at": "2026-12-06T05:43:38+00:00",
+  "content_hash": "cb33c5012c4b3ca9",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-06T05:43:38+00:00"
+ }
 }
