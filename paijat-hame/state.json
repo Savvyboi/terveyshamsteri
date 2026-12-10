@@ -1,0 +1,1112 @@
+{
+ "meetings": {
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7568": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2026-12-10",
+   "date": "2026-12-10",
+   "stage": "agenda",
+   "hash": "a5e764af0917c62c",
+   "fetched_at": "2026-12-04T20:26:16+00:00",
+   "first_seen": "2026-12-04T20:26:16+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7602": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-12-09",
+   "date": "2026-12-09",
+   "stage": "agenda",
+   "hash": "ce5caa11596e808e",
+   "fetched_at": "2026-12-04T20:26:41+00:00",
+   "first_seen": "2026-12-04T20:26:41+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7594": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2026-12-08",
+   "date": "2026-12-08",
+   "stage": "agenda",
+   "hash": "81b0b27ab2205e65",
+   "fetched_at": "2026-12-04T20:27:21+00:00",
+   "first_seen": "2026-12-04T20:27:21+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7397": {
+   "id": "paijat-hameen-aluevaltuusto/2026-12-07",
+   "date": "2026-12-07",
+   "stage": "agenda",
+   "hash": "f1c96f9f35a75e8e",
+   "fetched_at": "2026-12-04T20:29:16+00:00",
+   "first_seen": "2026-12-04T20:29:16+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7572": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2026-12-02",
+   "date": "2026-12-02",
+   "stage": "agenda",
+   "hash": "7363e43456d2aa82",
+   "fetched_at": "2026-12-04T20:29:56+00:00",
+   "first_seen": "2026-12-04T20:29:56+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7545": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-11-26",
+   "date": "2026-11-26",
+   "stage": "minutes",
+   "hash": "468ccc234798bfc9",
+   "fetched_at": "2026-12-04T20:30:26+00:00",
+   "first_seen": "2026-12-04T20:30:26+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7563": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-11-25",
+   "date": "2026-11-25",
+   "stage": "minutes",
+   "hash": "51cdf50ab2ff6ee8",
+   "fetched_at": "2026-12-04T20:31:06+00:00",
+   "first_seen": "2026-12-04T20:31:06+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7388": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2026-11-24",
+   "date": "2026-11-24",
+   "stage": "agenda",
+   "hash": "022643c782c894c6",
+   "fetched_at": "2026-12-04T20:32:02+00:00",
+   "first_seen": "2026-12-04T20:32:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7558": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2026-11-24",
+   "date": "2026-11-24",
+   "stage": "agenda",
+   "hash": "acaf4d4992884666",
+   "fetched_at": "2026-12-04T20:32:52+00:00",
+   "first_seen": "2026-12-04T20:32:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7553": {
+   "id": "paijat-hameen-aluehallitus/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "2fb77e74a6c6b83f",
+   "fetched_at": "2026-12-04T20:34:47+00:00",
+   "first_seen": "2026-12-04T20:34:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7549": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2026-11-12",
+   "date": "2026-11-12",
+   "stage": "minutes",
+   "hash": "38d4b5e05e9284cb",
+   "fetched_at": "2026-12-04T20:35:27+00:00",
+   "first_seen": "2026-12-04T20:35:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7393": {
+   "id": "paijat-hameen-aluehallitus/2026-11-09",
+   "date": "2026-11-09",
+   "stage": "minutes",
+   "hash": "8d0c826b8b008244",
+   "fetched_at": "2026-12-04T20:37:12+00:00",
+   "first_seen": "2026-12-04T20:37:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7368": {
+   "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2026-11-05",
+   "date": "2026-11-05",
+   "stage": "minutes",
+   "hash": "fffc65f32ebd4ed8",
+   "fetched_at": "2026-12-04T20:37:52+00:00",
+   "first_seen": "2026-12-04T20:37:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7362": {
+   "id": "paijat-hameen-aluehallitus/2026-10-26",
+   "date": "2026-10-26",
+   "stage": "minutes",
+   "hash": "b1b58e6f0eda3789",
+   "fetched_at": "2026-12-04T20:39:12+00:00",
+   "first_seen": "2026-12-04T20:39:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7384": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-10-21",
+   "date": "2026-10-21",
+   "stage": "minutes",
+   "hash": "28ac369ccab8dfaf",
+   "fetched_at": "2026-12-04T20:39:52+00:00",
+   "first_seen": "2026-12-04T20:39:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7320": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2026-10-14",
+   "date": "2026-10-14",
+   "stage": "minutes",
+   "hash": "17075462c56ad578",
+   "fetched_at": "2026-12-04T20:40:47+00:00",
+   "first_seen": "2026-12-04T20:40:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7358": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2026-10-13",
+   "date": "2026-10-13",
+   "stage": "minutes",
+   "hash": "a255262a65493126",
+   "fetched_at": "2026-12-04T20:41:32+00:00",
+   "first_seen": "2026-12-04T20:41:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7354": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2026-10-12",
+   "date": "2026-10-12",
+   "stage": "minutes",
+   "hash": "2bc82563c1f4a1a9",
+   "fetched_at": "2026-12-04T20:42:22+00:00",
+   "first_seen": "2026-12-04T20:42:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7332": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-10-07",
+   "date": "2026-10-07",
+   "stage": "minutes",
+   "hash": "2dcda6e2b85c323f",
+   "fetched_at": "2026-12-04T20:43:22+00:00",
+   "first_seen": "2026-12-04T20:43:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7349": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2026-10-07",
+   "date": "2026-10-07",
+   "stage": "minutes",
+   "hash": "4c46728773a68311",
+   "fetched_at": "2026-12-04T20:44:12+00:00",
+   "first_seen": "2026-12-04T20:44:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7340": {
+   "id": "paijat-hameen-aluehallitus/2026-10-05",
+   "date": "2026-10-05",
+   "stage": "minutes",
+   "hash": "739d7dc68cee2d01",
+   "fetched_at": "2026-12-04T20:45:22+00:00",
+   "first_seen": "2026-12-04T20:45:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7344": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-09-30",
+   "date": "2026-09-30",
+   "stage": "minutes",
+   "hash": "7f2e4028c8c99ba1",
+   "fetched_at": "2026-12-04T20:45:57+00:00",
+   "first_seen": "2026-12-04T20:45:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7310": {
+   "id": "paijat-hameen-aluevaltuusto/2026-09-28",
+   "date": "2026-09-28",
+   "stage": "minutes",
+   "hash": "72fa1898e3328a81",
+   "fetched_at": "2026-12-04T20:46:57+00:00",
+   "first_seen": "2026-12-04T20:46:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7336": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "03cceab4219f5265",
+   "fetched_at": "2026-12-04T20:47:42+00:00",
+   "first_seen": "2026-12-04T20:47:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7328": {
+   "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "7f79b0cf4316cbee",
+   "fetched_at": "2026-12-04T20:48:27+00:00",
+   "first_seen": "2026-12-04T20:48:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7324": {
+   "id": "paijat-hameen-aluehallitus/2026-09-21",
+   "date": "2026-09-21",
+   "stage": "minutes",
+   "hash": "d3c1f2280391defd",
+   "fetched_at": "2026-12-04T20:49:47+00:00",
+   "first_seen": "2026-12-04T20:49:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7302": {
+   "id": "paijat-hameen-aluehallitus/2026-08-31",
+   "date": "2026-08-31",
+   "stage": "minutes",
+   "hash": "83ca874a072ace2a",
+   "fetched_at": "2026-12-04T20:51:37+00:00",
+   "first_seen": "2026-12-04T20:51:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7306": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2026-08-25",
+   "date": "2026-08-25",
+   "stage": "minutes",
+   "hash": "7b81afe3170addea",
+   "fetched_at": "2026-12-04T20:52:47+00:00",
+   "first_seen": "2026-12-04T20:52:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7275": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2026-08-25",
+   "date": "2026-08-25",
+   "stage": "minutes",
+   "hash": "b4412c9c337f3d98",
+   "fetched_at": "2026-12-04T20:53:32+00:00",
+   "first_seen": "2026-12-04T20:53:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7287": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-08-20",
+   "date": "2026-08-20",
+   "stage": "minutes",
+   "hash": "1528e33e1951e324",
+   "fetched_at": "2026-12-04T20:54:12+00:00",
+   "first_seen": "2026-12-04T20:54:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7271": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2026-08-19",
+   "date": "2026-08-19",
+   "stage": "minutes",
+   "hash": "787c51c56d9c1bae",
+   "fetched_at": "2026-12-04T20:55:07+00:00",
+   "first_seen": "2026-12-04T20:55:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7297": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-08-19",
+   "date": "2026-08-19",
+   "stage": "minutes",
+   "hash": "e77d882952e3df92",
+   "fetched_at": "2026-12-04T20:55:47+00:00",
+   "first_seen": "2026-12-04T20:55:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7279": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2026-08-18",
+   "date": "2026-08-18",
+   "stage": "minutes",
+   "hash": "cdef067ed472d10c",
+   "fetched_at": "2026-12-04T20:56:27+00:00",
+   "first_seen": "2026-12-04T20:56:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7283": {
+   "id": "paijat-hameen-aluehallitus/2026-08-17",
+   "date": "2026-08-17",
+   "stage": "minutes",
+   "hash": "abcd8551d054ea4e",
+   "fetched_at": "2026-12-04T20:57:42+00:00",
+   "first_seen": "2026-12-04T20:57:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7217": {
+   "id": "paijat-hameen-aluevaltuusto/2026-06-22",
+   "date": "2026-06-22",
+   "stage": "minutes",
+   "hash": "2bd813f762bafaa1",
+   "fetched_at": "2026-12-04T20:58:57+00:00",
+   "first_seen": "2026-12-04T20:58:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7251": {
+   "id": "paijat-hameen-aluehallitus/2026-06-15",
+   "date": "2026-06-15",
+   "stage": "minutes",
+   "hash": "87278e4e895d7f5c",
+   "fetched_at": "2026-12-04T21:00:17+00:00",
+   "first_seen": "2026-12-04T21:00:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7240": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2026-06-04",
+   "date": "2026-06-04",
+   "stage": "minutes",
+   "hash": "3968b4bd56960797",
+   "fetched_at": "2026-12-04T21:00:57+00:00",
+   "first_seen": "2026-12-04T21:00:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7246": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2026-05-28",
+   "date": "2026-05-28",
+   "stage": "minutes",
+   "hash": "fc405dcadc7d72d1",
+   "fetched_at": "2026-12-04T21:01:32+00:00",
+   "first_seen": "2026-12-04T21:01:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7223": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2026-05-26",
+   "date": "2026-05-26",
+   "stage": "minutes",
+   "hash": "839ab1abd43b8dc6",
+   "fetched_at": "2026-12-04T21:02:27+00:00",
+   "first_seen": "2026-12-04T21:02:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7227": {
+   "id": "paijat-hameen-aluehallitus/2026-05-25",
+   "date": "2026-05-25",
+   "stage": "minutes",
+   "hash": "8ff5af09afefce15",
+   "fetched_at": "2026-12-04T21:03:52+00:00",
+   "first_seen": "2026-12-04T21:03:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7171": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "81b7ed7b9835f37a",
+   "fetched_at": "2026-12-04T21:04:37+00:00",
+   "first_seen": "2026-12-04T21:04:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7236": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-05-20",
+   "date": "2026-05-20",
+   "stage": "minutes",
+   "hash": "dc958c457205b631",
+   "fetched_at": "2026-12-04T21:05:02+00:00",
+   "first_seen": "2026-12-04T21:05:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7163": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2026-05-20",
+   "date": "2026-05-20",
+   "stage": "minutes",
+   "hash": "5e35a1825976b34a",
+   "fetched_at": "2026-12-04T21:05:52+00:00",
+   "first_seen": "2026-12-04T21:05:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7231": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-05-13",
+   "date": "2026-05-13",
+   "stage": "minutes",
+   "hash": "37ab947122718f87",
+   "fetched_at": "2026-12-04T21:06:32+00:00",
+   "first_seen": "2026-12-04T21:06:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7167": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2026-05-13",
+   "date": "2026-05-13",
+   "stage": "minutes",
+   "hash": "dce622d8f3ab3cc9",
+   "fetched_at": "2026-12-04T21:07:22+00:00",
+   "first_seen": "2026-12-04T21:07:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7213": {
+   "id": "paijat-hameen-aluehallitus/2026-05-11",
+   "date": "2026-05-11",
+   "stage": "minutes",
+   "hash": "dea01068044adfa1",
+   "fetched_at": "2026-12-04T21:09:12+00:00",
+   "first_seen": "2026-12-04T21:09:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7205": {
+   "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2026-05-07",
+   "date": "2026-05-07",
+   "stage": "minutes",
+   "hash": "cab88b0aeb6129c4",
+   "fetched_at": "2026-12-04T21:09:52+00:00",
+   "first_seen": "2026-12-04T21:09:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7209": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-05-06",
+   "date": "2026-05-06",
+   "stage": "minutes",
+   "hash": "a1870de7e782edfe",
+   "fetched_at": "2026-12-04T21:10:32+00:00",
+   "first_seen": "2026-12-04T21:10:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7175": {
+   "id": "paijat-hameen-aluehallitus/2026-04-27",
+   "date": "2026-04-27",
+   "stage": "minutes",
+   "hash": "14c4585aa990dfdd",
+   "fetched_at": "2026-12-04T21:11:42+00:00",
+   "first_seen": "2026-12-04T21:11:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7195": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-04-24",
+   "date": "2026-04-24",
+   "stage": "minutes",
+   "hash": "1ecc958cbfde07ab",
+   "fetched_at": "2026-12-04T21:12:22+00:00",
+   "first_seen": "2026-12-04T21:12:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7179": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-04-23",
+   "date": "2026-04-23",
+   "stage": "minutes",
+   "hash": "9dd021eb27b0c2a6",
+   "fetched_at": "2026-12-04T21:12:57+00:00",
+   "first_seen": "2026-12-04T21:12:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7183": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2026-04-23",
+   "date": "2026-04-23",
+   "stage": "minutes",
+   "hash": "a6bd3c41f1bc3a45",
+   "fetched_at": "2026-12-04T21:13:42+00:00",
+   "first_seen": "2026-12-04T21:13:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7154": {
+   "id": "paijat-hameen-aluevaltuusto/2026-04-20",
+   "date": "2026-04-20",
+   "stage": "minutes",
+   "hash": "bba33c939d8ae931",
+   "fetched_at": "2026-12-04T21:14:47+00:00",
+   "first_seen": "2026-12-04T21:14:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7191": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2026-04-16",
+   "date": "2026-04-16",
+   "stage": "minutes",
+   "hash": "039ea089194cff2d",
+   "fetched_at": "2026-12-04T21:15:22+00:00",
+   "first_seen": "2026-12-04T21:15:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7159": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-04-01",
+   "date": "2026-04-01",
+   "stage": "minutes",
+   "hash": "6d826a9754eed8fb",
+   "fetched_at": "2026-12-04T21:15:57+00:00",
+   "first_seen": "2026-12-04T21:15:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7146": {
+   "id": "paijat-hameen-aluehallitus/2026-03-30",
+   "date": "2026-03-30",
+   "stage": "minutes",
+   "hash": "4960a39a72d97696",
+   "fetched_at": "2026-12-04T21:17:57+00:00",
+   "first_seen": "2026-12-04T21:17:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7122": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2026-03-19",
+   "date": "2026-03-19",
+   "stage": "minutes",
+   "hash": "f83e99d781ff3e11",
+   "fetched_at": "2026-12-04T21:18:42+00:00",
+   "first_seen": "2026-12-04T21:18:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7098": {
+   "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2026-03-19",
+   "date": "2026-03-19",
+   "stage": "minutes",
+   "hash": "b654f5dda3bc7caa",
+   "fetched_at": "2026-12-04T21:19:22+00:00",
+   "first_seen": "2026-12-04T21:19:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7150": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-03-18",
+   "date": "2026-03-18",
+   "stage": "minutes",
+   "hash": "0691b46bc5bfff23",
+   "fetched_at": "2026-12-04T21:19:52+00:00",
+   "first_seen": "2026-12-04T21:19:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7118": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2026-03-18",
+   "date": "2026-03-18",
+   "stage": "minutes",
+   "hash": "86d957e18c49c4f3",
+   "fetched_at": "2026-12-04T21:20:47+00:00",
+   "first_seen": "2026-12-04T21:20:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7138": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2026-03-13",
+   "date": "2026-03-13",
+   "stage": "minutes",
+   "hash": "adbcc06ed39af28a",
+   "fetched_at": "2026-12-04T21:21:27+00:00",
+   "first_seen": "2026-12-04T21:21:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7110": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2026-03-11",
+   "date": "2026-03-11",
+   "stage": "minutes",
+   "hash": "9f19d88fe3c9918d",
+   "fetched_at": "2026-12-04T21:22:17+00:00",
+   "first_seen": "2026-12-04T21:22:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7142": {
+   "id": "paijat-hameen-aluehallitus/2026-03-09",
+   "date": "2026-03-09",
+   "stage": "minutes",
+   "hash": "8187c5b50dc08ade",
+   "fetched_at": "2026-12-04T21:22:57+00:00",
+   "first_seen": "2026-12-04T21:22:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7114": {
+   "id": "paijat-hameen-aluehallitus/2026-03-09-2",
+   "date": "2026-03-09",
+   "stage": "minutes",
+   "hash": "b3a79d8cc320586c",
+   "fetched_at": "2026-12-04T21:24:12+00:00",
+   "first_seen": "2026-12-04T21:24:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7094": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-03-05",
+   "date": "2026-03-05",
+   "stage": "minutes",
+   "hash": "b499e2f331f8aac2",
+   "fetched_at": "2026-12-04T21:24:47+00:00",
+   "first_seen": "2026-12-04T21:24:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7106": {
+   "id": "paijat-hameen-aluevaltuusto/2026-03-02",
+   "date": "2026-03-02",
+   "stage": "minutes",
+   "hash": "725e6a76e2553f18",
+   "fetched_at": "2026-12-04T21:25:32+00:00",
+   "first_seen": "2026-12-04T21:25:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7126": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-02-25",
+   "date": "2026-02-25",
+   "stage": "minutes",
+   "hash": "ac462e41ec975e55",
+   "fetched_at": "2026-12-04T21:26:12+00:00",
+   "first_seen": "2026-12-04T21:26:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7081": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2026-02-19",
+   "date": "2026-02-19",
+   "stage": "minutes",
+   "hash": "1e26bd1a6801afb8",
+   "fetched_at": "2026-12-04T21:26:52+00:00",
+   "first_seen": "2026-12-04T21:26:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7086": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2026-02-17",
+   "date": "2026-02-17",
+   "stage": "minutes",
+   "hash": "34a98bb44fdf91c9",
+   "fetched_at": "2026-12-04T21:28:02+00:00",
+   "first_seen": "2026-12-04T21:28:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7077": {
+   "id": "paijat-hameen-aluehallitus/2026-02-16",
+   "date": "2026-02-16",
+   "stage": "minutes",
+   "hash": "767328412177ba4a",
+   "fetched_at": "2026-12-04T21:29:22+00:00",
+   "first_seen": "2026-12-04T21:29:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7090": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2026-02-12",
+   "date": "2026-02-12",
+   "stage": "minutes",
+   "hash": "6f69afcfb5580d3e",
+   "fetched_at": "2026-12-04T21:29:57+00:00",
+   "first_seen": "2026-12-04T21:29:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7062": {
+   "id": "paijat-hameen-aluehallitus/2026-02-02",
+   "date": "2026-02-02",
+   "stage": "minutes",
+   "hash": "15301b077530bb7a",
+   "fetched_at": "2026-12-04T21:31:12+00:00",
+   "first_seen": "2026-12-04T21:31:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7070": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2026-01-28",
+   "date": "2026-01-28",
+   "stage": "minutes",
+   "hash": "38e7071575050a8e",
+   "fetched_at": "2026-12-04T21:31:47+00:00",
+   "first_seen": "2026-12-04T21:31:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7055": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2026-01-28",
+   "date": "2026-01-28",
+   "stage": "minutes",
+   "hash": "6b1843dc7c97169c",
+   "fetched_at": "2026-12-04T21:32:47+00:00",
+   "first_seen": "2026-12-04T21:32:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7051": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2026-01-22",
+   "date": "2026-01-22",
+   "stage": "minutes",
+   "hash": "83088cdcfcdc7969",
+   "fetched_at": "2026-12-04T21:33:47+00:00",
+   "first_seen": "2026-12-04T21:33:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7047": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2026-01-21",
+   "date": "2026-01-21",
+   "stage": "minutes",
+   "hash": "8b5a50ab8376e539",
+   "fetched_at": "2026-12-04T21:34:37+00:00",
+   "first_seen": "2026-12-04T21:34:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7039": {
+   "id": "paijat-hameen-aluehallitus/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "minutes",
+   "hash": "4fc047aea0baf5e2",
+   "fetched_at": "2026-12-04T21:35:37+00:00",
+   "first_seen": "2026-12-04T21:35:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7043": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2026-01-15",
+   "date": "2026-01-15",
+   "stage": "minutes",
+   "hash": "41e98fb8546be0fa",
+   "fetched_at": "2026-12-04T21:36:12+00:00",
+   "first_seen": "2026-12-04T21:36:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7315": {
+   "id": "aluevaalilautakunta/2026-09-10",
+   "date": "2026-09-10",
+   "stage": "minutes",
+   "hash": "33efd64548d523fc",
+   "fetched_at": "2026-12-06T05:38:38+00:00",
+   "first_seen": "2026-12-06T05:38:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6893": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "abf894d6fe628550",
+   "fetched_at": "2026-12-06T05:39:03+00:00",
+   "first_seen": "2026-12-06T05:39:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=7033": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "318e97dad73444e8",
+   "fetched_at": "2026-12-06T05:39:33+00:00",
+   "first_seen": "2026-12-06T05:39:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6834": {
+   "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "5c916f90601630af",
+   "fetched_at": "2026-12-06T05:40:23+00:00",
+   "first_seen": "2026-12-06T05:40:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6861": {
+   "id": "paijat-hameen-aluehallitus/2025-12-15",
+   "date": "2025-12-15",
+   "stage": "minutes",
+   "hash": "4c6de6e8183e3ae1",
+   "fetched_at": "2026-12-06T05:41:38+00:00",
+   "first_seen": "2026-12-06T05:41:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6883": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2025-12-11",
+   "date": "2025-12-11",
+   "stage": "minutes",
+   "hash": "4907521f2865cc08",
+   "fetched_at": "2026-12-06T05:42:08+00:00",
+   "first_seen": "2026-12-06T05:42:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6870": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "5f703ee9b06eb2e2",
+   "fetched_at": "2026-12-06T05:42:53+00:00",
+   "first_seen": "2026-12-06T05:42:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6888": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "cb33c5012c4b3ca9",
+   "fetched_at": "2026-12-06T05:43:38+00:00",
+   "first_seen": "2026-12-06T05:43:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6804": {
+   "id": "paijat-hameen-aluevaltuusto/2025-12-08",
+   "date": "2025-12-08",
+   "stage": "minutes",
+   "hash": "fc894427fec5997c",
+   "fetched_at": "2026-12-06T05:45:03+00:00",
+   "first_seen": "2026-12-06T05:45:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6878": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-12-04",
+   "date": "2025-12-04",
+   "stage": "minutes",
+   "hash": "5e367ff389f088d0",
+   "fetched_at": "2026-12-06T05:45:38+00:00",
+   "first_seen": "2026-12-06T05:45:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6866": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-11-26",
+   "date": "2025-11-26",
+   "stage": "minutes",
+   "hash": "48f41683b783aa84",
+   "fetched_at": "2026-12-06T05:46:13+00:00",
+   "first_seen": "2026-12-06T05:46:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6830": {
+   "id": "paijat-hameen-aluehallitus/2025-11-25",
+   "date": "2025-11-25",
+   "stage": "minutes",
+   "hash": "761fccf993252f6e",
+   "fetched_at": "2026-12-06T05:47:58+00:00",
+   "first_seen": "2026-12-06T05:47:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6838": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2025-11-20",
+   "date": "2025-11-20",
+   "stage": "minutes",
+   "hash": "055fa88390df98a4",
+   "fetched_at": "2026-12-06T05:48:43+00:00",
+   "first_seen": "2026-12-06T05:48:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6815": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "e2ab976e7b027a44",
+   "fetched_at": "2026-12-06T05:49:38+00:00",
+   "first_seen": "2026-12-06T05:49:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6819": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-11-13",
+   "date": "2025-11-13",
+   "stage": "minutes",
+   "hash": "d474e91f9757129f",
+   "fetched_at": "2026-12-06T05:50:23+00:00",
+   "first_seen": "2026-12-06T05:50:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6825": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-11-13",
+   "date": "2025-11-13",
+   "stage": "agenda",
+   "hash": "33f57d681a54e511",
+   "fetched_at": "2026-12-06T05:50:48+00:00",
+   "first_seen": "2026-12-06T05:50:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6800": {
+   "id": "paijat-hameen-aluehallitus/2025-11-10",
+   "date": "2025-11-10",
+   "stage": "minutes",
+   "hash": "d36b53797a82cd14",
+   "fetched_at": "2026-12-06T05:52:03+00:00",
+   "first_seen": "2026-12-06T05:52:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6784": {
+   "id": "paijat-hameen-aluehallitus/2025-10-27",
+   "date": "2025-10-27",
+   "stage": "minutes",
+   "hash": "fe3377041f92b79a",
+   "fetched_at": "2026-12-06T05:53:38+00:00",
+   "first_seen": "2026-12-06T05:53:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6793": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "48edc300c0499dfd",
+   "fetched_at": "2026-12-06T05:54:13+00:00",
+   "first_seen": "2026-12-06T05:54:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6778": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2025-10-16",
+   "date": "2025-10-16",
+   "stage": "minutes",
+   "hash": "dbcb16d0d2ba65ac",
+   "fetched_at": "2026-12-06T05:54:48+00:00",
+   "first_seen": "2026-12-06T05:54:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6746": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-10-15",
+   "date": "2025-10-15",
+   "stage": "minutes",
+   "hash": "2f695bc7feaf0774",
+   "fetched_at": "2026-12-06T05:55:38+00:00",
+   "first_seen": "2026-12-06T05:55:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6761": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-10-14",
+   "date": "2025-10-14",
+   "stage": "minutes",
+   "hash": "90835ad9fc29e40f",
+   "fetched_at": "2026-12-06T05:56:38+00:00",
+   "first_seen": "2026-12-06T05:56:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6724": {
+   "id": "paijat-hameen-aluevaltuusto/2025-10-13",
+   "date": "2025-10-13",
+   "stage": "minutes",
+   "hash": "079d3a415ea30900",
+   "fetched_at": "2026-12-06T05:57:48+00:00",
+   "first_seen": "2026-12-06T05:57:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6742": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2025-10-09",
+   "date": "2025-10-09",
+   "stage": "minutes",
+   "hash": "d9ad3709e192c09c",
+   "fetched_at": "2026-12-06T05:58:38+00:00",
+   "first_seen": "2026-12-06T05:58:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6766": {
+   "id": "paijat-hameen-aluehallitus/2025-10-06",
+   "date": "2025-10-06",
+   "stage": "minutes",
+   "hash": "88a5248e6760829f",
+   "fetched_at": "2026-12-06T05:59:48+00:00",
+   "first_seen": "2026-12-06T05:59:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6771": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-10-02",
+   "date": "2025-10-02",
+   "stage": "minutes",
+   "hash": "d9f6425713d08aaf",
+   "fetched_at": "2026-12-06T06:00:33+00:00",
+   "first_seen": "2026-12-06T06:00:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6738": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2025-10-01",
+   "date": "2025-10-01",
+   "stage": "minutes",
+   "hash": "36d9f40dd4788e03",
+   "fetched_at": "2026-12-06T06:01:13+00:00",
+   "first_seen": "2026-12-06T06:01:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6757": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "12caff5b6aded861",
+   "fetched_at": "2026-12-06T06:02:03+00:00",
+   "first_seen": "2026-12-06T06:02:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6734": {
+   "id": "paijat-hameen-hyvinvointialueen-yhdyspintaneuvottelukunta/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "824e6e3b72ceb44d",
+   "fetched_at": "2026-12-06T06:02:43+00:00",
+   "first_seen": "2026-12-06T06:02:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6720": {
+   "id": "paijat-hameen-aluehallitus/2025-09-22",
+   "date": "2025-09-22",
+   "stage": "minutes",
+   "hash": "f5df189ff94c897b",
+   "fetched_at": "2026-12-06T06:03:38+00:00",
+   "first_seen": "2026-12-06T06:03:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6729": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-09-17",
+   "date": "2025-09-17",
+   "stage": "minutes",
+   "hash": "c82bf7465c6477a0",
+   "fetched_at": "2026-12-06T06:04:18+00:00",
+   "first_seen": "2026-12-06T06:04:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6695": {
+   "id": "paijat-hameen-hyvinvointialueen-kokonaisturvallisuuden-lautakunta/2025-09-11",
+   "date": "2025-09-11",
+   "stage": "minutes",
+   "hash": "67f4c9394fa5ea6f",
+   "fetched_at": "2026-12-06T06:04:58+00:00",
+   "first_seen": "2026-12-06T06:04:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6682": {
+   "id": "paijat-hameen-hyvinvointialueen-tulevaisuuslautakunta/2025-09-04",
+   "date": "2025-09-04",
+   "stage": "minutes",
+   "hash": "10d074fa10a38b31",
+   "fetched_at": "2026-12-06T06:05:48+00:00",
+   "first_seen": "2026-12-06T06:05:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6700": {
+   "id": "paijat-hameen-aluehallitus/2025-09-01",
+   "date": "2025-09-01",
+   "stage": "minutes",
+   "hash": "88f81094a785c725",
+   "fetched_at": "2026-12-06T06:07:03+00:00",
+   "first_seen": "2026-12-06T06:07:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6712": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-08-29",
+   "date": "2025-08-29",
+   "stage": "minutes",
+   "hash": "7b879fc583e585d8",
+   "fetched_at": "2026-12-06T06:07:28+00:00",
+   "first_seen": "2026-12-06T06:07:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6689": {
+   "id": "paijat-hameen-hyvinvointialueen-vammaisneuvosto/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "aa0b592b317a9e6f",
+   "fetched_at": "2026-12-06T06:08:08+00:00",
+   "first_seen": "2026-12-06T06:08:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6706": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-08-25",
+   "date": "2025-08-25",
+   "stage": "minutes",
+   "hash": "d40f34dea24b5730",
+   "fetched_at": "2026-12-06T06:08:58+00:00",
+   "first_seen": "2026-12-06T06:08:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6661": {
+   "id": "paijat-hameen-hyvinvointialueen-hyvinvoinnin-ja-terveyden-edistamisen-lautakunta/2025-08-21",
+   "date": "2025-08-21",
+   "stage": "minutes",
+   "hash": "2e3a3102e3f480f6",
+   "fetched_at": "2026-12-06T06:09:58+00:00",
+   "first_seen": "2026-12-06T06:09:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6676": {
+   "id": "paijat-hameen-hyvinvointialueen-vanhusneuvosto/2025-08-20",
+   "date": "2025-08-20",
+   "stage": "minutes",
+   "hash": "65ffb931f7738615",
+   "fetched_at": "2026-12-06T06:10:43+00:00",
+   "first_seen": "2026-12-06T06:10:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6666": {
+   "id": "paijat-hameen-hyvinvointialueen-jarjestoneuvottelukunta/2025-08-19",
+   "date": "2025-08-19",
+   "stage": "minutes",
+   "hash": "5159228a3d810fbc",
+   "fetched_at": "2026-12-06T06:11:48+00:00",
+   "first_seen": "2026-12-06T06:11:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6656": {
+   "id": "paijat-hameen-aluehallitus/2025-08-18",
+   "date": "2025-08-18",
+   "stage": "minutes",
+   "hash": "1e20670ba440c643",
+   "fetched_at": "2026-12-06T06:13:08+00:00",
+   "first_seen": "2026-12-06T06:13:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6641": {
+   "id": "paijat-hameen-hyvinvointialueen-nuorisovaltuusto/2025-08-14",
+   "date": "2025-08-14",
+   "stage": "minutes",
+   "hash": "f8b59c4d406cb01d",
+   "fetched_at": "2026-12-06T06:13:53+00:00",
+   "first_seen": "2026-12-06T06:13:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6618": {
+   "id": "paijat-hameen-aluehallitus/2025-06-16",
+   "date": "2025-06-16",
+   "stage": "minutes",
+   "hash": "cd6cbceb2c8c56bc",
+   "fetched_at": "2026-12-06T06:16:19+00:00",
+   "first_seen": "2026-12-06T06:16:19+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6645": {
+   "id": "paijat-hameen-hyvinvointialueen-tarkastuslautakunta/2025-06-16",
+   "date": "2025-06-16",
+   "stage": "minutes",
+   "hash": "d518224ff32ae949",
+   "fetched_at": "2026-12-06T06:16:54+00:00",
+   "first_seen": "2026-12-06T06:16:54+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://phhyky-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=6612": {
+   "id": "paijat-hameen-aluevaltuusto/2025-06-09",
+   "date": "2025-06-09",
+   "stage": "minutes",
+   "hash": "d42eb1aac9780727",
+   "fetched_at": "2026-12-06T06:18:24+00:00",
+   "first_seen": "2026-12-06T06:18:24+00:00",
+   "parser_version": "0.1.0"
+  }
+ },
+ "last_run": "2026-12-06T06:18:24+00:00"
+}

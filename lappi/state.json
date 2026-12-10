@@ -1,0 +1,1400 @@
+{
+ "meetings": {
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1935": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-12-10",
+   "date": "2026-12-10",
+   "stage": "agenda",
+   "hash": "8434b5a30332dfe5",
+   "fetched_at": "2026-12-04T20:26:06+00:00",
+   "first_seen": "2026-12-04T20:26:06+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1814": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2026-12-08",
+   "date": "2026-12-08",
+   "stage": "agenda",
+   "hash": "629a1984cb065138",
+   "fetched_at": "2026-12-04T20:27:11+00:00",
+   "first_seen": "2026-12-04T20:27:11+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1810": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2026-12-03",
+   "date": "2026-12-03",
+   "stage": "agenda",
+   "hash": "92cd181fc637cfdf",
+   "fetched_at": "2026-12-04T20:28:17+00:00",
+   "first_seen": "2026-12-04T20:28:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1894": {
+   "id": "aluevaltuusto/2026-11-30",
+   "date": "2026-11-30",
+   "stage": "agenda",
+   "hash": "644b627a9994f776",
+   "fetched_at": "2026-12-04T20:29:17+00:00",
+   "first_seen": "2026-12-04T20:29:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1888": {
+   "id": "aluevaalilautakunta/2026-11-26",
+   "date": "2026-11-26",
+   "stage": "minutes",
+   "hash": "9643c3d978dd684b",
+   "fetched_at": "2026-12-04T20:30:02+00:00",
+   "first_seen": "2026-12-04T20:30:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1931": {
+   "id": "konserni-ja-tilajaosto/2026-11-26",
+   "date": "2026-11-26",
+   "stage": "minutes",
+   "hash": "cb5fc6e4ad99d4c5",
+   "fetched_at": "2026-12-04T20:30:32+00:00",
+   "first_seen": "2026-12-04T20:30:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1557": {
+   "id": "tarkastuslautakunta/2026-11-25",
+   "date": "2026-11-25",
+   "stage": "minutes",
+   "hash": "25623c5e14d0d452",
+   "fetched_at": "2026-12-04T20:31:37+00:00",
+   "first_seen": "2026-12-04T20:31:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1918": {
+   "id": "aluehallitus/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "e5596c2dcebee00c",
+   "fetched_at": "2026-12-04T20:33:07+00:00",
+   "first_seen": "2026-12-04T20:33:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1884": {
+   "id": "konserni-ja-tilajaosto/2026-11-18",
+   "date": "2026-11-18",
+   "stage": "minutes",
+   "hash": "b64ba4c7d4f00286",
+   "fetched_at": "2026-12-04T20:33:52+00:00",
+   "first_seen": "2026-12-04T20:33:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1903": {
+   "id": "aluehallitus/2026-11-16",
+   "date": "2026-11-16",
+   "stage": "minutes",
+   "hash": "09e8aff48f0b87e1",
+   "fetched_at": "2026-12-04T20:35:12+00:00",
+   "first_seen": "2026-12-04T20:35:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1878": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-11-12",
+   "date": "2026-11-12",
+   "stage": "minutes",
+   "hash": "208de5e6607586d3",
+   "fetched_at": "2026-12-04T20:36:12+00:00",
+   "first_seen": "2026-12-04T20:36:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1847": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-11-12",
+   "date": "2026-11-12",
+   "stage": "minutes",
+   "hash": "0c66fcb03f5e7844",
+   "fetched_at": "2026-12-04T20:37:07+00:00",
+   "first_seen": "2026-12-04T20:37:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1827": {
+   "id": "saamen-kielen-lautakunta/2026-11-11",
+   "date": "2026-11-11",
+   "stage": "minutes",
+   "hash": "c448bd24453173cd",
+   "fetched_at": "2026-12-04T20:38:07+00:00",
+   "first_seen": "2026-12-04T20:38:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1860": {
+   "id": "aluehallitus/2026-11-09",
+   "date": "2026-11-09",
+   "stage": "minutes",
+   "hash": "67aa1d203ace2de1",
+   "fetched_at": "2026-12-04T20:39:52+00:00",
+   "first_seen": "2026-12-04T20:39:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1750": {
+   "id": "aluevaltuusto/2026-11-02",
+   "date": "2026-11-02",
+   "stage": "minutes",
+   "hash": "9a89aad71ebe04be",
+   "fetched_at": "2026-12-04T20:41:02+00:00",
+   "first_seen": "2026-12-04T20:41:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1835": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-10-29",
+   "date": "2026-10-29",
+   "stage": "minutes",
+   "hash": "71f72dff4764a84f",
+   "fetched_at": "2026-12-04T20:41:37+00:00",
+   "first_seen": "2026-12-04T20:41:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1553": {
+   "id": "tarkastuslautakunta/2026-10-28",
+   "date": "2026-10-28",
+   "stage": "minutes",
+   "hash": "8c1a073da35c1d8b",
+   "fetched_at": "2026-12-04T20:42:42+00:00",
+   "first_seen": "2026-12-04T20:42:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1716": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2026-10-27",
+   "date": "2026-10-27",
+   "stage": "minutes",
+   "hash": "d39aed8f877c716b",
+   "fetched_at": "2026-12-04T20:43:32+00:00",
+   "first_seen": "2026-12-04T20:43:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1831": {
+   "id": "konserni-ja-tilajaosto/2026-10-27",
+   "date": "2026-10-27",
+   "stage": "minutes",
+   "hash": "b2fa8971583c9cb4",
+   "fetched_at": "2026-12-04T20:44:12+00:00",
+   "first_seen": "2026-12-04T20:44:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1822": {
+   "id": "aluehallitus/2026-10-26",
+   "date": "2026-10-26",
+   "stage": "minutes",
+   "hash": "32bdd319502a46a3",
+   "fetched_at": "2026-12-04T20:45:32+00:00",
+   "first_seen": "2026-12-04T20:45:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1789": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2026-10-20",
+   "date": "2026-10-20",
+   "stage": "minutes",
+   "hash": "571c21b371b38289",
+   "fetched_at": "2026-12-04T20:46:27+00:00",
+   "first_seen": "2026-12-04T20:46:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1806": {
+   "id": "toimeentulotukiasioiden-neuvottelukunta/2026-10-20",
+   "date": "2026-10-20",
+   "stage": "minutes",
+   "hash": "dca35bb5c5c37461",
+   "fetched_at": "2026-12-04T20:47:32+00:00",
+   "first_seen": "2026-12-04T20:47:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1773": {
+   "id": "aluehallitus/2026-10-19",
+   "date": "2026-10-19",
+   "stage": "minutes",
+   "hash": "e9ef9bdc82e81b35",
+   "fetched_at": "2026-12-04T20:49:37+00:00",
+   "first_seen": "2026-12-04T20:49:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1782": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-10-15",
+   "date": "2026-10-15",
+   "stage": "minutes",
+   "hash": "de051ccfa7c9e2a8",
+   "fetched_at": "2026-12-04T20:50:22+00:00",
+   "first_seen": "2026-12-04T20:50:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1754": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2026-10-06",
+   "date": "2026-10-06",
+   "stage": "minutes",
+   "hash": "94a6fec41968fb94",
+   "fetched_at": "2026-12-04T20:51:27+00:00",
+   "first_seen": "2026-12-04T20:51:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1742": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-10-02",
+   "date": "2026-10-02",
+   "stage": "minutes",
+   "hash": "bbe2d17a796da002",
+   "fetched_at": "2026-12-04T20:52:27+00:00",
+   "first_seen": "2026-12-04T20:52:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1732": {
+   "id": "konserni-ja-tilajaosto/2026-09-30",
+   "date": "2026-09-30",
+   "stage": "minutes",
+   "hash": "16c0658843a8462f",
+   "fetched_at": "2026-12-04T20:53:12+00:00",
+   "first_seen": "2026-12-04T20:53:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1746": {
+   "id": "aluehallitus/2026-09-28",
+   "date": "2026-09-28",
+   "stage": "minutes",
+   "hash": "fd12507517a03ac8",
+   "fetched_at": "2026-12-04T20:54:17+00:00",
+   "first_seen": "2026-12-04T20:54:17+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1696": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-09-25",
+   "date": "2026-09-25",
+   "stage": "minutes",
+   "hash": "c483f864c0851857",
+   "fetched_at": "2026-12-04T20:54:57+00:00",
+   "first_seen": "2026-12-04T20:54:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1710": {
+   "id": "aluehallitus/2026-09-21",
+   "date": "2026-09-21",
+   "stage": "minutes",
+   "hash": "a522759e84d3bde2",
+   "fetched_at": "2026-12-04T20:56:27+00:00",
+   "first_seen": "2026-12-04T20:56:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1662": {
+   "id": "aluehallitus/2026-09-14",
+   "date": "2026-09-14",
+   "stage": "minutes",
+   "hash": "ebffa66eb0fff607",
+   "fetched_at": "2026-12-04T20:57:57+00:00",
+   "first_seen": "2026-12-04T20:57:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1674": {
+   "id": "konserni-ja-tilajaosto/2026-09-09",
+   "date": "2026-09-09",
+   "stage": "minutes",
+   "hash": "f77316e79f8d45ca",
+   "fetched_at": "2026-12-04T20:58:42+00:00",
+   "first_seen": "2026-12-04T20:58:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1549": {
+   "id": "tarkastuslautakunta/2026-09-09",
+   "date": "2026-09-09",
+   "stage": "minutes",
+   "hash": "e4c29ae418c0447c",
+   "fetched_at": "2026-12-04T20:59:52+00:00",
+   "first_seen": "2026-12-04T20:59:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1683": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2026-09-08",
+   "date": "2026-09-08",
+   "stage": "minutes",
+   "hash": "c9cb6020a1ffaf4f",
+   "fetched_at": "2026-12-04T21:00:57+00:00",
+   "first_seen": "2026-12-04T21:00:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1646": {
+   "id": "aluevaltuusto/2026-09-07",
+   "date": "2026-09-07",
+   "stage": "minutes",
+   "hash": "362cee7e380be75a",
+   "fetched_at": "2026-12-04T21:01:52+00:00",
+   "first_seen": "2026-12-04T21:01:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1581": {
+   "id": "aluevaalilautakunta/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "3e55323282075d75",
+   "fetched_at": "2026-12-04T21:02:37+00:00",
+   "first_seen": "2026-12-04T21:02:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1666": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "4ea5165aff7b5af9",
+   "fetched_at": "2026-12-04T21:03:27+00:00",
+   "first_seen": "2026-12-04T21:03:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1635": {
+   "id": "saamen-kielen-lautakunta/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "046d56a0f14a98a2",
+   "fetched_at": "2026-12-04T21:04:42+00:00",
+   "first_seen": "2026-12-04T21:04:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1612": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-08-27",
+   "date": "2026-08-27",
+   "stage": "minutes",
+   "hash": "fb4bb030adfcadf1",
+   "fetched_at": "2026-12-04T21:05:37+00:00",
+   "first_seen": "2026-12-04T21:05:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1652": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2026-08-25",
+   "date": "2026-08-25",
+   "stage": "minutes",
+   "hash": "d3025672bdc71eab",
+   "fetched_at": "2026-12-04T21:06:47+00:00",
+   "first_seen": "2026-12-04T21:06:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1639": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-08-25",
+   "date": "2026-08-25",
+   "stage": "minutes",
+   "hash": "1527bdcdfa750f49",
+   "fetched_at": "2026-12-04T21:07:32+00:00",
+   "first_seen": "2026-12-04T21:07:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1631": {
+   "id": "aluehallitus/2026-08-24",
+   "date": "2026-08-24",
+   "stage": "minutes",
+   "hash": "5091443036dcd749",
+   "fetched_at": "2026-12-04T21:09:07+00:00",
+   "first_seen": "2026-12-04T21:09:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1626": {
+   "id": "konserni-ja-tilajaosto/2026-08-19",
+   "date": "2026-08-19",
+   "stage": "minutes",
+   "hash": "a1d6536df39f278e",
+   "fetched_at": "2026-12-04T21:09:52+00:00",
+   "first_seen": "2026-12-04T21:09:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1595": {
+   "id": "aluehallitus/2026-08-10",
+   "date": "2026-08-10",
+   "stage": "minutes",
+   "hash": "5c971ad0436f18ed",
+   "fetched_at": "2026-12-04T21:11:27+00:00",
+   "first_seen": "2026-12-04T21:11:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1519": {
+   "id": "aluehallitus/2026-06-22",
+   "date": "2026-06-22",
+   "stage": "minutes",
+   "hash": "345572c130dba599",
+   "fetched_at": "2026-12-04T21:14:52+00:00",
+   "first_seen": "2026-12-04T21:14:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1527": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-06-18",
+   "date": "2026-06-18",
+   "stage": "minutes",
+   "hash": "960a848049506e82",
+   "fetched_at": "2026-12-04T21:16:12+00:00",
+   "first_seen": "2026-12-04T21:16:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1565": {
+   "id": "konserni-ja-tilajaosto/2026-06-16",
+   "date": "2026-06-16",
+   "stage": "minutes",
+   "hash": "56940e07cbab9e2e",
+   "fetched_at": "2026-12-04T21:17:07+00:00",
+   "first_seen": "2026-12-04T21:17:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1493": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-06-10",
+   "date": "2026-06-10",
+   "stage": "minutes",
+   "hash": "2335b8d129f3d64b",
+   "fetched_at": "2026-12-04T21:18:02+00:00",
+   "first_seen": "2026-12-04T21:18:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1507": {
+   "id": "aluevaltuusto/2026-06-08",
+   "date": "2026-06-08",
+   "stage": "minutes",
+   "hash": "dde79a7be65d49b9",
+   "fetched_at": "2026-12-04T21:19:07+00:00",
+   "first_seen": "2026-12-04T21:19:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1469": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2026-06-02",
+   "date": "2026-06-02",
+   "stage": "minutes",
+   "hash": "dd16947ad04a7be1",
+   "fetched_at": "2026-12-04T21:20:07+00:00",
+   "first_seen": "2026-12-04T21:20:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1500": {
+   "id": "aluehallitus/2026-06-01",
+   "date": "2026-06-01",
+   "stage": "minutes",
+   "hash": "5a7601be4d2ef43e",
+   "fetched_at": "2026-12-04T21:21:47+00:00",
+   "first_seen": "2026-12-04T21:21:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1413": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-05-28",
+   "date": "2026-05-28",
+   "stage": "minutes",
+   "hash": "e040f765b3ab094a",
+   "fetched_at": "2026-12-04T21:22:37+00:00",
+   "first_seen": "2026-12-04T21:22:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1480": {
+   "id": "konserni-ja-tilajaosto/2026-05-27",
+   "date": "2026-05-27",
+   "stage": "minutes",
+   "hash": "b07df695473747fe",
+   "fetched_at": "2026-12-04T21:23:27+00:00",
+   "first_seen": "2026-12-04T21:23:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=937": {
+   "id": "tarkastuslautakunta/2026-05-27",
+   "date": "2026-05-27",
+   "stage": "minutes",
+   "hash": "cbcf0d60aa726cf0",
+   "fetched_at": "2026-12-04T21:24:37+00:00",
+   "first_seen": "2026-12-04T21:24:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1474": {
+   "id": "aluehallitus/2026-05-25",
+   "date": "2026-05-25",
+   "stage": "minutes",
+   "hash": "dec40c0b4335932f",
+   "fetched_at": "2026-12-04T21:26:47+00:00",
+   "first_seen": "2026-12-04T21:26:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1465": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2026-05-19",
+   "date": "2026-05-19",
+   "stage": "minutes",
+   "hash": "09389559bef5eabe",
+   "fetched_at": "2026-12-04T21:27:52+00:00",
+   "first_seen": "2026-12-04T21:27:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1439": {
+   "id": "aluevaltuusto/2026-05-18",
+   "date": "2026-05-18",
+   "stage": "minutes",
+   "hash": "cd2fe060b50c689b",
+   "fetched_at": "2026-12-04T21:29:02+00:00",
+   "first_seen": "2026-12-04T21:29:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1448": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2026-05-12",
+   "date": "2026-05-12",
+   "stage": "minutes",
+   "hash": "75b41168d3c3403a",
+   "fetched_at": "2026-12-04T21:30:07+00:00",
+   "first_seen": "2026-12-04T21:30:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1443": {
+   "id": "aluehallitus/2026-05-11",
+   "date": "2026-05-11",
+   "stage": "minutes",
+   "hash": "3712a3236757a9fb",
+   "fetched_at": "2026-12-04T21:31:42+00:00",
+   "first_seen": "2026-12-04T21:31:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1386": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-05-07",
+   "date": "2026-05-07",
+   "stage": "minutes",
+   "hash": "04453e6a3c0d5d1d",
+   "fetched_at": "2026-12-04T21:32:52+00:00",
+   "first_seen": "2026-12-04T21:32:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1404": {
+   "id": "saamen-kielen-lautakunta/2026-05-07",
+   "date": "2026-05-07",
+   "stage": "minutes",
+   "hash": "eba5e1ff1dc47dcf",
+   "fetched_at": "2026-12-04T21:34:07+00:00",
+   "first_seen": "2026-12-04T21:34:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1422": {
+   "id": "konserni-ja-tilajaosto/2026-05-06",
+   "date": "2026-05-06",
+   "stage": "minutes",
+   "hash": "a0169b083e6a58ee",
+   "fetched_at": "2026-12-04T21:34:47+00:00",
+   "first_seen": "2026-12-04T21:34:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1418": {
+   "id": "toimeentulotukiasioiden-neuvottelukunta/2026-05-05",
+   "date": "2026-05-05",
+   "stage": "minutes",
+   "hash": "00539e889d9866cd",
+   "fetched_at": "2026-12-04T21:35:52+00:00",
+   "first_seen": "2026-12-04T21:35:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1408": {
+   "id": "aluehallitus/2026-05-04",
+   "date": "2026-05-04",
+   "stage": "minutes",
+   "hash": "b892438d0b6689a7",
+   "fetched_at": "2026-12-04T21:37:43+00:00",
+   "first_seen": "2026-12-04T21:37:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1366": {
+   "id": "aluehallitus/2026-04-27",
+   "date": "2026-04-27",
+   "stage": "minutes",
+   "hash": "33d26cdd51d92a60",
+   "fetched_at": "2026-12-04T21:39:53+00:00",
+   "first_seen": "2026-12-04T21:39:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1318": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-04-23",
+   "date": "2026-04-23",
+   "stage": "minutes",
+   "hash": "c6ec14274757eeab",
+   "fetched_at": "2026-12-04T21:40:58+00:00",
+   "first_seen": "2026-12-04T21:40:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=933": {
+   "id": "tarkastuslautakunta/2026-04-22",
+   "date": "2026-04-22",
+   "stage": "minutes",
+   "hash": "f8405e64acb7d923",
+   "fetched_at": "2026-12-04T21:41:58+00:00",
+   "first_seen": "2026-12-04T21:41:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1344": {
+   "id": "konserni-ja-tilajaosto/2026-04-15",
+   "date": "2026-04-15",
+   "stage": "minutes",
+   "hash": "73a3152f669b034f",
+   "fetched_at": "2026-12-04T21:43:13+00:00",
+   "first_seen": "2026-12-04T21:43:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1348": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2026-04-14",
+   "date": "2026-04-14",
+   "stage": "minutes",
+   "hash": "4d806b8f0a7b23ef",
+   "fetched_at": "2026-12-04T21:44:18+00:00",
+   "first_seen": "2026-12-04T21:44:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1306": {
+   "id": "aluehallitus/2026-04-13",
+   "date": "2026-04-13",
+   "stage": "minutes",
+   "hash": "c95f11c5fc920fc3",
+   "fetched_at": "2026-12-04T21:46:58+00:00",
+   "first_seen": "2026-12-04T21:46:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1310": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-04-01",
+   "date": "2026-04-01",
+   "stage": "minutes",
+   "hash": "0ec541fdc4b705b2",
+   "fetched_at": "2026-12-04T21:47:53+00:00",
+   "first_seen": "2026-12-04T21:47:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1036": {
+   "id": "aluevaltuusto/2026-03-30",
+   "date": "2026-03-30",
+   "stage": "minutes",
+   "hash": "effd7986cd77734a",
+   "fetched_at": "2026-12-04T21:48:33+00:00",
+   "first_seen": "2026-12-04T21:48:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=929": {
+   "id": "tarkastuslautakunta/2026-03-25",
+   "date": "2026-03-25",
+   "stage": "minutes",
+   "hash": "e3a6e705229366cf",
+   "fetched_at": "2026-12-04T21:49:33+00:00",
+   "first_seen": "2026-12-04T21:49:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1231": {
+   "id": "konserni-ja-tilajaosto/2026-03-24",
+   "date": "2026-03-24",
+   "stage": "minutes",
+   "hash": "87394c2e9d106ffa",
+   "fetched_at": "2026-12-04T21:50:23+00:00",
+   "first_seen": "2026-12-04T21:50:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1274": {
+   "id": "aluehallitus/2026-03-23",
+   "date": "2026-03-23",
+   "stage": "minutes",
+   "hash": "18733c55a52362dc",
+   "fetched_at": "2026-12-04T21:51:58+00:00",
+   "first_seen": "2026-12-04T21:51:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1280": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2026-03-19",
+   "date": "2026-03-19",
+   "stage": "minutes",
+   "hash": "f93410978f8f9e99",
+   "fetched_at": "2026-12-04T21:53:08+00:00",
+   "first_seen": "2026-12-04T21:53:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1264": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-03-19",
+   "date": "2026-03-19",
+   "stage": "minutes",
+   "hash": "5b934a779b6c269b",
+   "fetched_at": "2026-12-04T21:53:43+00:00",
+   "first_seen": "2026-12-04T21:53:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1235": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2026-03-17",
+   "date": "2026-03-17",
+   "stage": "minutes",
+   "hash": "4ecd27d3198021f0",
+   "fetched_at": "2026-12-04T21:54:53+00:00",
+   "first_seen": "2026-12-04T21:54:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1215": {
+   "id": "aluehallitus/2026-03-16",
+   "date": "2026-03-16",
+   "stage": "minutes",
+   "hash": "6467605bd185adbf",
+   "fetched_at": "2026-12-04T21:57:03+00:00",
+   "first_seen": "2026-12-04T21:57:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1185": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-02-26",
+   "date": "2026-02-26",
+   "stage": "minutes",
+   "hash": "617d7aea9566ef4b",
+   "fetched_at": "2026-12-04T22:00:33+00:00",
+   "first_seen": "2026-12-04T22:00:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=925": {
+   "id": "tarkastuslautakunta/2026-02-25",
+   "date": "2026-02-25",
+   "stage": "minutes",
+   "hash": "43017bc1b56501d6",
+   "fetched_at": "2026-12-04T22:01:23+00:00",
+   "first_seen": "2026-12-04T22:01:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1136": {
+   "id": "toimeentulotukiasioiden-neuvottelukunta/2026-02-24",
+   "date": "2026-02-24",
+   "stage": "minutes",
+   "hash": "3eaa3af810d1bab4",
+   "fetched_at": "2026-12-04T22:02:23+00:00",
+   "first_seen": "2026-12-04T22:02:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1197": {
+   "id": "aluevaltuusto/2026-02-23",
+   "date": "2026-02-23",
+   "stage": "minutes",
+   "hash": "e4fe3c34f3ff5de5",
+   "fetched_at": "2026-12-04T22:03:53+00:00",
+   "first_seen": "2026-12-04T22:03:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=910": {
+   "id": "pelastus-ja-valmiuslautakunta/2026-02-19",
+   "date": "2026-02-19",
+   "stage": "minutes",
+   "hash": "75160301d82bc2c0",
+   "fetched_at": "2026-12-04T22:04:58+00:00",
+   "first_seen": "2026-12-04T22:04:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1152": {
+   "id": "konserni-ja-tilajaosto/2026-02-18",
+   "date": "2026-02-18",
+   "stage": "minutes",
+   "hash": "d1de441b60d2b03e",
+   "fetched_at": "2026-12-04T22:05:33+00:00",
+   "first_seen": "2026-12-04T22:05:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1049": {
+   "id": "saamen-kielen-lautakunta/2026-02-18",
+   "date": "2026-02-18",
+   "stage": "minutes",
+   "hash": "59e9018a7541afbe",
+   "fetched_at": "2026-12-04T22:07:08+00:00",
+   "first_seen": "2026-12-04T22:07:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1125": {
+   "id": "aluehallitus/2026-02-16",
+   "date": "2026-02-16",
+   "stage": "minutes",
+   "hash": "356ed6ceea7913ac",
+   "fetched_at": "2026-12-04T22:08:58+00:00",
+   "first_seen": "2026-12-04T22:08:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1073": {
+   "id": "aluehallitus/2026-02-09",
+   "date": "2026-02-09",
+   "stage": "minutes",
+   "hash": "d3531d985f3585a7",
+   "fetched_at": "2026-12-04T22:10:23+00:00",
+   "first_seen": "2026-12-04T22:10:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1069": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2026-02-03",
+   "date": "2026-02-03",
+   "stage": "minutes",
+   "hash": "e49ee47ad500886d",
+   "fetched_at": "2026-12-04T22:11:33+00:00",
+   "first_seen": "2026-12-04T22:11:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1025": {
+   "id": "konserni-ja-tilajaosto/2026-02-03",
+   "date": "2026-02-03",
+   "stage": "minutes",
+   "hash": "505cba55c67299df",
+   "fetched_at": "2026-12-04T22:12:13+00:00",
+   "first_seen": "2026-12-04T22:12:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=899": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2026-01-29",
+   "date": "2026-01-29",
+   "stage": "minutes",
+   "hash": "28ec2ab369d6c58f",
+   "fetched_at": "2026-12-04T22:16:03+00:00",
+   "first_seen": "2026-12-04T22:16:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=873": {
+   "id": "tarkastuslautakunta/2026-01-28",
+   "date": "2026-01-28",
+   "stage": "minutes",
+   "hash": "118e99bcf5bb9f59",
+   "fetched_at": "2026-12-04T22:17:03+00:00",
+   "first_seen": "2026-12-04T22:17:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1014": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2026-01-27",
+   "date": "2026-01-27",
+   "stage": "minutes",
+   "hash": "38200f5a3d81b4f1",
+   "fetched_at": "2026-12-04T22:18:28+00:00",
+   "first_seen": "2026-12-04T22:18:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=1005": {
+   "id": "aluehallitus/2026-01-26",
+   "date": "2026-01-26",
+   "stage": "minutes",
+   "hash": "12a37fa9a174b338",
+   "fetched_at": "2026-12-04T22:20:08+00:00",
+   "first_seen": "2026-12-04T22:20:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=895": {
+   "id": "konserni-ja-tilajaosto/2026-01-21",
+   "date": "2026-01-21",
+   "stage": "minutes",
+   "hash": "944fc39178c6436f",
+   "fetched_at": "2026-12-04T22:20:48+00:00",
+   "first_seen": "2026-12-04T22:20:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=992": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2026-01-20",
+   "date": "2026-01-20",
+   "stage": "minutes",
+   "hash": "7bd1b52d4969d759",
+   "fetched_at": "2026-12-04T22:21:53+00:00",
+   "first_seen": "2026-12-04T22:21:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=941": {
+   "id": "aluehallitus/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "minutes",
+   "hash": "1576f8296b009ba1",
+   "fetched_at": "2026-12-04T22:22:53+00:00",
+   "first_seen": "2026-12-04T22:22:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_asil_tweb.htm?bid=884": {
+   "id": "aluehallitus/2026-01-12",
+   "date": "2026-01-12",
+   "stage": "minutes",
+   "hash": "834ec75749ff85eb",
+   "fetched_at": "2026-12-04T22:24:58+00:00",
+   "first_seen": "2026-12-04T22:24:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4041": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-12-18",
+   "date": "2025-12-18",
+   "stage": "minutes",
+   "hash": "368d1a975ef757c4",
+   "fetched_at": "2026-12-04T22:29:13+00:00",
+   "first_seen": "2026-12-04T22:29:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4059": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-12-15",
+   "date": "2025-12-15",
+   "stage": "minutes",
+   "hash": "c79b2c147900a6ac",
+   "fetched_at": "2026-12-04T22:32:03+00:00",
+   "first_seen": "2026-12-04T22:32:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4055": {
+   "id": "konserni-ja-tilajaosto/2025-12-10",
+   "date": "2025-12-10",
+   "stage": "minutes",
+   "hash": "0f3eb1ac4c3d8659",
+   "fetched_at": "2026-12-04T22:32:58+00:00",
+   "first_seen": "2026-12-04T22:32:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3861": {
+   "id": "lapin-hyvinvointialueen-tarkastuslautakunta/2025-12-10",
+   "date": "2025-12-10",
+   "stage": "minutes",
+   "hash": "a8be7c165156d9d4",
+   "fetched_at": "2026-12-04T22:33:58+00:00",
+   "first_seen": "2026-12-04T22:33:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3992": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "b6495b1e863879da",
+   "fetched_at": "2026-12-04T22:35:13+00:00",
+   "first_seen": "2026-12-04T22:35:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4045": {
+   "id": "toimeentulotukiasioiden-neuvottelukunta/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "40d23219f2c232c3",
+   "fetched_at": "2026-12-04T22:36:13+00:00",
+   "first_seen": "2026-12-04T22:36:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4037": {
+   "id": "lapin-hyvinvointialueen-aluevaltuusto/2025-12-08",
+   "date": "2025-12-08",
+   "stage": "minutes",
+   "hash": "b2456f920648e46f",
+   "fetched_at": "2026-12-04T22:37:43+00:00",
+   "first_seen": "2026-12-04T22:37:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4049": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-12-03",
+   "date": "2025-12-03",
+   "stage": "minutes",
+   "hash": "44708b0889e5201e",
+   "fetched_at": "2026-12-04T22:39:13+00:00",
+   "first_seen": "2026-12-04T22:39:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4022": {
+   "id": "pelastus-ja-valmiuslautakunta/2025-12-03",
+   "date": "2025-12-03",
+   "stage": "minutes",
+   "hash": "6b329711549649d2",
+   "fetched_at": "2026-12-04T22:40:08+00:00",
+   "first_seen": "2026-12-04T22:40:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4018": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2025-12-02",
+   "date": "2025-12-02",
+   "stage": "minutes",
+   "hash": "2bc3982dba476580",
+   "fetched_at": "2026-12-04T22:41:43+00:00",
+   "first_seen": "2026-12-04T22:41:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4014": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-12-01",
+   "date": "2025-12-01",
+   "stage": "minutes",
+   "hash": "2beeab204d186f5e",
+   "fetched_at": "2026-12-04T22:43:58+00:00",
+   "first_seen": "2026-12-04T22:43:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3950": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2025-11-27",
+   "date": "2025-11-27",
+   "stage": "minutes",
+   "hash": "3e5d42368aca5526",
+   "fetched_at": "2026-12-04T22:45:08+00:00",
+   "first_seen": "2026-12-04T22:45:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4010": {
+   "id": "konserni-ja-tilajaosto/2025-11-26",
+   "date": "2025-11-26",
+   "stage": "minutes",
+   "hash": "47354f2379f2d39e",
+   "fetched_at": "2026-12-04T22:46:08+00:00",
+   "first_seen": "2026-12-04T22:46:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3972": {
+   "id": "lapin-hyvinvointialueen-aluevaltuusto/2025-11-24",
+   "date": "2025-11-24",
+   "stage": "minutes",
+   "hash": "cd60c40b27e7bd3e",
+   "fetched_at": "2026-12-04T22:47:13+00:00",
+   "first_seen": "2026-12-04T22:47:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=4000": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-11-20",
+   "date": "2025-11-20",
+   "stage": "minutes",
+   "hash": "4cc0cba809c823ed",
+   "fetched_at": "2026-12-04T22:47:53+00:00",
+   "first_seen": "2026-12-04T22:47:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3810": {
+   "id": "lapin-hyvinvointialueen-tarkastuslautakunta/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "97e7f718ab634778",
+   "fetched_at": "2026-12-04T22:48:53+00:00",
+   "first_seen": "2026-12-04T22:48:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3996": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-11-17",
+   "date": "2025-11-17",
+   "stage": "minutes",
+   "hash": "dcd15edf980cad7b",
+   "fetched_at": "2026-12-04T22:50:18+00:00",
+   "first_seen": "2026-12-04T22:50:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3978": {
+   "id": "konserni-ja-tilajaosto/2025-11-12",
+   "date": "2025-11-12",
+   "stage": "minutes",
+   "hash": "851d627ffc6f1142",
+   "fetched_at": "2026-12-04T22:51:03+00:00",
+   "first_seen": "2026-12-04T22:51:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3982": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-11-10",
+   "date": "2025-11-10",
+   "stage": "minutes",
+   "hash": "fdfbcc91af152149",
+   "fetched_at": "2026-12-04T22:52:18+00:00",
+   "first_seen": "2026-12-04T22:52:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3959": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-11-06",
+   "date": "2025-11-06",
+   "stage": "minutes",
+   "hash": "8412ffefa259d18e",
+   "fetched_at": "2026-12-04T22:52:48+00:00",
+   "first_seen": "2026-12-04T22:52:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3940": {
+   "id": "pelastus-ja-valmiuslautakunta/2025-11-05",
+   "date": "2025-11-05",
+   "stage": "minutes",
+   "hash": "6d921f9b79570c79",
+   "fetched_at": "2026-12-04T22:54:13+00:00",
+   "first_seen": "2026-12-04T22:54:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3933": {
+   "id": "saamen-kielen-lautakunta/2025-11-04",
+   "date": "2025-11-04",
+   "stage": "minutes",
+   "hash": "e25609ec969dd398",
+   "fetched_at": "2026-12-04T22:56:13+00:00",
+   "first_seen": "2026-12-04T22:56:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3955": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-11-03",
+   "date": "2025-11-03",
+   "stage": "minutes",
+   "hash": "21e05327e54c20e4",
+   "fetched_at": "2026-12-04T22:57:43+00:00",
+   "first_seen": "2026-12-04T22:57:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3920": {
+   "id": "konserni-ja-tilajaosto/2025-10-29",
+   "date": "2025-10-29",
+   "stage": "minutes",
+   "hash": "417ba4cfe41263ae",
+   "fetched_at": "2026-12-04T22:58:43+00:00",
+   "first_seen": "2026-12-04T22:58:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3903": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2025-10-28",
+   "date": "2025-10-28",
+   "stage": "minutes",
+   "hash": "b1ab68c7eceb6c3d",
+   "fetched_at": "2026-12-04T22:59:58+00:00",
+   "first_seen": "2026-12-04T22:59:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3899": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-10-23",
+   "date": "2025-10-23",
+   "stage": "minutes",
+   "hash": "07d871a0f8ef8df8",
+   "fetched_at": "2026-12-04T23:01:03+00:00",
+   "first_seen": "2026-12-04T23:01:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3791": {
+   "id": "lapin-hyvinvointialueen-tarkastuslautakunta/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "42ad114abd96d7ba",
+   "fetched_at": "2026-12-04T23:02:08+00:00",
+   "first_seen": "2026-12-04T23:02:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3944": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-10-21",
+   "date": "2025-10-21",
+   "stage": "minutes",
+   "hash": "6b299ee4ec9aef93",
+   "fetched_at": "2026-12-04T23:02:28+00:00",
+   "first_seen": "2026-12-04T23:02:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3912": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-10-20",
+   "date": "2025-10-20",
+   "stage": "minutes",
+   "hash": "f4c4b6fd090ca336",
+   "fetched_at": "2026-12-04T23:03:58+00:00",
+   "first_seen": "2026-12-04T23:03:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3865": {
+   "id": "konserni-ja-tilajaosto/2025-10-07",
+   "date": "2025-10-07",
+   "stage": "minutes",
+   "hash": "fe0d3ddd87cee5a3",
+   "fetched_at": "2026-12-04T23:04:43+00:00",
+   "first_seen": "2026-12-04T23:04:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3890": {
+   "id": "toimeentulotukiasioiden-neuvottelukunta/2025-10-07",
+   "date": "2025-10-07",
+   "stage": "minutes",
+   "hash": "885e0083ceadfeaf",
+   "fetched_at": "2026-12-04T23:05:53+00:00",
+   "first_seen": "2026-12-04T23:05:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3886": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-10-06",
+   "date": "2025-10-06",
+   "stage": "minutes",
+   "hash": "4f65858985f512ce",
+   "fetched_at": "2026-12-04T23:06:58+00:00",
+   "first_seen": "2026-12-04T23:06:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3725": {
+   "id": "hyvinvointialueen-vammaisneuvosto/2025-09-30",
+   "date": "2025-09-30",
+   "stage": "minutes",
+   "hash": "a36afe6cc28c2c6d",
+   "fetched_at": "2026-12-04T23:08:18+00:00",
+   "first_seen": "2026-12-04T23:08:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3851": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-09-29",
+   "date": "2025-09-29",
+   "stage": "minutes",
+   "hash": "6916839ba373127f",
+   "fetched_at": "2026-12-04T23:10:28+00:00",
+   "first_seen": "2026-12-04T23:10:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3696": {
+   "id": "hyvinvointialueen-vanhusneuvosto/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "396f420396a5fec0",
+   "fetched_at": "2026-12-04T23:11:38+00:00",
+   "first_seen": "2026-12-04T23:11:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3814": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "cb39d008fb05eba1",
+   "fetched_at": "2026-12-04T23:12:28+00:00",
+   "first_seen": "2026-12-04T23:12:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3739": {
+   "id": "lapin-hyvinvointialueen-tarkastuslautakunta/2025-09-24",
+   "date": "2025-09-24",
+   "stage": "minutes",
+   "hash": "fce3e3238fb8d30e",
+   "fetched_at": "2026-12-04T23:13:13+00:00",
+   "first_seen": "2026-12-04T23:13:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3847": {
+   "id": "lapin-hyvinvointialueen-aluevaltuusto/2025-09-22",
+   "date": "2025-09-22",
+   "stage": "minutes",
+   "hash": "30f75c774903d1ac",
+   "fetched_at": "2026-12-04T23:13:53+00:00",
+   "first_seen": "2026-12-04T23:13:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3826": {
+   "id": "pelastus-ja-valmiuslautakunta/2025-09-19",
+   "date": "2025-09-19",
+   "stage": "minutes",
+   "hash": "2e348e231ca49259",
+   "fetched_at": "2026-12-04T23:14:48+00:00",
+   "first_seen": "2026-12-04T23:14:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3836": {
+   "id": "konserni-ja-tilajaosto/2025-09-17",
+   "date": "2025-09-17",
+   "stage": "minutes",
+   "hash": "92cb6809374690fd",
+   "fetched_at": "2026-12-04T23:15:28+00:00",
+   "first_seen": "2026-12-04T23:15:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3692": {
+   "id": "hyvinvointialueen-nuorisovaltuusto/2025-09-09",
+   "date": "2025-09-09",
+   "stage": "minutes",
+   "hash": "25559f65fe81bde8",
+   "fetched_at": "2026-12-04T23:16:43+00:00",
+   "first_seen": "2026-12-04T23:16:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3822": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "74e36e0eb205f023",
+   "fetched_at": "2026-12-04T23:18:18+00:00",
+   "first_seen": "2026-12-04T23:18:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3795": {
+   "id": "saamen-kielen-lautakunta/2025-09-05",
+   "date": "2025-09-05",
+   "stage": "minutes",
+   "hash": "f4ddf1495a10feaf",
+   "fetched_at": "2026-12-04T23:19:54+00:00",
+   "first_seen": "2026-12-04T23:19:54+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3799": {
+   "id": "konserni-ja-tilajaosto/2025-09-03",
+   "date": "2025-09-03",
+   "stage": "minutes",
+   "hash": "02363c31d8083046",
+   "fetched_at": "2026-12-04T23:20:43+00:00",
+   "first_seen": "2026-12-04T23:20:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3770": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-08-25",
+   "date": "2025-08-25",
+   "stage": "minutes",
+   "hash": "71145f031b6d228e",
+   "fetched_at": "2026-12-04T23:22:18+00:00",
+   "first_seen": "2026-12-04T23:22:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3729": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-08-21",
+   "date": "2025-08-21",
+   "stage": "minutes",
+   "hash": "5f14514fe385e3ea",
+   "fetched_at": "2026-12-04T23:23:18+00:00",
+   "first_seen": "2026-12-04T23:23:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3721": {
+   "id": "lapin-hyvinvointialueen-aluevaltuusto/2025-08-18",
+   "date": "2025-08-18",
+   "stage": "minutes",
+   "hash": "2f4fed3dae4ade35",
+   "fetched_at": "2026-12-04T23:24:08+00:00",
+   "first_seen": "2026-12-04T23:24:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3666": {
+   "id": "lapin-hyvinvointialueen-tarkastuslautakunta/2025-08-13",
+   "date": "2025-08-13",
+   "stage": "minutes",
+   "hash": "2c87f8c038d386a4",
+   "fetched_at": "2026-12-04T23:25:03+00:00",
+   "first_seen": "2026-12-04T23:25:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3752": {
+   "id": "pelastus-ja-valmiuslautakunta/2025-08-13",
+   "date": "2025-08-13",
+   "stage": "minutes",
+   "hash": "980a47c31d48e336",
+   "fetched_at": "2026-12-04T23:26:14+00:00",
+   "first_seen": "2026-12-04T23:26:14+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3748": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-08-11",
+   "date": "2025-08-11",
+   "stage": "minutes",
+   "hash": "bd77ea0d59e82bd6",
+   "fetched_at": "2026-12-04T23:28:04+00:00",
+   "first_seen": "2026-12-04T23:28:04+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3717": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-08-07",
+   "date": "2025-08-07",
+   "stage": "minutes",
+   "hash": "91fd4dd6a5aa809f",
+   "fetched_at": "2026-12-04T23:28:34+00:00",
+   "first_seen": "2026-12-04T23:28:34+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3733": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-07-09",
+   "date": "2025-07-09",
+   "stage": "minutes",
+   "hash": "7973f912a1a6e470",
+   "fetched_at": "2026-12-04T23:29:09+00:00",
+   "first_seen": "2026-12-04T23:29:09+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3683": {
+   "id": "sosiaali-ja-terveyspalveluiden-lautakunta/2025-06-25",
+   "date": "2025-06-25",
+   "stage": "minutes",
+   "hash": "ff644e1da7add417",
+   "fetched_at": "2026-12-04T23:30:19+00:00",
+   "first_seen": "2026-12-04T23:30:19+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3687": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-06-23",
+   "date": "2025-06-23",
+   "stage": "minutes",
+   "hash": "7da99fb3815672e4",
+   "fetched_at": "2026-12-04T23:32:24+00:00",
+   "first_seen": "2026-12-04T23:32:24+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3588": {
+   "id": "lapin-hyvinvointialueen-tarkastuslautakunta/2025-06-17",
+   "date": "2025-06-17",
+   "stage": "minutes",
+   "hash": "a29602d20aed6cac",
+   "fetched_at": "2026-12-04T23:33:14+00:00",
+   "first_seen": "2026-12-04T23:33:14+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3644": {
+   "id": "lapin-hyvinvointialueen-aluehallitus/2025-06-16",
+   "date": "2025-06-16",
+   "stage": "minutes",
+   "hash": "71d03b723ca7bcde",
+   "fetched_at": "2026-12-04T23:35:04+00:00",
+   "first_seen": "2026-12-04T23:35:04+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_asil_tweb.htm?bid=3639": {
+   "id": "lapin-hyvinvointialueen-aluevaltuusto/2025-06-09",
+   "date": "2025-06-09",
+   "stage": "minutes",
+   "hash": "59d7922c9b4ac4ed",
+   "fetched_at": "2026-12-04T23:36:24+00:00",
+   "first_seen": "2026-12-04T23:36:24+00:00",
+   "parser_version": "0.1.0"
+  }
+ },
+ "last_run": "2026-12-04T23:36:24+00:00"
+}

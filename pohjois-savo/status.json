@@ -1,0 +1,15 @@
+{
+ "region": "pohjois-savo",
+ "started_at": "2026-12-07T04:20:32+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 41,
+ "changed": 33,
+ "unchanged": 225,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 526,
+ "finished_at": "2026-12-07T04:29:18+00:00",
+ "meetings_total": 266
+}

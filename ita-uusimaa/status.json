@@ -1,0 +1,15 @@
+{
+ "region": "ita-uusimaa",
+ "started_at": "2026-12-07T04:05:57+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 8,
+ "changed": 0,
+ "unchanged": 82,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 104,
+ "finished_at": "2026-12-07T04:07:42+00:00",
+ "meetings_total": 90
+}

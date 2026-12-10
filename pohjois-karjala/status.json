@@ -1,0 +1,15 @@
+{
+ "region": "pohjois-karjala",
+ "started_at": "2026-12-07T04:18:26+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 22,
+ "changed": 0,
+ "unchanged": 115,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 303,
+ "finished_at": "2026-12-07T04:23:29+00:00",
+ "meetings_total": 137
+}

@@ -1,0 +1,15 @@
+{
+ "region": "keski-suomi",
+ "started_at": "2026-12-07T04:09:19+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 24,
+ "changed": 5,
+ "unchanged": 106,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 301,
+ "finished_at": "2026-12-07T04:14:20+00:00",
+ "meetings_total": 130
+}

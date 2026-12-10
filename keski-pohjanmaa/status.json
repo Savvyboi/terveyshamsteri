@@ -1,0 +1,15 @@
+{
+ "region": "keski-pohjanmaa",
+ "started_at": "2026-12-07T04:08:37+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 23,
+ "changed": 0,
+ "unchanged": 118,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 313,
+ "finished_at": "2026-12-07T04:13:50+00:00",
+ "meetings_total": 141
+}

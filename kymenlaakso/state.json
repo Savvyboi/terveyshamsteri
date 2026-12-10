@@ -1,0 +1,1544 @@
+{
+ "meetings": {
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6120": {
+   "id": "vanhusneuvosto/2026-12-09",
+   "date": "2026-12-09",
+   "stage": "agenda",
+   "hash": "e6e0d352d6b17ff5",
+   "fetched_at": "2026-12-04T20:27:42+00:00",
+   "first_seen": "2026-12-04T20:27:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6216": {
+   "id": "aluehallitus/2026-12-08",
+   "date": "2026-12-08",
+   "stage": "agenda",
+   "hash": "e2e8802b7397427f",
+   "fetched_at": "2026-12-04T20:30:27+00:00",
+   "first_seen": "2026-12-04T20:30:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6177": {
+   "id": "nuorisovaltuusto/2026-12-03",
+   "date": "2026-12-03",
+   "stage": "agenda",
+   "hash": "3ed408bbeb146205",
+   "fetched_at": "2026-12-04T20:31:22+00:00",
+   "first_seen": "2026-12-04T20:31:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6200": {
+   "id": "tarkastuslautakunta/2026-12-02",
+   "date": "2026-12-02",
+   "stage": "agenda",
+   "hash": "38c68d0dee17e824",
+   "fetched_at": "2026-12-04T20:32:02+00:00",
+   "first_seen": "2026-12-04T20:32:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6209": {
+   "id": "aluehallitus/2026-11-30",
+   "date": "2026-11-30",
+   "stage": "minutes",
+   "hash": "95744a1e527aec47",
+   "fetched_at": "2026-12-04T20:32:37+00:00",
+   "first_seen": "2026-12-04T20:32:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6159": {
+   "id": "vammaisneuvosto/2026-11-30",
+   "date": "2026-11-30",
+   "stage": "agenda",
+   "hash": "d9ccdb31ceabb414",
+   "fetched_at": "2026-12-04T20:33:42+00:00",
+   "first_seen": "2026-12-04T20:33:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6110": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-11-26",
+   "date": "2026-11-26",
+   "stage": "minutes",
+   "hash": "31195fcdefa02e5a",
+   "fetched_at": "2026-12-04T20:35:02+00:00",
+   "first_seen": "2026-12-04T20:35:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6173": {
+   "id": "nationalspraksnamnden/2026-11-25",
+   "date": "2026-11-25",
+   "stage": "agenda",
+   "hash": "45156b6727ee4c6f",
+   "fetched_at": "2026-12-04T20:35:47+00:00",
+   "first_seen": "2026-12-04T20:35:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6137": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-11-25",
+   "date": "2026-11-25",
+   "stage": "minutes",
+   "hash": "579cf117fb7efd17",
+   "fetched_at": "2026-12-04T20:36:42+00:00",
+   "first_seen": "2026-12-04T20:36:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6042": {
+   "id": "turvallisuuslautakunta/2026-11-25",
+   "date": "2026-11-25",
+   "stage": "minutes",
+   "hash": "4b44c83e22d056c9",
+   "fetched_at": "2026-12-04T20:37:42+00:00",
+   "first_seen": "2026-12-04T20:37:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6167": {
+   "id": "aluehallitus/2026-11-23",
+   "date": "2026-11-23",
+   "stage": "minutes",
+   "hash": "a80e81f169b09435",
+   "fetched_at": "2026-12-04T20:38:12+00:00",
+   "first_seen": "2026-12-04T20:38:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6124": {
+   "id": "aluehallitus/2026-11-17",
+   "date": "2026-11-17",
+   "stage": "minutes",
+   "hash": "bdcc0529f5e6cc5a",
+   "fetched_at": "2026-12-04T20:39:42+00:00",
+   "first_seen": "2026-12-04T20:39:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6130": {
+   "id": "konserni-ja-toimitilajaosto/2026-11-10",
+   "date": "2026-11-10",
+   "stage": "minutes",
+   "hash": "851d6139e899eb16",
+   "fetched_at": "2026-12-04T20:40:22+00:00",
+   "first_seen": "2026-12-04T20:40:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6114": {
+   "id": "aluevaltuusto/2026-11-06",
+   "date": "2026-11-06",
+   "stage": "minutes",
+   "hash": "9e49881e9c50d7ca",
+   "fetched_at": "2026-12-04T20:41:02+00:00",
+   "first_seen": "2026-12-04T20:41:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6181": {
+   "id": "valfardsomradesfullmaktige/2026-11-06",
+   "date": "2026-11-06",
+   "stage": "minutes",
+   "hash": "a75b692dc898881d",
+   "fetched_at": "2026-12-04T20:41:12+00:00",
+   "first_seen": "2026-12-04T20:41:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6063": {
+   "id": "tarkastuslautakunta/2026-11-04",
+   "date": "2026-11-04",
+   "stage": "minutes",
+   "hash": "0c89d6874073e97b",
+   "fetched_at": "2026-12-04T20:42:02+00:00",
+   "first_seen": "2026-12-04T20:42:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6052": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-11-03",
+   "date": "2026-11-03",
+   "stage": "minutes",
+   "hash": "5952ddc263cd1965",
+   "fetched_at": "2026-12-04T20:43:02+00:00",
+   "first_seen": "2026-12-04T20:43:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6032": {
+   "id": "nuorisovaltuusto/2026-10-29",
+   "date": "2026-10-29",
+   "stage": "minutes",
+   "hash": "497aa1f4e84fed77",
+   "fetched_at": "2026-12-04T20:44:02+00:00",
+   "first_seen": "2026-12-04T20:44:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5961": {
+   "id": "vanhusneuvosto/2026-10-29",
+   "date": "2026-10-29",
+   "stage": "minutes",
+   "hash": "30a3ce9ba6a23cee",
+   "fetched_at": "2026-12-04T20:45:22+00:00",
+   "first_seen": "2026-12-04T20:45:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6057": {
+   "id": "aluehallitus/2026-10-27",
+   "date": "2026-10-27",
+   "stage": "minutes",
+   "hash": "02f89fd38994fa0e",
+   "fetched_at": "2026-12-04T20:46:52+00:00",
+   "first_seen": "2026-12-04T20:46:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6018": {
+   "id": "vammaisneuvosto/2026-10-26",
+   "date": "2026-10-26",
+   "stage": "minutes",
+   "hash": "c7756d713bc5dca6",
+   "fetched_at": "2026-12-04T20:47:47+00:00",
+   "first_seen": "2026-12-04T20:47:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6022": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-10-22",
+   "date": "2026-10-22",
+   "stage": "minutes",
+   "hash": "9983cf5b54b423ea",
+   "fetched_at": "2026-12-04T20:48:22+00:00",
+   "first_seen": "2026-12-04T20:48:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5988": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-10-16",
+   "date": "2026-10-16",
+   "stage": "minutes",
+   "hash": "90967be593c3505d",
+   "fetched_at": "2026-12-04T20:49:22+00:00",
+   "first_seen": "2026-12-04T20:49:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5992": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-10-15",
+   "date": "2026-10-15",
+   "stage": "minutes",
+   "hash": "efd19275b5318f3e",
+   "fetched_at": "2026-12-04T20:50:32+00:00",
+   "first_seen": "2026-12-04T20:50:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5977": {
+   "id": "turvallisuuslautakunta/2026-10-14",
+   "date": "2026-10-14",
+   "stage": "minutes",
+   "hash": "a16c45ceb00712cf",
+   "fetched_at": "2026-12-04T20:51:27+00:00",
+   "first_seen": "2026-12-04T20:51:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5981": {
+   "id": "aluevaltuusto/2026-10-13",
+   "date": "2026-10-13",
+   "stage": "minutes",
+   "hash": "2b310a2d3cb49a6d",
+   "fetched_at": "2026-12-04T20:53:02+00:00",
+   "first_seen": "2026-12-04T20:53:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6012": {
+   "id": "konserni-ja-toimitilajaosto/2026-10-13",
+   "date": "2026-10-13",
+   "stage": "minutes",
+   "hash": "1ed42cc4cb05b175",
+   "fetched_at": "2026-12-04T20:53:47+00:00",
+   "first_seen": "2026-12-04T20:53:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6143": {
+   "id": "valfardsomradesfullmaktige/2026-10-13",
+   "date": "2026-10-13",
+   "stage": "minutes",
+   "hash": "f1f586fbff413295",
+   "fetched_at": "2026-12-04T20:53:57+00:00",
+   "first_seen": "2026-12-04T20:53:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5957": {
+   "id": "aluehallitus/2026-10-07",
+   "date": "2026-10-07",
+   "stage": "minutes",
+   "hash": "9270bce468219e28",
+   "fetched_at": "2026-12-04T20:55:47+00:00",
+   "first_seen": "2026-12-04T20:55:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5971": {
+   "id": "tarkastuslautakunta/2026-10-01",
+   "date": "2026-10-01",
+   "stage": "minutes",
+   "hash": "0f6c29d6573c56b8",
+   "fetched_at": "2026-12-04T20:56:32+00:00",
+   "first_seen": "2026-12-04T20:56:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5880": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "af0da2fcf289c8f6",
+   "fetched_at": "2026-12-04T20:57:42+00:00",
+   "first_seen": "2026-12-04T20:57:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5913": {
+   "id": "turvallisuuslautakunta/2026-09-24",
+   "date": "2026-09-24",
+   "stage": "minutes",
+   "hash": "df34080df3de57b5",
+   "fetched_at": "2026-12-04T20:58:37+00:00",
+   "first_seen": "2026-12-04T20:58:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5918": {
+   "id": "nationalspraksnamnden/2026-09-23",
+   "date": "2026-09-23",
+   "stage": "minutes",
+   "hash": "95d474cb14fff046",
+   "fetched_at": "2026-12-04T20:59:37+00:00",
+   "first_seen": "2026-12-04T20:59:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5922": {
+   "id": "konserni-ja-toimitilajaosto/2026-09-22",
+   "date": "2026-09-22",
+   "stage": "minutes",
+   "hash": "caa26d9a89ee0af9",
+   "fetched_at": "2026-12-04T21:00:27+00:00",
+   "first_seen": "2026-12-04T21:00:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5892": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-09-22",
+   "date": "2026-09-22",
+   "stage": "minutes",
+   "hash": "2579016b903ec182",
+   "fetched_at": "2026-12-04T21:01:27+00:00",
+   "first_seen": "2026-12-04T21:01:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5926": {
+   "id": "vammaisneuvosto/2026-09-21",
+   "date": "2026-09-21",
+   "stage": "minutes",
+   "hash": "503d09819d6e661a",
+   "fetched_at": "2026-12-04T21:02:22+00:00",
+   "first_seen": "2026-12-04T21:02:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5834": {
+   "id": "vanhusneuvosto/2026-09-17",
+   "date": "2026-09-17",
+   "stage": "minutes",
+   "hash": "0a530c8de2967894",
+   "fetched_at": "2026-12-04T21:03:27+00:00",
+   "first_seen": "2026-12-04T21:03:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5932": {
+   "id": "tarkastuslautakunta/2026-09-16",
+   "date": "2026-09-16",
+   "stage": "minutes",
+   "hash": "a3ee23c4dd5b3043",
+   "fetched_at": "2026-12-04T21:04:22+00:00",
+   "first_seen": "2026-12-04T21:04:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5905": {
+   "id": "aluehallitus/2026-09-15",
+   "date": "2026-09-15",
+   "stage": "minutes",
+   "hash": "14179ba5f4f86eec",
+   "fetched_at": "2026-12-04T21:05:37+00:00",
+   "first_seen": "2026-12-04T21:05:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5859": {
+   "id": "nuorisovaltuusto/2026-09-01",
+   "date": "2026-09-01",
+   "stage": "minutes",
+   "hash": "7713142f615b3e26",
+   "fetched_at": "2026-12-04T21:06:32+00:00",
+   "first_seen": "2026-12-04T21:06:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5872": {
+   "id": "tarkastuslautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "55f118b25229247f",
+   "fetched_at": "2026-12-04T21:07:22+00:00",
+   "first_seen": "2026-12-04T21:07:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5689": {
+   "id": "turvallisuuslautakunta/2026-08-26",
+   "date": "2026-08-26",
+   "stage": "minutes",
+   "hash": "c504461666ab5c94",
+   "fetched_at": "2026-12-04T21:08:32+00:00",
+   "first_seen": "2026-12-04T21:08:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5851": {
+   "id": "aluehallitus/2026-08-25",
+   "date": "2026-08-25",
+   "stage": "minutes",
+   "hash": "1ccf806dfc15c6b6",
+   "fetched_at": "2026-12-04T21:10:32+00:00",
+   "first_seen": "2026-12-04T21:10:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5693": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-08-24",
+   "date": "2026-08-24",
+   "stage": "minutes",
+   "hash": "e2728db5e200e30f",
+   "fetched_at": "2026-12-04T21:11:37+00:00",
+   "first_seen": "2026-12-04T21:11:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5724": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-08-20",
+   "date": "2026-08-20",
+   "stage": "minutes",
+   "hash": "34181266929eea3e",
+   "fetched_at": "2026-12-04T21:12:47+00:00",
+   "first_seen": "2026-12-04T21:12:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5828": {
+   "id": "vammaisneuvosto/2026-08-17",
+   "date": "2026-08-17",
+   "stage": "minutes",
+   "hash": "f20555efed25d580",
+   "fetched_at": "2026-12-04T21:13:42+00:00",
+   "first_seen": "2026-12-04T21:13:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5840": {
+   "id": "konserni-ja-toimitilajaosto/2026-08-11",
+   "date": "2026-08-11",
+   "stage": "minutes",
+   "hash": "3617fd64934c5cbd",
+   "fetched_at": "2026-12-04T21:14:22+00:00",
+   "first_seen": "2026-12-04T21:14:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5809": {
+   "id": "aluehallitus/2026-08-04",
+   "date": "2026-08-04",
+   "stage": "minutes",
+   "hash": "b4e95d3b40dc7ac1",
+   "fetched_at": "2026-12-04T21:15:42+00:00",
+   "first_seen": "2026-12-04T21:15:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5739": {
+   "id": "aluehallitus/2026-06-23",
+   "date": "2026-06-23",
+   "stage": "minutes",
+   "hash": "f21f9c566fa0f95c",
+   "fetched_at": "2026-12-04T21:17:02+00:00",
+   "first_seen": "2026-12-04T21:17:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5698": {
+   "id": "aluevaltuusto/2026-06-16",
+   "date": "2026-06-16",
+   "stage": "minutes",
+   "hash": "76d9ec7004046224",
+   "fetched_at": "2026-12-04T21:18:47+00:00",
+   "first_seen": "2026-12-04T21:18:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5855": {
+   "id": "valfardsomradesfullmaktige/2026-06-16",
+   "date": "2026-06-16",
+   "stage": "minutes",
+   "hash": "57846535be9120f2",
+   "fetched_at": "2026-12-04T21:18:57+00:00",
+   "first_seen": "2026-12-04T21:18:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5747": {
+   "id": "konserni-ja-toimitilajaosto/2026-06-09",
+   "date": "2026-06-09",
+   "stage": "minutes",
+   "hash": "0ed292acc940a80a",
+   "fetched_at": "2026-12-04T21:19:37+00:00",
+   "first_seen": "2026-12-04T21:19:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5729": {
+   "id": "tarkastuslautakunta/2026-06-03",
+   "date": "2026-06-03",
+   "stage": "minutes",
+   "hash": "306341fbf6ea67e1",
+   "fetched_at": "2026-12-04T21:20:22+00:00",
+   "first_seen": "2026-12-04T21:20:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5683": {
+   "id": "aluehallitus/2026-06-02",
+   "date": "2026-06-02",
+   "stage": "minutes",
+   "hash": "c47a82091d70e4df",
+   "fetched_at": "2026-12-04T21:23:12+00:00",
+   "first_seen": "2026-12-04T21:23:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5702": {
+   "id": "tarkastuslautakunta/2026-06-01",
+   "date": "2026-06-01",
+   "stage": "minutes",
+   "hash": "c8af7e4aa7bccff2",
+   "fetched_at": "2026-12-04T21:23:52+00:00",
+   "first_seen": "2026-12-04T21:23:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5678": {
+   "id": "nationalspraksnamnden/2026-05-27",
+   "date": "2026-05-27",
+   "stage": "minutes",
+   "hash": "7ba4103085d46af6",
+   "fetched_at": "2026-12-04T21:24:42+00:00",
+   "first_seen": "2026-12-04T21:24:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5660": {
+   "id": "tarkastuslautakunta/2026-05-27",
+   "date": "2026-05-27",
+   "stage": "minutes",
+   "hash": "04f09c8990211294",
+   "fetched_at": "2026-12-04T21:25:32+00:00",
+   "first_seen": "2026-12-04T21:25:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5639": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "7547866348e95654",
+   "fetched_at": "2026-12-04T21:26:42+00:00",
+   "first_seen": "2026-12-04T21:26:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5643": {
+   "id": "turvallisuuslautakunta/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "89760f4c577c52be",
+   "fetched_at": "2026-12-04T21:27:47+00:00",
+   "first_seen": "2026-12-04T21:27:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5544": {
+   "id": "vanhusneuvosto/2026-05-21",
+   "date": "2026-05-21",
+   "stage": "minutes",
+   "hash": "a8d805b84b68f973",
+   "fetched_at": "2026-12-04T21:29:12+00:00",
+   "first_seen": "2026-12-04T21:29:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5585": {
+   "id": "vammaisneuvosto/2026-05-20",
+   "date": "2026-05-20",
+   "stage": "minutes",
+   "hash": "d6a677ba0264fcda",
+   "fetched_at": "2026-12-04T21:29:57+00:00",
+   "first_seen": "2026-12-04T21:29:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5667": {
+   "id": "konserni-ja-toimitilajaosto/2026-05-19",
+   "date": "2026-05-19",
+   "stage": "minutes",
+   "hash": "eb31a33b04d56c50",
+   "fetched_at": "2026-12-04T21:30:47+00:00",
+   "first_seen": "2026-12-04T21:30:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5593": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-05-19",
+   "date": "2026-05-19",
+   "stage": "minutes",
+   "hash": "912c51b0b7c5dc4b",
+   "fetched_at": "2026-12-04T21:32:07+00:00",
+   "first_seen": "2026-12-04T21:32:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5635": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-05-19",
+   "date": "2026-05-19",
+   "stage": "minutes",
+   "hash": "92c24d7ea7bcec0e",
+   "fetched_at": "2026-12-04T21:32:47+00:00",
+   "first_seen": "2026-12-04T21:32:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5575": {
+   "id": "aluehallitus/2026-05-12",
+   "date": "2026-05-12",
+   "stage": "minutes",
+   "hash": "63bc06cb1b0c2852",
+   "fetched_at": "2026-12-04T21:34:52+00:00",
+   "first_seen": "2026-12-04T21:34:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5612": {
+   "id": "nuorisovaltuusto/2026-05-12",
+   "date": "2026-05-12",
+   "stage": "minutes",
+   "hash": "bc54e181ac7b7d9f",
+   "fetched_at": "2026-12-04T21:35:57+00:00",
+   "first_seen": "2026-12-04T21:35:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5581": {
+   "id": "vammaisneuvosto/2026-05-12",
+   "date": "2026-05-12",
+   "stage": "minutes",
+   "hash": "57084ddf80af5bc6",
+   "fetched_at": "2026-12-04T21:36:27+00:00",
+   "first_seen": "2026-12-04T21:36:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5540": {
+   "id": "vanhusneuvosto/2026-05-12",
+   "date": "2026-05-12",
+   "stage": "minutes",
+   "hash": "8064ee02b3b08222",
+   "fetched_at": "2026-12-04T21:36:57+00:00",
+   "first_seen": "2026-12-04T21:36:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5622": {
+   "id": "konserni-ja-toimitilajaosto/2026-05-07",
+   "date": "2026-05-07",
+   "stage": "minutes",
+   "hash": "a489f0ab41763dcd",
+   "fetched_at": "2026-12-04T21:37:32+00:00",
+   "first_seen": "2026-12-04T21:37:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5606": {
+   "id": "tarkastuslautakunta/2026-05-06",
+   "date": "2026-05-06",
+   "stage": "minutes",
+   "hash": "bf1c94fe6316ee2f",
+   "fetched_at": "2026-12-04T21:38:22+00:00",
+   "first_seen": "2026-12-04T21:38:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5409": {
+   "id": "turvallisuuslautakunta/2026-04-29",
+   "date": "2026-04-29",
+   "stage": "minutes",
+   "hash": "a0ecb4f173ca4126",
+   "fetched_at": "2026-12-04T21:39:42+00:00",
+   "first_seen": "2026-12-04T21:39:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5492": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-04-28",
+   "date": "2026-04-28",
+   "stage": "minutes",
+   "hash": "4b0d39b462617ec7",
+   "fetched_at": "2026-12-04T21:40:52+00:00",
+   "first_seen": "2026-12-04T21:40:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5510": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-04-23",
+   "date": "2026-04-23",
+   "stage": "minutes",
+   "hash": "e817cd882a7ea8b0",
+   "fetched_at": "2026-12-04T21:42:02+00:00",
+   "first_seen": "2026-12-04T21:42:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5520": {
+   "id": "vammaisneuvosto/2026-04-22",
+   "date": "2026-04-22",
+   "stage": "minutes",
+   "hash": "2308ab9017d006fb",
+   "fetched_at": "2026-12-04T21:42:57+00:00",
+   "first_seen": "2026-12-04T21:42:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5478": {
+   "id": "aluevaltuusto/2026-04-21",
+   "date": "2026-04-21",
+   "stage": "minutes",
+   "hash": "ae9143178ba08a4c",
+   "fetched_at": "2026-12-04T21:43:47+00:00",
+   "first_seen": "2026-12-04T21:43:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5813": {
+   "id": "valfardsomradesfullmaktige/2026-04-21",
+   "date": "2026-04-21",
+   "stage": "minutes",
+   "hash": "83b86b0fbddbb287",
+   "fetched_at": "2026-12-04T21:43:57+00:00",
+   "first_seen": "2026-12-04T21:43:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5530": {
+   "id": "tarkastuslautakunta/2026-04-15",
+   "date": "2026-04-15",
+   "stage": "minutes",
+   "hash": "fb6a662d43aa729e",
+   "fetched_at": "2026-12-04T21:44:42+00:00",
+   "first_seen": "2026-12-04T21:44:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5524": {
+   "id": "aluehallitus/2026-04-14",
+   "date": "2026-04-14",
+   "stage": "minutes",
+   "hash": "8ff09a063632c8e7",
+   "fetched_at": "2026-12-04T21:46:42+00:00",
+   "first_seen": "2026-12-04T21:46:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5474": {
+   "id": "tarkastuslautakunta/2026-04-01",
+   "date": "2026-04-01",
+   "stage": "minutes",
+   "hash": "2b4a6da604514a8a",
+   "fetched_at": "2026-12-04T21:47:27+00:00",
+   "first_seen": "2026-12-04T21:47:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5486": {
+   "id": "konserni-ja-toimitilajaosto/2026-03-31",
+   "date": "2026-03-31",
+   "stage": "minutes",
+   "hash": "5a75026310bbeee2",
+   "fetched_at": "2026-12-04T21:48:32+00:00",
+   "first_seen": "2026-12-04T21:48:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5450": {
+   "id": "nuorisovaltuusto/2026-03-26",
+   "date": "2026-03-26",
+   "stage": "minutes",
+   "hash": "d57b38b7adb44cbd",
+   "fetched_at": "2026-12-04T21:50:02+00:00",
+   "first_seen": "2026-12-04T21:50:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5462": {
+   "id": "nationalspraksnamnden/2026-03-25",
+   "date": "2026-03-25",
+   "stage": "minutes",
+   "hash": "18b6ebbac549c42f",
+   "fetched_at": "2026-12-04T21:50:52+00:00",
+   "first_seen": "2026-12-04T21:50:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5405": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-03-25",
+   "date": "2026-03-25",
+   "stage": "minutes",
+   "hash": "d32a3972ce971138",
+   "fetched_at": "2026-12-04T21:52:02+00:00",
+   "first_seen": "2026-12-04T21:52:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5442": {
+   "id": "aluehallitus/2026-03-24",
+   "date": "2026-03-24",
+   "stage": "minutes",
+   "hash": "449fa3b113c73bc1",
+   "fetched_at": "2026-12-04T21:53:57+00:00",
+   "first_seen": "2026-12-04T21:53:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6185": {
+   "id": "valfardsomradesstyrelsen/2026-03-24",
+   "date": "2026-03-24",
+   "stage": "minutes",
+   "hash": "ece46536361b0334",
+   "fetched_at": "2026-12-04T21:54:07+00:00",
+   "first_seen": "2026-12-04T21:54:07+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5436": {
+   "id": "tarkastuslautakunta/2026-03-18",
+   "date": "2026-03-18",
+   "stage": "minutes",
+   "hash": "aec61367e663f6b8",
+   "fetched_at": "2026-12-04T21:54:52+00:00",
+   "first_seen": "2026-12-04T21:54:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5401": {
+   "id": "vammaisneuvosto/2026-03-18",
+   "date": "2026-03-18",
+   "stage": "minutes",
+   "hash": "3486574d6cbf07b9",
+   "fetched_at": "2026-12-04T21:55:52+00:00",
+   "first_seen": "2026-12-04T21:55:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5302": {
+   "id": "vanhusneuvosto/2026-03-18",
+   "date": "2026-03-18",
+   "stage": "minutes",
+   "hash": "4262f51a304237fc",
+   "fetched_at": "2026-12-04T21:56:57+00:00",
+   "first_seen": "2026-12-04T21:56:57+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5357": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-03-11",
+   "date": "2026-03-11",
+   "stage": "minutes",
+   "hash": "4d164839db1cbf0e",
+   "fetched_at": "2026-12-04T21:57:52+00:00",
+   "first_seen": "2026-12-04T21:57:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5382": {
+   "id": "aluehallitus/2026-03-10",
+   "date": "2026-03-10",
+   "stage": "minutes",
+   "hash": "c7d532780a955a4f",
+   "fetched_at": "2026-12-04T21:59:32+00:00",
+   "first_seen": "2026-12-04T21:59:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6093": {
+   "id": "valfardsomradesstyrelsen/2026-03-10",
+   "date": "2026-03-10",
+   "stage": "minutes",
+   "hash": "2436dcc2a43d7b80",
+   "fetched_at": "2026-12-04T21:59:42+00:00",
+   "first_seen": "2026-12-04T21:59:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5388": {
+   "id": "tarkastuslautakunta/2026-03-04",
+   "date": "2026-03-04",
+   "stage": "minutes",
+   "hash": "c9c7b2727d2131c2",
+   "fetched_at": "2026-12-04T22:00:32+00:00",
+   "first_seen": "2026-12-04T22:00:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5369": {
+   "id": "aluevaltuusto/2026-03-03",
+   "date": "2026-03-03",
+   "stage": "minutes",
+   "hash": "19afb792bd3a90b2",
+   "fetched_at": "2026-12-04T22:01:42+00:00",
+   "first_seen": "2026-12-04T22:01:42+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5598": {
+   "id": "valfardsomradesfullmaktige/2026-03-03",
+   "date": "2026-03-03",
+   "stage": "minutes",
+   "hash": "9150b80b33abf1a6",
+   "fetched_at": "2026-12-04T22:01:52+00:00",
+   "first_seen": "2026-12-04T22:01:52+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5343": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-02-19",
+   "date": "2026-02-19",
+   "stage": "minutes",
+   "hash": "219e0911fc50c094",
+   "fetched_at": "2026-12-04T22:02:47+00:00",
+   "first_seen": "2026-12-04T22:02:47+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5322": {
+   "id": "nationalspraksnamnden/2026-02-18",
+   "date": "2026-02-18",
+   "stage": "minutes",
+   "hash": "f0b7ab374f981573",
+   "fetched_at": "2026-12-04T22:03:32+00:00",
+   "first_seen": "2026-12-04T22:03:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5349": {
+   "id": "aluehallitus/2026-02-17",
+   "date": "2026-02-17",
+   "stage": "minutes",
+   "hash": "dcaed83aecf2557c",
+   "fetched_at": "2026-12-04T22:05:22+00:00",
+   "first_seen": "2026-12-04T22:05:22+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6089": {
+   "id": "valfardsomradesstyrelsen/2026-02-17",
+   "date": "2026-02-17",
+   "stage": "minutes",
+   "hash": "ea8c8a5c598f3958",
+   "fetched_at": "2026-12-04T22:05:32+00:00",
+   "first_seen": "2026-12-04T22:05:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5314": {
+   "id": "vammaisneuvosto/2026-02-16",
+   "date": "2026-02-16",
+   "stage": "minutes",
+   "hash": "c4222e3728a3716a",
+   "fetched_at": "2026-12-04T22:06:27+00:00",
+   "first_seen": "2026-12-04T22:06:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5295": {
+   "id": "aluevaltuusto/2026-02-12",
+   "date": "2026-02-12",
+   "stage": "minutes",
+   "hash": "eb6fd455234a0a5e",
+   "fetched_at": "2026-12-04T22:07:27+00:00",
+   "first_seen": "2026-12-04T22:07:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5285": {
+   "id": "valfardsomradesfullmaktige/2026-02-12",
+   "date": "2026-02-12",
+   "stage": "minutes",
+   "hash": "a40da406db0a183e",
+   "fetched_at": "2026-12-04T22:07:37+00:00",
+   "first_seen": "2026-12-04T22:07:37+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5327": {
+   "id": "konserni-ja-toimitilajaosto/2026-02-10",
+   "date": "2026-02-10",
+   "stage": "minutes",
+   "hash": "b68fa135a82aeb07",
+   "fetched_at": "2026-12-04T22:08:32+00:00",
+   "first_seen": "2026-12-04T22:08:32+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5306": {
+   "id": "tarkastuslautakunta/2026-02-04",
+   "date": "2026-02-04",
+   "stage": "minutes",
+   "hash": "fb4558e31ff96bcf",
+   "fetched_at": "2026-12-04T22:09:18+00:00",
+   "first_seen": "2026-12-04T22:09:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5229": {
+   "id": "turvallisuuslautakunta/2026-02-04",
+   "date": "2026-02-04",
+   "stage": "minutes",
+   "hash": "1e65c8e46f762802",
+   "fetched_at": "2026-12-04T22:10:27+00:00",
+   "first_seen": "2026-12-04T22:10:27+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5269": {
+   "id": "nuorisovaltuusto/2026-02-03",
+   "date": "2026-02-03",
+   "stage": "minutes",
+   "hash": "6954564eae659e9a",
+   "fetched_at": "2026-12-04T22:12:02+00:00",
+   "first_seen": "2026-12-04T22:12:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5258": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-02-03",
+   "date": "2026-02-03",
+   "stage": "minutes",
+   "hash": "6af7b0b62f9bcc3b",
+   "fetched_at": "2026-12-04T22:13:02+00:00",
+   "first_seen": "2026-12-04T22:13:02+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5205": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2026-01-29",
+   "date": "2026-01-29",
+   "stage": "minutes",
+   "hash": "7a94524929d61882",
+   "fetched_at": "2026-12-04T22:14:12+00:00",
+   "first_seen": "2026-12-04T22:14:12+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5245": {
+   "id": "aluehallitus/2026-01-27",
+   "date": "2026-01-27",
+   "stage": "minutes",
+   "hash": "dea840b29fc2024c",
+   "fetched_at": "2026-12-04T22:16:08+00:00",
+   "first_seen": "2026-12-04T22:16:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6085": {
+   "id": "valfardsomradesstyrelsen/2026-01-27",
+   "date": "2026-01-27",
+   "stage": "minutes",
+   "hash": "5855bf0427a2b380",
+   "fetched_at": "2026-12-04T22:16:18+00:00",
+   "first_seen": "2026-12-04T22:16:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5211": {
+   "id": "konserni-ja-toimitilajaosto/2026-01-20",
+   "date": "2026-01-20",
+   "stage": "minutes",
+   "hash": "d0e6375329d322f3",
+   "fetched_at": "2026-12-04T22:17:08+00:00",
+   "first_seen": "2026-12-04T22:17:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5225": {
+   "id": "tarkastuslautakunta/2026-01-20",
+   "date": "2026-01-20",
+   "stage": "minutes",
+   "hash": "f36165a4e2f3cc68",
+   "fetched_at": "2026-12-04T22:17:58+00:00",
+   "first_seen": "2026-12-04T22:17:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5197": {
+   "id": "nuorisovaltuusto/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "agenda",
+   "hash": "95dab02502c80bb1",
+   "fetched_at": "2026-12-04T22:18:33+00:00",
+   "first_seen": "2026-12-04T22:18:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5108": {
+   "id": "vammaisneuvosto/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "minutes",
+   "hash": "8c5a0a7b44a185d1",
+   "fetched_at": "2026-12-04T22:19:33+00:00",
+   "first_seen": "2026-12-04T22:19:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5043": {
+   "id": "vanhusneuvosto/2026-01-19",
+   "date": "2026-01-19",
+   "stage": "minutes",
+   "hash": "2aac412466d42b10",
+   "fetched_at": "2026-12-04T22:20:38+00:00",
+   "first_seen": "2026-12-04T22:20:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5104": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2026-01-15",
+   "date": "2026-01-15",
+   "stage": "minutes",
+   "hash": "be01167b1a85fdd4",
+   "fetched_at": "2026-12-04T22:21:33+00:00",
+   "first_seen": "2026-12-04T22:21:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5093": {
+   "id": "aluehallitus/2026-01-13",
+   "date": "2026-01-13",
+   "stage": "minutes",
+   "hash": "21a2cc3e2ed88db1",
+   "fetched_at": "2026-12-04T22:22:33+00:00",
+   "first_seen": "2026-12-04T22:22:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6081": {
+   "id": "valfardsomradesstyrelsen/2026-01-13",
+   "date": "2026-01-13",
+   "stage": "minutes",
+   "hash": "f075a169f28ba4fe",
+   "fetched_at": "2026-12-04T22:22:43+00:00",
+   "first_seen": "2026-12-04T22:22:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5084": {
+   "id": "vammaisneuvosto/2026-01-05",
+   "date": "2026-01-05",
+   "stage": "minutes",
+   "hash": "6535f3469f67e17c",
+   "fetched_at": "2026-12-04T22:23:13+00:00",
+   "first_seen": "2026-12-04T22:23:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5011": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2025-12-18",
+   "date": "2025-12-18",
+   "stage": "minutes",
+   "hash": "7a5df206c1886527",
+   "fetched_at": "2026-12-04T22:24:48+00:00",
+   "first_seen": "2026-12-04T22:24:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4984": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2025-12-17",
+   "date": "2025-12-17",
+   "stage": "minutes",
+   "hash": "2d9d28b5e399d85c",
+   "fetched_at": "2026-12-04T22:25:48+00:00",
+   "first_seen": "2026-12-04T22:25:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5048": {
+   "id": "aluehallitus/2025-12-16",
+   "date": "2025-12-16",
+   "stage": "minutes",
+   "hash": "b50e8547abc84bcd",
+   "fetched_at": "2026-12-04T22:27:38+00:00",
+   "first_seen": "2026-12-04T22:27:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5056": {
+   "id": "tarkastuslautakunta/2025-12-16",
+   "date": "2025-12-16",
+   "stage": "minutes",
+   "hash": "878387d8ee8765b2",
+   "fetched_at": "2026-12-04T22:28:28+00:00",
+   "first_seen": "2026-12-04T22:28:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5027": {
+   "id": "nationalspraksnamnden/2025-12-11",
+   "date": "2025-12-11",
+   "stage": "minutes",
+   "hash": "69aeff0d54ec5ced",
+   "fetched_at": "2026-12-04T22:29:18+00:00",
+   "first_seen": "2026-12-04T22:29:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4976": {
+   "id": "aluevaltuusto/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "6b8c10f5e2e7103c",
+   "fetched_at": "2026-12-04T22:31:03+00:00",
+   "first_seen": "2026-12-04T22:31:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5017": {
+   "id": "konserni-ja-toimitilajaosto/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "11c5a08f1deb9307",
+   "fetched_at": "2026-12-04T22:31:48+00:00",
+   "first_seen": "2026-12-04T22:31:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5068": {
+   "id": "valfardsomradesfullmaktige/2025-12-09",
+   "date": "2025-12-09",
+   "stage": "minutes",
+   "hash": "b6887bddf78ffe14",
+   "fetched_at": "2026-12-04T22:31:58+00:00",
+   "first_seen": "2026-12-04T22:31:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4980": {
+   "id": "aluehallitus/2025-12-02",
+   "date": "2025-12-02",
+   "stage": "minutes",
+   "hash": "29b9ae3d9a869669",
+   "fetched_at": "2026-12-04T22:34:18+00:00",
+   "first_seen": "2026-12-04T22:34:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4866": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2025-11-27",
+   "date": "2025-11-27",
+   "stage": "minutes",
+   "hash": "40a0b9cedf120332",
+   "fetched_at": "2026-12-04T22:36:08+00:00",
+   "first_seen": "2026-12-04T22:36:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4911": {
+   "id": "konserni-ja-toimitilajaosto/2025-11-25",
+   "date": "2025-11-25",
+   "stage": "minutes",
+   "hash": "a5d10d4223d964e3",
+   "fetched_at": "2026-12-04T22:36:48+00:00",
+   "first_seen": "2026-12-04T22:36:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4905": {
+   "id": "vammaisneuvosto/2025-11-24",
+   "date": "2025-11-24",
+   "stage": "minutes",
+   "hash": "30bca536eaa6764e",
+   "fetched_at": "2026-12-04T22:37:48+00:00",
+   "first_seen": "2026-12-04T22:37:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4870": {
+   "id": "turvallisuuslautakunta/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "473c3df35d53cd0f",
+   "fetched_at": "2026-12-04T22:39:03+00:00",
+   "first_seen": "2026-12-04T22:39:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4895": {
+   "id": "vanhusneuvosto/2025-11-19",
+   "date": "2025-11-19",
+   "stage": "minutes",
+   "hash": "3fa34f99854eee76",
+   "fetched_at": "2026-12-04T22:39:58+00:00",
+   "first_seen": "2026-12-04T22:39:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4899": {
+   "id": "aluehallitus/2025-11-18",
+   "date": "2025-11-18",
+   "stage": "minutes",
+   "hash": "b24c7e19e3aa4a2b",
+   "fetched_at": "2026-12-04T22:41:48+00:00",
+   "first_seen": "2026-12-04T22:41:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4923": {
+   "id": "tarkastuslautakunta/2025-11-18",
+   "date": "2025-11-18",
+   "stage": "minutes",
+   "hash": "d7b94356ce4d527a",
+   "fetched_at": "2026-12-04T22:42:43+00:00",
+   "first_seen": "2026-12-04T22:42:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4824": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2025-11-17",
+   "date": "2025-11-17",
+   "stage": "minutes",
+   "hash": "d99f784cf084685c",
+   "fetched_at": "2026-12-04T22:44:08+00:00",
+   "first_seen": "2026-12-04T22:44:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4856": {
+   "id": "vanhusneuvosto/2025-11-06",
+   "date": "2025-11-06",
+   "stage": "minutes",
+   "hash": "ad5ac8ea898cedd3",
+   "fetched_at": "2026-12-04T22:45:13+00:00",
+   "first_seen": "2026-12-04T22:45:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4880": {
+   "id": "nationalspraksnamnden/2025-11-05",
+   "date": "2025-11-05",
+   "stage": "minutes",
+   "hash": "a1cc48d3e412e586",
+   "fetched_at": "2026-12-04T22:46:03+00:00",
+   "first_seen": "2026-12-04T22:46:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=5339": {
+   "id": "valfardsomradesfullmaktige/2025-11-05",
+   "date": "2025-11-05",
+   "stage": "minutes",
+   "hash": "4c01ddca614678c9",
+   "fetched_at": "2026-12-04T22:46:13+00:00",
+   "first_seen": "2026-12-04T22:46:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4860": {
+   "id": "aluevaltuusto/2025-11-04",
+   "date": "2025-11-04",
+   "stage": "minutes",
+   "hash": "3a8274b18e94ea2b",
+   "fetched_at": "2026-12-04T22:47:23+00:00",
+   "first_seen": "2026-12-04T22:47:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4846": {
+   "id": "nuorisovaltuusto/2025-10-30",
+   "date": "2025-10-30",
+   "stage": "minutes",
+   "hash": "1e367c8548dab7a6",
+   "fetched_at": "2026-12-04T22:48:28+00:00",
+   "first_seen": "2026-12-04T22:48:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4852": {
+   "id": "konserni-ja-toimitilajaosto/2025-10-29",
+   "date": "2025-10-29",
+   "stage": "minutes",
+   "hash": "bc2a2ddab6522fa6",
+   "fetched_at": "2026-12-04T22:49:18+00:00",
+   "first_seen": "2026-12-04T22:49:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4840": {
+   "id": "aluehallitus/2025-10-22",
+   "date": "2025-10-22",
+   "stage": "minutes",
+   "hash": "bebd7d19c03ca1c3",
+   "fetched_at": "2026-12-04T22:50:18+00:00",
+   "first_seen": "2026-12-04T22:50:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4742": {
+   "id": "turvallisuuslautakunta/2025-10-16",
+   "date": "2025-10-16",
+   "stage": "minutes",
+   "hash": "7b559adf57913a8b",
+   "fetched_at": "2026-12-04T22:51:18+00:00",
+   "first_seen": "2026-12-04T22:51:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4733": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2025-10-15",
+   "date": "2025-10-15",
+   "stage": "minutes",
+   "hash": "1dc0906f116bd6e6",
+   "fetched_at": "2026-12-04T22:52:23+00:00",
+   "first_seen": "2026-12-04T22:52:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4829": {
+   "id": "aluehallitus/2025-10-14",
+   "date": "2025-10-14",
+   "stage": "minutes",
+   "hash": "356ea3f2b469fcfc",
+   "fetched_at": "2026-12-04T22:53:48+00:00",
+   "first_seen": "2026-12-04T22:53:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4805": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2025-10-14",
+   "date": "2025-10-14",
+   "stage": "minutes",
+   "hash": "c1036638a8e768ef",
+   "fetched_at": "2026-12-04T22:54:58+00:00",
+   "first_seen": "2026-12-04T22:54:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4818": {
+   "id": "tarkastuslautakunta/2025-10-08",
+   "date": "2025-10-08",
+   "stage": "minutes",
+   "hash": "298a823cc1abdb35",
+   "fetched_at": "2026-12-04T22:55:53+00:00",
+   "first_seen": "2026-12-04T22:55:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4765": {
+   "id": "aluehallitus/2025-09-30",
+   "date": "2025-09-30",
+   "stage": "minutes",
+   "hash": "c74be9708de5dd79",
+   "fetched_at": "2026-12-04T22:57:18+00:00",
+   "first_seen": "2026-12-04T22:57:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4761": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2025-09-25",
+   "date": "2025-09-25",
+   "stage": "minutes",
+   "hash": "5289598c7b60c9e3",
+   "fetched_at": "2026-12-04T22:58:13+00:00",
+   "first_seen": "2026-12-04T22:58:13+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4775": {
+   "id": "konserni-ja-toimitilajaosto/2025-09-23",
+   "date": "2025-09-23",
+   "stage": "minutes",
+   "hash": "3c9852f7a123921a",
+   "fetched_at": "2026-12-04T22:58:58+00:00",
+   "first_seen": "2026-12-04T22:58:58+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4746": {
+   "id": "tarkastuslautakunta/2025-09-16",
+   "date": "2025-09-16",
+   "stage": "minutes",
+   "hash": "e54af0c494807110",
+   "fetched_at": "2026-12-04T22:59:43+00:00",
+   "first_seen": "2026-12-04T22:59:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4699": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2025-09-10",
+   "date": "2025-09-10",
+   "stage": "minutes",
+   "hash": "2106f11757cbcdda",
+   "fetched_at": "2026-12-04T23:00:33+00:00",
+   "first_seen": "2026-12-04T23:00:33+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4717": {
+   "id": "aluehallitus/2025-09-09",
+   "date": "2025-09-09",
+   "stage": "minutes",
+   "hash": "e2a8a7b60c922f73",
+   "fetched_at": "2026-12-04T23:02:03+00:00",
+   "first_seen": "2026-12-04T23:02:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4721": {
+   "id": "nationalspraksnamnden/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "b2ee29f2c5a67b73",
+   "fetched_at": "2026-12-04T23:03:03+00:00",
+   "first_seen": "2026-12-04T23:03:03+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4690": {
+   "id": "vammaisneuvosto/2025-09-08",
+   "date": "2025-09-08",
+   "stage": "minutes",
+   "hash": "8c7b6db4ada6dfde",
+   "fetched_at": "2026-12-04T23:03:53+00:00",
+   "first_seen": "2026-12-04T23:03:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4713": {
+   "id": "konserni-ja-toimitilajaosto/2025-09-05",
+   "date": "2025-09-05",
+   "stage": "minutes",
+   "hash": "6269b10a02989742",
+   "fetched_at": "2026-12-04T23:04:28+00:00",
+   "first_seen": "2026-12-04T23:04:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4707": {
+   "id": "turvallisuuslautakunta/2025-09-03",
+   "date": "2025-09-03",
+   "stage": "minutes",
+   "hash": "31b4f84956e84e38",
+   "fetched_at": "2026-12-04T23:05:23+00:00",
+   "first_seen": "2026-12-04T23:05:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4679": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "8703bb07f9385593",
+   "fetched_at": "2026-12-04T23:06:23+00:00",
+   "first_seen": "2026-12-04T23:06:23+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4667": {
+   "id": "turvallisuuslautakunta/2025-08-27",
+   "date": "2025-08-27",
+   "stage": "minutes",
+   "hash": "5993761f86378c33",
+   "fetched_at": "2026-12-04T23:06:38+00:00",
+   "first_seen": "2026-12-04T23:06:38+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4639": {
+   "id": "nuorisovaltuusto/2025-08-21",
+   "date": "2025-08-21",
+   "stage": "minutes",
+   "hash": "f001affc68186694",
+   "fetched_at": "2026-12-04T23:07:48+00:00",
+   "first_seen": "2026-12-04T23:07:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4606": {
+   "id": "sosiaalipalvelujen-palvelulautakunta/2025-08-21",
+   "date": "2025-08-21",
+   "stage": "minutes",
+   "hash": "8ff7de20c2735b16",
+   "fetched_at": "2026-12-04T23:08:53+00:00",
+   "first_seen": "2026-12-04T23:08:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4651": {
+   "id": "tarkastuslautakunta/2025-08-20",
+   "date": "2025-08-20",
+   "stage": "minutes",
+   "hash": "feae189e499b351d",
+   "fetched_at": "2026-12-04T23:09:48+00:00",
+   "first_seen": "2026-12-04T23:09:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4630": {
+   "id": "terveyden-ja-sairaanhoidon-palvelulautakunta/2025-08-20",
+   "date": "2025-08-20",
+   "stage": "minutes",
+   "hash": "5a155598bbd64334",
+   "fetched_at": "2026-12-04T23:10:43+00:00",
+   "first_seen": "2026-12-04T23:10:43+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4635": {
+   "id": "aluehallitus/2025-08-15",
+   "date": "2025-08-15",
+   "stage": "minutes",
+   "hash": "611dad603e511820",
+   "fetched_at": "2026-12-04T23:12:18+00:00",
+   "first_seen": "2026-12-04T23:12:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4657": {
+   "id": "konserni-ja-toimitilajaosto/2025-08-15",
+   "date": "2025-08-15",
+   "stage": "minutes",
+   "hash": "711f11e5f3adce7b",
+   "fetched_at": "2026-12-04T23:12:48+00:00",
+   "first_seen": "2026-12-04T23:12:48+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4611": {
+   "id": "konserni-ja-toimitilajaosto/2025-08-11",
+   "date": "2025-08-11",
+   "stage": "minutes",
+   "hash": "f1242ca1d4faee55",
+   "fetched_at": "2026-12-04T23:13:53+00:00",
+   "first_seen": "2026-12-04T23:13:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4588": {
+   "id": "aluehallitus/2025-06-24",
+   "date": "2025-06-24",
+   "stage": "minutes",
+   "hash": "e444b15210172fcd",
+   "fetched_at": "2026-12-04T23:15:08+00:00",
+   "first_seen": "2026-12-04T23:15:08+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4489": {
+   "id": "aluehallitus/2025-06-17",
+   "date": "2025-06-17",
+   "stage": "minutes",
+   "hash": "7e780737b4805efe",
+   "fetched_at": "2026-12-04T23:16:53+00:00",
+   "first_seen": "2026-12-04T23:16:53+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4421": {
+   "id": "aluevaltuusto/2025-06-04",
+   "date": "2025-06-04",
+   "stage": "minutes",
+   "hash": "05fda53e11c583b0",
+   "fetched_at": "2026-12-04T23:18:18+00:00",
+   "first_seen": "2026-12-04T23:18:18+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4988": {
+   "id": "valfardsomradesfullmaktige/2025-06-04",
+   "date": "2025-06-04",
+   "stage": "minutes",
+   "hash": "0dcb5695833bde27",
+   "fetched_at": "2026-12-04T23:18:28+00:00",
+   "first_seen": "2026-12-04T23:18:28+00:00",
+   "parser_version": "0.1.0"
+  },
+  "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=4439": {
+   "id": "tarkastuslautakunta/2025-06-03",
+   "date": "2025-06-03",
+   "stage": "minutes",
+   "hash": "d43defd899bc9ff6",
+   "fetched_at": "2026-12-04T23:19:08+00:00",
+   "first_seen": "2026-12-04T23:19:08+00:00",
+   "parser_version": "0.1.0"
+  }
+ },
+ "last_run": "2026-12-04T23:19:08+00:00"
+}

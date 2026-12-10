@@ -1,0 +1,15 @@
+{
+ "region": "pirkanmaa",
+ "started_at": "2026-12-07T04:14:38+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 21,
+ "changed": 0,
+ "unchanged": 165,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 268,
+ "finished_at": "2026-12-07T04:19:06+00:00",
+ "meetings_total": 186
+}

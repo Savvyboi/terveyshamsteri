@@ -1,0 +1,50 @@
+{
+ "id": "valfardsomradesfullmaktige/2026-10-13",
+ "region": "kymenlaakso",
+ "body_id": "valfardsomradesfullmaktige",
+ "body_name": "Välfärdsområdesfullmäktige",
+ "date": "2026-10-13",
+ "stage": "minutes",
+ "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6143",
+ "pdf_url": null,
+ "time": null,
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "",
+   "title": "Protokoll",
+   "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=7&docid=609222",
+   "pdf_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/fileshow?doctype=3&docid=609222",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": null,
+   "decision": null,
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "Bilagor",
+     "text": "Välfärdsområdesfullmäktige 131026 protokoll"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liitteet (1 kpl)",
+     "url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_attn_tweb.htm?id=609222"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [],
+ "provenance": {
+  "source_url": "https://julkaisut.kymenhva.fi:8443/ktwebscr/pk_asil_tweb.htm?bid=6143",
+  "fetched_at": "2026-12-04T20:53:57+00:00",
+  "content_hash": "f1f586fbff413295",
+  "parser_version": "0.1.0",
+  "platform": "tweb",
+  "first_seen": "2026-12-04T20:53:57+00:00"
+ }
+}

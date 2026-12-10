@@ -1,0 +1,142 @@
+[
+ {
+  "id": "aluehallitus",
+  "name": "Aluehallitus",
+  "type": "board",
+  "url": "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=683",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaalilautakunta",
+  "name": "Aluevaalilautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=1162",
+  "language": "fi"
+ },
+ {
+  "id": "aluevaltuusto",
+  "name": "Aluevaltuusto",
+  "type": "council",
+  "url": "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=1029",
+  "language": "fi"
+ },
+ {
+  "id": "hyvinvointi-ja-yhdyspintalautakunta",
+  "name": "Hyvinvointi- ja yhdyspintalautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=592",
+  "language": "fi"
+ },
+ {
+  "id": "hyvinvointialueen-nuorisovaltuusto",
+  "name": "Hyvinvointialueen nuorisovaltuusto",
+  "type": "advisory",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=1906",
+  "language": "fi"
+ },
+ {
+  "id": "hyvinvointialueen-vammaisneuvosto",
+  "name": "Hyvinvointialueen vammaisneuvosto",
+  "type": "advisory",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=1849",
+  "language": "fi"
+ },
+ {
+  "id": "hyvinvointialueen-vanhusneuvosto",
+  "name": "Hyvinvointialueen vanhusneuvosto",
+  "type": "advisory",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=1832",
+  "language": "fi"
+ },
+ {
+  "id": "konserni-ja-tilajaosto",
+  "name": "Konserni- ja tilajaosto",
+  "type": "section",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3778",
+  "language": "fi"
+ },
+ {
+  "id": "lapin-hyvinvointialueen-aluehallitus",
+  "name": "Lapin hyvinvointialueen aluehallitus",
+  "type": "board",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=416",
+  "language": "fi"
+ },
+ {
+  "id": "lapin-hyvinvointialueen-aluevaltuusto",
+  "name": "Lapin hyvinvointialueen aluevaltuusto",
+  "type": "council",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=387",
+  "language": "fi"
+ },
+ {
+  "id": "lapin-hyvinvointialueen-tarkastuslautakunta",
+  "name": "Lapin hyvinvointialueen tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=521",
+  "language": "fi"
+ },
+ {
+  "id": "lapin-sairaanhoitopiirin-tarkastuslautakunta",
+  "name": "Lapin sairaanhoitopiirin tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=161",
+  "language": "fi"
+ },
+ {
+  "id": "lapin-sairaanhoitopiirin-yhtymahallitus",
+  "name": "Lapin sairaanhoitopiirin yhtymähallitus",
+  "type": "board",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=138",
+  "language": "fi"
+ },
+ {
+  "id": "lapin-sairaanhoitopiirin-yhtymavaltuusto",
+  "name": "Lapin sairaanhoitopiirin yhtymävaltuusto",
+  "type": "council",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=126",
+  "language": "fi"
+ },
+ {
+  "id": "osallisuus-ja-asiakkuuslautakunta",
+  "name": "Osallisuus- ja asiakkuuslautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=652",
+  "language": "fi"
+ },
+ {
+  "id": "pelastus-ja-valmiuslautakunta",
+  "name": "Pelastus- ja valmiuslautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=703",
+  "language": "fi"
+ },
+ {
+  "id": "saamen-kielen-lautakunta",
+  "name": "Saamen kielen lautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=2388",
+  "language": "fi"
+ },
+ {
+  "id": "sosiaali-ja-terveyspalveluiden-lautakunta",
+  "name": "Sosiaali- ja terveyspalveluiden lautakunta",
+  "type": "committee",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=3676",
+  "language": "fi"
+ },
+ {
+  "id": "tarkastuslautakunta",
+  "name": "Tarkastuslautakunta",
+  "type": "committee",
+  "url": "https://lapinhva-julkaisu.triplancloud.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=696",
+  "language": "fi"
+ },
+ {
+  "id": "toimeentulotukiasioiden-neuvottelukunta",
+  "name": "Toimeentulotukiasioiden neuvottelukunta",
+  "type": "advisory",
+  "url": "https://lapha-julkaisu.tweb.fi/ktwebscr/pk_tek_tweb.htm#kirjaamo=2416",
+  "language": "fi"
+ }
+]

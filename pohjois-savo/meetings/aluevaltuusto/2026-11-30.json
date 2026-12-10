@@ -1,0 +1,1359 @@
+{
+ "id": "aluevaltuusto/2026-11-30",
+ "region": "pohjois-savo",
+ "body_id": "aluevaltuusto",
+ "body_name": "Aluevaltuusto",
+ "date": "2026-11-30",
+ "stage": "minutes",
+ "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meeting&id=20261175",
+ "pdf_url": "https://pshva.oncloudos.com/kokous/20261175.PDF",
+ "time": "09:20 - 12:46",
+ "place": null,
+ "language": "fi",
+ "items": [
+  {
+   "number": "65",
+   "title": "Kokouksen laillisuus ja päätösvaltaisuus",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-1",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-1.PDF",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Todetaan kokous laillisesti koolle kutsutuksi ja päätösvaltaiseksi.\n\nKutsu aluevaltuuston kokoukseen on toimitettu sähköisen kokousjärjestelän kautta. Kutsu on lähetetty Pohjois-Savon hyvinvointialue­en hallintosäännön 124 §:n mukaan vähintään 7 päivää ennen kokousta. Aluevaltuuston kokouksen kutsuu koolle valtuuston puheenjohtaja.\n\nKokouksesta on annettu yleisesti tieto hyvinvointialuelain 99 §:n mukaan siten, että kokouskutsu on julkaistu yleisessä tietoverkossa Pohjois-Savon hyvinvointialueen internet-sivuilla.\n\nAluevaltuusto on päätösvaltainen, kun vähintään kaksi kolmasosaa (2/3) aluevaltuutetuista on läsnä.",
+   "decision": "Kokous todettiin lailliseksi ja päätösvaltaiseksi.\n\nLäsnä on 68 aluevaltuutettua ja vara-aluevaltuutettua.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Kokouksen laillisuus ja päätösvaltaisuus"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Kokous todettiin lailliseksi ja päätösvaltaiseksi.\n\nLäsnä on 68 aluevaltuutettua ja vara-aluevaltuutettua."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Todetaan kokous laillisesti koolle kutsutuksi ja päätösvaltaiseksi.\n\nKutsu aluevaltuuston kokoukseen on toimitettu sähköisen kokousjärjestelän kautta. Kutsu on lähetetty Pohjois-Savon hyvinvointialue­en hallintosäännön 124 §:n mukaan vähintään 7 päivää ennen kokousta. Aluevaltuuston kokouksen kutsuu koolle valtuuston puheenjohtaja.\n\nKokouksesta on annettu yleisesti tieto hyvinvointialuelain 99 §:n mukaan siten, että kokouskutsu on julkaistu yleisessä tietoverkossa Pohjois-Savon hyvinvointialueen internet-sivuilla.\n\nAluevaltuusto on päätösvaltainen, kun vähintään kaksi kolmasosaa (2/3) aluevaltuutetuista on läsnä."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "66",
+   "title": "Pöytäkirjantarkastajien valinta",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-2",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-2.PDF",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Toimielin valitsee pöytäkirjantarkastajat tarkastamaan tämän kokouksen pöytäkirjan. Pöytäkirjantarkastajat toiminevat myös ääntenlaskijoina mahdollisten äänestysten sattuessa. Vuorossa ovat Arttu Leppäkynnäs ja Taru Lindholm.",
+   "decision": "Pöytäkirjantarkastajiksi valittiin Arttu Leppäkynnäs ja Kari Loponen.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Pöytäkirjantarkastajien valinta"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Pöytäkirjantarkastajiksi valittiin Arttu Leppäkynnäs ja Kari Loponen."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Toimielin valitsee pöytäkirjantarkastajat tarkastamaan tämän kokouksen pöytäkirjan. Pöytäkirjantarkastajat toiminevat myös ääntenlaskijoina mahdollisten äänestysten sattuessa. Vuorossa ovat Arttu Leppäkynnäs ja Taru Lindholm."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "67",
+   "title": "Asioiden käsittelyjärjestys",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-3",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-3.PDF",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Toimielin hyväksyy esityslistan kokouksen asioiden käsittelyjärjes­tykseksi.",
+   "decision": "Käsitellään § 73 Eropyyntö, Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä, Tytti Luoma ennen § 72 Eropyyntö Pohjois-Savon hyvinvointialueen tarkastuslautakunnan jäsenyydestä, Suvi Suutarinen. Muuten asiat käsitellään esityslistan mukaisessa järjestyksessä.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Asioiden käsittelyjärjestys"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Käsitellään § 73 Eropyyntö, Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä, Tytti Luoma ennen § 72 Eropyyntö Pohjois-Savon hyvinvointialueen tarkastuslautakunnan jäsenyydestä, Suvi Suutarinen. Muuten asiat käsitellään esityslistan mukaisessa järjestyksessä."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Toimielin hyväksyy esityslistan kokouksen asioiden käsittelyjärjes­tykseksi."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "68",
+   "title": "Alijäämien kattamisen lisäaikahakemus",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-4",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-4.PDF",
+   "diary_number": "2994/02.02.02/2026",
+   "preparer": null,
+   "presenter": "hyvinvointialuejohtaja",
+   "proposal": "Aluevaltuusto hyväksyy täydennetyn hakemuksen alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka.\n\nEnnakkovaikutusten arviointi\n\nAlijäämien kattaminen vuoden 2026 loppuun mennessä on mahdotonta ilman lakisääteisten palveluiden vaarantumista. Hyvinvointialue tarvitsee alijäämien kattamiseen aikaa vuoteen 2029 saakka, jotta tarvittavat muutokset toiminnassa saadaan toteutettua.",
+   "decision": "Annukka Ojala teki vastaesityksen:\n\nEsitän, että lisäaikahakemuksen täydennystä ei hyväksytä.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Valmistelija(t)\nKari Janhonen, Anne Halttunen\n\nanne.halttunen(at)pshyvinvointialue, Arja Matsi\n\narja.matsi(at)pshyvinvointialue"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Annukka Ojala teki vastaesityksen:\n\nEsitän, että lisäaikahakemuksen täydennystä ei hyväksytä."
+    },
+    {
+     "heading": "Perustelut",
+     "text": "Täydennetyt asiakirjat eivät riittävällä tavalla osoita, että hyvinvointialue kykenisi samanaikaisesti kattamaan alijäämät ja turvaamaan lakisääteisten palvelujen järjestämisen niillä palvelualueilla, joilla ennakollisen talouden ohjauksen menettelyn muistiossa on todettu merkittäviä palvelupuutteita. Täydennyksessä kuvattujen säästötoimien taloudellinen vaikutus perustuu osin oletuksiin ja myöhemmin täsmentyviin toimenpiteisiin, joiden toteutettavuudesta ei ole esitetty riittävää näyttöä. Samanaikaisesti useisiin sellaisiin palveluihin kohdistetaan henkilöstö- ja palveluresurssien vähennyksiä, joiden saatavuudessa, määräaikojen toteutumisessa tai palvelutasossa on jo ennestään todettu merkittäviä puutteita. Täydennykseen sisältyy useita keskeisiä ristiriitoja palvelupuutteiden korjaamisen ja esitettyjen henkilöstö- sekä palveluresurssien vähennysten välillä.\n\nAnnukka Ojalan vastaesitystä kannattivat Pirjo Backman, Jari Saario, Sari Essayh, Anne Kumpusalo-Vauhkonen ja Leena Pöksyläinen.\n\nPekka Taipale teki vastaesityksen:\n\ns. 12 teksti muutetaan seuraavasti: Tiukemmat skenaariot tarkoittavat siirtymistä mm. alueellisiin sote ja perhekeskuksin irti kuntapohjaisesta järjestelmästä, kuitenkin jätetään vähintään 8 alueellista sote- ja perhekeskusta, ja niitä täydentävä palvelurakenne.\n\nPekka Taipaleen vastaesitystä kannattivat Kati Åhman, Anne Aholainen, Aino Kanniainen, Jari Saario, Sari Järn, Sanna Kauppinen, Pia Hedman, Vesa Linnanmäki, Nea Tolvanen, Tuomo Lapveteläinen, Anne Kumpusalo-Vauhkonen, Kirsi Lappalainen, Erkki Hynninen, Harri Väänänen ja Kati Hynninen.\n\nAnne Kumpusalo-Vauhkonen ja Sanna Kauppinen tekivät vastaesityksen:\n\nSivu 11 poistetaan viidennen kappaleen ensimmäisen lauseen jälkeiset lauseet alkaen Tiukimmat skenaariot ja päättyen lauseeseen ...Myös osastoverkko tiivistyisi nykyisestä.\n\nSivu 12 vähintään 15 miljoonan euron kustannusvaikutustavoite poistetaan kolmannen pyörylän kohta kokonaan ja laitetaan sen tilalle erikoissairaanhoito pois lukien Iisalmen ja Varkauden esh. ESH lisätään konsultaatioita ja tehostetaan prosesseja, kehitetään digipalveluja sekä tehostetaan tilojen käyttöä.\n\nAnne Kumpusalo-Vauhkosen ja Sanna Kauppisen vastaesitystä kannattivat Pekka Taipale, Tiia Eskelinen, Merja Jalkala, Aino Kanniainen, Sari Järn, Harri Väänänen ja Kari Riihola.\n\nKati Hynninen teki vastaesityksen:\n\nEsitän, että aluevaltuusto hyväksyy aluehallituksen päätösesityksen seuraavin muutoksin:\n\n• Tuottavuus- ja taloudellisuusohjelmaan vuodelle 2027 kirjattu pelastustoimen 13,7 henkilötyövuoden vähennys ja siihen liittyvä 800 000 euron henkilöstökustannusten säästötavoite poistetaan lakisääteisten pelastustoimen palvelujen turvaamiseksi.\n\n• Vastaava 800 000 euron sopeutustavoite kohdennetaan yleisten palveluiden toimialalle erikoissairaanhoidon tuottavuus- ja taloudellisuustoimenpiteisiin. Korvaavat toimenpiteet tarkennetaan jatkovalmistelussa siten, ettei lakisääteisten palvelujen toteutuminen vaarannu.\n\n• Muutokset kirjataan alijäämien kattamisen lisäaikahakemukseen ja sen liitteisiin siten, että tuottavuus- ja taloudellisuusohjelman euromääräinen kokonaistavoite säilyy ennallaan."
+    },
+    {
+     "heading": "Perustelut",
+     "text": "Kokonaisturvallisuuslautakunta on kokouksessaan 8.10.2026 esittänyt aluehallitukselle ja edelleen aluevaltuustolle miljoonan euron lisärahoitusta pelastuslain mukaisen toiminnan turvaamiseksi. Lautakunta on todennut, että esitetyn talousarvion hyväksyminen vaarantaisi pelastustoimen palvelujen asianmukaisen toteuttamisen ja lakisääteisten tehtävien hoitamisen. Lautakunta on pyytänyt huomioimaan henkilöstöresurssien kehittämisessä ja kokonaisuudessa:\n\n- Lupa- ja valvontaviraston asiantuntija-arvion pelastustoimen palveluista hyvinvointialueella vuonna 2025.\n\n- Pohjois-Savon pelastuslaitoksen palvelutasopäätöksen 2024–2027.\n\n-Lupa- ja valvontaviraston työsuojelutarkastuskertomuksen havainnot 9.6.2026.\n\nPohjois-Savon hyvinvointialueen ennakollisen talouden ohjauksen menettelyn muistiossa 11.11.2026 todetaan: ”Pohjois-Savon hyvinvointialueen pelastustoimen palvelut eivät ole tällä hetkellä lakisääteisellä tasolla.\n\n- Hyvinvointialue on itse arvioinut tilanteen korjaamisen edellyttävän lisäresursseja (14 htv). Alueen tuottavuus- ja taloudellisuusohjelman mukaisten sopeuttamistoimien riskinä on jo ennestään heikentää palvelutasopäätöksen ja pelastustoimen palvelujen toteuttamista asiakasrajapinnassa. Mikäli sopeuttamistoimet toteutetaan tuottavuus- ja taloudellisuusohjelmassa esitetyllä tavalla, pelastustoimen palveluiden korjaaminen lakisääteiselle tasolle ei ole ministeriöiden näkemyksen mukaan mahdollista.” Edellä mainittujen arvioiden perusteella suunniteltua henkilöstövähennystä ei voida pitää perusteltuna pelastustoimen lakisääteisten tehtävien, toimintavalmiuden, asukkaiden turvallisuuden eikä henkilöstön työturvallisuuden näkökulmasta. Hyvinvointialueen talouden tasapainottaminen on välttämätöntä, mutta sopeuttamistoimenpiteet eivät saa vaarantaa lakisääteisten palvelujen toteutumista.\n\nMuutosesityksellä turvataan edellytyksiä pelastustoimen lakisääteisten palvelujen toteuttamiselle ja säilytetään samalla hyvinvointialueen tuottavuus- ja taloudellisuusohjelman euromääräinen kokonaistavoite ennallaan.\n\nKati Hynnisen vastaesitystä kannattivat Arttu Pöyhönen, Sanna Kauppinen, Kati Åhman, Merja Jalkala, Teemu Backnäs, Tuula Väätäinen, Minna Pellikka, Anne Aholainen, Sari Järn, Pia Hedman, Pekka Taipale, Nea Tolvanen, Tuomo Lapveteläinen, Aino Kanniainen, Tiina Kaartinen, Anne Kumpusalo-Vauhkonen, Leea Oksiala, Hannu Kokki, Kari Riihola, Erkki Hynninen, Pirjo Backman, Annukka Ojala, Jari Saario, Sari Essayah ja Harri Väänänen.\n\nJuha Pitkänen teki SDP:n ja Vasemmistoliiton yhteisen vastaesityksen:\n\nHakemuksen sivulta 26 poistetaan kappale Järjestöavustusten sopeutukset, eli seuraava teksti. \"Järjestöavustusten sopeutukset Taloudellisista syistä johtuen järjestöavustusten suuruutta sopeutetaan ja kohdennetaan pääasiassa jo sovittuihin kumppanuushankkeisiin. Tämä tarkoittaa sitä, että avustuksiin käytettävä määräraha on vuonna 2027 n. 535 t€ ja vuonna 2028 n. 315 t€. Jatkossa avustussumma pyritään pitämään tasolla n. 300 t€ vuodessa, mutta tasoa tarkastella vuosittain. Vuodelle 2027 haettiin STM erillisestä valtionavustushausta Pohjois-Savoon n. 1,5 miljoonaa euroa, joka on tarkoitettu alueellisen järjestötoiminnan tekemän hyvinvoinnin ja terveyden edistämisen kehittämiseksi. Päätökset myönnetyistä avustuksista tulee alkuvuodesta 2027.\"\n\nSDP:n ja Vasemmistoliiton vastaesitystä kannattivat: Taru Lindholm, Tiia Eskelinen, Heikki Miettinen, Tuula Väätäinen, Jari Saario, Merja Jalkala, Tanja Vainikainen, Pia Hedman, Pekka Taipale, Tessa Ollila, Jenny Keilonen, Sari Järn, Sami Kumpulainen, Teemu Backnäs, Kari Haring, Leea Oksiala, Hannu Kokki, Anne Aholainen, Hilkka Kontiainen, Marja Berg, Sanna Kauppinen, Nea Tolvanen, Tiina Kaartinen, Anne Kumpusalo-Vauhkonen ja Erkki Hynninen\n\nTekninen korjaus s. 39 kohtaan: Lisäksi investointisuunnitelmassa on varauduttu ostamaan pelastusasemia mm. Kuopion, Siilinjärven ja Varkauden osalta korjataan muotoon: Investointisuunnitelmassa on varauduttu ostamaan Siilinjärven pelastusaseman rakennus.\n\nKokousta jatkettin kokoustauon jälkeen 12.16.\n\nPuheenjohtaja teki seuraavan äänestysjärjestysehdotuksen:\n\nÄänestys 1. pohjaesitys vs. Juha Pitkänen\n\nÄänestys 2. pohjaesitys vs. Kati Hynninen\n\nÄänestys 3. Pekka Taipale vs. Kauppinen ja Kumpusalo-Vauhkonen\n\nÄänestys 4. pohjaesitys vs. voittanut\n\nÄänestys 5. lopuksi äänestysten jälkeen voittanut esitys vs. Annukka\n\nOjalan esitys.\n\nPuheenjohtajan esittämä äänestysjärjestys hyväksyttiin.\n\nÄänestys 1. pohjaesitys vs. Juha Pitkäsen vastaesitys\n\nPuheenjohtaja esitti äänestysjärjestykseksi pohjaesitys JAA, Juha Pitkäsen vastaesitys EI.\n\nÄänestysjärjestys hyväksyttiin.\n\nÄänestyksessä annettiin ääniä seuraavasti:\n\nJAA 37\n\nEI 27\n\nTyhjä 4\n\nPuheenjohtaja totesi, että pohjaesitys voitti äänestyksen.\n\nJAA -ääniä antoivat Kati Hynninen, Ahti-Pekka Vornanen, Kari Loponen, Hilkka Tiilikainen, Teija Savolainen-Lipponen, Paula Collan Andersin, Jukka Savolainen, Sassa Suna, Tiina Nousiainen, Mia Simpanen, Olli-Pekka Ryynänen, Markku Eestilä, Arttu Pöyhönen, Tuomo Lapveteläinen, Vesa Lötjönen, Kirsi Lappalainen, Heidi Eskelinen, Kari Riihola, Arttu Leppäkynnäs, Nanna Väätäinen, Marjaana Pitkänen, Riitta Raatikainen, Aino Kanniainen, Tiina Grönlund, Markku Rossi, Vesa Linnanmäki, Minna Back-Hytönen, Aleksi Eskelinen, Kati Åhman, Sakari Pääkkö, Markku Siponen, Matti Kärkkäinen, Merja Rautiainen, Minna Pellikka, Salme Viljakainen, Harri Väänänen ja Arja Eeva.\n\nEI -ääniä antoivat Tanja Vainikainen, Tuula Väätäinen, Tiia Eskelinen, Tessa Ollila, Matti Semi, Jari Saario, Erkki Hynninen, Heikki Miettinen, Hilkka Kontiainen, Merja Jalkala, Sari Järn, Teemu Backnäs, Sanna Kauppinen, Marja Berg, Juha Pitkänen, Kari Haring, Leea Oksiala, Jenny Keilonen, Anne Kumpusalo-Vauhkonen, Nea Tolvanen, Tanja Airaksinen, Sami Kumpulainen, Pia Hedman, Tiina Kaartinen, Anne Aholainen, Hannu Kokki ja Pekka Taipale.\n\nTyhjä -ääniä antoivat Annukka Ojala, Sari Essayh, Pirjo Backman ja Leena Pöksyläinen\n\nÄänestys 2. pohjaesitys vs. Kati Hynnisen vastaesitys\n\nPuheenjohtaja esitti äänestysjärjestykseksi pohjaesitys JAA, Kati Hynnisen vastaesitys EI.\n\nÄänestysjärjestys hyväksyttiin.\n\nÄänestyksessä annettiin ääniä seuraavasti:\n\nJAA 37\n\nEI 30\n\nTyhjä 1\n\nPuheenjohtaja totesi, että pohjaesitys voitti äänestyksen.\n\nJAA -ääniä antoivat Minna Back-Hytönen, Tanja Vainikainen, Kirsi Lappalainen, Arja Eeva, Arttu Leppäkynnäs, Marjaana Pitkänen, Jenny Keilonen, Merja Rautiainen, Olli-Pekka Ryynänen, Sassa Suna, Mia Simpanen, Matti Kärkkäinen, Aleksi Eskelinen, Jukka Savolainen, Tiina Nousiainen, Ahti-Pekka Vornanen, Salme Viljakainen, Juha Pitkänen, Markku Eestilä, Markku Rossi, Tessa Ollila, Vesa Lötjönen, Tiia Eskelinen, Hilkka Kontiainen, Markku Siponen, Riitta Raatikainen, Matti Semi, Hilkka Tiilikainen, Kari Loponen, Heikki Miettinen, Marja Berg, Tuomo Lapveteläinen, Teija Savolainen-Lipponen, Sakari Pääkkö, Heidi Eskelinen, Vesa Linnanmäki ja Sami Kumpulainen.\n\nEI -ääniä antoivat Leea Oksiala, Merja Jalkala, Sanna Kauppinen, Annukka Ojala, Anne Kumpusalo-Vauhkonen, Aino Kanniainen, Tiina Grönlund, Pia Hedman, Kari Riihola, Pekka Taipale, Kati Åhman, Nanna Väätäinen, Erkki Hynninen, Pirjo Backman, Tiina Kaartinen, Tanja Airaksinen, Harri Väänänen, Arttu Pöyhönen, Tuula Väätäinen, Teemu Backnäs, Hannu Kokki, Minna Pellikka, Anne Aholainen, Kati Hynninen, Kari Haring, Sari Järn, Paula Collan Andersin, Sari Essayah, Jari Saario ja Nea Tolvanen.\n\nTyhjä -äänen antoi Leena Pöksyläinen.\n\nÄänestys 3. Pekka Taipaleen vastaesitys vs. Sanna Kauppisen ja Anne Kumpusalo-Vauhkosen esitys.\n\nPuheenjohtaja esitti äänestysjärjestykseksi seuraavaa: Pekka Taipaleen vastaesitys on JAA ja Sanna Kauppisen ja Anne Kumpusalo-Vauhkosen vastaesitys EI.\n\nÄänestysjärjestys hyväksyttiin.\n\nÄänestyksessä annettiin ääniä seuraavasti:\n\nJAA 29\n\nEI 7\n\nTyhjä 32\n\nPuheenjohtaja totesi, että Pekka Taipaleen vastaesitys etenee seuraavaan äänestykseen.\n\nJAA -ääniä antoivat Tuomo Lapveteläinen, Minna Back-Hytönen, Heidi Eskelinen, Teija Savolainen-Lipponen, Salme Viljakainen, Jari Saario, Paula Collan Andersin, Nea Tolvanen, Tiina Grönlund, Kirsi Lappalainen, Anne Aholainen, Markku Eestilä, Kati Åhman, Aleksi Eskelinen, Vesa Linnanmäki, Mia Simpanen, Arja Eeva, Tiina Nousiainen, Kari Haring, Arttu Pöyhönen, Juha Pitkänen, Pia Hedman, Tanja Airaksinen, Aino Kanniainen, Matti Semi, Markku Rossi, Tessa Ollila, Pekka Taipale ja Kati Hynninen.\n\nEI -ääniä antoivat Sanna Kauppinen, Tiia Eskelinen, Harri Väänänen, Merja Jalkala, Anne Kumpusalo-Vauhkonen, Kari Riihola ja Sari Järn.\n\nTyhjä -ääniä antoivat Sakari Pääkkö, Arttu Leppäkynnäs, Leena Pöksyläinen, Sari Essayah, Nanna Väätäinen, Teemu Backnäs, Marjaana Pitkänen, Vesa Lötjönen, Erkki Hynninen, Riitta Raatikainen, Hilkka Tiilikainen, Sami Kumpulainen, Merja Rautiainen, Matti Kärkkäinen, Annukka Ojala, Kari Loponen, Ahti-Pekka Vornanen, Heikki Miettinen, Marja Berg, Tanja Vainikainen, Jukka Savolainen, Minna Pellikka, Tiina Kaartinen, Olli-Pekka Ryynänen, Pirjo Backman, Sassa Suna, Tuula Väätäinen, Leea Oksiala, Hilkka Kontiainen, Jenny Keilonen, Markku Siponen ja Hannu Kokki.\n\nÄänestys 4. Pohjaesitys vs. Pekka Taipaleen vastaesitys\n\nPuheenjohtaja esitti äänestysjärjestykseksi pohjaesitys JAA ja Pekka Taipaleen vastaesitys EI.\n\nÄänestyksessä annettiin ääniä seuraavasti:\n\nJAA 37\n\nEI 27\n\nTyhjä 4\n\nPuheenjohtaja totesi, että pohjaesitys voitti äänestyksen.\n\nJAA -ääniä antoivat Hilkka Tiilikainen, Teemu Backnäs, Hannu Kokki, Sassa Suna, Tanja Airaksinen, Marjaana Pitkänen, Arttu Leppäkynnäs, Nanna Väätäinen, Kirsi Lappalainen, Merja Rautiainen, Tuula Väätäinen, Hilkka Kontiainen, Leea Oksiala, Tanja Vainikainen, Heikki Miettinen, Sakari Pääkkö, Tiina Kaartinen, Matti Semi, Olli-Pekka Ryynänen, Sami Kumpulainen, Heidi Eskelinen, Markku Rossi, Jukka Savolainen, Matti Kärkkäinen, Tiina Nousiainen, Arja Eeva, Paula Collan Andersin, Salme Viljakainen, Ahti-Pekka Vornanen, Erkki Hynninen, Minna Back-Hytönen, Minna Pellikka, Marja Berg, Vesa Lötjönen, Juha Pitkänen, Mia Simpanen ja Riitta Raatikainen.\n\nEI -ääniä antoivat Harri Väänänen, Aleksi Eskelinen, Anne Aholainen, Tiia Eskelinen, Tuomo Lapveteläinen, Sanna Kauppinen, Pekka Taipale, Teija Savolainen-Lipponen, Sari Järn, Markku Siponen, Jari Saario, Kati Åhman, Jenny Keilonen, Nea Tolvanen, Merja Jalkala, Kari Riihola, Tiina Grönlund, Tessa Ollila, Markku Eestilä, Pia Hedman, Vesa Linnanmäki, Anne Kumpusalo-Vauhkonen, Kari Loponen, Kati Hynninen, Arttu Pöyhönen, Kari Haring ja Aino Kanniainen.\n\nTyhjä -ääniä antoivat Sari Essayh, Pirjo Backman, Annukka Ojala ja Leena Pöksyläinen.\n\nÄänestys 5. pohjaesitys vs. Annukka Ojalan vastaesitys.\n\nPuheenjohtaja esitti äänestysjärjestykseksi pohjaesitys JAA, Annukka Ojalan vastaesitys EI:\n\nÄänestysjärjestys hyväksyttiin.\n\nÄänestyksessä annettiin ääniä seuraavasti:\n\nJAA 61\n\nEI 6\n\nTyhjä 1\n\nJAA -ääniä antoivat Juha Pitkänen, Tiina Kaartinen, Matti Kärkkäinen, Minna Pellikka, Sakari Pääkkö, Jenny Keilonen, Marjaana Pitkänen, Leea Oksiala, Minna Back-Hytönen, Pia Hedman, Hilkka Kontiainen, Tanja Airaksinen, Arttu Leppäkynnäs, Kati Åhman, Salme Viljakainen, Kari Haring, Paula Collan Andersin, Sami Kumpulainen, Merja Rautiainen, Markku Eestilä, Sari Järn, Arttu Pöyhönen, Markku Rossi, Anne Aholainen, Hilkka Tiilikainen, Riitta Raatikainen, Tessa Ollila, Erkki Hynninen, Aleksi Eskelinen, Kirsi Lappalainen, Hannu Kokki, Heidi Eskelinen, Mia Simpanen, Teija Savolainen-Lipponen, Ahti-Pekka Vornanen, Olli-Pekka Ryynänen, Tiina Nousiainen, Nea Tolvanen, Kati Hynninen, Vesa Lötjönen, Arja Eeva, Tuula Väätäinen, Tiia Eskelinen, Marja Berg, Teemu Backnäs, Merja Jalkala, Markku Siponen, Matti Semi, Tiina Grönlund, Aino Kanniainen, Heikki Miettinen, Vesa Linnanmäki, Kari Loponen, Tanja Vainikainen, Kari Riihola, Jukka Savolainen, Tuomo Lapveteläinen, Sanna Kauppinen, Sassa Suna, Harri Väänänen, Nanna Väätäinen\n\nEI -ääniä antoivat Leena Pöksyläinen, Pirjo Backman, Anne Kumpusalo-Vauhkonen, Sari Essayh, Jari Saari ja Annukka Ojala.\n\nTyhjä -äänen antoi Pekka Taipale.\n\nPuheenjohtaja totesi, että aluevaltuusto hyväksyi aluehallituksen pohjaesityksen siihen tehdyllä teknisellä korjauksella s. 39 kohtaan: Lisäksi investointisuunnitelmassa on varauduttu ostamaan pelastusasemia mm. Kuopion, Siilinjärven ja Varkauden osalta korjataan muotoon: Investointisuunnitelmassa on varauduttu ostamaan Siilinjärven pelastusaseman rakennus.\n\nAnnukka Ojala ja Leena Pöksyläinen jättivät päätökseen eriävän mielipiteen.\n\nEriävä mielipide on pöytäkirjan liitteenä.\n\nMerkitään pöytäkirjaan, että:\n\n- Hilkka Kontiainen saapui klo 9.34\n\n- Tanja Airaksinen poistui klo 10.00\n\n- Antti Hedman saapui klo 10.13\n\n- Taru Lindholm poistui klo 10.43\n\n- Tanja Airaksinen saapui klo 11.43\n\n- kokoustauko klo 11.43 – 12.16."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Aluevaltuusto hyväksyy täydennetyn hakemuksen alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka.\n\nEnnakkovaikutusten arviointi\n\nAlijäämien kattaminen vuoden 2026 loppuun mennessä on mahdotonta ilman lakisääteisten palveluiden vaarantumista. Hyvinvointialue tarvitsee alijäämien kattamiseen aikaa vuoteen 2029 saakka, jotta tarvittavat muutokset toiminnassa saadaan toteutettua."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 36\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Täydennetty hakemus alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka\n\n- Täydennetty hakemus alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka, muutokset merkitty vihreällä\n\n- Päivitetty tuottavuus- ja taloudellisuusohjelman toimenpiteet 2026 – 2029\n\nAhall 17.11.2026 § 382\n\nValmistelija(t)\nKari Janhonen\n\nAnne Halttunen\n\nanne.halttunen(at)pshyvinvointialue\n\nArja Matsi\n\narja.matsi(at)pshyvinvointialue"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluehallitus päätti hyväksyä päätösehdotuksen sillä lisäyksellä, että aluehallitus valtuuttaa viranhaltijat tekemään korjauksia ja muutoksia siten, että korjauksilla ei ole vaikutusta euromääräisiin loppusummiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle hyväksyttäväksi täydennetyn hakemuksen alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka.\n\nEnnakkovaikutusten arviointi\n\nAlijäämien kattaminen vuoden 2026 loppuun mennessä on mahdotonta ilman lakisääteisten palveluiden vaarantumista. Hyvinvointialue tarvitsee alijäämien kattamiseen aikaa vuoteen 2029 saakka, jotta tarvittavat muutokset toiminnassa saadaan toteutettua."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 36\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Täydennetty hakemus alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka\n\n- Täydennetty hakemus alijäämien kattamisen määräajan jatkamiseksi 31.12.2029 saakka, muutokset merkitty vihreällä\n\n- Päivitetty tuottavuus- ja taloudellisuusohjelman toimenpiteet 2026 – 2029\n\nValmistelu\nPohjois-Savon hyvinvointialue hakee valtiovarainministeriöltä taseeseen kertyneiden alijäämien kattamiselle lisäaikaa 31.12.2029 saakka. Aluevaltuusto päätti 31.8.2026 § 49 lisäajan hakemisesta. Hakemuksen perusteena olevan tuottavuus- ja taloudellisuusohjelman toimenpiteiden arvioitu taloudellinen vaikutus oli 151,5 milj. euroa.\n\nValtiovarainministeriö päätti 30.9.2026 käynnistää hyvinvointialuelain 13 b §:ssä tarkoitetun ennakollisen talouden ohjauksen menettelyn Pohjois-Savon hyvinvointialueen hakemuksen arvioimiseksi. Ministeriön mukaan menettely on tarpeen hakemuksen käsittelyssä tarvittavan riittävän tietopohjan saamiseksi. Menettelyssä käsiteltiin hyvinvointialueen talouden ja toiminnan tilannetta sekä erityisesti tuottavuus- ja taloudellisuussuunnitelmaa, jonka toimenpiteillä tavoitellaan alijäämien kattamista vuoden 2029 loppuun mennessä.\n\nEnnakollisen talouden ohjauksen menettelyn ja siihen liittyvän jatkovalmistelun yhteydessä hyvinvointialue on päivittänyt alijäämien kattamisen lisäaikahakemusta sekä tarkentanut tuottavuus- ja taloudellisuusohjelman toimenpiteitä, niiden toteuttamisedellytyksiä ja arvioituja taloudellisia vaikutuksia. Jatkovalmistelussa on vahvistettu erityisesti vuoden 2027 sopeutuskokonaisuutta tarkentamalla jo päätettyjä tuottavuustoimenpiteitä sekä lisäämällä uusia toimenpiteitä ja kohdentamalla niiden taloudellisia vaikutuksia aiempaa etupainotteisemmin. Tavoitteena on vahvistaa talouden tasapainottamista ja alijäämien kattamisen edellytyksiä aikaistamalla toimenpiteiden taloudellisia vaikutuksia.\n\nAluevaltuuston 31.8.2026 hyväksymän hakemuksen mukainen toimenpidekokonaisuus oli 151,5 milj. euroa. Päivitetyssä tuottavuus- ja taloudellisuusohjelmassa toimenpiteiden arvioitu vaikutus on noin 185 milj. euroa, joten toimenpidekokonaisuus on kasvanut noin 34 milj. eurolla. Lisäksi palvelujärjestelmäuudistuksen vaiheen II toimenpiteiden arvioitu tuottavuusvaikutus on noin 15 milj. euroa. Kokonaisuutena toimenpiteiden arvioitu tuottavuusvaikutus on siten noin 200 milj. euroa.\n\nAvalt 31.08.2026 § 49\n\nValmistelija(t)\nKari Janhonen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Ennakkovaikutusten arviointi\n\nAlijäämien kattaminen vuoden 2026 loppuun mennessä on mahdotonta ilman lakisääteisten palveluiden vaarantumista. Hyvinvointialue tarvitsee alijäämien kattamiseen aikaa vuoteen 2029 saakka, jotta tarvittavat muutokset toiminnassa saadaan toteutettua."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 36\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Tilinpäätös 2025\n\n- Taloussuunnitelma 2026-2028\n\n- Tuottavuus- ja taloudellisuusohjelma\n\n- Valtiovarainministeriön rahoituslaskelmat\n\n- Hakemus alijäämien kattamisen lisäajaksi\n\n- Tuottavuusohjelman toimenpiteet 2027-2029\n\n- R4 – Erikoissairaanhoidon uudistus, toimeenpanosuunnitelma, ah 1.6.2026 §186\n\nAhall 17.08.2026 § 247\n\nValmistelija(t)\nKari Janhonen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle alijäämien kattamisen lisäajan hakemista vuoteen 2029 saakka.\n\nEnnakkovaikutusten arviointi\n\nAlijäämien kattaminen vuoden 2026 loppuun mennessä on mahdotonta ilman lakisääteisten palveluiden vaarantumista. Hyvinvointialue tarvitsee alijäämien kattamiseen aikaa vuoteen 2029 saakka, jotta tarvittavat muutokset toiminnassa saadaan toteutettua."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 36\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Tilinpäätös 2025\n\n- Taloussuunnitelma 2026-2028\n\n- Tuottavuus- ja taloudellisuusohjelma\n\n- Valtiovarainministeriön rahoituslaskelmat\n\n- Hakemus alijäämien kattamisen lisäajaksi\n\n- Tuottavuusohjelman toimenpiteet 2027-2029\n\n- R4 – Erikoissairaanhoidon uudistus, toimeenpanosuunnitelma, ah 1.6.2026 §186\n\nValmistelu\nPohjois-Savon hyvinvointialue hakee valtiovarainministeriöltä alijäämän kattamisajan pidentämistä.\n\nHaettava uusi määräaika: 31.12.2029.\n\nPerustelut hakemukselle\n\nHyvinvointialueen taseeseen kertyneet alijäämät vuosilta 2023–2024 ovat merkittävät, eikä niiden kattaminen vuoden 2026 loppuun mennessä ole mahdollista ilman olennaisia vaikutuksia lakisääteisten palvelujen saatavuuteen.\n\nValtiovarainministeriön rahoituslaskelmien mukaisesti rahoituskehitys on vuosina 2027–2029 erittäin niukka, eikä mahdollista alijäämien kattamista alkuperäisessä aikataulussa.\n\nLisäajan myöntäminen mahdollistaa hallitun ja sosiaali- ja terveyspalvelujen sekä pelastustoimen järjestämisen kannalta kestävän talouden sopeuttamisen.\n\nAlijäämän määrä ja kehitys\n\nHyvinvointialueelle on kertynyt alijäämää vuosilta 2023 ja 2024. Vuoden 2025 tilinpäätöksen perusteella talouden kehitys on kääntynyt ylijäämäiseksi, mutta kertynyt alijäämä on edelleen merkittävä. Vuoden 2025 tilipäätöksen jälkeen kattamatonta alijäämää on noin 123 milj.euroa.\n\nAlijäämän tarkka määrä ja kehitys esitetään liitteissä olevissa talouslaskelmissa.\n\nAlijäämän kattamissuunnitelma\n\nHyvinvointialueen aluevaltuusto on hyväksynyt tuottavuus- ja taloudellisuusohjelman 4.5.2026 17 §, jonka mukaisesti alijäämät katetaan vaiheittain vuosina 2026–2029.\n\nOhjelma sisältää merkittävät rakenteelliset uudistukset, kustannusten kasvun hillinnän sekä toiminnan tehostamisen.\n\nToimenpiteet kohdistuvat mm. palveluverkkoon, henkilöstörakenteeseen, ostopalveluihin sekä toimintatapojen yhtenäistämiseen.\n\nArvio kattamissuunnitelman realistisuudesta\n\nHyvinvointialue arvioi, että alijäämä voidaan kattaa vuoden 2029 loppuun mennessä edellyttäen, että suunnitellut sopeutustoimenpiteet toteutuvat.\n\nRiskitekijöitä ovat mm. kustannuskehityksen epävarmuus sekä palvelutarpeen kasvu, mutta suunnitelma sisältää riittävät toimenpiteet talouden tasapainottamiseksi."
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liite 1 Hakemus alijäämien kattamisajan pidentämiseksi, muutokset vihreällä, Avalt 30.11.2026",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-4-303220.PDF"
+    },
+    {
+     "title": "Liite 2 Hakemus alijäämien kattamisajan pidentämiseksi, virallinen, Avalt 30.11.2026",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-4-303221.PDF"
+    },
+    {
+     "title": "Liite 3 Talous- ja tuottavuustoimenpiteet 2026-2029 Päivitetty Avalt 30.11.2026",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-4-302947.PDF"
+    },
+    {
+     "title": "Liite 4 Äänestystiedot, Avalt 30.11.2026 § 68 Alijäämien kattamisen lisäaikahakemus",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-4-305616.PDF"
+    },
+    {
+     "title": "Liite 5 Eriävä mielipide Ojala, Pöksyläinen Avalt 30.11.2026 § 68",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-4-305720.PDF"
+    }
+   ],
+   "votes": [
+    {
+     "counts": {
+      "jaa": 37,
+      "ei": 27,
+      "tyhja": 4
+     },
+     "context": "Äänestyksessä annettiin ääniä seuraavasti:\nJAA 37\nEI 27\nTyhjä 4",
+     "provisional": true,
+     "names": {
+      "jaa": [
+       "Kati Hynninen",
+       "Ahti-Pekka Vornanen",
+       "Kari Loponen",
+       "Hilkka Tiilikainen",
+       "Teija Savolainen-Lipponen",
+       "Paula Collan Andersin",
+       "Jukka Savolainen",
+       "Sassa Suna",
+       "Tiina Nousiainen",
+       "Mia Simpanen",
+       "Olli-Pekka Ryynänen",
+       "Markku Eestilä",
+       "Arttu Pöyhönen",
+       "Tuomo Lapveteläinen",
+       "Vesa Lötjönen",
+       "Kirsi Lappalainen",
+       "Heidi Eskelinen",
+       "Kari Riihola",
+       "Arttu Leppäkynnäs",
+       "Nanna Väätäinen",
+       "Marjaana Pitkänen",
+       "Riitta Raatikainen",
+       "Aino Kanniainen",
+       "Tiina Grönlund",
+       "Markku Rossi",
+       "Vesa Linnanmäki",
+       "Minna Back-Hytönen",
+       "Aleksi Eskelinen",
+       "Kati Åhman",
+       "Sakari Pääkkö",
+       "Markku Siponen",
+       "Matti Kärkkäinen",
+       "Merja Rautiainen",
+       "Minna Pellikka",
+       "Salme Viljakainen",
+       "Harri Väänänen",
+       "Arja Eeva"
+      ],
+      "ei": [
+       "Tanja Vainikainen",
+       "Tuula Väätäinen",
+       "Tiia Eskelinen",
+       "Tessa Ollila",
+       "Matti Semi",
+       "Jari Saario",
+       "Erkki Hynninen",
+       "Heikki Miettinen",
+       "Hilkka Kontiainen",
+       "Merja Jalkala",
+       "Sari Järn",
+       "Teemu Backnäs",
+       "Sanna Kauppinen",
+       "Marja Berg",
+       "Juha Pitkänen",
+       "Kari Haring",
+       "Leea Oksiala",
+       "Jenny Keilonen",
+       "Anne Kumpusalo-Vauhkonen",
+       "Nea Tolvanen",
+       "Tanja Airaksinen",
+       "Sami Kumpulainen",
+       "Pia Hedman",
+       "Tiina Kaartinen",
+       "Anne Aholainen",
+       "Hannu Kokki",
+       "Pekka Taipale"
+      ]
+     },
+     "question": {},
+     "motion": null
+    },
+    {
+     "counts": {
+      "jaa": 37,
+      "ei": 30,
+      "tyhja": 1
+     },
+     "context": "Äänestyksessä annettiin ääniä seuraavasti:\nJAA 37\nEI 30\nTyhjä 1",
+     "provisional": true,
+     "names": {
+      "jaa": [
+       "Minna Back-Hytönen",
+       "Tanja Vainikainen",
+       "Kirsi Lappalainen",
+       "Arja Eeva",
+       "Arttu Leppäkynnäs",
+       "Marjaana Pitkänen",
+       "Jenny Keilonen",
+       "Merja Rautiainen",
+       "Olli-Pekka Ryynänen",
+       "Sassa Suna",
+       "Mia Simpanen",
+       "Matti Kärkkäinen",
+       "Aleksi Eskelinen",
+       "Jukka Savolainen",
+       "Tiina Nousiainen",
+       "Ahti-Pekka Vornanen",
+       "Salme Viljakainen",
+       "Juha Pitkänen",
+       "Markku Eestilä",
+       "Markku Rossi",
+       "Tessa Ollila",
+       "Vesa Lötjönen",
+       "Tiia Eskelinen",
+       "Hilkka Kontiainen",
+       "Markku Siponen",
+       "Riitta Raatikainen",
+       "Matti Semi",
+       "Hilkka Tiilikainen",
+       "Kari Loponen",
+       "Heikki Miettinen",
+       "Marja Berg",
+       "Tuomo Lapveteläinen",
+       "Teija Savolainen-Lipponen",
+       "Sakari Pääkkö",
+       "Heidi Eskelinen",
+       "Vesa Linnanmäki",
+       "Sami Kumpulainen"
+      ],
+      "ei": [
+       "Leea Oksiala",
+       "Merja Jalkala",
+       "Sanna Kauppinen",
+       "Annukka Ojala",
+       "Anne Kumpusalo-Vauhkonen",
+       "Aino Kanniainen",
+       "Tiina Grönlund",
+       "Pia Hedman",
+       "Kari Riihola",
+       "Pekka Taipale",
+       "Kati Åhman",
+       "Nanna Väätäinen",
+       "Erkki Hynninen",
+       "Pirjo Backman",
+       "Tiina Kaartinen",
+       "Tanja Airaksinen",
+       "Harri Väänänen",
+       "Arttu Pöyhönen",
+       "Tuula Väätäinen",
+       "Teemu Backnäs",
+       "Hannu Kokki",
+       "Minna Pellikka",
+       "Anne Aholainen",
+       "Kati Hynninen",
+       "Kari Haring",
+       "Sari Järn",
+       "Paula Collan Andersin",
+       "Sari Essayah",
+       "Jari Saario",
+       "Nea Tolvanen"
+      ]
+     },
+     "question": {},
+     "motion": null
+    },
+    {
+     "counts": {
+      "jaa": 29,
+      "ei": 7,
+      "tyhja": 32
+     },
+     "context": "Äänestyksessä annettiin ääniä seuraavasti:\nJAA 29\nEI 7\nTyhjä 32",
+     "provisional": true,
+     "names": {
+      "jaa": [
+       "Tuomo Lapveteläinen",
+       "Minna Back-Hytönen",
+       "Heidi Eskelinen",
+       "Teija Savolainen-Lipponen",
+       "Salme Viljakainen",
+       "Jari Saario",
+       "Paula Collan Andersin",
+       "Nea Tolvanen",
+       "Tiina Grönlund",
+       "Kirsi Lappalainen",
+       "Anne Aholainen",
+       "Markku Eestilä",
+       "Kati Åhman",
+       "Aleksi Eskelinen",
+       "Vesa Linnanmäki",
+       "Mia Simpanen",
+       "Arja Eeva",
+       "Tiina Nousiainen",
+       "Kari Haring",
+       "Arttu Pöyhönen",
+       "Juha Pitkänen",
+       "Pia Hedman",
+       "Tanja Airaksinen",
+       "Aino Kanniainen",
+       "Matti Semi",
+       "Markku Rossi",
+       "Tessa Ollila",
+       "Pekka Taipale",
+       "Kati Hynninen"
+      ],
+      "ei": [
+       "Sanna Kauppinen",
+       "Tiia Eskelinen",
+       "Harri Väänänen",
+       "Merja Jalkala",
+       "Anne Kumpusalo-Vauhkonen",
+       "Kari Riihola",
+       "Sari Järn"
+      ]
+     },
+     "question": {
+      "jaa": "Pekka Taipaleen vastaesitys on",
+      "ei": "Sanna Kauppisen ja Anne Kumpusalo-Vauhkosen vastaesitys"
+     },
+     "motion": null
+    },
+    {
+     "counts": {
+      "jaa": 37,
+      "ei": 27,
+      "tyhja": 4
+     },
+     "context": "Äänestyksessä annettiin ääniä seuraavasti:\nJAA 37\nEI 27\nTyhjä 4",
+     "provisional": true,
+     "names": {
+      "jaa": [
+       "Hilkka Tiilikainen",
+       "Teemu Backnäs",
+       "Hannu Kokki",
+       "Sassa Suna",
+       "Tanja Airaksinen",
+       "Marjaana Pitkänen",
+       "Arttu Leppäkynnäs",
+       "Nanna Väätäinen",
+       "Kirsi Lappalainen",
+       "Merja Rautiainen",
+       "Tuula Väätäinen",
+       "Hilkka Kontiainen",
+       "Leea Oksiala",
+       "Tanja Vainikainen",
+       "Heikki Miettinen",
+       "Sakari Pääkkö",
+       "Tiina Kaartinen",
+       "Matti Semi",
+       "Olli-Pekka Ryynänen",
+       "Sami Kumpulainen",
+       "Heidi Eskelinen",
+       "Markku Rossi",
+       "Jukka Savolainen",
+       "Matti Kärkkäinen",
+       "Tiina Nousiainen",
+       "Arja Eeva",
+       "Paula Collan Andersin",
+       "Salme Viljakainen",
+       "Ahti-Pekka Vornanen",
+       "Erkki Hynninen",
+       "Minna Back-Hytönen",
+       "Minna Pellikka",
+       "Marja Berg",
+       "Vesa Lötjönen",
+       "Juha Pitkänen",
+       "Mia Simpanen",
+       "Riitta Raatikainen"
+      ],
+      "ei": [
+       "Harri Väänänen",
+       "Aleksi Eskelinen",
+       "Anne Aholainen",
+       "Tiia Eskelinen",
+       "Tuomo Lapveteläinen",
+       "Sanna Kauppinen",
+       "Pekka Taipale",
+       "Teija Savolainen-Lipponen",
+       "Sari Järn",
+       "Markku Siponen",
+       "Jari Saario",
+       "Kati Åhman",
+       "Jenny Keilonen",
+       "Nea Tolvanen",
+       "Merja Jalkala",
+       "Kari Riihola",
+       "Tiina Grönlund",
+       "Tessa Ollila",
+       "Markku Eestilä",
+       "Pia Hedman",
+       "Vesa Linnanmäki",
+       "Anne Kumpusalo-Vauhkonen",
+       "Kari Loponen",
+       "Kati Hynninen",
+       "Arttu Pöyhönen",
+       "Kari Haring",
+       "Aino Kanniainen"
+      ]
+     },
+     "question": {
+      "jaa": "Pekka Taipaleen vastaesitys on",
+      "ei": "Sanna Kauppisen ja Anne Kumpusalo-Vauhkosen vastaesitys"
+     },
+     "motion": null
+    },
+    {
+     "counts": {
+      "jaa": 61,
+      "ei": 6,
+      "tyhja": 1
+     },
+     "context": "Äänestyksessä annettiin ääniä seuraavasti:\nJAA 61\nEI 6\nTyhjä 1",
+     "provisional": true,
+     "names": {
+      "jaa": [
+       "Juha Pitkänen",
+       "Tiina Kaartinen",
+       "Matti Kärkkäinen",
+       "Minna Pellikka",
+       "Sakari Pääkkö",
+       "Jenny Keilonen",
+       "Marjaana Pitkänen",
+       "Leea Oksiala",
+       "Minna Back-Hytönen",
+       "Pia Hedman",
+       "Hilkka Kontiainen",
+       "Tanja Airaksinen",
+       "Arttu Leppäkynnäs",
+       "Kati Åhman",
+       "Salme Viljakainen",
+       "Kari Haring",
+       "Paula Collan Andersin",
+       "Sami Kumpulainen",
+       "Merja Rautiainen",
+       "Markku Eestilä",
+       "Sari Järn",
+       "Arttu Pöyhönen",
+       "Markku Rossi",
+       "Anne Aholainen",
+       "Hilkka Tiilikainen",
+       "Riitta Raatikainen",
+       "Tessa Ollila",
+       "Erkki Hynninen",
+       "Aleksi Eskelinen",
+       "Kirsi Lappalainen",
+       "Hannu Kokki",
+       "Heidi Eskelinen",
+       "Mia Simpanen",
+       "Teija Savolainen-Lipponen",
+       "Ahti-Pekka Vornanen",
+       "Olli-Pekka Ryynänen",
+       "Tiina Nousiainen",
+       "Nea Tolvanen",
+       "Kati Hynninen",
+       "Vesa Lötjönen",
+       "Arja Eeva",
+       "Tuula Väätäinen",
+       "Tiia Eskelinen",
+       "Marja Berg",
+       "Teemu Backnäs",
+       "Merja Jalkala",
+       "Markku Siponen",
+       "Matti Semi",
+       "Tiina Grönlund",
+       "Aino Kanniainen",
+       "Heikki Miettinen",
+       "Vesa Linnanmäki",
+       "Kari Loponen",
+       "Tanja Vainikainen",
+       "Kari Riihola",
+       "Jukka Savolainen",
+       "Tuomo Lapveteläinen",
+       "Sanna Kauppinen",
+       "Sassa Suna",
+       "Harri Väänänen",
+       "Nanna Väätäinen"
+      ],
+      "ei": [
+       "Leena Pöksyläinen",
+       "Pirjo Backman",
+       "Anne Kumpusalo-Vauhkonen",
+       "Sari Essayh",
+       "Jari Saari",
+       "Annukka Ojala"
+      ]
+     },
+     "question": {
+      "jaa": "Pekka Taipaleen vastaesitys on",
+      "ei": "Sanna Kauppisen ja Anne Kumpusalo-Vauhkosen vastaesitys"
+     },
+     "motion": null
+    }
+   ],
+   "redacted": false
+  },
+  {
+   "number": "69",
+   "title": "Talouden toteuma tammi-syyskuu 2026",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-5",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-5.PDF",
+   "diary_number": "384/02.02.02/2026",
+   "preparer": null,
+   "presenter": "hyvinvointialuejohtaja",
+   "proposal": "Aluevaltuusto merkitsee tiedoksi hyvinvointialueen talouden toteuman tammi-syyskuulta 2026.\n\nEnnakkovaikutusten arviointi\n\n-",
+   "decision": "Liitteessä esitettyjen lukujen korjataan tarkoittavan 1000 euroa teknisenä korjauksena.\n\nPäätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Valmistelija(t)\nKari Janhonen, Anne Halttunen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Liitteessä esitettyjen lukujen korjataan tarkoittavan 1000 euroa teknisenä korjauksena.\n\nPäätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Aluevaltuusto merkitsee tiedoksi hyvinvointialueen talouden toteuman tammi-syyskuulta 2026.\n\nEnnakkovaikutusten arviointi\n\n-"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 95\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Talouden toteuma tammi-syyskuulta 2026\n\nAhall 19.10.2026 § 339\n\nValmistelija(t)\nKari Janhonen\n\n\n\nAnne Halttunen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Merkitään pöytäkirjaan, että:\n\n- Minna Mykkänen poistui kokouksesta asian käsittelyn aikana klo 10.58\n\nPäätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää todeta tietoon saaduksi hyvinvointialueen talouden toteuman tammi-syyskuulta 2026 ja saattaa sen edelleen aluevaltuustolle tiedoksi.\n\nEnnakkovaikutusten arviointi\n\n-"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 95\n\nLiitteet ja oheisaineisto\n\n-\n\nValmistelu\nTalouden toteuma tammi-syyskuulta 2026 esitellään kokouksessa."
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liite 1 Toteuma tammi-syyskuu 2026, Avalt 30.11.2026",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-5-293975.PDF"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "70",
+   "title": "Talouden toteuma tammi-lokakuu 2026",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-6",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-6.PDF",
+   "diary_number": "384/02.02.02/2026",
+   "preparer": null,
+   "presenter": "hyvinvointialuejohtaja",
+   "proposal": "Aluevaltuusto merkitsee tiedoksi hyvinvointialueen talouden toteuman tammi-lokakuulta 2026.\n\nEnnakkovaikutusten arviointi\n\n-",
+   "decision": "Liitteessä esitettyjen lukujen korjataan tarkoittavan 1000 euroa teknisenä korjauksena.\n\nPäätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Valmistelija(t)\nUlla Heide"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Liitteessä esitettyjen lukujen korjataan tarkoittavan 1000 euroa teknisenä korjauksena.\n\nPäätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Aluevaltuusto merkitsee tiedoksi hyvinvointialueen talouden toteuman tammi-lokakuulta 2026.\n\nEnnakkovaikutusten arviointi\n\n-"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 95\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Talouden toteuma tammi-lokakuulta 2026\n\nAhall 17.11.2026 § 384\n\nValmistelija(t)\nUlla Heide"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Merkitään pöytäkirjaan, että:\n\n-Markku Rossi poistui kokouksesta asian käsittelyn aikana klo 17.49\n\n-Kaija Kokkonen poistui kokouksesta asian käsittelyn aikana klo 17.50\n\nPäätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää todeta tietoon saaduksi hyvinvointialueen talouden toteuman tammi-lokakuulta 2026 ja saattaa sen edelleen aluevaltuustolle tiedoksi.\n\nEnnakkovaikutusten arviointi\n\n-"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 95\n\nLiitteet ja oheisaineisto\n\n-\n\nValmistelu\nTalouden toteuma tammi-lokakuulta 2026 valmistuu 17.11.2026.\n\nEsitellään kokouksessa."
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Oheismateriaali 1 Talouden toteuma tammi-lokakuu 2026, Avalt 30112026",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-6-301855.PDF"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "71",
+   "title": "Varkauden kaupungin tilojen vuokraus",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-7",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-7.PDF",
+   "diary_number": "6275/02.07.00/2025",
+   "preparer": null,
+   "presenter": "hyvinvointialuejohtaja",
+   "proposal": "Aluehallitus esittää aluevaltuustolle, että Varkauden kaupungin toimitilat vuokrataan esittelytekstin ja liitetaulukon mukaisesti.\n\nEnnakkovaikutusten arviointi\n\nHyvinvointialueen tarvitsemien toimitilojen vuokraaminen vuokrausperiaatteiden mukaisesti.",
+   "decision": "Päätösehdotus hyväksyttiin.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Valmistelija(t)\nPetri Pyy, Janne Niemeläinen, Hannu Lahti"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Aluehallitus esittää aluevaltuustolle, että Varkauden kaupungin toimitilat vuokrataan esittelytekstin ja liitetaulukon mukaisesti.\n\nEnnakkovaikutusten arviointi\n\nHyvinvointialueen tarvitsemien toimitilojen vuokraaminen vuokrausperiaatteiden mukaisesti."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 35, 93\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Varkauden kaupungin ja Pohjois-Savon hyvinvointialueen välisten vuokrattujen tilojen vuokramäärät 2027\n\nAhall 19.10.2026 § 340\n\nValmistelija(t)\nPetri Pyy, Janne Niemeläinen, Hannu Lahti"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Merkitään pöytäkirjaan, että:\n\n- Pia Hedman ilmoitti olevansa esteellinen (HallL 28 § 1 kohta 4) ja poistui kokouksesta asian käsittelyn ja päätöksenteon ajaksi klo 11.05-11.27\n\n- Kati Hynninen ilmoitti olevansa esteellinen (HallL 28 § 1 kohta 5) ja poistui kokouksesta asian käsittelyn ja päätöksenteon ajaksi klo 11.05-11.27\n\n- Petri Pyy oli läsnä asian esittelyn ajan klo 11.17-11.26\n\nPäätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle, että Varkauden kaupungin toimitilat vuokrataan esittelytekstin ja liitetaulukon mukaisesti.\n\nEnnakkovaikutusten arviointi\n\nHyvinvointialueen tarvitsemien toimitilojen vuokraaminen vuokrausperiaatteiden mukaisesti."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 93\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\n- Varkauden kaupungin ja Pohjois-Savon hyvinvointialueen välisten vuokrattujen tilojen vuokramäärät 2027\n\nValmistelu\nVarkauden kaupungin kanssa käytiin vuokrasopimusneuvotteluita syksyn 2025 aikana vuoden 2026 alusta lähtien tehtävien vuokrasopimusten osalta.\n\nVuokrasopimusneuvotteluja on käyty 16.9.2024 aluehallituksen linjaamien periaatteiden mukaisesti. Vuokrasopimukset tehdään toistaiseksi voimassa olevina enintään 12 kk irtisanomisajalla. Neuvottelut käydään pääomavuokran tasosta ja ylläpitovuokran sitomisesta todellisiin kustannuksiin. Tavoitteena on neuvotella vuokrakustannukset nykyisiä vuokrakustannuksia pienemmäksi\n\nVuokraneuvotteluissa ei päästy vuonna 2025 yhteisymmärrykseen, joten aluehallitus päätti 8.12.2025 Varkauden vuokrasopimusten osalta niin, että tarvittavien toimitilojen vuokraamista jatketaan vuoden 2026 loppuun saakka nykyisten, vuonna 2025 voimassa olevien, vuokrasopimusten mukaisesti ja neuvotteluja jatketaan vuoden 2026 aikana.\n\nVarkauden kaupungin kanssa on saatu neuvoteltua yhteinen näkemys vuokrattavista kohteista ja vuokratasoista seuraavasti:\n\nKaikkien Varkauden kaupungilta vuokrattavat kohteet on esitetty liitteenä olevassa taulukossa. Kokonaisvuokra kaikkien kohteiden osalta on yhteensä 522 516 €/kk, 6 270 192 €/v ja 25 080 768 €/4 vuotta. Kokonaisvuokraan sisältyvät Varkauden Aalto hyvinvointikeskuksen siivous n. 780 000 €/v ja koulukohteiden siivous n. 8 000 €/v.\n\nNeuvottelun mukaisesti hyvinvointialueen vuokrakustannukset alenevat nykytasosta noin 220 000 € vuodessa.\n\nVuokrasopimukset tehdään osapuolten välillä kohdekohtaisesti ja sopimuksissa sovitaan tarkemmin osapuolten välisestä vastuujaosta. Kaikki sopimukset tehdään toistaiseksi voimassa olevina 12 kk irtisanomisajalla. Kokonaisvuokrissa ylläpitovuokran osuus on arvioitu ja ne määrittyvät toteutuvien kustannusten mukaisesti. Aalto hyvinvointikeskuksen osalta noudatetaan muutoin nykyisen sopimuksen periaatteita."
+    }
+   ],
+   "attachments": [
+    {
+     "title": "Liite 1 Varkauden kaupunki-PSHVA vuokrat 2027, Ahall 19102026",
+     "url": "https://pshva.oncloudos.com/kokous/20261175-7-293100.PDF"
+    }
+   ],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "72",
+   "title": "Eropyyntö Pohjois-Savon hyvinvointialueen tarkastuslautakunnan jäsenyydestä, Suvi Suutarinen",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-8",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-8.PDF",
+   "diary_number": "3986/00.00.01/2026",
+   "preparer": null,
+   "presenter": "hyvinvointialuejohtaja",
+   "proposal": "Aluevaltuusto:\n\n1. myöntää eron Suvi Suutariselle tarkastuslautakunnan jäsenyydestä\n\n2. valitsee uuden jäsenen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.\n\nEnnakkovaikutusten arviointi\n\nEi ennakkovaikutusten arvioinnin piirissä",
+   "decision": "Aluevaltuusto: 1. myönsi eron Suvi Suutariselle tarkastuslautakunnan jäsenyydestä 2. valitsi uudeksi jäseneksi Tytti Luoman tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Valmistelija(t)\nJanne Niemeläinen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluevaltuusto: 1. myönsi eron Suvi Suutariselle tarkastuslautakunnan jäsenyydestä 2. valitsi uudeksi jäseneksi Tytti Luoman tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Aluevaltuusto:\n\n1. myöntää eron Suvi Suutariselle tarkastuslautakunnan jäsenyydestä\n\n2. valitsee uuden jäsenen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.\n\nEnnakkovaikutusten arviointi\n\nEi ennakkovaikutusten arvioinnin piirissä"
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 35\n\nLiitteet ja oheisaineisto\n\n-\n\nAhall 17.11.2026 § 392\n\nValmistelija(t)\nJanne Niemeläinen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle, että aluevaltuusto:\n\n1. myöntää eron Suvi Suutariselle tarkastuslautakunnan jäsenyydestä\n\n2. valitsee uuden jäsenen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi\n\nEnnakkovaikutusten arviointi\n\nEi ennakkovaikutusten arvioinnin piirissä."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 35\n\nLiitteet ja oheisaineisto\n\n-\n\nValmistelu\n\nSuvi Suutarinen on pyytänyt eroa tarkastuslautakunnen jäsenyydestä. Suutarinen on päättänyt jatkossa keskittää työnsä aluevaltuutetun tehtävään.\n\nHyvinvointialuelain 75 §:n mukaan luottamustoimesta voi erota pätevästä syystä. Eron myöntämisestä päättää luottamushenkilön valinnut toimielin.\n\nHyvinvointialuelain 22 §:n mukaan aluevaltuusto valitsee jäsenet toimielimiin.\n\nHyvinvointialuelain 80 §:n mukaan vaalikelpoinen tarkastuslautakuntaan ei ole:\n\n1) aluehallituksen jäsen;\n\n2) henkilö, joka on aluehallituksen jäsenen tai hyvinvointialuejohtajan hallintolain 28 §:n 2 ja 3 momentissa tarkoitettu läheinen;\n\n3) henkilö, joka on hyvinvointialueen tai hyvinvointialueen määräysvallassa olevan yhteisön tai säätiön palveluksessa taikka toimitusjohtajana tai siihen rinnastuvassa asemassa hyvinvointialueen määräysvallassa olevassa yhteisössä tai säätiössä;\n\n4) henkilö, joka ei ole vaalikelpoinen aluehallitukseen.\n\nHallintosäännön 12 §:n mukaan tarkastuslautakunnassa on vähintään seitsemän (7) ja enintään yhtä monta jäsentä kuin aluevaltuustossa on valtuustoryhmiä valtuuston järjestäytyessä. Jäsenet valitsee aluevaltuusto. Aluevaltuusto valitsee tar-kastuslautakunnan jäsenet ja henkilökohtaiset varajäsenet, puheenjohtajan ja varapuheenjohtajan, joiden kummankin tulee olla valtuutettuja.\n\nHyvinvointialuelain 84 §:n mukaan luottamushenkilö pysyy toimessaan sen ajan, joksi hänet on valittu, ja sen jälkeenkin siihen saakka, kunnes toimeen on valittu toinen. Kesken toimikautta avoimeksi tulleeseen luottamustoimeen on valittava jäljellä olevaksi toimikaudeksi uusi luottamushenkilö.\n\nToimeen valitun luottamushenkilön on myös hoidettava tointaan siihen saakka, kunnes asia on lopullisesti ratkaistu, jos:\n\n1) luottamushenkilövaalista tehdään valitus;\n\n2) eroa ei ole myönnetty; tai\n\n3) aluehallitus on 101 §:n nojalla jättänyt aluevaltuuston vaalipäätöksen täytäntöön panematta."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "73",
+   "title": "Eropyyntö, Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä, Tytti Luoma",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-9",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-9.PDF",
+   "diary_number": "3986/00.00.01/2026",
+   "preparer": null,
+   "presenter": "hyvinvointialuejohtaja",
+   "proposal": "Aluevaltuusto:\n\n1. myöntää Tytti Luomalle eron Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä;\n\n2. valitsee Tytti Luoman tilalle uuden henkilökohtaisen varajäsenen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.\n\nEnnakkovaikutusten arviointi\n\nEi ennakkovaikutusten arvioinnin piirissä.",
+   "decision": "Aluevaltuusto: 1. myönsi Tytti Luomalle eron Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä; 2. valitsi Tytti Luoman tilalle uudeksi henkilökohtaiseksi varajäseneksi Tiina Kaartisen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Valmistelija(t)\nJanne Niemeläinen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Aluevaltuusto: 1. myönsi Tytti Luomalle eron Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä; 2. valitsi Tytti Luoman tilalle uudeksi henkilökohtaiseksi varajäseneksi Tiina Kaartisen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi."
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": ""
+    },
+    {
+     "heading": "Aluehallituksen päätösehdotus",
+     "text": "Aluevaltuusto:\n\n1. myöntää Tytti Luomalle eron Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä;\n\n2. valitsee Tytti Luoman tilalle uuden henkilökohtaisen varajäsenen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.\n\nEnnakkovaikutusten arviointi\n\nEi ennakkovaikutusten arvioinnin piirissä."
+    },
+    {
+     "heading": "Toimivallan peruste",
+     "text": "Hallintosääntö § 35\n\nLiitteet ja oheisaineisto\n\n-\n\nAhall 17.11.2026 § 391\n\nValmistelija(t) Janne Niemeläinen"
+    },
+    {
+     "heading": "Päätös",
+     "text": "Päätösehdotus hyväksyttiin."
+    },
+    {
+     "heading": "Esittelijä",
+     "text": "hyvinvointialuejohtaja"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluehallitus päättää esittää aluevaltuustolle, että aluevaltuusto:\n\n1. myöntää Tytti Luomalle eron Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä;\n\n2. valitsee Tytti Luoman tilalle uuden henkilökohtaisen varajäsenen tarkastuslautakuntaan jäljellä olevaksi toimikaudeksi.\n\nEnnakkovaikutusten arviointi\n\nEi ennakkovaikutusten arvioinnin piirissä.\n\nToimivallan peruste Hallintosääntö § 35.\n\nLiitteet ja oheisaineisto\n\nEsityslistan liitteenä:\n\nEsityslistan oheisaineistona:\n\nValmistelu\n\nTytti Luoma on pyytänyt eroa Pohjois-Savon hyvinvointialueen tarkastuslautakunnan varajäsenyydestä, koska häntä esitetään tarkastuslautrakunnan varsinaiseksi jäseneksi.\n\nHyvinvointialuelain 75 §:n mukaan luottamustoimesta voi erota pätevästä syystä. Eron myöntämisestä päättää luottamushenkilön valinnut toimielin.\n\nHyvinvointialuelain 22 §:n mukaan aluevaltuusto valitsee jäsenet toimielimiin.\n\nHyvinvointialuelain 80 §:n mukaan vaalikelpoinen tarkastuslautakuntaan ei ole:\n\n1) aluehallituksen jäsen;\n\n2) henkilö, joka on aluehallituksen jäsenen tai hyvinvointialuejohtajan hallintolain 28 §:n 2 ja 3 momentissa tarkoitettu läheinen;\n\n3) henkilö, joka on hyvinvointialueen tai hyvinvointialueen määräysvallassa olevan yhteisön tai säätiön palveluksessa taikka toimitusjohtajana tai siihen rinnastuvassa asemassa hyvinvointialueen määräysvallassa olevassa yhteisössä tai säätiössä;\n\n4) henkilö, joka ei ole vaalikelpoinen aluehallitukseen.\n\nHallintosäännön 12 §:n mukaan tarkastuslautakunnassa on vähintään seitsemän (7) ja enintään yhtä monta jäsentä kuin aluevaltuustossa on valtuustoryhmiä valtuuston järjestäytyessä. Jäsenet valitsee aluevaltuusto. Aluevaltuusto valitsee tar-kastuslautakunnan jäsenet ja henkilökohtaiset varajäsenet, puheenjohtajan ja varapuheenjohtajan, joiden kummankin tulee olla valtuutettuja.\n\nHyvinvointialuelain 84 §:n mukaan luottamushenkilö pysyy toimessaan sen ajan, joksi hänet on valittu, ja sen jälkeenkin siihen saakka, kunnes toimeen on valittu toinen. Kesken toimikautta avoimeksi tulleeseen luottamustoimeen on valittava jäljellä olevaksi toimikaudeksi uusi luottamushenkilö.\n\nToimeen valitun luottamushenkilön on myös hoidettava tointaan siihen saakka, kunnes asia on lopullisesti ratkaistu, jos:\n\n1) luottamushenkilövaalista tehdään valitus;\n\n2) eroa ei ole myönnetty; tai\n\n3) aluehallitus on 101 §:n nojalla jättänyt aluevaltuuston vaalipäätöksen täytäntöön panematta."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  },
+  {
+   "number": "74",
+   "title": "Muut asiat",
+   "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-10",
+   "pdf_url": "https://pshva.oncloudos.com/kokous/20261175-10.PDF",
+   "diary_number": null,
+   "preparer": null,
+   "presenter": null,
+   "proposal": "Aluevaltuusto merkitsee tiedoksi.",
+   "decision": "Merkittiin tiedoksi. Puheenjohtaja päätti kokouksen klo 12.46.",
+   "discussion": null,
+   "sections": [
+    {
+     "heading": "",
+     "text": "Muut asiat\n\n- Suvi Suutarinen valtuustoryhmä"
+    },
+    {
+     "heading": "Päätösehdotus",
+     "text": "Aluevaltuusto merkitsee tiedoksi."
+    },
+    {
+     "heading": "Päätös",
+     "text": "Merkittiin tiedoksi. Puheenjohtaja päätti kokouksen klo 12.46."
+    }
+   ],
+   "attachments": [],
+   "votes": [],
+   "redacted": false
+  }
+ ],
+ "participants": [
+  {
+   "name": "Kokki Hannu",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pellikka Minna",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Hynninen Kati",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Aholainen Anne",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Airaksinen Tanja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Back-Hytönen Minna",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Backman Pirjo",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Backnäs Teemu",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Berg Marja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Collan Andersin Paula",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Eestilä Markku",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Eeva Arja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Eskelinen Aleksi",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Eskelinen Heidi",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Essayah Sari",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Grönlund Tiina",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Haring Kari",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Hedman Pia",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Jalkala Merja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Järn Sari",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kaartinen Tiina",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kanniainen Aino",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kauppinen Sanna",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Keilonen Jenny",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kumpulainen Sami",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kumpusalo-Vauhkonen Anne",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kärkkäinen Matti",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Lapveteläinen Tuomo",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Leppäkynnäs Arttu",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Lindholm Taru",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Linnanmäki Vesa",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Loponen Kari",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Lötjönen Vesa",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Miettinen Heikki",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Nousiainen Tiina",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Ojala Annukka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Oksiala Leea",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Ollila Tessa",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pitkänen Juha",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pitkänen Marjaana",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pääkkö Sakari",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pöksyläinen Leena",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Pöyhönen Arttu",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Raatikainen Riitta",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Rautiainen Merja",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Rossi Markku",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Ryynänen Olli-Pekka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Saario Jari",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Savolainen Jukka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Savolainen-Lipponen Teija",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Semi Matti",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Simpanen Mia",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Siponen Markku",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Suna Sassa",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Taipale Pekka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Tiilikainen Hilkka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Tolvanen Nea",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Viljakainen Salme",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Vornanen Ahti-Pekka",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Väänänen Harri",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Väätäinen Nanna",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Väätäinen Tuula",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Åhman Kati",
+   "role": "jäsen",
+   "group": "member"
+  },
+  {
+   "name": "Eskelinen Tiia",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Hynninen Erkki",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Kontiainen Hilkka",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Lappalainen Kirsi",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Riihola Kari",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Vainikainen Tanja",
+   "role": "varajäsen",
+   "group": "member"
+  },
+  {
+   "name": "Savolainen Urpo",
+   "role": "ikäihmisten neuvoston edustaja",
+   "group": "other"
+  },
+  {
+   "name": "Partanen Aleksi",
+   "role": "nuorisovaltuuston edustaja",
+   "group": "other"
+  },
+  {
+   "name": "Antikainen Mari",
+   "role": "henkilöstöjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Hedman Antti",
+   "role": "vastaava lääkäri",
+   "group": "other"
+  },
+  {
+   "name": "Janhonen Kari",
+   "role": "talousjohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Jestola Eija",
+   "role": "toimilinjajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Kantanen Kati",
+   "role": "toimialajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Kokkonen Kaija Anneli",
+   "role": "toimialajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Korhonen Marko",
+   "role": "hyvinvointialuejohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Koponen Jukka",
+   "role": "toimialajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Lampi Jussi",
+   "role": "strategiajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Mykkänen Minna",
+   "role": "johtaja ylihoitaja",
+   "group": "other"
+  },
+  {
+   "name": "Niemeläinen Janne",
+   "role": "pöytäkirjanpitäjä",
+   "group": "other"
+  },
+  {
+   "name": "Remes Sami",
+   "role": "toimilinjajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Saarinen Jari",
+   "role": "toimialajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Solmari Kirsi",
+   "role": "sosiaalihuollon asiantuntijajohtaja",
+   "group": "other"
+  },
+  {
+   "name": "Kauppinen Virpi",
+   "role": "tekninen sihteeri",
+   "group": "other"
+  },
+  {
+   "name": "Räsänen Henna",
+   "role": "tekninen sihteeri",
+   "group": "other"
+  }
+ ],
+ "provenance": {
+  "source_url": "https://pshva.oncloudos.com/cgi/DREQUEST.PHP?page=meeting&id=20261175",
+  "fetched_at": "2026-12-07T04:23:32+00:00",
+  "content_hash": "ff52528050a96bec",
+  "parser_version": "0.1.0",
+  "platform": "dynasty",
+  "first_seen": "2026-11-23T03:49:23+00:00"
+ }
+}

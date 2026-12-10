@@ -1,0 +1,19 @@
+{
+ "region": "lappi",
+ "started_at": "2026-12-04T20:23:16+00:00",
+ "parser_version": "0.1.0",
+ "fetched": 155,
+ "changed": 155,
+ "unchanged": 0,
+ "removed": 0,
+ "errors": [],
+ "complete": true,
+ "result": "ok",
+ "requests": 2317,
+ "robots_ignored": [
+  "lapha-julkaisu.tweb.fi",
+  "lapinhva-julkaisu.triplancloud.fi"
+ ],
+ "finished_at": "2026-12-04T23:36:24+00:00",
+ "meetings_total": 155
+}
